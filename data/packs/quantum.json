@@ -72,6 +72,16 @@
             "correct": false,
             "feedback": "The protocol can reject a noisy run."
           }
+        ],
+        "credit": "recognition"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Does establishing a shared random key deliver a private letter?",
+        "steps": [
+          "The outputs in question are a shared key and the recipient’s copy of a message.",
+          "Key distribution may output secret bits or abort. Delivering the letter requires a separate communication step.",
+          "If nobody sends a message, the key can still exist, while the letter has not been delivered."
         ]
       }
     },
@@ -86,7 +96,16 @@
         "qubits",
         "bb84"
       ],
-      "requires": []
+      "requires": [],
+      "method": "explain",
+      "example": {
+        "prompt": "Why could a single observation in X leave the prepared Z bit uncertain?",
+        "steps": [
+          "Consider ideal preparation of either Z basis state and measurement in the X basis.",
+          "Each possible X outcome has probability one half for either Z preparation.",
+          "The X observation cannot distinguish the two preparations. Measuring in the matching Z basis would distinguish them ideally."
+        ]
+      }
     },
     {
       "id": "sift",
@@ -135,6 +154,16 @@
             "feedback": "The parties still need estimation, reconciliation and privacy amplification.",
             "review": "qkd-goal"
           }
+        ],
+        "credit": "recognition"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Compare bases X Z X for one party and X X Z for the other.",
+        "steps": [
+          "Compare entries in the same position, without comparing the private bits.",
+          "Only position 1 matches. Positions 2 and 3 are excluded in the basic sifting step.",
+          "Changing the last Z to X would also retain position 3. The retained set still needs further processing."
         ]
       }
     },
@@ -160,7 +189,16 @@
       ],
       "readings": [
         "introductory-statistics-2e/m46909"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "An exercise discloses 50 of 250 sifted positions. Two bits disagree.",
+        "steps": [
+          "The error estimate uses the 50 compared positions as its denominator.",
+          "2 ÷ 50 = 4%. There are 250 − 50 = 200 undisclosed positions.",
+          "The remaining count and sample sum to 250. The sample estimate does not determine the exact number of remaining errors."
+        ]
+      }
     },
     {
       "id": "disturb",
@@ -182,7 +220,16 @@
           "id": "sift",
           "why": "The calculation is conditioned on sifted positions."
         }
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "In a toy probability tree, a branch occurs on one third of trials. Half its cases give a mismatch.",
+        "steps": [
+          "Assume the other branch has no mismatches.",
+          "Multiply 1/3 by the conditional fraction 1/2 to obtain 1/6.",
+          "In 60 trials the expected branch count is 20 and the expected mismatch count is 10. This is a model calculation."
+        ]
+      }
     },
     {
       "id": "processing",
@@ -204,7 +251,16 @@
           "id": "disturb",
           "why": "Disturbance motivates estimating information leakage."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "Two parties report identical strings after reconciliation. Is agreement enough to infer secrecy?",
+        "steps": [
+          "Agreement is a claim about equality. Secrecy concerns information held by another party.",
+          "The strings could agree while public discussion revealed information about them.",
+          "Request the leakage accounting and the privacy bound. A check of equality alone supports only agreement."
+        ]
+      }
     },
     {
       "id": "qkd-review-task",
@@ -222,7 +278,16 @@
           "id": "processing",
           "why": "The security claim concerns the whole protocol."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "A report calls a short trial flawless because every compared bit agreed.",
+        "steps": [
+          "The observation describes the sample, while the claim concerns the full system.",
+          "A finite sample can miss errors. The model also depends on authenticated communication and assumptions about the devices.",
+          "Report the sample size and result. Require uncertainty bounds and a security argument under stated assumptions before making a broader claim."
+        ]
+      }
     }
   ],
   "goals": [
@@ -272,7 +337,8 @@
             "qkd-review-task"
           ]
         }
-      ]
+      ],
+      "method": "explain"
     }
   ]
 }

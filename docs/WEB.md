@@ -22,8 +22,8 @@ node hko.js serve --model MODEL_ID
 Replace `MODEL_ID` with a Responses API model that supports JSON mode. Visit <http://127.0.0.1:4173/>. **Ask the AI tutor** appears on a built-in definition, reading or skill. **Generate draft** appears for a new question. Each request can cost money. A model can give a confident wrong answer. Verify it against the linked sources.
 
 - **Tutor** sends the question and relevant material selected on the server from the public catalog. The UI displays the answer as text and supplies source links separately. The model cannot mark a skill complete.
-- **Draft** sends the idea, context, curriculum instructions and matching references. The app checks structure, IDs and dependencies before opening the draft. These checks cannot establish correctness or safety. Local use with `--library` can include legacy material in a draft prompt.
-- Both routes request `store: false`. Provider processing, safety monitoring and retention policies still apply. The app does not automatically transmit progress, notes or quiz answers. Text a learner pastes into a question or context is sent.
+- **Draft** sends the idea, context, chosen teaching method, curriculum instructions and matching references. The generator requires one goal with the requested method. HKO checks the example structure, assessment settings, IDs and dependencies before opening the draft. These checks cannot establish correctness or safety. Local use with `--library` can include legacy material in a draft prompt.
+- Both routes request `store: false`. Provider processing, safety monitoring and retention policies still apply. The app does not automatically transmit progress, notes, scratch work or quiz answers. Text a learner pastes into a question or context is sent.
 
 ### A small private group
 

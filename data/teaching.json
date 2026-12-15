@@ -917,21 +917,47 @@
         "oewn-04544161-n"
       ],
       "task": "One player plucks a small, high-pitched instrument held under the chin. Another bows a larger, lower-pitched instrument held between the knees. One is a violin and the other a cello. Which is which? Give two reasons.",
-      "answer": "The first is the violin. Its smaller body, higher range and playing position fit. The second is the cello. Either instrument can be plucked or bowed."
+      "answer": "The first is the violin. Its smaller body, higher range and playing position fit. The second is the cello. Either instrument can be plucked or bowed.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Can a recording of one plucked note alone establish that the instrument is a violin?",
+        "answer": "No. Other strings can be plucked too. Look for independent evidence such as size, tuning and playing position."
+      },
+      "variants": [
+        {
+          "method": "create",
+          "task": "Design a short violin phrase to make a change of articulation audible while the pitches stay fixed. A written performance plan is enough.",
+          "answer": "One version repeats four even notes, first bowed and then plucked at the same tempo. Ask a listener to mark where the quality changed. Preserve their words separately from your intention.",
+          "transfer": {
+            "task": "A listener says the second version simply sounds faster. How could you revise the demonstration?",
+            "answer": "Use a shared pulse or click, maintain the same note onsets, and compare the two versions again. Other revisions that control timing are reasonable."
+          }
+        }
+      ]
     },
     {
       "entries": [
         "oewn-04345614-n"
       ],
       "task": "Group a guitar, a violin and a flute by what vibrates to produce sound. Which two belong together?",
-      "answer": "A guitar and a violin have vibrating strings. In a flute a column of air vibrates."
+      "answer": "A guitar and a violin have vibrating strings. In a flute a column of air vibrates.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Where would a harp go if you grouped instruments by the vibrating part?",
+        "answer": "With the violin and guitar. Its strings vibrate even though the usual way of starting the vibration differs."
+      }
     },
     {
       "entries": [
         "oewn-02883788-n"
       ],
       "task": "A player plucks a violin string during one bar. Has the instrument changed families? Explain.",
-      "answer": "No. A violin belongs to a family designed for bowing, even when the player uses a plucked technique."
+      "answer": "No. A violin belongs to a family designed for bowing, even when the player uses a plucked technique.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "A cellist switches from plucking to bowing. What classification should change?",
+        "answer": "Change the label for the technique. The cello remains in the same instrument family."
+      }
     },
     {
       "entries": [
@@ -940,7 +966,12 @@
         "oewn-11501330-n"
       ],
       "task": "A ringing bell is sealed inside a container. Predict what happens to the airborne sound outside as air is removed, assuming no vibration passes through the supports.",
-      "answer": "The airborne sound gets weaker. Fewer gas particles are available to carry the disturbance. Without a material connection, sound cannot travel through a vacuum."
+      "answer": "The airborne sound gets weaker. Fewer gas particles are available to carry the disturbance. Without a material connection, sound cannot travel through a vacuum.",
+      "method": "explain",
+      "transfer": {
+        "task": "Suppose the bell touches a rigid support connected to the outside. Why might a faint sound persist?",
+        "answer": "Vibrations can travel through the support and excite the outside air. Removing internal air leaves this path available."
+      }
     },
     {
       "entries": [
@@ -948,7 +979,12 @@
         "physics-m54154-2e9089fefc7a"
       ],
       "task": "A string completes 660 vibrations in three seconds. How many in five seconds at the same frequency?",
-      "answer": "660 divided by 3 gives 220 cycles per second. Five seconds gives 1,100 cycles."
+      "answer": "660 divided by 3 gives 220 cycles per second. Five seconds gives 1,100 cycles.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A second string completes 880 cycles in four seconds. Do the two rates agree?",
+        "answer": "Yes. 880 ÷ 4 and 660 ÷ 3 both give 220 cycles per second, or 220 Hz."
+      }
     },
     {
       "entries": [
@@ -957,14 +993,24 @@
         "university-physics-volume-1-m58377-4502846f2b07"
       ],
       "task": "A tone changes from 220 Hz to 440 Hz while the playback level falls. What happens to its perceived pitch?",
-      "answer": "It rises by an octave for ordinary pure tones. A lower playback level can make the sound quieter even as the pitch rises."
+      "answer": "It rises by an octave for ordinary pure tones. A lower playback level can make the sound quieter even as the pitch rises.",
+      "method": "explain",
+      "transfer": {
+        "task": "Two otherwise identical pure tones stay at 330 Hz, but the second is quieter. Does the frequency predict a rise in pitch?",
+        "answer": "No. The frequency stayed fixed. The direct change is in sound level, though loudness and hearing conditions can influence perception."
+      }
     },
     {
       "entries": [
         "physics-m54108-63e6ce93e1bc"
       ],
       "task": "Walk three meters east and two meters back west. Which length describes the trip, and which describes how far you ended from the start?",
-      "answer": "The path is five meters long. You finish one meter east of the start. Only the first value counts the whole distance traveled."
+      "answer": "The path is five meters long. You finish one meter east of the start. Only the first value counts the whole distance traveled.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "After walking five meters north you walk five south. Which measure is zero?",
+        "answer": "The magnitude of displacement is zero. The length of the trip is ten meters."
+      }
     },
     {
       "entries": [
@@ -972,14 +1018,24 @@
         "university-physics-volume-1-m58282-dcd2d24e4ae9"
       ],
       "task": "A runner completes a 400 m lap and stops at the starting line. Give the distance and displacement.",
-      "answer": "The distance is 400 m. The displacement is zero because the final and initial positions coincide."
+      "answer": "The distance is 400 m. The displacement is zero because the final and initial positions coincide.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Run one lap, then another 20 m along a straight section from the starting line. Give both quantities.",
+        "answer": "The path length is 420 m. Displacement is 20 m in the direction of the final straight section."
+      }
     },
     {
       "entries": [
         "physics-m54104-bbccb9c002d5"
       ],
       "task": "A cyclist covers 30 km in two hours, stops for an hour, then covers 10 km in one hour. Find average speed including the stop.",
-      "answer": "The total distance is 40 km and elapsed time is four hours. The average speed is 10 km/h."
+      "answer": "The total distance is 40 km and elapsed time is four hours. The average speed is 10 km/h.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Keep the rides unchanged and cut the stop to half an hour. Find the new average.",
+        "answer": "40 km divided by 3.5 hours is approximately 11.43 km/h. The shorter stop increases the average."
+      }
     },
     {
       "entries": [
@@ -987,14 +1043,24 @@
         "physics-m54104-7d2857159e30"
       ],
       "task": "Two runners move at 3 m/s, one east and the other west. Which quantity agrees, and which differs?",
-      "answer": "The speeds agree. The velocities point in opposite directions."
+      "answer": "The speeds agree. The velocities point in opposite directions.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Two runners move east together. One doubles speed. Which quantities now differ?",
+        "answer": "Their speeds and velocities both differ. They still share a direction."
+      }
     },
     {
       "entries": [
         "physics-m54094-8da078cc2a03"
       ],
       "task": "A train speeds up from 4 to 16 m/s in six seconds on a straight track. What is its average acceleration?",
-      "answer": "The velocity changes by 12 m/s. Divide by six seconds to get 2 m/s² along the track."
+      "answer": "The velocity changes by 12 m/s. Divide by six seconds to get 2 m/s² along the track.",
+      "method": "calculate",
+      "transfer": {
+        "task": "The train goes from 16 to 4 m/s in four seconds without reversing. What is the average acceleration?",
+        "answer": "Taking its direction of travel as positive gives (4 − 16) ÷ 4 = −3 m/s². Its velocity stays positive."
+      }
     },
     {
       "entries": [
@@ -1004,7 +1070,32 @@
         "oewn-11490892-n"
       ],
       "task": "Compare a 2 kg cart moving at 3 m/s and a 1 kg cart moving at 6 m/s. Using ½mv², which has more kinetic energy, and by what factor?",
-      "answer": "The first has 9 J and the second 18 J. The lighter cart has twice the kinetic energy because the speed is squared."
+      "answer": "The first has 9 J and the second 18 J. The lighter cart has twice the kinetic energy because the speed is squared.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Keep the 2 kg cart but double its speed from 3 to 6 m/s. How does its kinetic energy change?",
+        "answer": "It goes from 9 J to 36 J. Doubling speed quadruples the energy at fixed mass."
+      },
+      "variants": [
+        {
+          "method": "explain",
+          "task": "Two carts of the same mass start at different speeds. Why does bringing the faster cart to rest take more work in magnitude in the same frame?",
+          "answer": "The work needed to stop a cart equals its change in kinetic energy. With the same mass, twice the speed means four times as much initial kinetic energy, so the magnitude of the required net work is four times greater.",
+          "transfer": {
+            "task": "Instead keep the speeds equal and double one mass. What changes?",
+            "answer": "The energy and stopping work magnitude double. Mass enters linearly, whereas speed enters quadratically."
+          }
+        },
+        {
+          "method": "prove",
+          "task": "Starting with the classical formula K = mv²/2, prove that tripling speed at fixed positive mass multiplies kinetic energy by nine.",
+          "answer": "For any nonnegative speed v in the model, K(3v) = m(3v)²/2 = 9mv²/2 = 9K(v). Substitution also covers v = 0 without dividing by zero.",
+          "transfer": {
+            "task": "Does the ninefold factor still follow if mass is halved at the same time?",
+            "answer": "No. The new value equals (1/2) × 9 × K(v). For positive starting speed the factor is 4.5. Fixed mass was essential."
+          }
+        }
+      ]
     },
     {
       "entries": [
@@ -1014,7 +1105,12 @@
         "oewn-11533612-n"
       ],
       "task": "A cyclist with a steady bell passes you while you stand still. Explain the shift in pitch on passing, assuming the emitted frequency stays constant.",
-      "answer": "Crests arrive more frequently while the source approaches and less frequently while it recedes. The perceived pitch shifts from above to below the emitted pitch."
+      "answer": "Crests arrive more frequently while the source approaches and less frequently while it recedes. The perceived pitch shifts from above to below the emitted pitch.",
+      "method": "explain",
+      "transfer": {
+        "task": "The listener rides alongside the bell at the same constant velocity in still air. What shift would you expect?",
+        "answer": "At constant separation with the same velocity, successive crests arrive at the emitted rate. The idealized frequency shift vanishes."
+      }
     },
     {
       "entries": [
@@ -1022,28 +1118,48 @@
         "oewn-11524386-n"
       ],
       "task": "At 6 V an ideal resistor passes 2 A. Use R = V/I. If the voltage doubles while resistance stays fixed, what current would you expect?",
-      "answer": "The resistance is 3 ohms. At 12 V the current would be 4 A."
+      "answer": "The resistance is 3 ohms. At 12 V the current would be 4 A.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A different resistor carries 0.5 A at 4 V. What current would it carry at 12 V if resistance stays fixed?",
+        "answer": "It has resistance 4 ÷ 0.5 = 8 Ω. At 12 V it carries 12 ÷ 8 = 1.5 A."
+      }
     },
     {
       "entries": [
         "oewn-11524062-n"
       ],
       "task": "A cyclist coasts on level ground into a headwind. Which way does air resistance act, and what happens to speed?",
-      "answer": "It acts against the relative motion through the air. Without enough forward force to balance it, the cyclist slows."
+      "answer": "It acts against the relative motion through the air. Without enough forward force to balance it, the cyclist slows.",
+      "method": "explain",
+      "transfer": {
+        "task": "What happens to idealized air resistance if a steady tailwind exactly matches the rider’s speed and direction?",
+        "answer": "The relative air speed is zero, so that drag vanishes. Rolling resistance can still slow the rider."
+      }
     },
     {
       "entries": [
         "psychology-2e-m82213-c064fbca9d9d"
       ],
       "task": "After a day, you cannot remember a classmate’s name until someone gives you the first letter. Which process did that clue most likely help? What remains uncertain?",
-      "answer": "Retrieval is the likely beneficiary of the cue. A single observation cannot isolate the quality of the original encoding or storage."
+      "answer": "Retrieval is the likely beneficiary of the cue. A single observation cannot isolate the quality of the original encoding or storage.",
+      "method": "evaluate",
+      "transfer": {
+        "task": "A second classmate fails to recall the name even with a clue. Can we infer it was never learned?",
+        "answer": "No. The clue might be ineffective, encoding might have been weak or the trace might have faded. Try recognition among plausible alternatives."
+      }
     },
     {
       "entries": [
         "oewn-03749767-n"
       ],
       "task": "A program needs a temporary place to hold a calculation while it runs. Which fits better, RAM or a speaker? Explain what happens to ordinary volatile RAM without power.",
-      "answer": "RAM holds information for the processor. A speaker produces sound. Ordinary volatile RAM loses its contents when power is removed."
+      "answer": "RAM holds information for the processor. A speaker produces sound. Ordinary volatile RAM loses its contents when power is removed.",
+      "method": "decide",
+      "transfer": {
+        "task": "A document must survive a power loss. Would you keep the only copy in ordinary RAM or write it to persistent storage?",
+        "answer": "Choose persistent storage. RAM suits temporary work. The requirement to survive power loss rules it out as the sole copy."
+      }
     },
     {
       "entries": [
@@ -1051,7 +1167,32 @@
         "principles-economics-3e-m63863-62ca5125ebd2"
       ],
       "task": "An imaginary balance of 200 grows by 5% each year, with interest retained. How much more is in it after two years than with simple interest?",
-      "answer": "After one year there is 210. After two years there is 220.50. Simple interest would give 220. The extra 0.50 is interest on the first year’s interest."
+      "answer": "After one year there is 210. After two years there is 220.50. Simple interest would give 220. The extra 0.50 is interest on the first year’s interest.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Use 100 units at 10% for two years. What is the difference between compounding annually and simple interest?",
+        "answer": "Compounding gives 121, simple interest gives 120. The extra unit is interest earned on the first year’s interest."
+      },
+      "variants": [
+        {
+          "method": "decide",
+          "task": "Compare two fictional accounts for one year with 100 units. A pays 4% compounded annually with no fee. B pays 5% compounded annually with a 2-unit fee after interest. All other terms are identical. Which ends higher?",
+          "answer": "A ends with 104 and B with 103. Under the stated one-year objective choose A. A higher quoted rate can be offset by the fixed fee.",
+          "transfer": {
+            "task": "With an opening balance of 300 and the same fee, does the choice change?",
+            "answer": "A ends with 312 and B with 313, so B now ends higher. The extra 1% exactly covers the fee at 200."
+          }
+        },
+        {
+          "method": "explain",
+          "task": "Why do two accounts at the same positive annual rate diverge after the first year if one pays interest only on the original principal?",
+          "answer": "In the compounding account the first interest payment stays in the base. The next payment includes interest on that earlier interest. With the same principal the first payments were equal.",
+          "transfer": {
+            "task": "If both accounts pay all interest out immediately, will this source of divergence persist?",
+            "answer": "No. With no reinvestment, neither balance grows from past interest. Any earnings elsewhere would need separate accounting."
+          }
+        }
+      ]
     },
     {
       "entries": [
@@ -1059,7 +1200,12 @@
         "principles-finance-m00094-8c4b981006ce"
       ],
       "task": "Two hypothetical funds each hold the same ten companies in the same proportions. Does splitting an investment equally between the funds reduce exposure to one company? Explain.",
-      "answer": "No. The combined weight of each holding is unchanged. Check the underlying holdings and risks before inferring diversification from the number of funds."
+      "answer": "No. The combined weight of each holding is unchanged. Check the underlying holdings and risks before inferring diversification from the number of funds.",
+      "method": "evaluate",
+      "transfer": {
+        "task": "Two funds have different names and fees. What information would establish whether combining them changes exposure?",
+        "answer": "Compare their actual holdings, weights and common sources of risk. Different fees alone show nothing about the overlap."
+      }
     },
     {
       "entries": [
@@ -1068,7 +1214,12 @@
         "eia-4c9c5e635173"
       ],
       "task": "A company with 120 of current assets and 80 of current liabilities pays 20 of those liabilities from cash. Does its current ratio rise or fall?",
-      "answer": "It rises from 120/80 = 1.5 to 100/60, about 1.67. Both the numerator and denominator fall by 20."
+      "answer": "It rises from 120/80 = 1.5 to 100/60, about 1.67. Both the numerator and denominator fall by 20.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Repeat with 60 of current assets, 80 of current liabilities and a cash payment of 20.",
+        "answer": "The current ratio falls from 60/80 = 0.75 to 40/60, about 0.67. Here assets started below liabilities."
+      }
     },
     {
       "entries": [
@@ -1080,7 +1231,23 @@
         "psychology-2e-m82209-366b910bc6d0"
       ],
       "task": "Add 10 to every measurement in a set. What happens to its standard deviation? Explain using the mean.",
-      "answer": "The mean also rises by 10. Every deviation from the mean is unchanged, so both the variance and standard deviation stay the same."
+      "answer": "The mean also rises by 10. Every deviation from the mean is unchanged, so both the variance and standard deviation stay the same.",
+      "method": "explain",
+      "transfer": {
+        "task": "Multiply every measurement by −2. What happens to the standard deviation?",
+        "answer": "The mean also scales by −2. Each deviation doubles in magnitude, so the standard deviation doubles."
+      },
+      "variants": [
+        {
+          "method": "prove",
+          "task": "Prove that adding a constant c to each of n observations leaves their population standard deviation unchanged, with n positive.",
+          "answer": "The mean changes from m to m + c. The new deviations are (xᵢ + c) − (m + c) = xᵢ − m. Every squared deviation, their mean and its nonnegative square root remain unchanged.",
+          "transfer": {
+            "task": "Does the argument apply to sample standard deviation for n greater than one?",
+            "answer": "Yes. The deviations are unchanged and the denominator n − 1 is also unchanged. The restriction on n keeps the denominator positive."
+          }
+        }
+      ]
     },
     {
       "entries": [
@@ -1088,7 +1255,12 @@
         "college-algebra-2e-m51270-fb1acd449622"
       ],
       "task": "A tank contains 30 L at minute 2 and 18 L at minute 6. Assuming a straight-line graph, what is the slope and what does the sign tell you?",
-      "answer": "The change is −12 L over four minutes. The slope is −3 L per minute, so the water level is falling."
+      "answer": "The change is −12 L over four minutes. The slope is −3 L per minute, so the water level is falling.",
+      "method": "calculate",
+      "transfer": {
+        "task": "From minute 6 to minute 9 the volume rises from 18 to 24 L. Find the slope.",
+        "answer": "The change is 6 L in 3 minutes, so the slope is +2 L/min. The positive sign indicates filling."
+      }
     },
     {
       "entries": [
@@ -1097,14 +1269,24 @@
         "eia-cc370a7ba99d"
       ],
       "task": "A growing plant adds carbon to its sugars. A friend says the extra carbon comes from sunlight. How would you correct the explanation?",
-      "answer": "The carbon comes from carbon dioxide. Light supplies the energy that helps the plant form organic compounds."
+      "answer": "The carbon comes from carbon dioxide. Light supplies the energy that helps the plant form organic compounds.",
+      "method": "explain",
+      "transfer": {
+        "task": "Can doubling illumination by itself replace a missing source of carbon in new sugars?",
+        "answer": "No. More light can supply energy, but adding carbon atoms requires a material carbon source."
+      }
     },
     {
       "entries": [
         "psychology-2e-m82206-2c52a7f126bc"
       ],
       "task": "Divide the English word “unhelpful” into its smallest meaningful units. What does each contribute?",
-      "answer": "The base “help” supplies the central meaning, “-ful” forms the adjective “helpful” and “un-” negates it."
+      "answer": "The base “help” supplies the central meaning, “-ful” forms the adjective “helpful” and “un-” negates it.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Split “repainted” into meaningful parts.",
+        "answer": "Re- signals repetition, paint gives the action and -ed marks the past or participle form in context."
+      }
     },
     {
       "entries": [
@@ -1114,63 +1296,130 @@
         "introduction-political-science-m00045-03c667408b23"
       ],
       "task": "A city elects a council but also puts a particular law to a binding vote of all eligible residents. How would you classify each decision?",
-      "answer": "Choosing council members is representative government. The binding popular vote on the law is an instance of direct democracy. One city can use both."
+      "answer": "Choosing council members is representative government. The binding popular vote on the law is an instance of direct democracy. One city can use both.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Residents advise a council by survey and the council makes the final decision. Who exercises binding authority?",
+        "answer": "The elected council decides. The survey is advisory, so it does not turn the decision into a direct vote."
+      }
     },
     {
       "entries": [
         "oewn-06883001-n"
       ],
       "task": "A pianist plays C, E and G together, then G, C and E together in another register. What remains the same? What changes?",
-      "answer": "The pitch classes form a C major triad in both cases. The order and spacing of the pitches change, and the second voicing has G in the bass."
+      "answer": "The pitch classes form a C major triad in both cases. The order and spacing of the pitches change, and the second voicing has G in the bass.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Change C–E–G to C–E♭–G instead of rearranging it. Does the chord stay the same?",
+        "answer": "No. The third changes from major to minor, changing the chord quality while the root and fifth stay fixed."
+      },
+      "variants": [
+        {
+          "method": "perform",
+          "task": "Using a keyboard or labeled diagram, show two placements of the C major triad. Use the same three pitch classes.",
+          "answer": "Locate C, E and G in ascending order, then place E at the bottom, G above it and C above G. The second placement changes the bass while retaining the pitch classes.",
+          "transfer": {
+            "task": "Make G the lowest note while keeping all three pitch classes.",
+            "answer": "Play or mark G, C and E in ascending order. Verify that the three pitch classes are still C, E and G."
+          }
+        }
+      ]
     },
     {
       "entries": [
         "oewn-06590092-n"
       ],
       "task": "A tool assigns “noun” to both occurrences of “paint” in “They paint the gate with blue paint.” Which label should change? Would replacing “blue” with “green” reverse the answer?",
-      "answer": "Change the first label to verb. It says what they do. The second names the material they use. A different color changes the description of the material, leaving the two grammatical roles intact."
+      "answer": "Change the first label to verb. It says what they do. The second names the material they use. A different color changes the description of the material, leaving the two grammatical roles intact.",
+      "method": "diagnose",
+      "transfer": {
+        "task": "A tagger labels both instances in “I record a record” as verbs. Locate the mistake.",
+        "answer": "The second record follows a determiner and names an object. Change its tag to noun and check that the first stays a verb."
+      }
     },
     {
       "entries": [
         "introduction-philosophy-m00030-f0a76ccfaa15"
       ],
       "task": "A principal surveys 500 members of school sports teams and announces that most students love competitive sports. Identify the gap in the argument and propose a better sampling method.",
-      "answer": "Team membership selects for participation and may overrepresent enthusiasm. Draw from the full enrollment list, for example by randomly sampling within each grade in proportion to its size. Check for differences in response rates as well."
+      "answer": "Team membership selects for participation and may overrepresent enthusiasm. Draw from the full enrollment list, for example by randomly sampling within each grade in proportion to its size. Check for differences in response rates as well.",
+      "method": "evaluate",
+      "transfer": {
+        "task": "Would surveying 2,000 sports team members instead remove the problem?",
+        "answer": "No. Increasing sample size within the same selected group still excludes nonmembers. Include them in a population-based design."
+      },
+      "variants": [
+        {
+          "method": "create",
+          "task": "Draft a survey plan for estimating how many students use a school library. Avoid recruiting only at the library entrance.",
+          "answer": "One design samples student IDs at random from the full enrollment list. Ask everyone about the same week and track nonresponse. Sampling only visitors would hide many nonusers.",
+          "transfer": {
+            "task": "Suppose older students rarely reply. Revise the design and state a remaining limitation.",
+            "answer": "Sample by grade and follow up within underrepresented grades. Combine responses using population shares. Nonresponse within a grade may still be associated with library use."
+          }
+        }
+      ]
     },
     {
       "entries": [
         "oewn-00890087-n"
       ],
       "task": "A child recognizes “shop” on one familiar sign. How could you test whether the child can use the spelling pattern in a new word?",
-      "answer": "Show an unfamiliar printed word such as “sham” without a picture. Ask for the sound of the first two letters and how it blends with the rest. The familiar sign alone could have been recognized by its appearance."
+      "answer": "Show an unfamiliar printed word such as “sham” without a picture. Ask for the sound of the first two letters and how it blends with the rest. The familiar sign alone could have been recognized by its appearance.",
+      "method": "evaluate",
+      "transfer": {
+        "task": "The child reads “shop” on a new sign. Is this enough to show they can decode unfamiliar words?",
+        "answer": "It weakens a logo-only explanation but still permits whole-word memorization. Try a previously unseen word using the same spelling pattern."
+      }
     },
     {
       "entries": [
         "oewn-06883399-n"
       ],
       "task": "A player holds G–B–D and adds F. A second player adds a higher G instead. Which player creates a seventh chord? Explain the interval from the root.",
-      "answer": "The first player does. Counting G, A, B, C, D, E, F makes F the seventh above G. The second player doubles the root an octave higher and keeps the original triad."
+      "answer": "The first player does. Counting G, A, B, C, D, E, F makes F the seventh above G. The second player doubles the root an octave higher and keeps the original triad.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Start with C–E–G and add B. Would adding another C have the same effect?",
+        "answer": "B is a seventh above C, producing a major seventh chord. Another C only doubles the root."
+      }
     },
     {
       "entries": [
         "principles-finance-m00021-aa424fbf2100"
       ],
       "task": "The quoted annual rate is 20% and prices rise 10%. Use the subtraction rule in the glossary, then compare it with the exact percentage change in purchasing power.",
-      "answer": "Subtraction gives an estimate of 10%. The same money grows by a factor of 1.20 while the basket price grows by 1.10. The exact change is 1.20/1.10 − 1, about 9.09%. The approximation is less accurate at high rates."
+      "answer": "Subtraction gives an estimate of 10%. The same money grows by a factor of 1.20 while the basket price grows by 1.10. The exact change is 1.20/1.10 − 1, about 9.09%. The approximation is less accurate at high rates.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A rate is 5% and prices rise 5%. Compare the approximate and exact real rates.",
+        "answer": "Subtraction gives 0%. The exact factor is 1.05 ÷ 1.05 = 1, also a 0% change."
+      }
     },
     {
       "entries": [
         "principles-finance-m00050-aa424fbf2100"
       ],
       "task": "A year starts with 100 units of savings. At year end you have 110 units. A basket that cost 100 now costs 105. By what percentage did purchasing power change?",
-      "answer": "The savings now buy 110/105 baskets instead of one. The real change is 110/105 − 1, about 4.76%. Subtracting the two percentage changes gives a rough estimate of 5%."
+      "answer": "The savings now buy 110/105 baskets instead of one. The real change is 110/105 − 1, about 4.76%. Subtracting the two percentage changes gives a rough estimate of 5%.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A balance stays at 100 while the basket falls from 100 to 80. What happens to purchasing power?",
+        "answer": "100 ÷ 80 = 1.25 baskets, up from one. Purchasing power rises by 25%."
+      }
     },
     {
       "entries": [
         "principles-finance-m00093-4c6ed1201150"
       ],
       "task": "A portfolio gains 25% in one year and loses 20% in the next, without deposits or withdrawals. Which constant annual rate produces the same ending balance? Compare it with the arithmetic mean.",
-      "answer": "Multiplying 1.25 by 0.80 gives 1. The compound annual rate is √(1.25 × 0.80) − 1 = 0%. The arithmetic average of +25% and −20% is +2.5%."
+      "answer": "Multiplying 1.25 by 0.80 gives 1. The compound annual rate is √(1.25 × 0.80) − 1 = 0%. The arithmetic average of +25% and −20% is +2.5%.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Compare a 50% gain followed by a 50% loss with zero growth for two years.",
+        "answer": "1.5 × 0.5 = 0.75. The equivalent annual rate is √0.75 − 1, about −13.4%. Zero growth would retain all the starting balance."
+      }
     },
     {
       "entries": [
@@ -1178,28 +1427,48 @@
         "introductory-statistics-2e-m47077-e27dee9357a5"
       ],
       "task": "Of 30 students with a library card, 18 borrowed a book. Of 20 without a card, 4 borrowed one as guests. Build a two-by-two table. What fraction of borrowers had a card?",
-      "answer": "The card row has 18 borrowers and 12 nonborrowers. The no-card row has 4 and 16. Of the 22 borrowers, 18 had a card, so the answer is 18/22 or 9/11. The fraction 18/30 answers a different question."
+      "answer": "The card row has 18 borrowers and 12 nonborrowers. The no-card row has 4 and 16. Of the 22 borrowers, 18 had a card, so the answer is 18/22 or 9/11. The fraction 18/30 answers a different question.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Of cardholders, what fraction borrowed? Why is the denominator different from the first question?",
+        "answer": "18 ÷ 30 = 60%. This time the reference group is all cardholders, while the first question conditions on borrowers."
+      }
     },
     {
       "entries": [
         "principles-finance-m00087-864ab12b1858"
       ],
       "task": "Two observations have predicted values of 15 and 22 and observed values of 12 and 25. Find both residuals. Why might the sum of residuals hide poor predictions?",
-      "answer": "Observed minus predicted gives −3 and +3. Their sum is zero even though neither prediction was exact. Squaring each and adding gives 18, avoiding cancellation."
+      "answer": "Observed minus predicted gives −3 and +3. Their sum is zero even though neither prediction was exact. Squaring each and adding gives 18, avoiding cancellation.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Compare absolute errors when residuals are −3 and 3 with those for two exact predictions.",
+        "answer": "The mean absolute error is 3 versus 0. Signed errors sum to zero in both cases."
+      }
     },
     {
       "entries": [
         "principles-economics-3e-m64154-457798932308"
       ],
       "task": "A price index keeps the same amounts of apples and pears even after apple prices double. Shoppers can replace some apples with unchanged-price pears. Why might the original basket overstate their cost increase?",
-      "answer": "The fixed basket still prices the full quantity of expensive apples. Shoppers who can make an equally satisfactory substitution spend less than that basket implies. The size of the difference depends on how easily they can substitute."
+      "answer": "The fixed basket still prices the full quantity of expensive apples. Shoppers who can make an equally satisfactory substitution spend less than that basket implies. The size of the difference depends on how easily they can substitute.",
+      "method": "explain",
+      "transfer": {
+        "task": "Suppose shoppers cannot substitute pears at all. What happens to this source of bias?",
+        "answer": "The specific difference between the fixed basket and the substitution response disappears. Other measurement problems can remain."
+      }
     },
     {
       "entries": [
         "principles-finance-m00061-1aeae78b8ffa"
       ],
       "task": "A bond pays 105 in one year, including principal and interest, with no earlier payments. Assume full repayment. Compare its price at annual discount rates of 5% and 10%.",
-      "answer": "At 5% the present value is 105/1.05 = 100. At 10% it is 105/1.10, about 95.45. A higher required return lowers the price of this unchanged payment."
+      "answer": "At 5% the present value is 105/1.05 = 100. At 10% it is 105/1.10, about 95.45. A higher required return lowers the price of this unchanged payment.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A one-year bond pays 110 with certainty. What is its present value at an annual rate of 10%?",
+        "answer": "110 ÷ 1.10 = 100. At 100 today the 10% return would produce 110 next year."
+      }
     },
     {
       "entries": [
@@ -1207,203 +1476,389 @@
         "oewn-02797179-n"
       ],
       "task": "One display reads 1012 hPa, another reads 68% relative humidity. Which instrument is the barometer? Would a decline on that display alone prove rain is coming?",
-      "answer": "The pressure reading in hectopascals belongs to the barometer. The second instrument measures humidity. Falling pressure can inform a forecast but alone cannot establish that rain will occur."
+      "answer": "The pressure reading in hectopascals belongs to the barometer. The second instrument measures humidity. Falling pressure can inform a forecast but alone cannot establish that rain will occur.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "A third display reads 24 °C. Which measured property does that rule out?",
+        "answer": "Degrees Celsius report temperature. Pressure would require a pressure unit such as hPa."
+      }
     },
     {
       "entries": [
         "oewn-06882660-n"
       ],
       "task": "Two recordings use C, E and G. In one, all three begin together. In the other, the notes begin one after another in a quick upward sweep and ring together. Which is an arpeggio?",
-      "answer": "The second recording. The notes of the chord enter in succession. Overlapping sustain does not undo the order of their attacks."
+      "answer": "The second recording. The notes of the chord enter in succession. Overlapping sustain does not undo the order of their attacks.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Reverse the order of the swept notes. Has the distinction from a simultaneous chord disappeared?",
+        "answer": "No. The direction of the arpeggio changes, but successive onsets still distinguish it from the simultaneous attack."
+      }
     },
     {
       "entries": [
         "eia-33639cbd575c"
       ],
       "task": "A hypothetical gas has a 100-year global warming potential of 25. Compare a release of 2 kg of this gas with 40 kg of carbon dioxide over that horizon.",
-      "answer": "The first release is 2 × 25 = 50 kg of carbon dioxide equivalent, above 40 kg for the second. This compares integrated effects over 100 years. A different horizon can give another factor."
+      "answer": "The first release is 2 × 25 = 50 kg of carbon dioxide equivalent, above 40 kg for the second. This compares integrated effects over 100 years. A different horizon can give another factor.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Compare 3 kg of the same hypothetical gas with 75 kg of CO₂.",
+        "answer": "At the same 100-year horizon, 3 × 25 = 75 kg CO₂e. The totals match on that measure."
+      }
     },
     {
       "entries": [
         "oewn-04056697-n"
       ],
       "task": "Two straight-sided rain gauges collect the same storm in an open field without losses. One has twice the collecting area. Which one reports greater rainfall depth?",
-      "answer": "Both report the same depth. Twice the area collects twice the volume. Dividing the collected volume by the matching area gives the same rainfall depth."
+      "answer": "Both report the same depth. Twice the area collects twice the volume. Dividing the collected volume by the matching area gives the same rainfall depth.",
+      "method": "explain",
+      "transfer": {
+        "task": "One gauge loses half its collected water before measurement. Can the two gauges still be compared directly?",
+        "answer": "No. Volume divided by area would give half the true depth in the leaking gauge even under identical rainfall."
+      }
     },
     {
       "entries": [
         "oewn-07768758-n"
       ],
       "task": "A shop sells dried fruit made from grapes with no seeds and from grapes with seeds intact. Which product fits the name “seedless raisin,” and which step makes both products raisins?",
-      "answer": "The first product fits. Both are grapes preserved by drying. The presence of seeds distinguishes these two kinds of raisins."
+      "answer": "The first product fits. Both are grapes preserved by drying. The presence of seeds distinguishes these two kinds of raisins.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "A fresh seedless grape is placed beside a dried seeded grape. Does either satisfy both conditions?",
+        "answer": "Neither does. The first is seedless but fresh. The second is dried but contains seeds."
+      }
     },
     {
       "entries": [
         "oewn-00450153-n"
       ],
       "task": "Two skating events take place on the same rink. One ranks athletes by elapsed time over a set distance. The other awards marks for the execution of a routine. Which performance data would you request for speed skating?",
-      "answer": "Use times over the same distance. The fastest valid time wins that contest. The judges’ routine scores answer a different question about execution."
+      "answer": "Use times over the same distance. The fastest valid time wins that contest. The judges’ routine scores answer a different question about execution.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "A competition switches from time to artistic and technical marks. Why is the ice surface insufficient for classification?",
+        "answer": "The surface can be common to both. The activity being judged and the scoring rules distinguish the events."
+      }
     },
     {
       "entries": [
         "oewn-00609736-n"
       ],
       "task": "A room plan changes the paint color and adds a desk, a reading chair and a shelf. Identify the furnishing decisions and explain how one serves a practical need.",
-      "answer": "The desk, chair and shelf are furniture choices. For example, the shelf provides storage and the desk gives a work surface. Wall color affects the room’s appearance without supplying furniture."
+      "answer": "The desk, chair and shelf are furniture choices. For example, the shelf provides storage and the desk gives a work surface. Wall color affects the room’s appearance without supplying furniture.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "The same chair is moved beside a window. Which decision changed?",
+        "answer": "Placement changed, affecting how the room can be used. The selection of furniture stayed the same."
+      }
     },
     {
       "entries": [
         "oewn-00891649-n"
       ],
       "task": "A music teacher wants a learner to hear the difference between bowing and plucking. Design a violin lesson that changes one thing and give a way to check if the learner can tell the difference.",
-      "answer": "Compare recordings of the same violin playing the same pitch, once bowed and once plucked. Ask the learner to describe the attack and sustain, then identify the technique in new clips without seeing the player."
+      "answer": "Compare recordings of the same violin playing the same pitch, once bowed and once plucked. Ask the learner to describe the attack and sustain, then identify the technique in new clips without seeing the player.",
+      "method": "create",
+      "transfer": {
+        "task": "Design a follow-up that checks whether the learner can identify the technique without seeing the player.",
+        "answer": "One option is to play several recorded examples in a new order at similar loudness and ask for the technique and an audible clue on each."
+      }
     },
     {
       "entries": [
         "astronomy-2e-m59789-0e714fd92f75"
       ],
       "task": "Imagine the Moon pulls three floating markers toward it with accelerations of 11, 10 and 9 units at Earth’s near side, center and far side. In the frame falling with the center, which way do the outer markers move relative to it?",
-      "answer": "Subtract the center’s 10 from each acceleration. The near marker gets 1 toward the Moon. The far marker gets 1 away from the Moon relative to the center, although the Moon still attracts it. The difference stretches the system. Coastlines and water depth change actual sea levels and timing."
+      "answer": "Subtract the center’s 10 from each acceleration. The near marker gets 1 toward the Moon. The far marker gets 1 away from the Moon relative to the center, although the Moon still attracts it. The difference stretches the system. Coastlines and water depth change actual sea levels and timing.",
+      "method": "explain",
+      "transfer": {
+        "task": "A distant body accelerates every marker by exactly 4 units in the same direction. What changes in the frame falling with the center?",
+        "answer": "Subtracting 4 everywhere leaves zero relative acceleration. Uniform acceleration alone produces no tidal stretching."
+      },
+      "variants": [
+        {
+          "method": "calculate",
+          "task": "A harbor gauge reads 4.8 m at high water and 1.3 m at the following low water. What is the tidal range? Would changing the reference height by 2 m change it?",
+          "answer": "The difference is 4.8 − 1.3 = 3.5 m. Adding 2 m to both readings gives 6.8 − 3.3, the same range.",
+          "transfer": {
+            "task": "In another cycle the high reading is 3.2 m and the low reading is −0.4 m. Which cycle has the larger range?",
+            "answer": "Subtracting a negative gives 3.6 m. The second cycle has a larger range by 0.1 m despite its lower high reading."
+          }
+        },
+        {
+          "method": "evaluate",
+          "task": "A post claims a storm made the astronomical tide twice as large because a gauge reached 4 m when high water was forecast at 2 m. What does the reading establish?",
+          "answer": "If time, site and datum match, the measured water level was 2 m above prediction. Weather can raise the total water level. A single high reading cannot establish a change in tidal range or isolate its cause.",
+          "transfer": {
+            "task": "Suppose both the high and low levels rose by 2 m relative to predictions. What happens to the measured range?",
+            "answer": "The equal offsets cancel. The measured range agrees with the predicted range, compatible with an added water-level offset."
+          }
+        },
+        {
+          "method": "decide",
+          "task": "A field class wants to observe the largest change in water height from a public viewing area. Day A has a high of 5 m and low of 3 m. Day B has a high of 4 m and low of 1 m. Both pairs fall inside visiting hours. Which day fits?",
+          "answer": "Choose B for the larger range, 3 m versus 2 m. If the objective were the highest water level, A would win. Confirm the local prediction and site access before the visit.",
+          "transfer": {
+            "task": "A schedule change leaves time to observe both extremes only on day A. Which day now meets the requirement to observe a full high-to-low change?",
+            "answer": "Only A remains feasible. B has the larger predicted change, but the class could no longer observe both endpoints."
+          }
+        }
+      ],
+      "experiment": "relative-acceleration"
     },
     {
       "entries": [
         "university-physics-volume-1-m58351-db71996f7e0c"
       ],
       "task": "Two weeks of tide records include a day with a 5 m high and a 1 m low and a day with a 4 m high and a 2 m low. Which day looks more like a spring tide? What alignment would you check?",
-      "answer": "The first day has a range of 4 m, twice the second day’s 2 m. The larger range is more consistent with a spring tide. Check for a nearby new or full Moon, when the Sun, Earth and Moon are approximately aligned. Local timing can lag the alignment."
+      "answer": "The first day has a range of 4 m, twice the second day’s 2 m. The larger range is more consistent with a spring tide. Check for a nearby new or full Moon, when the Sun, Earth and Moon are approximately aligned. Local timing can lag the alignment.",
+      "method": "evaluate",
+      "transfer": {
+        "task": "A single high-tide reading is unusually high. Is that enough to identify a spring tide?",
+        "answer": "No. Check the range between high and low water and the lunar alignment. Weather can also elevate a reading."
+      }
     },
     {
       "entries": [
         "astronomy-2e-m59790-de302b3b161e"
       ],
       "task": "An observer on Earth sees the full Moon darken from one edge. Draw a straight line from the Sun to the Moon. Where is Earth, and why is this different from an ordinary crescent?",
-      "answer": "Earth is between the Sun and the Moon and casts its shadow onto the Moon. In an ordinary crescent, sunlight still illuminates about half the Moon. We see only a sliver of that half from Earth."
+      "answer": "Earth is between the Sun and the Moon and casts its shadow onto the Moon. In an ordinary crescent, sunlight still illuminates about half the Moon. We see only a sliver of that half from Earth.",
+      "method": "explain",
+      "transfer": {
+        "task": "Why does a full Moon sometimes pass without a lunar eclipse?",
+        "answer": "The Moon’s orbital plane is tilted relative to Earth’s orbital plane. A full Moon can pass above or below the shadow."
+      }
     },
     {
       "entries": [
         "astronomy-2e-m59790-451b621b02c6"
       ],
       "task": "Two towns in daylight see different eclipses at the same moment. One sees the Sun completely covered, the other only partly. Sketch where each town lies relative to the Moon’s shadow.",
-      "answer": "Put the first town in the umbra, where the Moon hides the entire solar disk. Put the second in the wider penumbra, where only part is hidden. The same alignment gives different views at different locations."
+      "answer": "Put the first town in the umbra, where the Moon hides the entire solar disk. Put the second in the wider penumbra, where only part is hidden. The same alignment gives different views at different locations.",
+      "method": "explain",
+      "transfer": {
+        "task": "A town moves outside the outer edge of the penumbra. How much of the Sun does the Moon cover there?",
+        "answer": "From outside the shadow on the daylight side the apparent disks do not overlap. The town sees no eclipse."
+      }
     },
     {
       "entries": [
         "astronomy-2e-m59921-068b7e6c97f2"
       ],
       "task": "A planet completes an orbit every 12 days. An observer sees its orbit face-on and a second observer sees it exactly edge-on. Which observer could detect regular dips in starlight from the planet crossing the star?",
-      "answer": "The edge-on observer can see the planet pass in front of the star once per orbit, so successive transits are about 12 days apart. For the face-on observer the planet travels around the star’s image without crossing it."
+      "answer": "The edge-on observer can see the planet pass in front of the star once per orbit, so successive transits are about 12 days apart. For the face-on observer the planet travels around the star’s image without crossing it.",
+      "method": "explain",
+      "transfer": {
+        "task": "The planet’s orbit is tilted just far enough for it to miss the star’s apparent disk. What signal disappears?",
+        "answer": "The transit dip disappears. Absence of a dip alone cannot rule out a planet."
+      }
     },
     {
       "entries": [
         "physics-m54335-1cc502b87d1e"
       ],
       "task": "Two tuning forks produce three loudness pulses per second. One vibrates at 440 Hz. Find both possible frequencies of the other fork. Raising its frequency slightly slows the pulses. Which was it?",
-      "answer": "The absolute difference is 3 Hz, so the fork was at 437 or 443 Hz. A small increase from 437 moves it toward 440 and reduces the beat rate. An increase from 443 would speed the pulses up."
+      "answer": "The absolute difference is 3 Hz, so the fork was at 437 or 443 Hz. A small increase from 437 moves it toward 440 and reduces the beat rate. An increase from 443 would speed the pulses up.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A fork at 442 Hz is heard with a 440 Hz reference. Which adjustment reduces the beat rate?",
+        "answer": "The rate starts at 2 Hz. Lowering the first frequency toward 440 Hz reduces the absolute difference."
+      }
     },
     {
       "entries": [
         "principles-economics-3e-m63604-6cda1da0ff5f"
       ],
       "task": "A market clears at $12. At a legal maximum of $9, buyers want 120 units and sellers offer 80. How many units can trade at most? How does the result change if the maximum rises to $14?",
-      "answer": "At $9 up to 80 units can trade, leaving demand for 40 units unmet at that price. At $14 the original $12 equilibrium is legal. With unchanged supply and demand and no other restrictions, the ceiling no longer causes a shortage."
+      "answer": "At $9 up to 80 units can trade, leaving demand for 40 units unmet at that price. At $14 the original $12 equilibrium is legal. With unchanged supply and demand and no other restrictions, the ceiling no longer causes a shortage.",
+      "method": "explain",
+      "transfer": {
+        "task": "Demand changes and the new unrestricted equilibrium is $16. Does the $14 maximum now bind?",
+        "answer": "Yes. A $16 equilibrium violates the maximum. With ordinary upward supply and downward demand, buyers want more than sellers offer at $14."
+      },
+      "variants": [
+        {
+          "method": "diagnose",
+          "task": "A classmate predicts a shortage because a $12 ceiling sits above a $9 clearing price. Locate the first mistake on a supply and demand sketch.",
+          "answer": "Mark the clearing price first. A maximum of $12 still permits the $9 intersection. Treating a maximum as a mandatory trading price caused the mistake.",
+          "transfer": {
+            "task": "Demand rises so the unrestricted clearing price moves to $15. Which part of the diagnosis changes?",
+            "answer": "The maximum now excludes equilibrium. At $12 with ordinary upward supply and downward demand, quantity demanded exceeds quantity supplied."
+          }
+        }
+      ]
     },
     {
       "entries": [
         "principles-economics-3e-m63604-947ae5aed8ea"
       ],
       "task": "A market would clear at $4. A rule prohibits prices below $5. At $5, sellers offer 500 units and buyers want 420. How many units are left over if every willing buyer buys and no one else intervenes?",
-      "answer": "The $5 floor binds because $4 is no longer legal. At $5, buyers take 420 of 500 units, leaving 80 offered units unsold. A floor of $3 would have allowed the $4 equilibrium."
+      "answer": "The $5 floor binds because $4 is no longer legal. At $5, buyers take 420 of 500 units, leaving 80 offered units unsold. A floor of $3 would have allowed the $4 equilibrium.",
+      "method": "calculate",
+      "transfer": {
+        "task": "Instead set a $3 minimum when the market would clear at $4. How much surplus is forced by the minimum?",
+        "answer": "Zero. The $4 clearing price is permitted, so the lower floor forces no surplus."
+      }
     },
     {
       "entries": [
         "principles-economics-3e-m63916-638b9c728bb3"
       ],
       "task": "A price rises by 5% and the quantity supplied increases by 15%, with other influences fixed. Calculate the price elasticity of supply. Would you expect the same value if firms had only a day to adjust?",
-      "answer": "Divide the percentage change in quantity supplied by the percentage change in price. The result is 15 ÷ 5 = 3, an elastic response. With one day to adjust, limited capacity could produce a smaller response. The two percentages alone cannot establish the one-day value."
+      "answer": "Divide the percentage change in quantity supplied by the percentage change in price. The result is 15 ÷ 5 = 3, an elastic response. With one day to adjust, limited capacity could produce a smaller response. The two percentages alone cannot establish the one-day value.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A price rises by 4% while quantity supplied rises by 2%. Classify the response.",
+        "answer": "2 ÷ 4 = 0.5. Supply responds less than proportionally, so the response is inelastic."
+      }
     },
     {
       "entries": [
         "principles-economics-3e-m63689-7aab08333e9b"
       ],
       "task": "A café pays a band to play outside. A nearby shop attracts more visitors, and a neighbor loses sleep. Identify the parties to the purchase and the two spillovers.",
-      "answer": "The café buys the band’s performance. The extra foot traffic benefits a third party, the shop. The noise imposes a cost on another third party, the neighbor. Neither effect is included in the payment as described."
+      "answer": "The café buys the band’s performance. The extra foot traffic benefits a third party, the shop. The noise imposes a cost on another third party, the neighbor. Neither effect is included in the payment as described.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "Is the fee the café pays the band another spillover?",
+        "answer": "No. The fee is part of the exchange between the two participants."
+      }
     },
     {
       "entries": [
         "principles-economics-3e-m63733-0fca39a9b31f"
       ],
       "task": "A museum ticket costs 30 euros. A visitor can exchange one dollar for 0.75 euros. Ignoring fees, how many dollars does the ticket cost? What if one dollar buys only 0.60 euros?",
-      "answer": "Divide euros by euros per dollar. The first cost is 30 ÷ 0.75 = 40 dollars. The second is 30 ÷ 0.60 = 50 dollars. The ticket price in euros stayed fixed while the dollar bought fewer euros."
+      "answer": "Divide euros by euros per dollar. The first cost is 30 ÷ 0.75 = 40 dollars. The second is 30 ÷ 0.60 = 50 dollars. The ticket price in euros stayed fixed while the dollar bought fewer euros.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A 36-euro ticket is purchased at 0.90 euros per dollar with no fees. Find the dollar cost.",
+        "answer": "36 ÷ 0.90 = 40 dollars. Multiplying 40 dollars by the rate gives 36 euros."
+      }
     },
     {
       "entries": [
         "introduction-business-m67655-340e9eed5733"
       ],
       "task": "In a day Ada can make 8 loaves or 4 pies. Ben can make 6 loaves or 2 pies. With constant trade-offs, who has the comparative advantage in each product?",
-      "answer": "Ada gives up 2 loaves per pie and Ben gives up 3, so Ada has the lower cost in pies. A loaf costs Ada half a pie and Ben one third, so Ben has the lower cost in loaves. Ada can make more of either product in a day, but the trade-offs differ."
+      "answer": "Ada gives up 2 loaves per pie and Ben gives up 3, so Ada has the lower cost in pies. A loaf costs Ada half a pie and Ben one third, so Ben has the lower cost in loaves. Ada can make more of either product in a day, but the trade-offs differ.",
+      "method": "calculate",
+      "transfer": {
+        "task": "If Ben can make 6 loaves or 3 pies, does Ada retain the lower cost in pies?",
+        "answer": "Both now give up 2 loaves per pie. Neither has a comparative advantage under these constant trade-offs."
+      }
     },
     {
       "entries": [
         "american-government-3e-m90427-2ed6b4c1ae9f"
       ],
       "task": "A town votes on removing its mayor before the end of the term. The same ballot includes a proposal to build a park. Which vote is a recall, and what would change if the mayor were simply seeking another term?",
-      "answer": "The vote on ending the mayor’s current term is a recall. The park question concerns policy. An ordinary election about the next term does not remove someone from the current term."
+      "answer": "The vote on ending the mayor’s current term is a recall. The park question concerns policy. An ordinary election about the next term does not remove someone from the current term.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "A mayor finishes a full term and loses the next election. Does that count as a recall?",
+        "answer": "No. Losing a future term differs from removal before the current term ends."
+      }
     },
     {
       "entries": [
         "psychology-2e-m82215-3df3e1a2f500"
       ],
       "task": "A pianist learns a new ending to a piece but keeps playing the old ending during rehearsal. Which memory is the target and which is the intruder? Reverse the example.",
-      "answer": "The new ending is the target. The older one intrudes, so interference runs from earlier learning to later recall. If the pianist tried to recover the old ending but kept playing the new one, the direction would reverse."
+      "answer": "The new ending is the target. The older one intrudes, so interference runs from earlier learning to later recall. If the pianist tried to recover the old ending but kept playing the new one, the direction would reverse.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "A newly learned address intrudes when recalling an old home. Which direction is this?",
+        "answer": "New information disrupts recall of old information. This is retroactive interference."
+      }
     },
     {
       "entries": [
         "psychology-2e-m82215-25c7e9c36fa2"
       ],
       "task": "You learned an old bus route in May and a replacement in June. A friend asks how you traveled in May, but you keep giving the June stops. Which memory is being blocked, and why does the order matter?",
-      "answer": "The May route is the target, and the newer June route interferes with recalling it. This is retroactive interference. Giving May stops when trying to follow the June route would be proactive interference."
+      "answer": "The May route is the target, and the newer June route interferes with recalling it. This is retroactive interference. Giving May stops when trying to follow the June route would be proactive interference.",
+      "method": "distinguish",
+      "transfer": {
+        "task": "You resume traveling in June but keep naming May stops. Which memory is the target now?",
+        "answer": "The June route is the target. Older information interferes with newer recall, which is proactive interference."
+      }
     },
     {
       "entries": [
         "psychology-2e-m82216-7ce2d499b7d8"
       ],
       "task": "A runner knows the standard race distances 5 km, 10 km and 42 km. Use that knowledge to remember the five digits 51042. Why might the grouping work less well for someone else?",
-      "answer": "Group the digits as 5, 10 and 42. A runner can connect each group to a familiar distance and recall three meaningful units. Without those associations the same grouping may be arbitrary."
+      "answer": "Group the digits as 5, 10 and 42. A runner can connect each group to a familiar distance and recall three meaningful units. Without those associations the same grouping may be arbitrary.",
+      "method": "perform",
+      "transfer": {
+        "task": "Group 14921776 for someone familiar with the years 1492 and 1776. Test the grouping.",
+        "answer": "Try 1492 and 1776 as two meaningful units. Hide the digits and check immediate recall in order. A different learner might benefit from another grouping."
+      }
     },
     {
       "entries": [
         "psychology-2e-m82207-3c75a009e753"
       ],
       "task": "A seller first shows a $900 desk, then a $450 desk. Another shop sells an identical second desk for $320. Explain why the $450 desk might initially seem cheap and propose a fairer comparison.",
-      "answer": "The $900 starting point may anchor the judgment. Compare the $450 desk against the same model at $320 under comparable terms. The difference is $130. A price below an initial anchor alone does not establish value."
+      "answer": "The $900 starting point may anchor the judgment. Compare the $450 desk against the same model at $320 under comparable terms. The difference is $130. A price below an initial anchor alone does not establish value.",
+      "method": "explain",
+      "transfer": {
+        "task": "How could viewing comparable desks before seeing the seller’s first price alter the judgment?",
+        "answer": "Comparable prices provide another reference point. This may reduce reliance on the seller’s initial anchor but cannot guarantee an unbiased estimate."
+      }
     },
     {
       "entries": [
         "introduction-business-m67745-a62ffdd580ab"
       ],
       "task": "Two placements cost $90 for 15,000 impressions and $120 for 24,000 impressions. Which costs less per thousand impressions? What can you conclude about purchases?",
-      "answer": "Divide cost by thousands of impressions. The placements cost $6 and $5 per thousand, respectively. The second costs less per thousand even though it costs more overall. No purchase counts are given."
+      "answer": "Divide cost by thousands of impressions. The placements cost $6 and $5 per thousand, respectively. The second costs less per thousand even though it costs more overall. No purchase counts are given.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A placement costs $84 for 12,000 impressions. What is the cost per thousand?",
+        "answer": "84 ÷ 12 = $7 per thousand impressions. This says nothing by itself about the number of unique viewers."
+      }
     },
     {
       "entries": [
         "introduction-business-m67745-2e9089fefc7a"
       ],
       "task": "An ad reaches Kim three times, Bo once and Jo twice. Find each person’s frequency, total impressions and average frequency among people reached.",
-      "answer": "The frequencies are 3, 1 and 2. That adds up to 6 impressions among 3 different people, so the average frequency is 6 ÷ 3 = 2. The average does not mean everyone saw the ad twice."
+      "answer": "The frequencies are 3, 1 and 2. That adds up to 6 impressions among 3 different people, so the average frequency is 6 ÷ 3 = 2. The average does not mean everyone saw the ad twice.",
+      "method": "calculate",
+      "transfer": {
+        "task": "One new viewer sees the ad twice. Recalculate impressions and average frequency.",
+        "answer": "The campaign now has eight impressions among four viewers. The average stays at two per person."
+      }
     },
     {
       "entries": [
         "introduction-business-m67745-ed4561f685f1"
       ],
       "task": "On Monday a message is shown to Alex and Bea. On Tuesday it is shown to Bea, Chen and Dani. What is the two-day reach? Explain the difference from total impressions.",
-      "answer": "The two-day reach is four distinct people. There are five impressions because Bea saw the message twice. Adding daily reach would double-count Bea."
+      "answer": "The two-day reach is four distinct people. There are five impressions because Bea saw the message twice. Adding daily reach would double-count Bea.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A fifth person sees the ad three times on Wednesday. Find the cumulative reach and impressions.",
+        "answer": "Five unique people were reached. Impressions rise from five to eight."
+      }
     },
     {
       "entries": [
         "introduction-business-m67725-acef2c15bcd3"
       ],
       "task": "A customer needs 100 printed labels that scan reliably. All arrive on time, but eight fail a scan test. Name a quality measure and explain why an on-time delivery score alone misses the problem.",
-      "answer": "The first-pass scan success rate is 92 out of 100, or 92%. Delivery time measures a different promise. Compare scan success under the intended conditions with the reliability the customer requires."
+      "answer": "The first-pass scan success rate is 92 out of 100, or 92%. Delivery time measures a different promise. Compare scan success under the intended conditions with the reliability the customer requires.",
+      "method": "calculate",
+      "transfer": {
+        "task": "A second batch has 190 successful scans in 200 labels. Which batch has the better first-pass rate?",
+        "answer": "The second rate is 95% against 92% for the first. The second batch has a higher rate even though it has more failures in absolute terms."
+      }
     }
   ]
 }

@@ -36,7 +36,16 @@
       ],
       "relatedTopics": [
         "DATA-LIT-009"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A group of 80 includes 25% returning visitors.",
+        "steps": [
+          "The percentage uses all 80 visitors as its base.",
+          "0.25 × 80 = 20 returning visitors.",
+          "20 returning and 60 new visitors give the original 80."
+        ]
+      }
     },
     {
       "id": "chart-base",
@@ -80,6 +89,16 @@
             "correct": false,
             "feedback": "The difference between 100 and 95 is 5."
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "calculate",
+      "example": {
+        "prompt": "An axis starts at 40 and shows 50 and 60.",
+        "steps": [
+          "Compare measured values separately from displayed heights.",
+          "The actual increase is 10 ÷ 50 = 20%. Heights are 10 and 20.",
+          "The drawing doubles in height while the measured value grows by a fifth."
         ]
       }
     },
@@ -98,7 +117,16 @@
           "id": "chart-base",
           "why": "Identify the misleading encoding before replacing it."
         }
-      ]
+      ],
+      "method": "create",
+      "example": {
+        "prompt": "Redraw a comparison of 50 and 60 visits.",
+        "steps": [
+          "Preserve a fair visual comparison of magnitude.",
+          "Use a zero baseline and bar lengths of 50 and 60. Label the unit and period.",
+          "Try labeled dots on a shared axis if the difference needs emphasis. Check both drawings against the two counts."
+        ]
+      }
     },
     {
       "id": "chart-audit",
@@ -119,7 +147,16 @@
           "id": "compare",
           "why": "The two months need a comparable definition of performance."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "One team reports 10 wins and another reports 12. Did the second perform better?",
+        "steps": [
+          "The question could refer to a total or a rate.",
+          "In 12 and 24 games respectively the teams won about 83% and 50%.",
+          "Report both measures. The leader depends on the stated criterion."
+        ]
+      }
     },
     {
       "id": "chart-publish",
@@ -140,7 +177,16 @@
           "id": "chart-audit",
           "why": "The claim needs a clear metric."
         }
-      ]
+      ],
+      "method": "create",
+      "example": {
+        "prompt": "Prepare a comparison of attendance at two events.",
+        "steps": [
+          "A reader needs to distinguish head count from occupancy.",
+          "Show 40 of 50 seats and 60 of 100 seats with labels for counts and percentages.",
+          "If a reader confuses larger attendance with fuller occupancy, separate the measures and retest the caption."
+        ]
+      }
     }
   ],
   "goals": [
@@ -184,7 +230,8 @@
             "chart-publish"
           ]
         }
-      ]
+      ],
+      "method": "evaluate"
     }
   ]
 }

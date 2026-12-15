@@ -1,0 +1,245 @@
+{
+  "distinguish": {
+    "label": "Tell cases apart",
+    "product": "A classification with a reason",
+    "parts": [
+      {
+        "label": "Cases",
+        "prompt": "What cases are you comparing?"
+      },
+      {
+        "label": "Deciding feature",
+        "prompt": "Which observable difference or rule decides membership?"
+      },
+      {
+        "label": "Boundary",
+        "prompt": "What small change would make the answer different?"
+      }
+    ],
+    "task": "Find an example of {term} and a plausible near miss. Name a feature shared by both and the condition only one meets.",
+    "rubric": "Apply the same criterion to both cases. Point to the feature that changes the verdict.",
+    "levels": [
+      "Find one clear instance and one confusing neighbor. Name the relevant features.",
+      "Write a rule for telling the cases apart. Explain why a tempting shortcut fails.",
+      "Classify two unfamiliar cases and name the evidence behind each decision.",
+      "Find a borderline case. Say which fact would settle it or revise the rule.",
+      "Teach the distinction using a new pair. Have someone else try the rule without seeing your answer."
+    ]
+  },
+  "explain": {
+    "label": "Explain how it works",
+    "product": "A chain of reasons and a prediction",
+    "parts": [
+      {
+        "label": "Starting point",
+        "prompt": "What changes or needs explaining?"
+      },
+      {
+        "label": "Connection",
+        "prompt": "What connects the starting conditions to the result?"
+      },
+      {
+        "label": "Prediction",
+        "prompt": "If one condition changed, what would you expect, and why?"
+      }
+    ],
+    "task": "Explain how {term} figures in a real event. Trace the links to the result. Change one condition and predict the difference.",
+    "rubric": "Justify each link. State the conditions under which the prediction holds and one observation that would challenge it.",
+    "levels": [
+      "Name the observation and the starting conditions. Separate what was seen from what is inferred.",
+      "Draw a chain of causes or rules. Explain the link behind each arrow.",
+      "Change one condition. Predict the result before consulting a source or observation.",
+      "Compare two explanations and identify a result that would distinguish them.",
+      "Explain a different case to a beginner and name the limits of the explanation."
+    ]
+  },
+  "calculate": {
+    "label": "Calculate a result",
+    "product": "A step-by-step calculation and a check",
+    "parts": [
+      {
+        "label": "Inputs",
+        "prompt": "Which quantities, units and assumptions do you need?"
+      },
+      {
+        "label": "Working",
+        "prompt": "Which relation applies? Show the substitutions and intermediate values."
+      },
+      {
+        "label": "Check",
+        "prompt": "What do the result, units, sign or size tell you?"
+      }
+    ],
+    "task": "Choose a measurable question involving {term}. State the inputs and units, solve it, then check the result using a limit, estimate or inverse operation.",
+    "rubric": "Show a valid relation and consistent units or counts. Explain what the number means and check it independently.",
+    "levels": [
+      "Identify the requested quantity, the given values and their units. Estimate a plausible range.",
+      "Explain why the selected relation applies. State its assumptions and what would invalidate it.",
+      "Work one case, keeping intermediate values and units visible. Check it against a known answer.",
+      "Test a limiting case. Find the first incorrect line in a flawed solution.",
+      "Solve a new case with one input changed. Check the result another way and interpret it."
+    ]
+  },
+  "perform": {
+    "label": "Perform a task",
+    "product": "An independent attempt with observable checkpoints",
+    "parts": [
+      {
+        "label": "Set up",
+        "prompt": "What starting state and materials does this require?"
+      },
+      {
+        "label": "Action",
+        "prompt": "What will you do, in what order?"
+      },
+      {
+        "label": "Checkpoint",
+        "prompt": "What should be observable before continuing? How would you recover?"
+      }
+    ],
+    "task": "Pick a safe, repeatable task involving {term}. Follow a reliable demonstration, then perform a fresh attempt and record the result at each checkpoint.",
+    "rubric": "Compare the observed result with the success conditions. Repeat independently and identify where to resume after a mistake.",
+    "levels": [
+      "Describe a successful result, the starting conditions and one way to detect failure.",
+      "Observe a demonstration. Divide it into actions and name a checkpoint after each group.",
+      "Complete one guided attempt. Compare each checkpoint with the demonstration.",
+      "Locate the first mismatch in an unsuccessful attempt and demonstrate a correction.",
+      "Perform a fresh case without the guide. Have an observer check the result against the success criteria."
+    ]
+  },
+  "decide": {
+    "label": "Make a decision",
+    "product": "A conditional choice between feasible alternatives",
+    "parts": [
+      {
+        "label": "Constraints",
+        "prompt": "Whose decision is this? Which options and constraints matter?"
+      },
+      {
+        "label": "Trade-off",
+        "prompt": "Compare the feasible choices using the same baseline. What is given up?"
+      },
+      {
+        "label": "Choice",
+        "prompt": "Which would you choose? What change would reverse it?"
+      }
+    ],
+    "task": "Set up a fictional decision involving {term}. Compare two feasible options under the same constraints. Choose one and give a condition that would change your choice.",
+    "rubric": "Apply the stated priorities consistently. Account for the rejected option, uncertainty and a reason to revisit the decision.",
+    "levels": [
+      "Name the decision, options, constraints and whose outcome matters.",
+      "Explain the trade-offs and what evidence would change the ranking.",
+      "Compare two feasible options under a stated baseline using the same criteria.",
+      "Vary one assumption until the preference changes. Record the threshold or explain why none exists.",
+      "Write a conditional recommendation for a new scenario, including a reason to revisit it."
+    ]
+  },
+  "prove": {
+    "label": "Build a proof",
+    "product": "A justified argument with explicit assumptions",
+    "parts": [
+      {
+        "label": "Claim",
+        "prompt": "What is the exact claim, including conditions and quantifiers?"
+      },
+      {
+        "label": "Argument",
+        "prompt": "How does each step follow? Which results are you using?"
+      },
+      {
+        "label": "Audit",
+        "prompt": "Are all cases covered? What fails without one assumption?"
+      }
+    ],
+    "task": "State a precise claim involving {term} for which deductive reasoning is appropriate. Derive it from definitions or refute it with a counterexample. Identify any borrowed result.",
+    "rubric": "Justify each inference and check every hypothesis. For a refutation, verify that the counterexample meets every premise and violates the conclusion.",
+    "levels": [
+      "State the claim with its quantifiers and exclusions. Write its negation.",
+      "List the definitions and lemmas a proof strategy would use. Explain their hypotheses.",
+      "Work a small case. Identify the argument still needed to cover the general case.",
+      "Remove one assumption and seek a counterexample. Check each imported theorem’s hypotheses.",
+      "Write the argument for a related claim. Mark any unproved steps and invite a line-by-line check."
+    ]
+  },
+  "evaluate": {
+    "label": "Evaluate evidence",
+    "product": "A judgment tied to evidence and its limits",
+    "parts": [
+      {
+        "label": "Claim",
+        "prompt": "What claim or comparison is being made?"
+      },
+      {
+        "label": "Evidence",
+        "prompt": "What evidence supports or weakens it? Consider a rival explanation."
+      },
+      {
+        "label": "Verdict",
+        "prompt": "How far does the evidence take you? What is missing?"
+      }
+    ],
+    "task": "Find a checkable claim about {term}. Compare its supporting evidence with a rival account, state the strongest warranted conclusion and identify a missing observation.",
+    "rubric": "Distinguish observations from assumptions, test a credible alternative and limit the conclusion to what the evidence supports.",
+    "levels": [
+      "Quote a specific claim and describe what would count as evidence for or against it.",
+      "Identify the source, measurement and comparison group. Separate observation from interpretation.",
+      "Reconstruct the argument from the evidence and note a plausible competing explanation.",
+      "Check the strongest alternative against an independent source. Identify what remains uncertain.",
+      "Audit a fresh claim. Write a bounded conclusion and say what would change it."
+    ]
+  },
+  "create": {
+    "label": "Create and revise",
+    "product": "An original artifact, feedback and a revision",
+    "parts": [
+      {
+        "label": "Intention",
+        "prompt": "Who is this for and what effect do you want?"
+      },
+      {
+        "label": "Prototype",
+        "prompt": "What did you make, and which choices serve that effect?"
+      },
+      {
+        "label": "Revision",
+        "prompt": "What feedback or comparison guided the change? What would you keep?"
+      }
+    ],
+    "task": "Make a small original example or representation using {term} for a specified audience. Compare two versions that vary in one choice and revise using feedback.",
+    "rubric": "Show both versions, connect one design choice to the intended effect and explain what the comparison or feedback changed.",
+    "levels": [
+      "Specify the audience and an intended effect. Choose a contrasting example.",
+      "Identify two techniques that could create that effect. Explain how each works.",
+      "Make a small original prototype and record your design choices.",
+      "Compare two variants differing in one choice. Collect feedback against your stated intention.",
+      "Revise the prototype. Defend one trade-off and test it with a second audience."
+    ]
+  },
+  "diagnose": {
+    "label": "Diagnose a problem",
+    "product": "A tested explanation of a mismatch",
+    "parts": [
+      {
+        "label": "Mismatch",
+        "prompt": "Where does the observed state first depart from the expected one?"
+      },
+      {
+        "label": "Discriminating test",
+        "prompt": "Which check would separate two plausible causes?"
+      },
+      {
+        "label": "Verification",
+        "prompt": "What result would confirm the correction, and what else should still work?"
+      }
+    ],
+    "task": "Find an incorrect example involving {term}. Trace the first mismatch, distinguish two possible causes with a check, then correct the example and test a second case.",
+    "rubric": "Show why the test distinguishes the causes and verify the correction against both the original and a fresh case.",
+    "levels": [
+      "Describe the expected and actual behavior and identify the earliest difference.",
+      "Trace a successful case and name two plausible explanations for the mismatch.",
+      "Predict a different observation under each explanation and try a safe distinguishing check.",
+      "Use the result to narrow the cause. Correct the example and check for unintended changes.",
+      "Diagnose a new case independently and document how to verify the result."
+    ]
+  }
+}

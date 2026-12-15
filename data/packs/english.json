@@ -76,11 +76,21 @@
             "correct": true,
             "feedback": "Form and event time can differ."
           }
-        ]
+        ],
+        "credit": "recognition"
       },
       "readings": [
         "writing-guide/m00054"
-      ]
+      ],
+      "method": "distinguish",
+      "example": {
+        "prompt": "Compare “The shop opens at nine tomorrow” with “The shop opened at nine yesterday.”",
+        "steps": [
+          "Both sentences describe an opening at nine.",
+          "Opens is present in form, with tomorrow locating a future event. Opened is past in form and yesterday places the event in the past.",
+          "Removing the time phrase can leave the first sentence open to a routine reading."
+        ]
+      }
     },
     {
       "id": "aspect",
@@ -101,7 +111,16 @@
           "id": "units",
           "why": "Several words can express one grammatical construction."
         }
-      ]
+      ],
+      "method": "explain",
+      "example": {
+        "prompt": "Why do “I read on Fridays” and “I am reading now” give different pictures?",
+        "steps": [
+          "The speaker may perform the same activity in both cases.",
+          "The simple form presents a routine. The progressive places the listener inside an unfolding instance.",
+          "A question about the current interruption fits “Are you reading now?” A question about habits fits “Do you read on Fridays?”"
+        ]
+      }
     },
     {
       "id": "reference",
@@ -146,6 +165,16 @@
             "correct": false,
             "feedback": "The sentence tells us nothing about a later return."
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Compare “When we sat down, the show had started” and “When we sat down, the show started.”",
+        "steps": [
+          "Use sitting down as the reference point.",
+          "Had started places the start earlier. Started readily suggests the start coincided with or followed sitting down.",
+          "The second sentence alone gives less support for the claim that we missed the opening."
         ]
       }
     },
@@ -169,7 +198,16 @@
           "id": "reference",
           "why": "Since connects an earlier start to a reference point."
         }
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Complete “I ___ (cycle) home when the rain began.” Show the ride in progress.",
+        "steps": [
+          "Mark the start of the rain as the past reference point.",
+          "Choose past be plus the -ing form and match the subject. Write “I was cycling home when the rain began.”",
+          "The ride is underway at the start of the rain. The sentence leaves its ending open."
+        ]
+      }
     },
     {
       "id": "future-form",
@@ -186,7 +224,16 @@
           "id": "aspect",
           "why": "Progressive forms can describe future arrangements."
         }
-      ]
+      ],
+      "method": "create",
+      "example": {
+        "prompt": "Give two lines of dialogue about a scheduled concert and a last-minute offer.",
+        "steps": [
+          "The listener should hear a timetable followed by a spontaneous decision.",
+          "“The concert starts at eight.” “We’re running late. I’ll call a taxi.”",
+          "“I’m calling a taxi at seven” sounds more like an arrangement in context. Keep I’ll for the immediate offer."
+        ]
+      }
     },
     {
       "id": "edit",
@@ -210,7 +257,16 @@
       ],
       "readings": [
         "writing-guide/m00054"
-      ]
+      ],
+      "method": "diagnose",
+      "example": {
+        "prompt": "A writer reports a completed visit as “I have visited York last Saturday.”",
+        "steps": [
+          "Last Saturday identifies a completed past period in standard English.",
+          "Keep the date and try the simple past. Removing the date would instead allow a present-perfect experience reading.",
+          "“I visited York last Saturday” keeps the intended date. “I have visited York twice” confirms the other pattern in a different context."
+        ]
+      }
     },
     {
       "id": "retell",
@@ -235,7 +291,16 @@
       ],
       "relatedTopics": [
         "LANG-TRANS-015-1"
-      ]
+      ],
+      "method": "create",
+      "example": {
+        "prompt": "Retell a planned meeting from the following day.",
+        "steps": [
+          "Keep the same meeting but change the narrator’s time.",
+          "Beforehand, “I’m meeting Jo tomorrow.” Looking back after it happened, “I met Jo yesterday.”",
+          "If the meeting was canceled, revise to “I was going to meet Jo yesterday.” This avoids claiming the meeting happened."
+        ]
+      }
     }
   ],
   "goals": [
@@ -288,7 +353,8 @@
             "retell"
           ]
         }
-      ]
+      ],
+      "method": "perform"
     }
   ]
 }

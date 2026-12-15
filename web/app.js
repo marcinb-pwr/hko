@@ -23,6 +23,7 @@
   const key = 'hko.learner.v1';
   const esc = v => String(v ?? '').replace(/[&<>"']/g,c =>
     ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const practiceView=methodView(esc);
   const button = (action,label,id='',cls='light') =>
     `<button class="${cls}" data-action="${action}" data-id="${esc(id)}">${esc(label)}</button>`;
   let db = base, profile = Learner.empty(), goal, plan, focus, idea = '', context = '', type;
@@ -63,7 +64,8 @@
       }).join('') + '</ul></details>';
   }
   const glyphs = {oxygen:'O₂',quantum:'ψ',fermat:'xⁿ',fusion:'☉',investing:'%',cube:'◇',rock:'♫',english:'Aa',chinese:'文'};
-  const level = g => profile.levels[g.id] || (g.id==='cube'?3:2);
+  let previewLevel;
+  const level = g => (g===goal && previewLevel) || profile.levels[g.id] || (g.id==='cube'?3:2);
   function study(g) {
     return Learner.curriculum(db,[{id:g.id,level:level(g)}],profile);
   }
@@ -96,7 +98,7 @@
         const n = p.steps.filter(s => s.state === 'done').length;
         const caption = g.status === 'draft' ? 'Unreviewed draft' : n ? n+' of '+p.steps.length+' covered at level '+level(g) : g.levels.length+' levels';
         return `<button class="tile" data-action="path" data-id="${g.id}"><b>${esc(glyphs[g.id] || '→')}</b>
-          <span>${esc(g.title)}<small>${caption}</small></span><i>→</i></button>`;
+          <span>${esc(g.title)}<small>${g.method?esc(Methods.get(g.method).label)+' · ':''}${caption}</small></span><i>→</i></button>`;
       }).join('')}</div>`;
     $('#ask').onsubmit = e => {
       e.preventDefault();
@@ -107,7 +109,7 @@
       const match = HKO.exact(db,idea);
       const meanings=base.reference?.teaching?Routes.canonical(base,idea):[];
       if (match) openGoal(match.id);
-      else if(meanings.length===1) openRoute(meanings[0].id);
+      else if(meanings.length===1) openMatch(meanings[0].id,idea);
       else workshop(idea);
     };
     window.scrollTo(0,0);
@@ -117,6 +119,7 @@
     leaveRoute();
     $('#toast').hidden=true;
     goal = db.goals.get(id);
+    previewLevel=undefined;
     focus = null;
     render();
     window.scrollTo(0,0);
@@ -134,11 +137,12 @@
     const quiz = plan.placement && plan.placement !== focus && focus === next?.id ? db.skills.get(plan.placement) : null;
     const row = s => `<button class="item ${s.skill.id===focus?'active':''} ${s.state==='done'?'done':''}"
       data-action="step" data-id="${s.skill.id}"><span class="mark">${s.state==='done'?'✓':plan.steps.indexOf(s)+1}</span>
-      <span>${esc(s.skill.title)}${label[s.credit] ? '<br><small>'+label[s.credit]+'</small>':''}</span></button>`;
+      <span>${esc(s.skill.title)}${s.skill.method?`<span class="method-tag">${esc(Methods.get(s.skill.method).label)}</span>`:''}${label[s.credit] ? '<br><small>'+label[s.credit]+'</small>':''}</span></button>`;
     el.innerHTML = `<div class="spread"><span class="eyebrow">${goal.status==='draft'?'Unreviewed draft':goal.status==='reviewed'?'Reviewed path':'Example path · self-study'}</span>
       <div class="row">${goal.status==='draft'?button('pack','Save draft'):''}${button('export','Export checklist ↓','','plain')}</div></div>
       <h1>${esc(goal.question)}</h1>
       <p class="sub">${esc(goal.scope)}</p>
+      ${goal.method?`<p class="method-outcome">Main outcome · <span>${esc(Methods.get(goal.method).label)}</span></p>`:''}
       <div class="levels" role="group" aria-label="Choose target level">${HKO.stages.map((name,i) =>
         `<button data-action="level" data-id="${i+1}" aria-pressed="${depth===i+1}"><b>${i+1}</b>${name}</button>`).join('')}</div>
       <p class="outcome"><strong>Your goal</strong> &nbsp; ${esc(goal.levels[depth-1].outcome)}</p>
@@ -150,7 +154,7 @@
       <hr><label class="side">Skills per session <select id="pace">${Array.from({length:10},(_,i) =>
         `<option ${i+1===profile.perSession?'selected':''}>${i+1}</option>`).join('')}</select></label>
       <p class="small">Sessions adapt as you make progress.</p></aside>
-      <div class="stack">${quiz ? `<div class="shortcut spread"><span class="small">Already familiar? Skip ahead with one optional check.</span>
+      <div class="stack">${quiz ? `<div class="shortcut spread"><span class="small">${Methods.recognizes(quiz)?'Already familiar? Check your recognition to skip ahead.':'Test your understanding before the practical task.'}</span>
         ${button('quiz','Quick check →',quiz.id,'plain')}</div>`:''}
         ${next && focus!==next.id ? button('step','← Back to my next step',next.id,'plain') : ''}
         ${current ? detail(current) : `<div class="panel stack"><p class="eyebrow">Goal covered</p><h2>Ready to go further?</h2>
@@ -171,7 +175,7 @@
     let help='';
     if (fit==='useful') help='Saved in My progress.';
     if (fit==='easy') help=plan.placement && plan.placement!==id ?
-      'Try a harder check to skip ahead. '+button('quiz','Try the check →',plan.placement,'toplink') :
+      'Try a check on a later task. '+button('quiz','Try the check →',plan.placement,'toplink') :
       'If your answer meets the criteria, choose “I can do this” to move on.';
     if (fit==='hard') help=step.deps.length ?
       'Reopen a skill for practice. '+step.deps.map(d=>button('practice',db.skills.get(d.id).title,d.id,'toplink')).join(' · ') :
@@ -199,7 +203,10 @@
       ${via.length ? `<div class="callout">Inferred from ${via.map(link).join(', ')}. You can reopen this skill.</div>`:''}
       ${blockers.length && state!=='done' ? '<p class="small">First work through '+esc(blockers.join(' · '))+'. If you can already do the task, you can skip ahead.</p>':''}
       <p>${esc(s.learn)}</p>
-      <div class="task"><p class="eyebrow">Try it</p>${esc(s.check)}</div>
+      ${practiceView.model(s)}
+      ${practiceView.experiment(s.experiment)}
+      <div class="task"><p class="eyebrow">${s.method?esc(Methods.get(s.method).label):'Try it'}</p>${esc(s.check)}</div>
+      ${practiceView.attempt('skill:'+s.id,s.method)}
       <details><summary>Check your work</summary><p>${esc(s.passCriterion)}</p></details>
       <details ${note?'open':''}><summary>My answer or notes</summary><textarea id="note" aria-label="My answer or notes" placeholder="What did you figure out?">${esc(note)}</textarea></details>
       ${deps.length?`<details><summary>Why these prerequisites?</summary>${deps.map(d =>
@@ -211,7 +218,7 @@
       <hr><div class="row">${state==='done' && credit!=='inferred'?'':button('pass','I can do this ✓',s.id,'primary')}
       ${s.quiz?button('quiz','Try this check',s.id):''}
       ${state==='done'?button('practice','Reopen for practice',s.id):''}</div>
-      <p class="small">Self-assessing a task can cover its prerequisites. You can review or correct any inference.</p>
+      <p class="small">${s.quiz&&!Methods.recognizes(s)?'A quiz checks your understanding. Complete the task independently before marking it done. ':''}Self-assessment can cover prerequisites. You can review each inference.</p>
       ${next?feedback(step):''}</article>`;
   }
   function quiz(id,concept=false) {
@@ -224,7 +231,7 @@
     }
     popup('Optional quick check',`<h2>${esc(q.question)}</h2><p>Select all that apply.</p>
       <form id="quiz">${order.map(i => `<label class="choice"><input type="checkbox" value="${i}"><span>${esc(q.options[i].text)}</span></label>`).join('')}
-      <p class="small" id="hint">Select every correct statement and no incorrect ones.</p><br>
+      <p class="small" id="hint">Select every correct statement and no incorrect ones. ${concept?'This can cover recall and distinction.':Methods.recognizes(s)?'This can cover the recognition task.':'The independent task stays on your checklist.'}</p><br>
       <button class="primary">Check answers</button></form>`);
     $('#quiz').onsubmit = e => {
       e.preventDefault();
@@ -239,7 +246,7 @@
       else render();
       const feedback=concept?(ok?'You covered recall and distinction for this meaning. Your plan has been updated.':
         'Review the choices, then follow the plan. Your progress has stayed the same.'):
-        ok?'The checklist has been updated.':'This skill is marked for practice. Review the choices and try again when ready.';
+        ok?(Methods.recognizes(s)?'You passed the recognition task.':'You identified the right answers. This check earns no independent task credit.'):'This skill is marked for practice. Review the choices and try again when ready.';
       const next=concept?route.recommendation?.term:plan.recommendation?.title;
       popup('Answer review',`<h2>${ok?'Exactly right':'Let’s revisit this'}</h2>
         <p>${feedback}</p>
@@ -269,18 +276,25 @@
     if(!saved || !base.reference?.graph?.nodes.has(saved.id)) return '';
     const p=Routes.plan(base,saved.id,profile,saved);
     return `<div class="resume spread"><div><p class="eyebrow">${p.remaining?'Continue your plan':'Last study plan'}</p>
-      <strong>${esc(p.term)}</strong> · ${p.outcome} · ${p.remaining?p.remaining+' activities left':'Complete'}</div>
+      <strong>${esc(p.term)}</strong> · ${p.level===3?esc(p.guide.label):p.outcome} · ${p.remaining?p.remaining+' activities left':'Complete'}</div>
       ${button('route',p.remaining?'Resume →':'Review →',p.id)}</div>`;
+  }
+
+  function openMatch(id,text,method) {
+    const selected=method || Routes.suggestedMethod(base,id,text);
+    const saved=profile.lastPlan?.id===id?profile.lastPlan:{};
+    openRoute(id,selected?{...saved,method:selected,level:3}:saved);
   }
 
   function openRoute(id,options){
     const settings=options || (profile.lastPlan?.id===id?profile.lastPlan:{});
     route=Routes.plan(base,id,profile,settings);
-    profile.lastPlan={id,level:route.level,prepare:route.prepare};
+    profile.lastPlan={id,level:route.level,prepare:route.prepare,method:route.method};
     goal=null;
     save();
     modal.close();
-    if(location.protocol!=='file:') history.replaceState(null,'','#plan='+id);
+    if(location.protocol!=='file:') history.replaceState(null,'','#plan='+id+
+      (route.method===route.preferred?'':'&method='+route.method+(route.level===3?'':'&level='+route.level)));
     renderRoute();
     window.scrollTo(0,0);
   }
@@ -320,7 +334,8 @@
       <p class="small">${esc(target.title)} · ${esc(target.context)}</p>
       <div class="levels" role="group" aria-label="Choose a study outcome">${Routes.levels.map((title,i)=>
         `<button data-action="outcome" data-id="${i+1}" aria-pressed="${level===i+1}"><b>${i+1}</b>${title}</button>`).join('')}</div>
-      <p class="outcome">${['Explain the meaning from memory.','Distinguish the idea from a related one.','Use the idea in a new example and explain its limits.'][level-1]} ${esc(limits)}</p>
+      <p class="outcome">${['Explain the meaning from memory.','Distinguish the idea from a related one.','Apply the idea to a fresh case.'][level-1]} ${esc(limits)}</p>
+      ${level===3?practiceView.selector(route,current?.id!==route.id || current?.done!==2):''}
       ${prep}${shortcut}
       <div class="columns">
         <aside class="panel"><h3>Your checklist</h3>
@@ -342,13 +357,17 @@
           <p class="small">This checklist adapts to your self-assessments and checks in this browser. Completing it leaves assessed skill credit unchanged.</p>
         </div>
       </div></section>`;
-    if($('#prepare')) $('#prepare').onchange=e=>openRoute(route.id,{level:route.level,prepare:e.target.checked});
+    if($('#prepare')) $('#prepare').onchange=e=>openRoute(route.id,{...profile.lastPlan,prepare:e.target.checked});
+    if($('#application')) $('#application').onchange=e=>{
+      openRoute(route.id,{...profile.lastPlan,method:e.target.value});
+      $('#application').focus();
+    };
   }
 
   function routeActivity(s,next){
     const {concepts}=base.reference, r=concepts.byId.get(s.id);
     const inactive=!['ready','waiting'].includes(s.state);
-    const stage=inactive?1:s.done+1, t=concepts.study(s.id).tasks[stage-1];
+    const stage=inactive?1:s.done+1, t=concepts.study(s.id,profile,route.id===s.id?route.method:undefined).tasks[stage-1];
     const suggested=route.id!==s.id && route.prepare;
     const heading=s.state==='reference'?'Optional refresher':inactive?'Review':s.id===next?.id?'Up next':'Jump ahead';
     const back=next && next.id!==s.id?button('route-step','Back to next step',next.id,'plain'):'';
@@ -359,12 +378,13 @@
       <h2>${esc(r.term)}</h2>
       ${s.id!==route.id?'<p class="reason">'+esc(s.why)+'</p>':''}
       ${s.detail?`<p class="small">${esc(s.detail)}</p>`:''}
-      ${!inactive?`<div class="task"><p class="eyebrow">Try it</p>${esc(t.task)}</div>`:''}
+      ${!inactive?`<div class="task"><p class="eyebrow">${t.method?esc(Methods.get(t.method).label):'Try it'}</p>${esc(t.task)}</div>`:''}
       ${!inactive && s.refreshers.length?`<details class="refreshers"><summary>Need a refresher? · ${s.refreshers.map(k=>esc(concepts.byId.get(k).term)).join(', ')}</summary>
         ${s.refreshers.map(k=>refresher(concepts.byId.get(k))).join('<hr>')}</details>`:''}
       <details class="definition" ${inactive?'open':''}><summary>${inactive?'Review the definition':t.compareWith?'Compare the definitions':stage===3?'Check your answer':'Reveal the definition'}</summary>
         ${inactive && s.scope?refresher(r):definition(r)}${inactive?'':comparisons(t)}
         ${inactive?'':'<p class="callout">'+esc(t.check)+'</p>'}</details>
+      ${!inactive?practiceView.experiment(t.experiment)+practiceView.attempt('concept:'+s.id,t.method)+practiceView.transfer(t):''}
       <div class="row">${action}${back}${button('term','Explore connections',s.id,'plain')}</div>
       ${tutor(s.id)}
     </article>`;
@@ -416,14 +436,14 @@
   }
   function studyTerm(id) {
     const index=base.reference.concepts;
-    const evidence=Routes.progress(base,profile,id);
-    const {entry:r,tasks,done,next}=index.study(id,{study:{[id]:evidence.done}});
+    const selected=route?.id===id?route.method:undefined;
+    const {entry:r,tasks,done,next,evidence,method}=Routes.study(base,profile,id,selected);
     const {others,broader,narrower,peers}=index.related(id);
     const relation=(title,list,open=false)=>list.length?`<details ${open?'open':''}><summary>${title} (${list.length})</summary>
       ${list.map(termRow).join('')}</details>`:'';
     popup('Concept practice · '+base.domains.get(r.domain).label,`<h2>${esc(r.term)}</h2>
       <p class="small">${esc(r.title)} · ${esc(r.context)}${r.aliases.length?' · Also called '+esc(r.aliases.join(', ')):''}</p>
-      <div class="row">${button('route','Build my plan →',id,'primary')}<span class="small">Uses your progress</span></div>
+      <div class="row">${button('route','Build my plan →',id,'primary')}<span class="small">Apply · ${esc(method.label)}</span></div>
       ${evidence.credit && evidence.credit!=='self'?'<p class="small">'+esc(evidence.detail)+'</p>':''}
       ${termGraph(id)}
       <div class="stages">${tasks.map((t,i)=>`<span class="${done===i?'current':done>i?'finished':''}">${done>i?'✓':i+1} ${t.title}</span>`).join('')}</div>
@@ -431,6 +451,7 @@
       <details class="definition" ${next?'':'open'}><summary>${next?.compareWith?'Compare the definitions':done===2?'Check your answer':done===3?'Definition':'Reveal the definition'}</summary>
         ${definition(r)}${comparisons(next)}
         ${next?`<p>${esc(next.check)}</p>`:''}</details>
+      ${next?.method?practiceView.experiment(next.experiment)+practiceView.attempt('concept:'+id,next.method)+practiceView.transfer(next):''}
       <div class="row">${next?button('advance','I can do this ✓',r.id,'primary'):''}${done?button('restart','Start again',id):''}
       ${button('term-path','Draft a custom path',id,'plain')}</div>
       <p class="small">Practice and quick checks apply to this meaning. They leave assessed skill credit unchanged.</p>
@@ -574,7 +595,8 @@
     $('#toast').hidden=true;
     idea = HKO.guard(question);
     context = '';
-    type = Library.intent(idea);
+    const choice=Library.selection(db,idea);
+    type = choice.id;
     const hits = HKO.matches(db,idea).slice(0,3);
     const online = document.body.dataset.generate === 'yes';
     el.innerHTML = `<section class="narrow stack">
@@ -586,8 +608,8 @@
       <div class="panel stack">
       <h2>Draft a full learning path</h2>
       <label class="spread"><strong>What should you be able to do?</strong>
-      <select id="type">${Object.entries({explain:'Explain how it works',perform:'Perform a task',decide:'Make a decision',prove:'Follow a proof',create:'Create something'}).map(([v,l]) =>
-        `<option value="${v}" ${v===type?'selected':''}>${l}</option>`).join('')}</select></label>
+      <select id="type">${practiceView.options(Methods.ids,type)}</select></label>
+      <div class="method-summary" id="method-summary" aria-live="polite"></div>
       <label><strong>Optional context</strong><textarea id="context" maxlength="1600" placeholder="I know basic algebra. I want a visual explanation I can give in five minutes."></textarea></label>
       <p class="small">${online?'Generate sends the question, context and curriculum references to the configured OpenAI model. API charges may apply.':'Copy the prompt into a model of your choice. Paste the resulting JSON below to use your new path. No API connection is needed in this file.'} Your private progress is applied locally.</p>
       ${online?accessInput():''}
@@ -601,10 +623,14 @@
       </section>`;
     function update() {
       type = $('#type').value;
+      $('#method-summary').innerHTML=practiceView.worksheet(choice,type);
       $('#worksheet').innerHTML = Library.outline(db,idea,null,type).tasks.map((t,i) =>
         '<li><strong>'+HKO.stages[i]+'</strong> — '+esc(t)+'</li>').join('');
     }
-    $('#type').onchange = update;
+    $('#type').onchange = ()=>{
+      $('#type').dataset.changed='yes';
+      update();
+    };
     $('#context').oninput = e => { context=e.target.value; };
     update();
     window.scrollTo(0,0);
@@ -620,6 +646,11 @@
     const {direct,via,gaps} = Learner.infer(db,profile);
     const earned = Learner.milestones(db,profile);
     const practice=[...new Set([...Object.keys(profile.study || {}),...Object.keys(profile.checkedTerms || {}),...Object.keys(profile.reviewTerms || {})])].map(id=>base.reference?.concepts?.byId.get(id)).filter(Boolean);
+    const practices=r=>{
+      const done=Methods.completed(profile,r.id,base.reference.concepts.preferred(r.id));
+      return termRow(r)+(done.length?`<div class="row"><small>Applied</small>${done.map(method=>
+        `<button class="toplink" data-action="route" data-id="${esc(r.id)}" data-method="${method}">${esc(Methods.get(method).label)} →</button>`).join('')}</div>`:'');
+    };
     const rated = Object.values(profile.evidence).filter(e=>e.fit);
     const count = v => rated.filter(e=>e.fit===v).length;
     const list = [...direct,...gaps,...via.keys()].map(id =>
@@ -632,7 +663,7 @@
       ${rated.length ? `<div class="callout"><strong>${count('useful')} of ${rated.length} rated steps marked useful</strong>
         <p class="small">${count('easy')} too easy · ${count('hard')} too hard · Latest rating per skill, saved privately.</p></div>` : ''}
       ${resumeLink()}
-      ${practice.length?`<details><summary>Concept practice (${practice.length})</summary>${practice.map(termRow).join('')}</details>`:''}
+      ${practice.length?`<details><summary>Concept practice (${practice.length})</summary>${practice.map(practices).join('')}</details>`:''}
       <details><summary>Learning milestones</summary><ul class="small">
       <li><b>First check</b> — pass a select-all check.</li>
       <li><b>Second wind</b> — correct a previously missed check.</li>
@@ -655,23 +686,29 @@
         $('#lookup input').value=id;
         $('#lookup').requestSubmit();
       }
-      if(action==='route') openRoute(id);
-      if(action==='outcome') openRoute(route.id,{level:Number(id),prepare:route.prepare});
+      if(action==='route') {
+        if(btn.dataset.method) openMatch(id,'',btn.dataset.method);
+        else if($('#type') && !modal.open) openMatch(id,idea,$('#type').dataset.changed?type:undefined);
+        else openRoute(id);
+      }
+      if(action==='outcome') openRoute(route.id,{...profile.lastPlan,level:Number(id)});
       if(action==='route-step') afterActivity(id);
       if(action==='route-done') {
-        Routes.complete(base,profile,id,Routes.progress(base,profile,id).done+1);
+        const method=id===route.id?route.method:undefined;
+        Routes.complete(base,profile,id,Routes.progress(base,profile,id,method).done+1,method);
         afterActivity();
       }
       if(action==='route-reopen') {
-        Routes.reopen(base,profile,id);
+        Routes.reopen(base,profile,id,id===route.id?route.method:undefined);
         afterActivity();
       }
       if(action==='route-quiz') quiz(id,true);
       if(action==='route-export') download('hko-'+route.id+'.md',Routes.markdown(base,route));
       if (action==='term') studyTerm(id);
       if (action==='advance' || action==='restart') {
-        if (action==='advance') Routes.complete(base,profile,id,Routes.progress(base,profile,id).done+1);
-        else Routes.reopen(base,profile,id);
+        const method=id===route?.id?route.method:undefined;
+        if (action==='advance') Routes.complete(base,profile,id,Routes.progress(base,profile,id,method).done+1,method);
+        else Routes.reopen(base,profile,id,method);
         save();
         if(route) renderRoute();
         if($('#resume')) $('#resume').innerHTML=resumeLink();
@@ -700,7 +737,7 @@
         modal.close();
         if (btn.classList.contains('primary') && (goal || route)) $('.columns>.stack').scrollIntoView({block:'start'});
       }
-      if (action==='level') { profile.levels[goal.id]=Number(id);save();focus=null;render(); }
+      if (action==='level') { previewLevel=undefined; profile.levels[goal.id]=Number(id);save();focus=null;render(); }
       if (action==='step') {
         focus=id;
         render();
@@ -778,7 +815,15 @@
     const params=new URLSearchParams(location.hash.slice(1));
     const id=params.get('term'), q=params.get('ask');
     const destination=params.get('plan');
-    if (destination && base.reference.graph.nodes.has(destination)) return openRoute(destination);
+    if (destination && base.reference.graph.nodes.has(destination)) {
+      const key=params.get('method');
+      const saved=profile.lastPlan?.id===destination?profile.lastPlan:{};
+      const method=Methods.has(key)?key:base.reference.concepts.preferred(destination);
+      const level=Number(params.get('level'));
+      openRoute(destination,{...saved,method,...(key?{level:[1,2,3].includes(level)?level:3}:{})});
+      if(key && !Methods.has(key)) toast('Unknown method. Showing the default activity.');
+      return;
+    }
     modal.close();
     home();
     if (destination || (id && !base.reference.concepts.byId.has(id))) toast('That meaning is unavailable. Try searching the library.');
@@ -786,6 +831,15 @@
     else if (q) {
       $('#ask input').value=q.slice(0,600);
       $('#ask').requestSubmit();
+      const skill=params.get('skill');
+      if(goal && skill) {
+        const requested=HKO.plan(db,[{id:goal.id,level:5}]).steps.find(s=>s.skill.id===skill);
+        if(requested) {
+          previewLevel=Math.max(level(goal),requested.neededFor[0].level);
+          focus=skill;
+          render();
+        }
+      }
     }
   }
   home();

@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
   const $=s=>document.querySelector(s);
-  const {fields,domains,stats,questions,plans}=JSON.parse($('#index').textContent);
+  const {fields,domains,stats,questions,methods,plans}=JSON.parse($('#index').textContent);
   const entries=new Map(), incoming=new Map(), families=new Map(fields.map(f=>[f.id,f]));
   const map=$('#map'), section=$('#explore'), results=$('#results');
   const fmt=n=>n.toLocaleString('en-US');
@@ -150,13 +150,21 @@
     filter.placeholder='Find a topic or prerequisite';
     filter.setAttribute('aria-label','Filter by topic or direct prerequisite');
     filter.value=(params.get('q')||'').slice(0,filter.maxLength);
+    const method=element('select');
+    method.setAttribute('aria-label','Filter by worked activity');
+    method.add(new Option('All activities',''));
+    for(const [id,title] of Object.entries(methods)){
+      const count=all.filter(n=>plans[n.id].methods?.includes(id)).length;
+      if(count) method.add(new Option(title+' · '+fmt(count),id));
+    }
+    method.value=Object.hasOwn(methods,params.get('method'))?params.get('method'):'';
     const label=element('label'), box=element('input');
     box.type='checkbox';
     box.checked=params.get('check')==='1';
     label.append(box,'With a quick check');
-    options.append(filter,select,label);
+    options.append(filter,select,method,label);
     $('#heading').textContent='Study plans';
-    const text='Search titles or the ideas each plan builds on. Every plan includes a prior activity beyond optional refreshers. Your progress can shorten it.';
+    const text='Search titles or direct prerequisites. Choose an activity to see worked problems with a second case to try. All plans here include prior practice beyond optional refreshers.';
     const catalog=element('div');
     results.append(element('p',text,'sub'),options,catalog);
     const rank=n=>plans[n.id].check?0:plans[n.id].worked?1:2;
@@ -168,6 +176,7 @@
       const scores=new Map();
       const items=all.filter(n=>{
         if((selected && selected!==n.family) || (box.checked && !plans[n.id].check)) return false;
+        if(method.value && !plans[n.id].methods?.includes(method.value)) return false;
         const score=relevance(n,query);
         scores.set(n,score);
         return score>=0;
@@ -177,7 +186,7 @@
       if(!items.length) {
         const clear=element('button','Clear all filters','browse');
         clear.onclick=()=>{
-          filter.value='';select.value='all';box.checked=false;
+          filter.value='';select.value='all';method.value='';box.checked=false;
           update();filter.focus();
         };
         catalog.append(element('p','No plans match these filters.','sub'),clear);
@@ -190,23 +199,25 @@
       }
       pageCards(items,n=>{
         const link=element('a','','edge'), p=plans[n.id];
-        link.href='HKO.html#plan='+n.id;
+        link.href='HKO.html#plan='+n.id+(method.value?'&method='+method.value:'');
         link.append(element('span',p.prior+' prior '+(p.prior===1?'activity':'activities')+
           (p.check?' · Quick check':'')+(p.worked?' · Worked example':'')),
           element('strong',n.term+' →'),element('small',domains[n.domain].join(' / ')),
           element('small','Builds on '+n.requires.map(id=>entries.get(id).term).join(' · '),'parents'),
           element('small',n.why));
+        if(p.methods) link.append(element('small',(method.value?[method.value]:p.methods).map(id=>methods[id]).join(' · '),'parents'));
         return link;
       },catalog);
     };
     function update(){
       const hash=new URLSearchParams({plans:select.value});
       if(filter.value.trim()) hash.set('q',filter.value.trim());
+      if(method.value) hash.set('method',method.value);
       if(box.checked) hash.set('check','1');
       history.replaceState(null,'','#'+hash);
       render();
     }
-    filter.oninput=select.onchange=box.onchange=update;
+    filter.oninput=method.onchange=select.onchange=box.onchange=update;
     render();
   }
   function list(type,key) {

@@ -129,7 +129,9 @@
         "required": [
           "entries",
           "task",
-          "answer"
+          "answer",
+          "method",
+          "transfer"
         ],
         "properties": {
           "entries": {
@@ -148,6 +150,108 @@
           "answer": {
             "type": "string",
             "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "distinguish",
+              "explain",
+              "calculate",
+              "perform",
+              "decide",
+              "prove",
+              "evaluate",
+              "create",
+              "diagnose"
+            ]
+          },
+          "transfer": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "task",
+              "answer"
+            ],
+            "properties": {
+              "task": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "variants": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "task",
+                "answer",
+                "method",
+                "transfer"
+              ],
+              "properties": {
+                "task": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "answer": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "method": {
+                  "type": "string",
+                  "enum": [
+                    "distinguish",
+                    "explain",
+                    "calculate",
+                    "perform",
+                    "decide",
+                    "prove",
+                    "evaluate",
+                    "create",
+                    "diagnose"
+                  ]
+                },
+                "transfer": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "task",
+                    "answer"
+                  ],
+                  "properties": {
+                    "task": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "answer": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                "experiment": {
+                  "type": "string",
+                  "enum": [
+                    "relative-acceleration",
+                    "loss-limit"
+                  ]
+                }
+              }
+            }
+          },
+          "experiment": {
+            "type": "string",
+            "enum": [
+              "relative-acceleration",
+              "loss-limit"
+            ]
           }
         }
       }

@@ -81,11 +81,21 @@
             "correct": true,
             "feedback": "The net export depends on internal consumption."
           }
-        ]
+        ],
+        "credit": "diagnostic"
       },
       "readings": [
         "astronomy-2e/m59886"
-      ]
+      ],
+      "method": "explain",
+      "example": {
+        "prompt": "Why might gross electrical output fall even if a plant’s thermal input remains constant?",
+        "steps": [
+          "Assume the same thermal power reaches the conversion stage.",
+          "A smaller fraction converted to electricity leaves more energy to be rejected as heat.",
+          "Gross electricity falls. With unchanged internal consumption, the amount available to export also falls."
+        ]
+      }
     },
     {
       "id": "plasma-loss",
@@ -102,7 +112,16 @@
           "id": "fusion-reaction",
           "why": "Energy release must offset losses before a plasma can sustain itself."
         }
-      ]
+      ],
+      "method": "explain",
+      "example": {
+        "prompt": "Can a brief high temperature establish that an energy balance is sustainable?",
+        "steps": [
+          "The observation is a peak temperature at one instant.",
+          "A hot system can lose energy faster than it replaces it. Peak temperature does not specify the duration or the losses.",
+          "Two systems with the same peak could deliver different total energy. Compare time histories and the full energy balance."
+        ]
+      }
     },
     {
       "id": "plant-gain",
@@ -159,11 +178,21 @@
             "feedback": "The site total already includes heating.",
             "review": "power"
           }
-        ]
+        ],
+        "credit": "diagnostic"
       },
       "readings": [
         "physics/m54307"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A fictional experiment reports 60 MW of fusion power and 12 MW of delivered heating. The site generates 18 MW electric and uses 20 MW electric in total.",
+        "steps": [
+          "Separate the plasma ratio from the site’s electrical balance. Total use includes all loads.",
+          "The ratio is 60 ÷ 12 = 5. Site export is 18 − 20 = −2 MW electric.",
+          "The site imports 2 MW. A ratio above one can coexist with a net electrical loss."
+        ]
+      }
     },
     {
       "id": "availability",
@@ -181,7 +210,16 @@
           "id": "plant-gain",
           "why": "Only net electrical flows belong in the delivered energy comparison."
         }
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A fictional site exports 10 MW for 80 hours and imports 2 MW during 20 hours of downtime.",
+        "steps": [
+          "The accounting period is 100 hours. Count imports with a negative sign.",
+          "10 × 80 − 2 × 20 = 760 MWh net.",
+          "Average export is 7.6 MW over 100 hours, below the operating export of 10 MW."
+        ]
+      }
     },
     {
       "id": "fuel-cycle",
@@ -198,7 +236,16 @@
           "id": "fusion-reaction",
           "why": "The reaction identifies the fuel and neutron exposure."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "A forecast assumes continuous operation and omits the time needed to replace worn parts.",
+        "steps": [
+          "The claim is about energy supplied over a year.",
+          "A successful short run says little about replacement intervals and the time needed for maintenance.",
+          "Treat annual output as conditional. Request service records and check what a longer shutdown would do to delivered energy."
+        ]
+      }
     },
     {
       "id": "life-cycle",
@@ -224,7 +271,16 @@
           "id": "compare",
           "why": "The same functional unit makes the comparison meaningful."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "Two reports quote the same emissions per MWh. Are the estimates comparable?",
+        "steps": [
+          "One report covers operation only and the other includes construction and retirement.",
+          "The denominator agrees but the emissions counted in the numerator differ.",
+          "Request both reports over the same lifetime and boundaries before ranking them. Keep water use as a separate measure."
+        ]
+      }
     },
     {
       "id": "fusion-review",
@@ -246,7 +302,16 @@
           "id": "plant-gain",
           "why": "The missing site balance is independent of plasma gain."
         }
-      ]
+      ],
+      "method": "decide",
+      "example": {
+        "prompt": "A fictional review panel must choose between funding measurements and accepting a plant delivery forecast.",
+        "steps": [
+          "The panel requires verified net export and downtime estimates before accepting a forecast.",
+          "The proposal records gross generation only. Funding measurements costs time, while acceptance would rely on two unknowns.",
+          "Request the measurements first. Reconsider acceptance after an independently checked site balance and operating record meet the stated criteria."
+        ]
+      }
     }
   ],
   "goals": [
@@ -295,7 +360,8 @@
             "fusion-review"
           ]
         }
-      ]
+      ],
+      "method": "evaluate"
     }
   ]
 }

@@ -10,7 +10,23 @@ The [graph](../data/graph/) contains 44314 directed links. 13678 go between diff
 
 Every source meaning supports a three-stage self-study plan. 4936 have explicit prerequisites and 155 are mapped starting points. For 5517 others the learner may opt into preparation using broader source categories. 8640 have no established prerequisite depth. Links inferred from wording stay outside depth calculations.
 
-The [teaching material](../data/teaching.json) includes 31 optional checks covering 57 meanings, 66 worked applications for 97 meanings, and 8 links from authored skills to 25 meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).
+The [teaching material](../data/teaching.json) includes 31 optional checks covering 57 meanings, 78 worked applications for 97 meanings, and 8 links from authored skills to 25 meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).
+
+## Teaching methods
+
+The 78 skill examples and 78 concept problems are separate collections. Every concept problem includes another case with feedback. 17 source meanings offer more than one worked method. The rightmost column counts meanings in the plan directory. A meaning can appear in more than one row. General practice prompts are excluded. [How methods work](FRAMEWORK.md#teaching-methods).
+
+| Method | Skill examples | Concept problems | Source meanings | Plans in directory |
+|---|---:|---:|---:|---:|
+| [Tell cases apart](https://marcinb-pwr.github.io/hko/#plans=all&method=distinguish) | 13 | 18 | 23 | 19 |
+| [Explain how it works](https://marcinb-pwr.github.io/hko/#plans=all&method=explain) | 7 | 16 | 34 | 33 |
+| [Calculate a result](https://marcinb-pwr.github.io/hko/#plans=all&method=calculate) | 21 | 26 | 37 | 31 |
+| [Perform a task](https://marcinb-pwr.github.io/hko/#plans=all&method=perform) | 10 | 2 | 2 | 2 |
+| [Make a decision](https://marcinb-pwr.github.io/hko/#plans=all&method=decide) | 4 | 3 | 4 | 3 |
+| [Build a proof](https://marcinb-pwr.github.io/hko/#plans=all&method=prove) | 6 | 2 | 10 | 10 |
+| [Evaluate evidence](https://marcinb-pwr.github.io/hko/#plans=all&method=evaluate) | 10 | 6 | 7 | 6 |
+| [Create and revise](https://marcinb-pwr.github.io/hko/#plans=all&method=create) | 5 | 3 | 3 | 3 |
+| [Diagnose a problem](https://marcinb-pwr.github.io/hko/#plans=all&method=diagnose) | 2 | 2 | 2 | 2 |
 
 ## Prerequisites by field
 

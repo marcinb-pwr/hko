@@ -97,7 +97,10 @@ test('select-all questions require exactly the right choices and provide specifi
     assert.equal(learner.grade(p,s,all),false);
     assert.equal(p.evidence[s.id].state,'practice');
     assert.equal(learner.grade(p,s,yes.reverse()),true);
-    assert.equal(p.evidence[s.id].state,'checked');
+    const recognition=s.quiz.credit==='recognition';
+    assert.equal(p.evidence[s.id].quizPassed,true);
+    assert.equal(p.evidence[s.id].state,recognition?'checked':'untried');
+    assert.equal(learner.infer(db,p).direct.has(s.id),recognition);
     assert.deepEqual(learner.milestones(db,p),['First check','Second wind']);
   }
   const p=learner.empty();

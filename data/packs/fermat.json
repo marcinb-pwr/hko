@@ -59,7 +59,16 @@
       ],
       "readings": [
         "college-algebra-2e/m51241"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "Write x¹² as a cube using one power inside the parentheses.",
+        "steps": [
+          "The outside exponent is 3. The total exponent is 12.",
+          "Divide 12 by 3 to get 4, so x¹² = (x⁴)³.",
+          "Multiplying three groups of four factors gives twelve factors of x."
+        ]
+      }
     },
     {
       "id": "flt-state",
@@ -104,6 +113,16 @@
             "feedback": "Four is covered even though it is composite.",
             "review": "scope"
           }
+        ],
+        "credit": "recognition"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Does 5² + 12² = 13² settle Fermat’s Last Theorem?",
+        "steps": [
+          "All three bases are positive integers and the equality holds.",
+          "The exponent is 2. A counterexample must use one integer exponent greater than 2 throughout.",
+          "Changing the exponent to 3 enters the theorem’s scope, but then 125 + 1728 differs from 2197."
         ]
       }
     },
@@ -127,7 +146,16 @@
           "id": "flt-state",
           "why": "The reduction must preserve positive integral bases."
         }
-      ]
+      ],
+      "method": "prove",
+      "example": {
+        "prompt": "Why would an exponent 21 solution give one at exponent 7?",
+        "steps": [
+          "Suppose a, b and c are positive integers satisfying a²¹ + b²¹ = c²¹.",
+          "Group each power as the seventh power of a cube. The bases a³, b³ and c³ remain positive integers.",
+          "This is an implication. It neither supplies a solution nor addresses powers of two."
+        ]
+      }
     },
     {
       "id": "flt-story",
@@ -176,6 +204,16 @@
             "feedback": "The two implications are incompatible.",
             "review": "contradiction"
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "prove",
+      "example": {
+        "prompt": "Can an integer be both even and odd?",
+        "steps": [
+          "Assume n = 2a and n = 2b + 1 for integers a and b.",
+          "Subtract to obtain 2(a − b) = 1. No integer doubles to 1.",
+          "Both descriptions had to refer to the same n. The same logical requirement applies when contradictory properties are derived for a single curve."
         ]
       }
     },
@@ -189,7 +227,16 @@
       "sources": [
         "ec"
       ],
-      "requires": []
+      "requires": [],
+      "method": "calculate",
+      "example": {
+        "prompt": "Which values can a square take modulo 7?",
+        "steps": [
+          "Every integer has a residue among 0 through 6.",
+          "Square these in order and reduce modulo 7 to get 0, 1, 4, 2, 2, 4, 1.",
+          "The pairs 1 and 6, 2 and 5, and 3 and 4 are negatives, so each pair agrees."
+        ]
+      }
     },
     {
       "id": "points",
@@ -206,7 +253,16 @@
           "id": "residues",
           "why": "Residues determine how many y values fit each x."
         }
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "Count the points on y² = x³ + 1 over the field with 5 elements.",
+        "steps": [
+          "The curve is nonsingular since 27 is nonzero modulo 5. Squares are 0, 1 and 4.",
+          "For x from 0 to 4 the right sides are 1, 2, 4, 3 and 0, giving 2, 0, 2, 0 and 1 solutions.",
+          "Five affine points plus the point at infinity give six. The trace is 5 + 1 − 6 = 0."
+        ]
+      }
     },
     {
       "id": "mod-match",
@@ -228,7 +284,16 @@
           "id": "scope",
           "why": "One test cannot establish a universal match."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "A curve has 6 points at the good prime 5. A candidate form has coefficient zero there. Is that enough?",
+        "steps": [
+          "Matching requires the coefficient at 5 to agree with the trace.",
+          "The trace is 5 + 1 − 6 = 0, so this test finds no discrepancy.",
+          "A single agreement leaves the candidate possible. A mismatch at another good prime would rule it out."
+        ]
+      }
     },
     {
       "id": "frey",
@@ -250,7 +315,16 @@
           "id": "points",
           "why": "Reduction at primes and nonsingularity are different checks."
         }
-      ]
+      ],
+      "method": "prove",
+      "example": {
+        "prompt": "Why do distinct roots matter for y² = x(x − 2)(x + 3) over the rationals?",
+        "steps": [
+          "A singular affine point on y² = f(x) would require both 2y = 0 and f′(x) = 0.",
+          "Then y = 0, so x would be a repeated root of f. The three roots 0, 2 and −3 are distinct.",
+          "This rules out affine singularities over the rationals. It does not establish a reduction property at every prime."
+        ]
+      }
     },
     {
       "id": "lower",
@@ -272,7 +346,16 @@
           "id": "mod-match",
           "why": "Modularity supplies a connection to a form."
         }
-      ]
+      ],
+      "method": "distinguish",
+      "example": {
+        "prompt": "An argument replaces a modular form with another of lower level. What is shared?",
+        "steps": [
+          "There are two forms, their levels and an associated residual representation.",
+          "Level lowering, when applicable, realizes the residual representation at a lower level.",
+          "It does not change the conductor of the original elliptic curve. One must still verify the theorem’s hypotheses."
+        ]
+      }
     },
     {
       "id": "lift",
@@ -290,7 +373,16 @@
           "id": "lower",
           "why": "Both arguments involve residual representations with different aims."
         }
-      ]
+      ],
+      "method": "distinguish",
+      "example": {
+        "prompt": "An argument starts from a modular residual representation and concludes modularity for an admissible lift. Which direction is this?",
+        "steps": [
+          "Compare changing the representation with finding a form of lower level for the same residual data.",
+          "The conclusion concerns the lift, so the step is modularity lifting under the applicable hypotheses.",
+          "A conclusion about a form at smaller level would instead signal a level-lowering step."
+        ]
+      }
     },
     {
       "id": "flt-audit",
@@ -310,7 +402,16 @@
           "id": "lift",
           "why": "The proof map must distinguish what is proved from what is imported."
         }
-      ]
+      ],
+      "method": "prove",
+      "example": {
+        "prompt": "Audit the sentence “a hypothetical solution gives a curve, so modularity gives a contradiction.”",
+        "steps": [
+          "The claim needs incompatible conclusions about the same curve from the same assumed solution.",
+          "Identify the semistability input and the modularity theorem. Then locate the level-lowering implication and the vanishing result at level 2.",
+          "Without the second chain modularity is consistent. This checks the logical structure while leaving the imported theorems to their proofs."
+        ]
+      }
     }
   ],
   "goals": [
@@ -358,7 +459,8 @@
             "flt-audit"
           ]
         }
-      ]
+      ],
+      "method": "prove"
     }
   ]
 }

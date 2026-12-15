@@ -66,6 +66,16 @@
             "correct": false,
             "feedback": "This example alone does not determine word length."
           }
+        ],
+        "credit": "recognition"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Compare the written units of 中国 and China.",
+        "steps": [
+          "Both expressions name the same country.",
+          "中国 uses two characters, 中 and 国, read Zhōng and guó here. China uses five alphabetic letters.",
+          "The counts describe different writing units. Two characters can work together as one word."
         ]
       }
     },
@@ -89,7 +99,16 @@
           "id": "units",
           "why": "Homophones show that a sound need not have a unique meaning."
         }
-      ]
+      ],
+      "method": "explain",
+      "example": {
+        "prompt": "Why can a written word distinguish two Mandarin readings that sound alike in isolation?",
+        "steps": [
+          "Consider 书, book, and 输, lose. In these uses both are pronounced shū.",
+          "The characters distinguish the words visually. In speech, surrounding words can constrain the meaning.",
+          "Hearing shū alone can leave several possibilities, while a longer phrase can narrow them."
+        ]
+      }
     },
     {
       "id": "components",
@@ -134,6 +153,16 @@
             "feedback": "The clues help distinguish the forms without fully defining them.",
             "review": "character"
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Compare 妈 mā, mother, and 吗 ma, a question particle.",
+        "steps": [
+          "Both contain 马, read mǎ on its own.",
+          "Their shared component offers a sound clue. The different components on the left help distinguish the written forms.",
+          "The pronunciations differ in tone. Sharing one component does not imply the same meaning."
         ]
       }
     },
@@ -153,7 +182,16 @@
           "id": "components",
           "why": "The shared element generates a testable guess."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "Given 清 qīng and 情 qíng, how confidently can we predict the reading of 晴?",
+        "steps": [
+          "All three contain 青, so a related sound is plausible.",
+          "The first two support a qing-like syllable but disagree in tone.",
+          "The reading qíng for 晴 fits the broad clue. The exact tone and its meaning, clear weather, need independent confirmation."
+        ]
+      }
     },
     {
       "id": "inventory",
@@ -171,7 +209,16 @@
           "id": "homophones",
           "why": "A count of syllables is another, different inventory."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "A reader recognizes 90 of 100 printed symbols on a page. Does that establish knowledge of 90 distinct characters?",
+        "steps": [
+          "The observation counts occurrences.",
+          "If a familiar character appears several times, each appearance counts toward the 90.",
+          "Count each distinct form separately before estimating vocabulary. A different genre could change the estimate."
+        ]
+      }
     },
     {
       "id": "corpus",
@@ -196,7 +243,16 @@
           "id": "new-family",
           "why": "A study plan should use component predictions cautiously."
         }
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A sample reads 山山水水. A learner recognizes only 山.",
+        "steps": [
+          "There are four occurrences and two distinct characters.",
+          "The learner recognizes two occurrences out of four and one type out of two.",
+          "Both give 50% here. Adding one 山 raises occurrence coverage to 3/5 and leaves type coverage unchanged."
+        ]
+      }
     }
   ],
   "goals": [
@@ -246,7 +302,8 @@
             "corpus"
           ]
         }
-      ]
+      ],
+      "method": "explain"
     }
   ]
 }

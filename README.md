@@ -6,6 +6,21 @@
 
 [Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Browse plans](https://marcinb-pwr.github.io/hko/#plans=all) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
 
+## One topic, four different tasks
+
+A harbor gauge reads 4.8 m at high water and 1.3 m at low water. Could someone calculate the range and still struggle to explain a tide on the far side of Earth? HKO keeps those outcomes separate. Open a plan, select **Apply** and choose how to practice. **Preview the task** shows the destination before you start.
+
+| Choose a goal | What you will do |
+|---|---|
+| [Explain tides](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75&method=explain) | Change the pull on three markers. Predict when the stretching disappears. |
+| [Calculate the range](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75&method=calculate) | Work with gauge readings, then try a low reading below zero. |
+| [Evaluate a claim](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75&method=evaluate) | Decide what a high reading during a storm can establish. |
+| [Choose a field trip date](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75&method=decide) | Compare two days, then change the school timetable and reconsider. |
+
+The same principle applies within a longer path. In the [fictional household exercise](https://marcinb-pwr.github.io/hko/HKO.html#ask=investing&skill=policy), open **Test the household’s limits**. Change the reserve and the size of a hypothetical loss. Which constraint rules out each option? Opening this later task leaves earlier skills uncredited.
+
+[Explore by activity](https://marcinb-pwr.github.io/hko/#plans=all&method=calculate) · [See the nine methods and coverage](docs/COVERAGE.md#teaching-methods) · [Author a new task](docs/FRAMEWORK.md#teaching-methods)
+
 ## Build your own plan
 
 Try the [violin plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-04544161-n) or [kinetic energy](https://marcinb-pwr.github.io/hko/HKO.html#plan=university-physics-volume-1-m58308-a055e89869bd). In the atlas, choose any meaning and select **Build my plan**.
@@ -65,12 +80,14 @@ The nine example paths cover quantum key distribution, fusion energy, Fermat’s
 | [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
 | [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
 | [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
-| [Personalized plans](data/teaching.json) | [5,788 explicit prerequisite links](data/dependencies.json) with explanations, including 424 across top-level fields. 31 select-all checks, 66 worked applications and links from eight existing skills. |
-| [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
+| [Personalized plans](data/teaching.json) | [5,788 explicit prerequisite links](data/dependencies.json) with explanations, including 424 across top-level fields. 31 select-all checks and 78 worked applications with follow-up cases across 97 source meanings. Eight skills can support recall in selected plans. |
+| [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills with worked examples and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
 
 Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. An explicit concept prerequisite adds a study step or a refresher. Assessed paths follow their own skill requirements. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
 **Depth coverage** includes 5,091 explicitly mapped definitions across 4,378 distinct labels. Of these, 155 are starting points with a concrete task and 4,936 have direct prerequisites. Another 5,517 have estimated depth and 8,640 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+
+**What counts as progress?** A check can cover a recognition task when the author has specified that a choice is enough. A diagnostic check leaves the independent task open. Completing an application carries over the earlier stages for that meaning. A different application method has its own completion record. The optional scratchpad stays on the page until reload or exit. Use **My answer or notes** on a skill to keep an answer in your profile.
 
 The source links support the definitions. HKO proposes the teaching order and practice tasks. Some related meanings share a prompt, and most applications use self-assessment. The sequences have not been independently reviewed or tested with learners.
 
@@ -78,7 +95,7 @@ The source links support the definitions. HKO proposes the teaching order and pr
 
 ## Bring a new X
 
-Type a question, even if it falls outside the examples. A unique concept match opens its plan. For an ambiguous term, pick a source meaning. When no path fits, the app offers possible concepts, relevant readings and a provisional worksheet for explaining, performing, deciding, proving or creating.
+Type a question, even if it falls outside the examples. A unique concept match opens its plan. For an ambiguous term, pick a source meaning. When no path fits, the app offers possible concepts, relevant readings and a provisional worksheet. HKO suggests a method from the wording and shows the reason. Change the outcome to get a different worksheet and model prompt.
 
 - **With a model of your choice**, click **Copy model prompt**, run the prompt and choose **Paste draft**. HKO checks the JSON structure and graph before opening the draft. Save the draft to revisit it.
 - **With the [optional server](docs/WEB.md)**, generate a draft or ask a question about a selected definition, reading or skill. The operator supplies a model and API key. Model requests send your text and selected material to OpenAI and may incur charges. GitHub Pages runs the static app with model calls disabled.
@@ -114,6 +131,9 @@ node hko.js find "ocean tides"
 node hko.js read astronomy-2e/m59789
 node hko.js plan "why last fermat theorem works" --level 2
 node hko.js plan fusion --level 4 --also investing:2 --known ratio,ledger --per-session 3
+node hko.js methods
+node hko.js route tides --type calculate
+node hko.js route tides --type evaluate --json
 node hko.js outline "How can I negotiate a salary?" --type perform
 node hko.js prompt "How do tides work?" --context "I can read graphs but have no physics background"
 node hko.js validate

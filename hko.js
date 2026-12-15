@@ -22,6 +22,8 @@ const help = `HKO · learning paths (Node 20+)
 
 node hko.js serve --model MODEL
 node hko.js list
+node hko.js methods
+node hko.js route tides --type calculate
 node hko.js books
 node hko.js concepts "gravity"
 node hko.js study "violin"
@@ -43,6 +45,7 @@ node hko.js audit /path/to/master.json
 node hko.js search "photosynthesis" --library /path/to/master.json
 node hko.js outline "Why do leaves release oxygen?" --library master.json --topic BIO-PHOTOSYN-007
 
+--type selects a method for an outline or concept application. Use methods to see all choices.
 --profile progress.json reads local evidence. --level 1..5 defaults to 3 unless saved. --per-session sets the number of uncredited skills per study session. Repeat --also goal:level to combine goals.
 For a concept, route or a matching plan/next uses --level 1..3 (Recall, Distinguish, Apply). --prepare includes optional broader terms. --known accepts source entry IDs.
 --library reads an optional legacy master locally. --pack previews a draft.
@@ -78,15 +81,16 @@ function load(file, extra, unlinked=false) {
 function build(db) {
   const data = JSON.stringify({schema, packs:db.packs, topics:db.topics.size ? [...db.topics.values()] : []})
     .replace(/</g, '\\u003c');
-  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'ROUTES':'lib/routes.js', 'CUBE':'lib/cube.js', 'GUIDE':'web/cube.js', 'APP':'web/app.js'};
+  const files = {'EXPERIMENTS':'lib/experiments.js', 'METHODS':'lib/methods.js', 'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'ROUTES':'lib/routes.js', 'CUBE':'lib/cube.js', 'GUIDE':'web/cube.js', 'METHODVIEW':'web/methods.js', 'APP':'web/app.js'};
   const corpus = gzipSync(JSON.stringify({books:db.reference.books,classification:db.reference.classification,
     references:db.reference.concepts.references,comparisons:db.reference.concepts.comparisons,
     teaching:db.reference.teaching.data,graph:[...db.reference.graph.nodes.values()],bridges:db.reference.graph.bridges}),{level:9}).toString('base64');
   return read(here('web/template.html')).replace(/@@([A-Z]+)@@/g, (_,tag) =>
+    tag === 'METHODDATA' ? JSON.stringify(HKO.methods.data).replace(/</g,'\\u003c') :
     tag === 'DATA' ? data : tag === 'CORPUS' ? corpus : read(here(files[tag])));
 }
 
-async function generate(db, prompt, model, key, request = fetch) {
+async function generate(db, prompt, model, key, request = fetch, expectedMethod) {
   HKO.assert(model && key, 'Set OPENAI_API_KEY and choose --model before generating a paid draft.');
   const response = await request('https://api.openai.com/v1/responses', {
     method:'POST', headers:{'Content-Type':'application/json', Authorization:'Bearer ' + key},
@@ -101,6 +105,8 @@ async function generate(db, prompt, model, key, request = fetch) {
   const pack = JSON.parse(content.map(c => c.text).join(''));
   HKO.assert(!pack.error,'Draft declined. Try a safe educational question.');
   HKO.preview(db, pack);
+  HKO.assert(pack.goals.length===1 && pack.goals[0].method,'Generated drafts need one classified goal');
+  if(expectedMethod) HKO.assert(pack.goals[0].method===expectedMethod,'The draft changed the requested teaching method.');
   return pack;
 }
 
@@ -137,12 +143,18 @@ async function run(args) {
       }
     }
     return pretty({goals:db.goals.size, levels:db.goals.size*5, skills:db.skills.size,
+      methods:Object.fromEntries(HKO.methods.ids.map(id=>[id,{
+        skills:[...db.skills.values()].filter(s=>s.method===id).length,
+        applications:db.reference.teaching.data.practice.filter(e=>[e,...(e.variants||[])].some(item=>item.method===id)).length
+      }])),
       teaching:{checks:db.reference.teaching.data.checks.length,checkEntries:db.reference.teaching.checks.size,
-        applications:db.reference.teaching.data.practice.length,applicationEntries:db.reference.teaching.practice.size,
+        applications:db.reference.teaching.data.practice.reduce((n,e)=>n+1+(e.variants?.length || 0),0),applicationEntries:db.reference.teaching.practice.size,
         skills:db.reference.teaching.data.skills.length,skillEntries:db.reference.teaching.skills.size},
       reference:db.reference.counts, concepts:db.reference.concepts.counts, graph:db.reference.graph.counts, domains:db.domains.size, sources:db.sources.size, legacyReferences:links.length,
       legacyReferencesChecked:Boolean(v.library)});
   }
+  if (cmd === 'methods') return v.json?pretty(HKO.methods.data):
+    HKO.methods.ids.map(id=>id+' · '+HKO.methods.get(id).label+' · '+HKO.methods.get(id).product).join('\n');
   if (cmd === 'books') return pretty(db.reference.books.map(b=>({
     id:b.slug,domain:b.domain,title:b.title,chapters:b.chapters.length,
     sections:b.chapters.reduce((n,c)=>n+c.sections.length,0)
@@ -157,6 +169,7 @@ async function run(args) {
   }
   HKO.assert(query, 'Supply a question or goal ID. See node hko.js help.');
   HKO.guard(query);
+  if(v.type!==undefined) HKO.methods.get(v.type);
   if (cmd === 'concepts' || cmd === 'study' || cmd === 'graph') {
     const index=db.reference.concepts;
     const matches=cmd==='concepts' ? index.search(query,20) : index.exact(query);
@@ -173,11 +186,12 @@ async function run(args) {
       ...(node.scope || node.why?[node.scope || node.why]:[]),
       ...node.links.map(l=>Graph.kinds[l.kind]+' · '+l.term+' · '+l.id+(l.question?' · '+l.question:''))].join('\n');
     const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty();
-    const result=index.study(id,{study:{[id]:Routes.progress(db,p,id).done}}), relations=index.related(id);
+    const result=Routes.study(db,p,id,v.type ?? Routes.suggestedMethod(db,id,query)), relations=index.related(id);
     if (v.json) return pretty({...result,relations,node});
     const r=result.entry;
     return ['# '+r.term+' · '+r.context,node.path.join(' / ')+' · '+node.summary, ...result.tasks.map((t,i)=>
-      '- ['+(i<result.done?'x':' ')+'] '+t.title+' · '+t.task+' '+t.check+
+      '- ['+(i<result.done?'x':' ')+'] '+t.title+' · '+(t.method?result.method.label+' · ':'')+t.task+' '+t.check+
+      (t.transfer?'\n  - New case · '+t.transfer.task+'\n  - '+t.transfer.answer:'')+
       (t.compareWith?[t.compareWith,...(t.compareAlso || [])].map(ref=>
         '\n  - '+ref.term+' · '+ref.definition+' ('+ref.url+')').join(''):'')),
       '',r.definition,r.title+' · '+r.credit+' '+r.url+' · '+r.licenseUrl].join('\n');
@@ -193,7 +207,7 @@ async function run(args) {
     return pretty({...section,attribution:book.rights,license:Books.license,sourceTitle:book.title});
   }
   // A label shared across sources needs an explicit choice of meaning.
-  const askForConcept=['plan','next'].includes(cmd) && !resolveGoal(db,query) && !v.topic && !v.type &&
+  const askForConcept=['plan','next'].includes(cmd) && !resolveGoal(db,query) && !v.topic &&
     Routes.canonical(db,query).length===1;
   if(cmd==='route' || askForConcept) {
     const {entries,exact}=Routes.matches(db,query);
@@ -213,16 +227,16 @@ async function run(args) {
       (p.study ||= {})[k]=Math.max(1,p.study[k] || 0);
       if(p.reviewTerms) delete p.reviewTerms[k];
     }
-    const route=Routes.plan(db,id,p,{level:Number(v.level ?? saved?.level ?? 3),prepare:v.prepare ?? saved?.prepare});
+    const route=Routes.plan(db,id,p,{level:Number(v.level ?? saved?.level ?? 3),prepare:v.prepare ?? saved?.prepare,method:v.type ?? Routes.suggestedMethod(db,id,query) ?? saved?.method});
     if(cmd==='next') {
       const a=route.recommendation;
-      return v.json?pretty(a):a?[a.term+' · '+a.title,a.why,a.task,a.check,a.url].join('\n\n'):'Your selected outcome is complete.';
+      return v.json?pretty(a):a?[a.term+' · '+a.title,a.why,...(a.method?[a.method.label,a.method.product]:[]),a.task,a.check,...(a.transfer?[a.transfer.task,a.transfer.answer]:[]),a.url].join('\n\n'):'Your selected outcome is complete.';
     }
     return v.json?pretty(route):Routes.markdown(db,route);
   }
   if (cmd === 'plan' || cmd === 'next') {
     const goal = resolveGoal(db,query);
-    if (!goal) {
+    if (!goal || (v.type && v.type!==goal.method)) {
       const o = Library.outline(db,query,v.topic,v.type);
       const matches=db.reference.search(query,4);
       const readings=matches.map(({section,...r})=>r);
@@ -247,7 +261,7 @@ async function run(args) {
       }
       if (cmd==='next') return v.json ? pretty(suggested) : intro+list;
       return v.json ? pretty({status:'outline', ...o,readings,concepts,recommendation:suggested}) :
-        'No authored path matched.\n\n' + intro + list + '\n\n' + Library.worksheet(o) +
+        (goal?'A different outcome was selected. Showing its practice outline.':'No authored path matched.')+'\n\n' + intro + list + '\n\n' + Library.worksheet(o) +
         (readings.length ? '\n## Possible reading in the local library\n\n'+readings.map(r=>
           '- ['+r.title+']('+r.url+') · \x60node hko.js read '+r.id+'\x60').join('\n') : '');
     }
@@ -266,7 +280,7 @@ async function run(args) {
       const r=p.recommendation;
       if (v.json) return pretty(r);
       if (!r) return 'All skills for the selected goals are covered.';
-      return [r.title,r.why,r.task,'Check your work · '+db.skills.get(r.id).passCriterion].join('\n\n');
+      return [r.title,r.why,...HKO.methods.skillLines(db.skills.get(r.id)),r.task,'Check your work · '+db.skills.get(r.id).passCriterion].join('\n\n');
     }
     return v.json ? pretty(p) : HKO.markdown(db,p,profile.evidence);
   }
@@ -278,7 +292,7 @@ async function run(args) {
   if (cmd === 'search') return pretty({goals:HKO.matches(db,query).map(h => h.goal.id), candidates});
   if (cmd === 'prompt' || cmd === 'generate') {
     const prompt = Library.brief(db, query, candidates, v.context, v.type);
-    return cmd === 'prompt' ? prompt : pretty(await generate(db,prompt,v.model,process.env.OPENAI_API_KEY));
+    return cmd === 'prompt' ? prompt : pretty(await generate(db,prompt,v.model,process.env.OPENAI_API_KEY,fetch,Library.selection(db,query,v.type).id));
   }
   throw Error('Unknown command. See node hko.js help.');
 }

@@ -253,6 +253,13 @@
                   }
                 }
               }
+            },
+            "credit": {
+              "type": "string",
+              "enum": [
+                "recognition",
+                "diagnostic"
+              ]
             }
           }
         },
@@ -263,8 +270,60 @@
             "type": "string",
             "pattern": "^[a-z0-9-]+/m[0-9]+$"
           }
+        },
+        "method": {
+          "$ref": "#/$defs/method"
+        },
+        "example": {
+          "$ref": "#/$defs/example"
+        },
+        "experiment": {
+          "type": "string",
+          "enum": [
+            "relative-acceleration",
+            "loss-limit"
+          ]
         }
-      }
+      },
+      "dependentRequired": {
+        "method": [
+          "example"
+        ],
+        "example": [
+          "method"
+        ]
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "quiz"
+            ],
+            "properties": {
+              "quiz": {
+                "required": [
+                  "credit"
+                ],
+                "properties": {
+                  "credit": {
+                    "const": "recognition"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "method"
+            ],
+            "properties": {
+              "method": {
+                "const": "distinguish"
+              }
+            }
+          }
+        }
+      ]
     },
     "level": {
       "type": "object",
@@ -331,8 +390,140 @@
           },
           "minItems": 5,
           "maxItems": 5
+        },
+        "method": {
+          "$ref": "#/$defs/method"
+        }
+      }
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "distinguish",
+        "explain",
+        "calculate",
+        "perform",
+        "decide",
+        "prove",
+        "evaluate",
+        "create",
+        "diagnose"
+      ]
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prompt",
+        "steps"
+      ],
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "anyOf": [
+          {
+            "properties": {
+              "status": {
+                "enum": [
+                  "seed",
+                  "reviewed"
+                ]
+              }
+            }
+          },
+          {
+            "properties": {
+              "goals": {
+                "contains": {
+                  "required": [
+                    "method"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "properties": {
+              "skills": {
+                "contains": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "method"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "example"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "experiment"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "quiz"
+                      ],
+                      "properties": {
+                        "quiz": {
+                          "required": [
+                            "credit"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "then": {
+        "properties": {
+          "skills": {
+            "items": {
+              "required": [
+                "method",
+                "example"
+              ],
+              "properties": {
+                "quiz": {
+                  "required": [
+                    "credit"
+                  ]
+                }
+              }
+            }
+          },
+          "goals": {
+            "items": {
+              "required": [
+                "method"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
 }

@@ -54,13 +54,25 @@ const summarize=nodes=>[nodes.length,nodes.filter(n=>n.basis==='foundation').len
   nodes.filter(n=>n.requires.length).length,nodes.filter(n=>lessons.has(n.id)).length,
   nodes.filter(n=>n.suggested.length).length,nodes.filter(n=>n.basis==='unknown').length,
   nodes.reduce((sum,n)=>sum+across(n),0)].join(' | ');
+const methods=require('../lib/methods');
+const exercises=teaching.data.practice.flatMap(e=>[e,...(e.variants||[])]);
+const multi=[...teaching.applications.values()].filter(m=>m.size>1).length;
+const skills=[...db.skills.values()];
 const lines=['# Coverage by field','',
   'The [concept directory](../data/concepts.jsonl) groups '+stats.definitions+' source definitions into '+stats.labels+' distinct normalized labels from '+stats.sources+' sources. '+stats.multiSource+' labels occur in multiple sources, including '+stats.multiProvider+' across publishers. A shared spelling can hide different meanings. These counts do not measure independent confirmation.','',
   'The [graph](../data/graph/) contains '+graph.links+' directed links. '+graph.crossField+' go between different field IDs, including '+graph.crossFamily+' crossing top-level families. '+graph.crossFieldNodes+' definitions have at least one link to another field. The links include '+graph.byKind.requires+' mapped prerequisite edges and '+graph.byKind.application+' cross-field exercises. A source and target pair is counted once per direction.','',
   '**Depth coverage** · '+basis.foundation+' scoped foundations, '+basis.mapped+' other mapped definitions, '+basis.estimate+' estimates, '+(basis.minimum || 0)+' provisional lower bounds and '+basis.unknown+' unknown. The '+mapped.length+' mapped meanings span '+distinct(mapped)+' distinct labels. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).','',
   '## Personalized study plans','',
   'Every source meaning supports a three-stage self-study plan. '+basis.mapped+' have explicit prerequisites and '+basis.foundation+' are mapped starting points. For '+((basis.estimate || 0)+(basis.minimum || 0))+' others the learner may opt into preparation using broader source categories. '+basis.unknown+' have no established prerequisite depth. Links inferred from wording stay outside depth calculations.','',
-  'The [teaching material](../data/teaching.json) includes '+teaching.data.checks.length+' optional checks covering '+teaching.checks.size+' meanings, '+teaching.data.practice.length+' worked applications for '+teaching.practice.size+' meanings, and '+teaching.data.skills.length+' links from authored skills to '+teaching.skills.size+' meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).','',
+  'The [teaching material](../data/teaching.json) includes '+teaching.data.checks.length+' optional checks covering '+teaching.checks.size+' meanings, '+exercises.length+' worked applications for '+teaching.practice.size+' meanings, and '+teaching.data.skills.length+' links from authored skills to '+teaching.skills.size+' meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).','',
+  '## Teaching methods','',
+  'The '+skills.length+' skill examples and '+exercises.length+' concept problems are separate collections. Every concept problem includes another case with feedback. '+multi+' source meanings offer more than one worked method. The rightmost column counts meanings in the plan directory. A meaning can appear in more than one row. General practice prompts are excluded. [How methods work](FRAMEWORK.md#teaching-methods).','',
+  '| Method | Skill examples | Concept problems | Source meanings | Plans in directory |',
+  '|---|---:|---:|---:|---:|',
+  ...methods.ids.map(id=>'| ['+methods.get(id).label+'](https://marcinb-pwr.github.io/hko/#plans=all&method='+id+') | '+
+    [skills.filter(s=>s.method===id).length,exercises.filter(e=>e.method===id).length,
+     [...teaching.applications.values()].filter(m=>m.has(id)).length,
+     [...lessons.values()].filter(p=>p.methods?.includes(id)).length].join(' | ')+' |'),'',
   '## Prerequisites by field','',
   '**'+sequences.length+' plans** include at least one prerequisite activity before the target for a new learner. These span '+distinct(sequences)+' distinct labels. They add '+[...lessons.values()].reduce((a,b)=>a+b.prior,0)+' activities across all default plans. Shared lessons count once per plan. Your progress can shorten a plan.','',
   'Each definition belongs to one of four groups. Foundations specify a starting task. Mapped targets list required concepts. Optional targets propose a broader category. Unknowns have no recorded starting point. The “With prior activity” column is a subset of mapped targets, excluding those with only inline refreshers. The last column counts direct prerequisite links to a different top-level field.','',

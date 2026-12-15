@@ -126,7 +126,8 @@ write('assets/atlas.svg',hero+'\n');
 write('assets/depth.svg',depth+'\n');
 const questions=Object.fromEntries(Object.entries(db.reference.graph.bridges).map(([field,b])=>[field,b.question]));
 const sequences=require('../lib/routes').sequences(db);
-const payload={fields:data,questions,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
+const methods=Object.fromEntries(Object.entries(require('../data/methods.json')).map(([id,m])=>[id,m.label]));
+const payload={fields:data,questions,methods,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
 function corePath(id){return require('../lib/core').domainPath(db,id);}
 write('index.html',fs.readFileSync(path.join(__dirname,'..','web','atlas.html'),'utf8')
   .replace('@@MAP@@',()=>chart(true)).replace('@@DATA@@',()=>JSON.stringify(payload).replace(/</g,'\\u003c'))

@@ -69,11 +69,21 @@
             "correct": true,
             "feedback": "The example may omit other commitments."
           }
-        ]
+        ],
+        "credit": "diagnostic"
       },
       "readings": [
         "principles-economics-3e/m63594"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A fictional student has 9,000, including a 2,000 reserve and 1,500 due for tuition.",
+        "steps": [
+          "Both commitments come from the same 9,000. Assume no overlap.",
+          "9,000 − 2,000 − 1,500 leaves 5,500 before other obligations.",
+          "The three amounts sum to 9,000. An unlisted near-term expense would reduce the amount available."
+        ]
+      }
     },
     {
       "id": "horizon",
@@ -94,7 +104,16 @@
       ],
       "readings": [
         "principles-economics-3e/m63863"
-      ]
+      ],
+      "method": "decide",
+      "example": {
+        "prompt": "A fictional family could draw from a stable cash balance or sell a volatile holding to pay rent in two months.",
+        "steps": [
+          "The date and amount are fixed. Either source would cover the bill today.",
+          "Selling later might work, but a price drop could leave a gap. Setting aside cash sacrifices possible gains.",
+          "Reserve the payment in cash under these assumptions. Reconsider if the bill is already covered by another reliable source."
+        ]
+      }
     },
     {
       "id": "real",
@@ -140,12 +159,22 @@
             "feedback": "The fee changes the result.",
             "review": "compound"
           }
-        ]
+        ],
+        "credit": "diagnostic"
       },
       "readings": [
         "principles-finance/m00048",
         "principles-economics-3e/m64146"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A fictional balance of 500 gains 4%. There are no fees, and prices rise 4%.",
+        "steps": [
+          "Use the same period for the gain and price index. Ignore taxes.",
+          "The balance becomes 520. Divide by the price factor 1.04 to obtain 500 in starting money.",
+          "A basket that cost 500 now costs 520. The gain buys no extra basket."
+        ]
+      }
     },
     {
       "id": "mix",
@@ -172,7 +201,16 @@
       ],
       "readings": [
         "principles-finance/m00094"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A hypothetical account holds 75% in A and 25% in B. A loses 8% and B gains 4%.",
+        "steps": [
+          "Use opening weights with no trades or cash flows.",
+          "0.75 × (−8%) + 0.25 × 4% = −5%.",
+          "On 100 units, A drops from 75 to 69 and B rises from 25 to 26. The total is 95."
+        ]
+      }
     },
     {
       "id": "sequence-risk",
@@ -196,7 +234,16 @@
       ],
       "relatedTopics": [
         "ECO-SAVINGS-SURVIVABILITY-001"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "Start with 100 and withdraw 5 after each year. Compare a 10% loss then a 10% gain with the reverse.",
+        "steps": [
+          "Returns act before each withdrawal.",
+          "Loss first gives 90 − 5 = 85, then 93.5 − 5 = 88.5. Gain first gives 105 after withdrawal, then 94.5 − 5 = 89.5.",
+          "With no withdrawals both orders give 99. The timing of cash outflows explains the difference."
+        ]
+      }
     },
     {
       "id": "rebalance",
@@ -218,7 +265,16 @@
           "id": "real",
           "why": "Costs can affect which action is sensible."
         }
-      ]
+      ],
+      "method": "decide",
+      "example": {
+        "prompt": "A fictional 60/40 account holds 700 and 300. Another 200 arrives.",
+        "steps": [
+          "The stated aim is to return to target while avoiding sales. Assume trades have no minimum size.",
+          "Selling 100 before depositing would rebalance the original account. With the contribution the new targets are 720 and 480.",
+          "Add 20 and 180. If the deposit is canceled, revisit sale costs and whether the policy allows waiting."
+        ]
+      }
     },
     {
       "id": "policy",
@@ -241,7 +297,17 @@
           "id": "rebalance",
           "why": "A written rule must be executable under constraints."
         }
-      ]
+      ],
+      "method": "decide",
+      "example": {
+        "prompt": "An imaginary household has 15,000 and a fixed 6,000 bill in one year.",
+        "steps": [
+          "Preserve a chosen 4,000 buffer as well as the bill. The household cannot absorb a loss over 500 on the remainder.",
+          "After commitments, 5,000 remains. Exposing all of it to a hypothetical 20% loss would cost 1,000. Exposing 2,000 would cost 400.",
+          "Only the smaller exposure fits that scenario. A 30% decline would cost 600 even there. Revisit before acting if loss estimates or obligations change."
+        ]
+      },
+      "experiment": "loss-limit"
     }
   ],
   "goals": [
@@ -295,7 +361,8 @@
             "policy"
           ]
         }
-      ]
+      ],
+      "method": "decide"
     }
   ]
 }

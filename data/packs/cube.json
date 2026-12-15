@@ -61,6 +61,16 @@
             "correct": false,
             "feedback": "The side colors can still be misplaced."
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "A loose-looking piece has white, red and blue stickers. Where does it belong?",
+        "steps": [
+          "Compare a two-color edge with this three-color piece.",
+          "Three stickers identify a corner. Find the meeting point of the white, red and blue centers.",
+          "A white-red edge fits between two centers. Reaching the white face alone does not establish a correct placement."
         ]
       }
     },
@@ -83,7 +93,16 @@
       ],
       "relatedTopics": [
         "MATH-GEOM-POINT-009-003"
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Undo a two-turn sequence.",
+        "steps": [
+          "Begin solved. Fix the top and front and turn U, then R.",
+          "Reverse the order and invert each move. Do R′ followed by U′.",
+          "All six faces should be solid again. If the front changed, reset your orientation before repeating."
+        ]
+      }
     },
     {
       "id": "cross",
@@ -124,6 +143,16 @@
             "correct": false,
             "feedback": "The opposite face is irrelevant to this checkpoint."
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "perform",
+      "example": {
+        "prompt": "Move one white petal to its final edge slot.",
+        "steps": [
+          "Hold yellow up. Find a white top edge with a blue side sticker.",
+          "Turn the top until blue sits above the blue center. Turn the blue face halfway.",
+          "White faces down and the blue sticker sits under the blue center. Check both colors before continuing."
         ]
       }
     },
@@ -142,7 +171,16 @@
           "id": "cross",
           "why": "Inserting corners must preserve aligned edges."
         }
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Rescue a white corner from the wrong home.",
+        "steps": [
+          "Hold white down and rotate the whole cube until the wrongly placed white corner is at bottom front right.",
+          "Do R U R′ U′ once to bring it to the upper layer. Find its actual home from the three centers.",
+          "The cross remains intact. Orient the correct slot at front right before setting up the insertion."
+        ]
+      }
     },
     {
       "id": "middle",
@@ -159,7 +197,16 @@
           "id": "first-layer",
           "why": "The insertion sequences restore the completed first layer."
         }
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Decide which side receives a top edge.",
+        "steps": [
+          "Hold yellow up. Match the forward sticker of a top edge without yellow to the center below it.",
+          "If its upper sticker matches the left center, use the left insertion in the guide without changing the front.",
+          "Look for the edge between those centers and check that all four bottom rows still match."
+        ]
+      }
     },
     {
       "id": "top-cross",
@@ -176,7 +223,16 @@
           "id": "middle",
           "why": "The top sequences assume the lower two layers are finished."
         }
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Use the line case at the top.",
+        "steps": [
+          "Hold yellow up with two yellow edges forming a horizontal line through the center.",
+          "Complete the group F R U R′ U′ F′ before inspecting the result.",
+          "Four yellow edge stickers now surround the center. Check their side colors separately."
+        ]
+      }
     },
     {
       "id": "finish",
@@ -193,7 +249,16 @@
           "id": "top-cross",
           "why": "Fix edge positions before identifying correctly located corners."
         }
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Check corner placement before twisting.",
+        "steps": [
+          "Hold yellow up. Suppose the top front right slot touches yellow, green and orange centers.",
+          "Read all three corner colors. If they are green, yellow and orange, keep the corner in that slot even if yellow faces sideways.",
+          "Check the other three slots in turn. Start the twisting stage only after every color set matches its three centers."
+        ]
+      }
     },
     {
       "id": "recover",
@@ -211,7 +276,16 @@
           "id": "finish",
           "why": "The checkpoints become diagnostic tools once the whole sequence is familiar."
         }
-      ]
+      ],
+      "method": "diagnose",
+      "example": {
+        "prompt": "The white cross looks complete, but one side color is wrong.",
+        "steps": [
+          "The white face passes. The side-center checkpoint fails.",
+          "Compare the second sticker of each white edge with the adjacent center. A misplaced edge fails this test even with white facing down.",
+          "During the cross stage, lift a misplaced edge to the top, match the side and return it. Recheck all four pairs before placing corners."
+        ]
+      }
     },
     {
       "id": "teach-cube",
@@ -228,7 +302,16 @@
           "id": "recover",
           "why": "A novel state tests whether you can recognize and repair a mistake."
         }
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Demonstrate a decision on an unfamiliar middle-layer case.",
+        "steps": [
+          "Hide the move list and find a top edge with no yellow after solving the first layer.",
+          "Say where it belongs using its two colors, align it, then do the chosen insertion from memory.",
+          "Ask a partner to check the destination and lower layer. Repeat on the opposite side to rule out memorizing one orientation."
+        ]
+      }
     }
   ],
   "goals": [
@@ -285,7 +368,8 @@
             "teach-cube"
           ]
         }
-      ]
+      ],
+      "method": "perform"
     }
   ]
 }

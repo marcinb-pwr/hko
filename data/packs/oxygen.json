@@ -76,11 +76,21 @@
             "correct": false,
             "feedback": "Oxygenic photosynthesis obtains those O atoms by oxidizing water."
           }
-        ]
+        ],
+        "credit": "recognition"
       },
       "readings": [
         "biology-2e/m66473"
-      ]
+      ],
+      "method": "distinguish",
+      "example": {
+        "prompt": "Trace what goes into a leaf’s sugar and what supplies energy.",
+        "steps": [
+          "Compare carbon dioxide entering the leaf with light arriving at it.",
+          "The carbon atoms in new sugar come from carbon dioxide. Light supplies energy to the process.",
+          "More light cannot supply a missing carbon atom. The oxygen gas released in the light reactions is traced separately to water."
+        ]
+      }
     },
     {
       "id": "water",
@@ -108,7 +118,16 @@
       ],
       "readings": [
         "biology-2e/m66474"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "How many electrons are released when four water molecules supply two oxygen molecules?",
+        "steps": [
+          "Use the water oxidation balance for two molecules of water per oxygen molecule.",
+          "Double the whole balance to obtain 4H₂O → 2O₂ + 8H⁺ + 8e⁻.",
+          "Both sides contain eight hydrogen and four oxygen atoms. The positive and negative charges cancel."
+        ]
+      }
     },
     {
       "id": "coupling",
@@ -158,11 +177,21 @@
             "correct": false,
             "feedback": "Stored ATP and other metabolic pathways make this conclusion too strong."
           }
-        ]
+        ],
+        "credit": "diagnostic"
       },
       "readings": [
         "biology-2e/m66474"
-      ]
+      ],
+      "method": "explain",
+      "example": {
+        "prompt": "Why might a lit leaf release oxygen while carbon fixation slows?",
+        "steps": [
+          "Consider an initial reduction in carbon dioxide supply while water and light remain available.",
+          "Water oxidation releases oxygen. Carbon fixation consumes carbon dioxide and uses energy carriers supplied by light reactions.",
+          "Fixation can slow before oxygen evolution stops. Sustained flow still depends on downstream use of the carriers."
+        ]
+      }
     },
     {
       "id": "tracer",
@@ -188,7 +217,16 @@
       "relatedTopics": [
         "BIO-PHOTOSYN-007-4",
         "CHEM-ATOMS-005"
-      ]
+      ],
+      "method": "explain",
+      "example": {
+        "prompt": "Where does a carbon label in absorbed carbon dioxide first tell us to look?",
+        "steps": [
+          "Imagine the incoming carbon is distinguishable from carbon already in the leaf.",
+          "Carbon fixation incorporates that carbon into organic products. Oxygen gas contains no carbon atoms.",
+          "New carbon-containing products can carry the label. This observation alone cannot identify the oxygen source."
+        ]
+      }
     },
     {
       "id": "respire",
@@ -209,7 +247,16 @@
       ],
       "relatedTopics": [
         "BIO-PLANTS-002-007"
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A leaf produces 9 units of oxygen while consuming 4 over an hour.",
+        "steps": [
+          "Treat production as positive and uptake as negative. Assume no storage change.",
+          "9 − 4 = 5 units released.",
+          "Production of 7 with uptake of 2 gives the same net release. The measurement does not determine both flows."
+        ]
+      }
     },
     {
       "id": "net-leaf",
@@ -231,7 +278,16 @@
           "id": "compare",
           "why": "The two conditions differ in more than O₂ production."
         }
-      ]
+      ],
+      "method": "calculate",
+      "example": {
+        "prompt": "A leaf releases 6 units per hour in light and takes up 2 in darkness.",
+        "steps": [
+          "Assume equal uptake in both conditions and no leaks or storage change.",
+          "Estimated gross production is 6 + 2 = 8 units per hour.",
+          "With uptake of 3 in light the estimate becomes 9. The original observation still holds."
+        ]
+      }
     },
     {
       "id": "leaf-case",
@@ -257,7 +313,16 @@
           "id": "coupling",
           "why": "Tie the observation to a mechanism."
         }
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "Two leaves release the same net amount of oxygen. Do they produce it equally fast?",
+        "steps": [
+          "The claim equates net release with gross production.",
+          "Production and uptake of 8 and 3 give the same net 5 as 12 and 7.",
+          "Net readings alone leave the question open. A separate estimate of uptake in the light could distinguish the cases."
+        ]
+      }
     }
   ],
   "goals": [
@@ -311,7 +376,8 @@
             "leaf-case"
           ]
         }
-      ]
+      ],
+      "method": "explain"
     }
   ]
 }

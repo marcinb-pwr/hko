@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HKO teaching methods",
+  "type": "object",
+  "required": [
+    "distinguish",
+    "explain",
+    "calculate",
+    "perform",
+    "decide",
+    "prove",
+    "evaluate",
+    "create",
+    "diagnose"
+  ],
+  "propertyNames": {
+    "enum": [
+      "distinguish",
+      "explain",
+      "calculate",
+      "perform",
+      "decide",
+      "prove",
+      "evaluate",
+      "create",
+      "diagnose"
+    ]
+  },
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "label",
+      "product",
+      "parts",
+      "task",
+      "rubric",
+      "levels"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "product": {
+        "type": "string",
+        "minLength": 1
+      },
+      "parts": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "label",
+            "prompt"
+          ],
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "task": {
+        "type": "string",
+        "pattern": "\\{term\\}"
+      },
+      "rubric": {
+        "type": "string",
+        "minLength": 1
+      },
+      "levels": {
+        "type": "array",
+        "minItems": 5,
+        "maxItems": 5,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

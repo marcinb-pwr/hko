@@ -139,9 +139,49 @@
         },
         "prepare": {
           "type": "boolean"
+        },
+        "method": {
+          "type": "string",
+          "enum": [
+            "distinguish",
+            "explain",
+            "calculate",
+            "perform",
+            "decide",
+            "prove",
+            "evaluate",
+            "create",
+            "diagnose"
+          ]
         }
       },
       "additionalProperties": false
+    },
+    "applications": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,62}$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "uniqueItems": true,
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "enum": [
+            "distinguish",
+            "explain",
+            "calculate",
+            "perform",
+            "decide",
+            "prove",
+            "evaluate",
+            "create",
+            "diagnose"
+          ]
+        }
+      }
     }
   }
 }

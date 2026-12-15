@@ -12,7 +12,8 @@ HKO succeeds if a learner can attempt an appropriate task, see what is missing a
 | Section | Book slug and original module ID, such as `astronomy-2e/m59789` | Objectives, summary or excerpt, definitions and practice material. |
 | Concept | Unique source entry ID | One contextual definition. A term can appear with different meanings in different disciplines. |
 | Source question | Section ID and local question ID | A question with a written answer or a single correct option from the book. |
-| Skill | Stable lowercase ID | One observable act, micro-lesson, diagnostic, pass criterion and sources. |
+| Teaching method | Stable activity ID | Observable product, guided questions, independent exercise and assessment criteria. |
+| Skill | Stable lowercase ID | One observable act, method, worked example, independent check, pass criterion and sources. |
 | Goal | Stable lowercase ID | One interpretation of a question, its scope, aliases and five cumulative sets of targets. |
 | Learner evidence | Local profile and skill ID | Status, evidence time, optional notes, quiz history flags, suggested prerequisite IDs and latest usefulness rating. |
 
@@ -101,6 +102,47 @@ For example, the [tides plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=as
 
 Self-assessed concept practice stores a stage from one to three in `profile.study[entryId]`. Recall the idea, distinguish it from a neighbor, then apply it to a new case. Other senses of the word keep their own progress. Completing a practice sequence leaves the skill evidence unchanged.
 
+## Teaching methods
+
+**Choose the evidence first.** Ask what the learner should be able to produce or demonstrate on a new case. That answer determines the method. Put the subject in the field hierarchy, conceptual prerequisites in the graph and the method on the activity. A learner can explain a physical law at one depth and calculate with it at the same depth. A goal can combine several activities. For instance, the investing path uses calculation for the effect of fees, then decision making for the household policy.
+
+| Method ID | Choose it when the learner must… | Decisive evidence |
+|---|---|---|
+| `distinguish` | Separate similar cases | One consistent criterion and the detail that changes the classification |
+| `explain` | Account for a result | A supported chain of causes or rules and a prediction under a change |
+| `calculate` | Obtain a quantity | Inputs, working, units or counts, and a check of the result |
+| `perform` | Carry out a repeatable task | An observed attempt, checkpoints and independent repetition |
+| `decide` | Choose under constraints | Feasible alternatives, trade-offs and a condition that reverses the choice |
+| `prove` | Establish or refute a claim | Justification of each inference, or a valid counterexample |
+| `evaluate` | Judge whether a claim is supported | A rival explanation and a conclusion limited to the evidence |
+| `create` | Make something for an intended effect | A prototype and a revision informed by feedback or comparison |
+| `diagnose` | Correct a mismatch | The first divergence, a test separating causes and verification after the fix |
+
+These categories organize work. They say nothing about a learner’s supposed learning style. **Compare** can mean several things. Comparing two interest calculations to find an error calls for diagnosis. Ranking two offers under the same constraints calls for a decision. If the task requires both, split it into activities and connect them only if one is needed for the other.
+
+### How HKO chooses
+
+1. An authored goal specifies its primary `method`. The planner uses each skill’s own method when proposing the next step. The skill graph still determines order. Selecting a later skill in a shared link opens a preview and awards no evidence.
+2. A source meaning may have a default worked problem and additional `variants`. A wording cue can suggest a different worked problem only when one exists for that meaning. The learner can select a method explicitly under **Apply**. The first two stages are shared within the meaning. The default unworked exercise is to compare an example with a near miss.
+3. For an unfamiliar question, the [wording rules](../lib/methods.js) suggest an outcome and retain the matched phrase and other candidates. The rules use English phrases and can misread negation, context or a question with several aims. A question with no recognized cue starts with an editable explanation worksheet. This is a fallback, with no assertion about the topic. Choosing a method changes the five planning questions and the optional model request. The worksheet cannot certify competency.
+4. An independent practice prompt uses the method’s general rubric. Check that the task is appropriate to the subject. For example, an empirical claim may require evidence evaluation instead of deductive proof. The atlas activity filter counts only worked cases. See [coverage by method](COVERAGE.md#teaching-methods).
+
+### Authoring contract
+
+The [method catalog](../data/methods.json) defines the product, three prompts, an independent task, a rubric and five planning stages. The [method schema](../schema/methods.schema.json) and tests keep the identifiers consistent across the pack, teaching and profile formats.
+
+- In a [skill pack](../schema/pack.schema.json), give the goal a primary method and cover it on the default route. Give each skill its own method. Supply `example.prompt` and three distinct `example.steps` in the order of that method’s parts. Write the independent `check` around a different case. Use `passCriterion` to describe an observable result or a defensible rubric. Check the [chart draft](../examples/charts.json) for a complete example.
+- In [concept practice](../data/teaching.json), use exact `entries`, a method, a `task` and an `answer`. Add a `transfer` pair with a different case and an answer. Change a condition that matters. Put additional methods in `variants` on that same record. A source entry has one default and at most one problem per method. Share a problem only if every selected definition supports it. Keep learner evidence separate for the individual entry IDs.
+- The optional `experiment` field selects a built-in [illustrative model](../lib/experiments.js). The relative acceleration model takes the center acceleration out of all three readings. It illustrates the tidal effect without attempting a coastal forecast. The fictional loss model checks reserved cash and loss tolerance independently. It gives no investment advice. Imported data cannot provide executable code.
+- For a skill quiz use `credit: "diagnostic"` unless choosing answers demonstrates the whole recognition task. Only a `distinguish` skill can specify `credit: "recognition"`. Specify the role even for an easy check. A correct answer to a diagnostic can still earn a milestone and show feedback. It leaves the independent task open.
+- Older v1 drafts without any method fields can still be previewed. Unclassified quizzes are diagnostic. New generated drafts must identify the selected goal method. Partial migrations, mismatched experiments, unknown methods and repeated example steps fail validation.
+
+### A test for a new application
+
+Open [tides](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75&method=calculate). Complete the calculation. Switch to **Evaluate evidence**. The gauge readings give way to a claim about a storm. The learner keeps the earlier stages, and the claim still needs a verdict. Switch back to the calculation and confirm it remains complete. The underlying depth and source ID must stay fixed.
+
+Run `node --test tests/methods.test.js` for the data, evidence, application and example checks. Use `node hko.js methods` to list methods, `node hko.js route tides --type decide` to inspect a worked variant and `node hko.js outline "Planning an exhibition" --type create` for an independent worksheet.
+
 ## Personalized concept plans
 
 The [planner](../lib/routes.js) takes a source entry ID, an outcome, a private profile and a choice about optional preparation. The web app, the downloaded file and the CLI use the same function. The planner has no network calls. Try this exercise with and without evidence.
@@ -135,7 +177,7 @@ The five exits on an authored goal describe a broader performance. A concept exe
 
 ### Evidence and checks
 
-The [profile schema](../schema/profile.schema.json) remains compatible with version 1. `study` stores the highest self-assessed stage for a meaning. `checkedTerms` stores a passed check’s versioned ID for that meaning. `reviewTerms` records explicit requests to practice. `lastPlan` remembers just the last target, outcome and preparation choice. The app rebuilds the checklist from the current graph when resumed. Quiz selections and skipped concepts are never persisted.
+The [profile schema](../schema/profile.schema.json) remains compatible with version 1. `study` stores the highest self-assessed stage for a meaning. `checkedTerms` stores a passed check’s versioned ID for that meaning. `reviewTerms` records explicit requests to practice. `applications` stores completed method IDs for each source meaning. A legacy stage-three entry with no method record covers only the default application. `lastPlan` remembers the last target, outcome, method and preparation choice. The app rebuilds the checklist from the current graph when resumed. Quiz selections and skipped concepts are never persisted.
 
 - A check requires every true statement and no distractor. Success covers recall and distinction only for the chosen meaning. A miss shows feedback without changing existing evidence. Changing the tested claim requires a new check ID.
 - A directly passed or checked skill can support recall only where an explicit [teaching record](../data/teaching.json) names the source entry and explains why. Inferred skills do not transfer. Reopening a concept overrides this shortcut. Concept activity never grants credit in an assessed skill path.
@@ -181,9 +223,9 @@ The last command checks 10,000 synthetic variations made from 400 section titles
 
 A plan takes every target through the chosen exit, visits prerequisites before their dependents and emits a shared skill once. Earlier milestones remain part of the contract. Combining goals with different depths uses the union of their requirements. A session is an ordered group of unfinished skills. Complete earlier items before later ones with unmet requirements. Session size measures the number of tasks, with no assumed time per task.
 
-The learner graph is sparse. Unknown means there is no evidence. The browser can offer an optional check for the deepest available uncredited goal target on the chosen path. It pauses that invitation while a missed or reopened skill needs attention. It never requires an exhaustive placement test. A self-assessed demonstration stores `passed`. Getting exactly the correct set of options stores `checked`. A miss or manual correction stores `practice`. Notes alone give no credit.
+The learner graph is sparse. Unknown means there is no evidence. The browser can offer an optional check for the deepest available uncredited goal target on the chosen path. It pauses that invitation while a missed or reopened skill needs attention. It never requires an exhaustive placement test. A self-assessed demonstration stores `passed`. A successful recognition check stores `checked`. Passing a diagnostic sets `quizPassed` and leaves the task uncredited unless the learner has already demonstrated it. An older `checked` entry for a diagnostic cannot substitute for that demonstration. A miss or manual correction stores `practice`. Notes alone give no credit.
 
-Each time a plan is built, direct evidence supports a provisional inference down mandatory prerequisite links. A practice flag stops that inference. Alternative routes cannot be inferred. No credits propagate upward to harder tasks, across similar words or to all members of a domain. Only the original evidence is stored. The learner can inspect the supporting task and reopen an inferred skill. A short quiz can overestimate ability. For consequential decisions require a separate demonstration and qualified review.
+Each time a plan is built, direct evidence supports a provisional inference down mandatory prerequisite links. A practice flag stops that inference. Inference from a recognition check stops before tasks outside recognition and explanation. Alternative routes cannot be inferred. No credits propagate upward to harder tasks, across similar words or to all members of a domain. Only the original evidence is stored. The learner can inspect the supporting task and reopen an inferred skill. A short quiz can overestimate ability. For consequential decisions require a separate demonstration and qualified review.
 
 The three milestones recognize a first successful check, correcting an earlier miss and a self-assessed task shared across paths. No inferred skill earns a milestone. No streak expires.
 

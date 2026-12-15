@@ -71,6 +71,16 @@
             "correct": true,
             "feedback": "Both the gap and recurrence can be checked."
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "distinguish",
+      "example": {
+        "prompt": "Compare “the drums drop out for one beat” with “the chorus feels enormous.”",
+        "steps": [
+          "Both describe the same transition.",
+          "A second listener can locate a silent beat in the drum part. The feeling is a report of personal response.",
+          "Two people can agree about the rest and disagree about its impact. Preserve both observations separately."
         ]
       }
     },
@@ -93,7 +103,16 @@
       "relatedTopics": [
         "MUSIC-RHYTHM-COUNTS-101",
         "MUSIC-RHYTHM-COUNTS-103"
-      ]
+      ],
+      "method": "perform",
+      "example": {
+        "prompt": "Keep a pulse through a silent beat.",
+        "steps": [
+          "Tap your foot on four evenly spaced beats. Count two bars aloud.",
+          "Clap on 1, 2 and 4 in each bar while the foot continues through beat 3.",
+          "The gap from clap 2 to clap 4 spans two foot taps. Slow down if the missing clap shortens the bar."
+        ]
+      }
     },
     {
       "id": "riff",
@@ -144,6 +163,16 @@
             "correct": false,
             "feedback": "A drum change would compete with the intended difference."
           }
+        ],
+        "credit": "diagnostic"
+      },
+      "method": "create",
+      "example": {
+        "prompt": "Build a two-bar hook that sounds like a question followed by an answer.",
+        "steps": [
+          "Keep the pulse and attack pattern easy to recognize.",
+          "Hum low, low, high on beats 1, 2 and 4. In the next bar repeat the rhythm and finish low.",
+          "Compare with a version ending high twice. Keep the low ending if it gives the intended sense of arrival."
         ]
       }
     },
@@ -163,7 +192,16 @@
           "id": "riff",
           "why": "The figure gives the two sections something to share."
         }
-      ]
+      ],
+      "method": "create",
+      "example": {
+        "prompt": "Make an entrance feel bigger without turning up the volume.",
+        "steps": [
+          "The audience should recognize the same motif across the change.",
+          "Play a short repeated phrase with a single voice, then add a second voice in unison at the next entrance.",
+          "Try leaving the final beat empty before the entrance. Compare at matched playback levels and choose the clearer transition."
+        ]
+      }
     },
     {
       "id": "ab",
@@ -187,7 +225,16 @@
       ],
       "readings": [
         "introductory-statistics-2e/m46919"
-      ]
+      ],
+      "method": "evaluate",
+      "example": {
+        "prompt": "A listener preferred the second take. It also played louder.",
+        "steps": [
+          "The claim is that a different rhythm improved the passage.",
+          "The louder playback and fixed order could both influence preference.",
+          "Match perceived loudness and vary order. Ask about the rhythmic effect specifically and retain disagreement between listeners."
+        ]
+      }
     },
     {
       "id": "demo",
@@ -204,7 +251,16 @@
           "id": "ab",
           "why": "Comparing versions connects the revision to its intended effect."
         }
-      ]
+      ],
+      "method": "create",
+      "example": {
+        "prompt": "A listener remembers the verse but loses the intended hook.",
+        "steps": [
+          "The goal is recall of the chorus after one listen.",
+          "Save the first take. Record a second version that leaves a short gap before the hook while keeping its melody.",
+          "Ask another listener to hum what stuck. Use their response to decide whether to keep the gap and record why."
+        ]
+      }
     }
   ],
   "goals": [
@@ -253,7 +309,8 @@
             "demo"
           ]
         }
-      ]
+      ],
+      "method": "create"
     }
   ]
 }

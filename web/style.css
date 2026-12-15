@@ -198,3 +198,43 @@ a,button,li,h1,h2,h3,p,summary{overflow-wrap:anywhere}
   .cube-prompt{margin-top:10px}.cube-prompt strong{display:inline-block;font-size:23px;margin:0 0 3px 15px}
   .cube-colors{font-size:12px}.cube-guide p{font-size:14px}
 }
+
+/* Practice follows the outcome of the activity across subjects. */
+.method-choice{display:flex;gap:12px 24px;align-items:center;flex-wrap:wrap;margin:0 0 20px;padding:14px 18px;background:#edf2ed;border:1px solid #d5e0d7;border-radius:14px}
+.method-choice>div{flex:1 1 270px;line-height:1.45;font-size:15px}
+.method-choice .eyebrow{margin-bottom:4px}
+.method-choice label{max-width:100%;min-width:0}
+.method-choice select{width:100%}
+.method-outcome{font-size:14px;color:var(--green);margin-top:12px}
+.method-outcome span{display:inline-block;font-weight:650}
+.item .method-tag{display:block;color:var(--green);font-size:12px;font-weight:400;margin-top:3px}
+.model,.transfer,.attempt,.method-summary{border:1px solid var(--line);border-radius:11px;padding:12px 15px}
+.model,.method-summary{background:#f0f6f1}
+.model-steps details{padding:10px 0;border-top:1px solid #d0e1d5}
+.model-steps details:last-child{padding-bottom:0}
+.model-steps details p{padding-left:17px}
+.attempt label{display:block}
+.attempt label strong{color:var(--deep)}
+.attempt textarea{display:block;margin-top:7px;min-height:60px}
+.method-summary{font-size:14px}
+.method-summary>*+*{margin-top:7px}
+.transfer{background:var(--paper)}
+.transfer details{border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:600px){.method-choice{padding:13px}.method-choice label{width:100%}.method-choice select{font-size:16px}.model,.transfer,.attempt{padding:12px}}
+
+.method-choice details{margin-top:5px}
+.experiment{background:#143537;color:#fef9eb;padding:15px 18px;border-radius:12px}
+.experiment summary,.experiment small{color:#b7ebd8}
+.experiment label,.budget-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
+.experiment label{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 42px}
+.experiment label input[type=range]{width:100%;min-width:0}
+.experiment input[type=range]{accent-color:#7addb1;min-width:76px;flex:1;padding:0}
+.experiment output{min-width:40px;text-align:right;font-weight:650;font-variant-numeric:tabular-nums}
+.experiment small{display:block}
+.experiment-result{border-top:1px solid #47706c;padding-top:12px}
+.markers{display:grid;grid-template-columns:repeat(3,1fr);margin:10px 0;gap:6px}
+.markers>div{background:#234649;border-radius:10px;display:grid;gap:8px;text-align:center;padding:9px 0}
+.markers strong,.budget-row strong{color:#ffdc91}
+.markers strong{font-size:21px;border-top:1px solid #47706c;padding-top:5px}
+.markers b{font-size:13px;font-weight:500;color:#b7ebd8}
+.budget-row{justify-content:space-between;border-top:1px solid #47706c;gap:4px 12px;padding-top:8px;margin-top:8px}
