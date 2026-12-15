@@ -1,0 +1,2586 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-university-physics-bundle",
+  "commit": "9364cbc32511afea3d4695e70a88687ffc1a3696",
+  "date": "2024-12-02",
+  "slug": "university-physics-volume-2",
+  "domain": "physics",
+  "title": "University Physics Volume 2",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m62204",
+  "chapters": [
+    {
+      "id": "a922c59b06d7",
+      "title": "Temperature and Heat",
+      "sections": [
+        {
+          "id": "m58384",
+          "title": "Temperature and Thermal Equilibrium",
+          "objectives": [
+            "Define temperature and describe it qualitatively",
+            "Explain thermal equilibrium",
+            "Explain the zeroth law of thermodynamics"
+          ],
+          "excerpt": "Heat is familiar to all of us. We can feel heat entering our bodies from the summer Sun or from hot coffee or tea after a winter stroll. We can also feel heat leaving our bodies as we feel the chill of night or the cooling effect of sweat after exercise.",
+          "concepts": [
+            {
+              "id": "0e5239b1d868",
+              "term": "heat transfer",
+              "definition": "movement of energy from one place or material to another as a result of a difference in temperature"
+            },
+            {
+              "id": "b314ae60cb74",
+              "term": "temperature",
+              "definition": "functionally defined as a quantity measured by a thermometer, which, at least for most of the systems discussed in this chapter, reflects the mechanical energy of particles in the system"
+            },
+            {
+              "id": "79961a76e43b",
+              "term": "thermal equilibrium",
+              "definition": "condition in which heat no longer flows between two objects that are in contact; the two objects have the same temperature"
+            },
+            {
+              "id": "2fe19d5a574e",
+              "term": "zeroth law of thermodynamics",
+              "definition": "law that states that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58385",
+          "title": "Thermometers and Temperature Scales",
+          "objectives": [
+            "Describe several different types of thermometers",
+            "Convert temperatures between the Celsius, Fahrenheit, and Kelvin scales"
+          ],
+          "excerpt": "Thermometers measure temperature according to well-defined scales of measurement. The three most common temperature scales are Fahrenheit, Celsius, and Kelvin. Temperature scales are created by identifying two reproducible temperatures. The freezing and boiling temperatures of water at standard atmospheric pressure are commonly used.",
+          "concepts": [
+            {
+              "id": "d2b29bdd544c",
+              "term": "absolute temperature scale",
+              "definition": "scale, such as Kelvin, with a zero point that is absolute zero"
+            },
+            {
+              "id": "3515f6b61bac",
+              "term": "absolute zero",
+              "definition": "temperature at which the average kinetic energy of molecules is zero"
+            },
+            {
+              "id": "df716a71dcb0",
+              "term": "Kelvin scale (K)",
+              "definition": "temperature scale in which 0 K is the lowest possible temperature, representing absolute zero"
+            },
+            {
+              "id": "8812dbd2d152",
+              "term": "triple point",
+              "definition": "pressure and temperature at which a substance exists in equilibrium as a solid, liquid, and gas"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58386",
+          "title": "Thermal Expansion",
+          "objectives": [
+            "Answer qualitative questions about the effects of thermal expansion",
+            "Solve problems involving thermal expansion, including those involving thermal stress"
+          ],
+          "excerpt": "What is the underlying cause of thermal expansion? As previously mentioned, an increase in temperature means an increase in the kinetic energy of individual atoms. In a solid, unlike in a gas, the molecules are held in place by forces from neighboring molecules; as we saw in Oscillations, the forces can be modeled as in harmonic springs described by the Lennard-Jones potential. Energy in Simple Harmonic Motion shows that such potentials are asymmetrical in that the potential energy increases more steeply when the molecules get closer to each other than when they get farther away. Thus, at a given kinetic energy, the distance moved is greater when neighbors move away from each other than when they move toward each other. The result is that increased kinetic energy (increased temperature) increases the average distance between molecules—the substance expands.",
+          "concepts": [
+            {
+              "id": "01400f0739e6",
+              "term": "thermal expansion",
+              "definition": "change in size or volume of an object with change in temperature"
+            },
+            {
+              "id": "802d07975889",
+              "term": "thermal stress",
+              "definition": "stress caused by thermal expansion or contraction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58387",
+          "title": "Heat Transfer, Specific Heat, and Calorimetry",
+          "objectives": [
+            "Explain phenomena involving heat as a form of energy transfer",
+            "Solve problems involving heat transfer"
+          ],
+          "excerpt": "We have seen in previous chapters that energy is one of the fundamental concepts of physics. Heat is a type of energy transfer that is caused by a temperature difference, and it can change the temperature of an object. As we learned earlier in this chapter, heat transfer is the movement of energy from one place or material to another as a result of a difference in temperature. Heat transfer is fundamental to such everyday activities as home heating and cooking, as well as many industrial processes. It also forms a basis for the topics in the remainder of this chapter.",
+          "concepts": [
+            {
+              "id": "8cf9b3a89091",
+              "term": "calorimeter",
+              "definition": "container that prevents heat transfer in or out"
+            },
+            {
+              "id": "e3d4efbb2cf6",
+              "term": "calorimetry",
+              "definition": "study of heat transfer inside a container impervious to heat"
+            },
+            {
+              "id": "5a2a0ed9aa3a",
+              "term": "heat",
+              "definition": "energy transferred solely due to a temperature difference"
+            },
+            {
+              "id": "a83fbfbb63e9",
+              "term": "mechanical equivalent of heat",
+              "definition": "work needed to produce the same effects as heat transfer"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58388",
+          "title": "Phase Changes",
+          "objectives": [
+            "Describe phase transitions and equilibrium between phases",
+            "Solve problems involving latent heat",
+            "Solve calorimetry problems involving phase changes"
+          ],
+          "excerpt": "The phase of a given substance depends on the pressure and temperature. Thus, plots of pressure versus temperature showing the phase in each region provide considerable insight into thermal properties of substances. Such a pT graph is called a phase diagram.",
+          "concepts": [
+            {
+              "id": "16f2bb0e6721",
+              "term": "critical point",
+              "definition": "for a given substance, the combination of temperature and pressure above which the liquid and gas phases are indistinguishable"
+            },
+            {
+              "id": "ff3903ab7c62",
+              "term": "critical pressure",
+              "definition": "pressure at the critical point"
+            },
+            {
+              "id": "c853e9c82726",
+              "term": "critical temperature",
+              "definition": "temperature at the critical point"
+            },
+            {
+              "id": "b9b0b6df29ac",
+              "term": "heat of fusion",
+              "definition": "energy per unit mass required to change a substance from the solid phase to the liquid phase, or released when the substance changes from liquid to solid"
+            },
+            {
+              "id": "d6254e0d3678",
+              "term": "heat of sublimation",
+              "definition": "energy per unit mass required to change a substance from the solid phase to the vapor phase"
+            },
+            {
+              "id": "c8cccd8df663",
+              "term": "heat of vaporization",
+              "definition": "energy per unit mass required to change a substance from the liquid phase to the vapor phase"
+            },
+            {
+              "id": "f4d810df1ebb",
+              "term": "latent heat coefficient",
+              "definition": "general term for the heats of fusion, vaporization, and sublimation"
+            },
+            {
+              "id": "ca8fe9479c06",
+              "term": "phase diagram",
+              "definition": "graph of pressure vs. temperature of a particular substance, showing at which pressures and temperatures the phases of the substance occur"
+            },
+            {
+              "id": "8ec12d9c1994",
+              "term": "sublimation",
+              "definition": "phase change from solid to gas"
+            },
+            {
+              "id": "fb7ae694ba3f",
+              "term": "vapor",
+              "definition": "gas at a temperature below the critical temperature"
+            },
+            {
+              "id": "98b44d1a265d",
+              "term": "vapor pressure",
+              "definition": "pressure at which a gas coexists with its solid or liquid phase"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58389",
+          "title": "Mechanisms of Heat Transfer",
+          "objectives": [
+            "Explain some phenomena that involve conductive, convective, and radiative heat transfer",
+            "Solve problems on the relationships between heat transfer, time, and rate of heat transfer",
+            "Solve problems using the formulas for conduction and radiation"
+          ],
+          "excerpt": "In the illustration at the beginning of this chapter, the fire warms the snowshoers’ faces largely by radiation. Convection carries some heat to them, but most of the air flow from the fire is upward (creating the familiar shape of flames), carrying heat to the food being cooked and into the sky. The snowshoers wear clothes designed with low conductivity to prevent heat flow out of their bodies.",
+          "concepts": [
+            {
+              "id": "4cad17910bd7",
+              "term": "conduction",
+              "definition": "heat transfer through stationary matter by physical contact"
+            },
+            {
+              "id": "db5e18d0a154",
+              "term": "convection",
+              "definition": "heat transfer by the macroscopic movement of fluid"
+            },
+            {
+              "id": "c48cc7889100",
+              "term": "emissivity",
+              "definition": "measure of how well an object radiates"
+            },
+            {
+              "id": "2c4e580c1d49",
+              "term": "greenhouse effect",
+              "definition": "warming of the earth that is due to gases such as carbon dioxide and methane that absorb infrared radiation from Earth’s surface and reradiate it in all directions, thus sending some of it back toward Earth"
+            },
+            {
+              "id": "23e6580eace0",
+              "term": "radiation",
+              "definition": "energy transferred by electromagnetic waves directly as a result of a temperature difference"
+            },
+            {
+              "id": "7a5c2fcbfd62",
+              "term": "rate of conductive heat transfer",
+              "definition": "rate of heat transfer from one material to another"
+            },
+            {
+              "id": "c278a24343d7",
+              "term": "thermal conductivity",
+              "definition": "property of a material describing its ability to conduct heat"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "6078440d1a1e",
+      "title": "The Kinetic Theory of Gases",
+      "sections": [
+        {
+          "id": "m58391",
+          "title": "Molecular Model of an Ideal Gas",
+          "objectives": [
+            "Apply the ideal gas law to situations involving the pressure, volume, temperature, and the number of molecules of a gas",
+            "Use the unit of moles in relation to numbers of molecules, and molecular and macroscopic masses",
+            "Explain the ideal gas law in terms of moles rather than numbers of molecules",
+            "Apply the van der Waals gas law to situations where the ideal gas law is inadequate"
+          ],
+          "excerpt": "The ideal gas law describes the behavior of any real gas when its density is low enough or its temperature high enough that it is far from liquefaction. This encompasses many practical situations. In the next section, we’ll see why it’s independent of the type of gas.",
+          "concepts": [
+            {
+              "id": "fc1dfc9cf65a",
+              "term": "ideal gas",
+              "definition": "gas at the limit of low density and high temperature"
+            },
+            {
+              "id": "fd364b642024",
+              "term": "ideal gas law",
+              "definition": "physical law that relates the pressure and volume of a gas, far from liquefaction, to the number of gas molecules or number of moles of gas and the temperature of the gas"
+            },
+            {
+              "id": "e18ebaabb9f2",
+              "term": "mole",
+              "definition": "quantity of a substance whose mass (in grams) is equal to its molecular mass"
+            },
+            {
+              "id": "90c207d26c10",
+              "term": "pV diagram",
+              "definition": "graph of pressure vs. volume"
+            },
+            {
+              "id": "5a4c4b2e3026",
+              "term": "supercritical",
+              "definition": "condition of a fluid being at such a high temperature and pressure that the liquid phase cannot exist"
+            },
+            {
+              "id": "15d4bd0fc598",
+              "term": "van der Waals equation of state",
+              "definition": "equation, typically approximate, which relates the pressure and volume of a gas to the number of gas molecules or number of moles of gas and the temperature of the gas"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58392",
+          "title": "Pressure, Temperature, and RMS Speed",
+          "objectives": [
+            "Explain the relations between microscopic and macroscopic quantities in a gas",
+            "Solve problems involving mixtures of gases",
+            "Solve problems involving the distance and time between a gas molecule’s collisions"
+          ],
+          "excerpt": "We have examined pressure and temperature based on their macroscopic definitions. Pressure is the force divided by the area on which the force is exerted, and temperature is measured with a thermometer. We can gain a better understanding of pressure and temperature from the kinetic theory of gases, the theory that relates the macroscopic properties of gases to the motion of the molecules they consist of. First, we make two assumptions about molecules in an ideal gas.",
+          "concepts": [
+            {
+              "id": "b646efad8422",
+              "term": "Dalton’s law of partial pressures",
+              "definition": "physical law that states that the total pressure of a gas is the sum of partial pressures of the component gases"
+            },
+            {
+              "id": "2626eb083a0e",
+              "term": "internal energy",
+              "definition": "sum of the mechanical energies of all of the molecules in it"
+            },
+            {
+              "id": "558d618b6ee9",
+              "term": "kinetic theory of gases",
+              "definition": "theory that derives the macroscopic properties of gases from the motion of the molecules they consist of"
+            },
+            {
+              "id": "eb92d8390a8c",
+              "term": "mean free path",
+              "definition": "average distance between collisions of a particle"
+            },
+            {
+              "id": "158c039bd9cb",
+              "term": "mean free time",
+              "definition": "average time between collisions of a particle"
+            },
+            {
+              "id": "cc35705d402d",
+              "term": "partial pressure",
+              "definition": "pressure a gas would create if it occupied the total volume of space available"
+            },
+            {
+              "id": "0b73dcd57677",
+              "term": "root-mean-square (rms) speed",
+              "definition": "square root of the average of the square (of a quantity)"
+            },
+            {
+              "id": "98b44d1a265d",
+              "term": "vapor pressure",
+              "definition": "partial pressure of a vapor at which it is in equilibrium with the liquid (or solid, in the case of sublimation) phase of the same substance"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58393",
+          "title": "Heat Capacity and Equipartition of Energy",
+          "objectives": [
+            "Solve problems involving heat transfer to and from ideal monatomic gases whose volumes are held constant",
+            "Solve similar problems for non-monatomic ideal gases based on the number of degrees of freedom of a molecule",
+            "Estimate the heat capacities of metals using a model based on degrees of freedom"
+          ],
+          "excerpt": "We would like to generalize our results to ideal gases with more than one atom per molecule. In such systems, the molecules can have other forms of energy beside translational kinetic energy, such as rotational kinetic energy and vibrational kinetic and potential energies. We will see that a simple rule lets us determine the average energies present in these forms and solve problems in much the same way as we have for monatomic gases.",
+          "concepts": [
+            {
+              "id": "2a7b14cc21e3",
+              "term": "degree of freedom",
+              "definition": "independent kind of motion possessing energy, such as the kinetic energy of motion in one of the three orthogonal spatial directions"
+            },
+            {
+              "id": "70ddfd1244c2",
+              "term": "equipartition theorem",
+              "definition": "theorem that the energy of a classical thermodynamic system is shared equally among its degrees of freedom"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58394",
+          "title": "Distribution of Molecular Speeds",
+          "objectives": [
+            "Describe the distribution of molecular speeds in an ideal gas",
+            "Find the average and most probable molecular speeds in an ideal gas"
+          ],
+          "excerpt": "Particles in an ideal gas all travel at relatively high speeds, but they do not travel at the same speed. The rms speed is one kind of average, but many particles move faster and many move slower. The actual distribution of speeds has several interesting implications for other areas of physics, as we will see in later chapters.",
+          "concepts": [
+            {
+              "id": "32ce3119c451",
+              "term": "Maxwell-Boltzmann distribution",
+              "definition": "function that can be integrated to give the probability of finding ideal gas molecules with speeds in the range between the limits of integration"
+            },
+            {
+              "id": "e0f30077c12f",
+              "term": "most probable speed",
+              "definition": "speed near which the speeds of most molecules are found, the peak of the speed distribution function"
+            },
+            {
+              "id": "51df28d5a3da",
+              "term": "peak speed",
+              "definition": "same as “most probable speed”"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "55096bbc4983",
+      "title": "The First Law of Thermodynamics",
+      "sections": [
+        {
+          "id": "m58395",
+          "title": "Thermodynamic Systems",
+          "objectives": [
+            "Define a thermodynamic system, its boundary, and its surroundings",
+            "Explain the roles of all the components involved in thermodynamics",
+            "Define thermal equilibrium and thermodynamic temperature",
+            "Link an equation of state to a system"
+          ],
+          "excerpt": "When we examine a thermodynamic system, we ignore the difference in behavior from place to place inside the system for a given moment. In other words, we concentrate on the macroscopic properties of the system, which are the averages of the microscopic properties of all the molecules or entities in the system. Any thermodynamic system is therefore treated as a continuum that has the same behavior everywhere inside. We assume the system is in equilibrium. You could have, for example, a temperature gradient across the system. However, when we discuss a thermodynamic system in this chapter, we study those that have uniform properties throughout the system.",
+          "concepts": [
+            {
+              "id": "931534c0c145",
+              "term": "boundary",
+              "definition": "imagined walls that separate the system and its surroundings"
+            },
+            {
+              "id": "9d577d0ddedc",
+              "term": "closed system",
+              "definition": "system that is mechanically and thermally isolated from its environment"
+            },
+            {
+              "id": "ba5285161ba6",
+              "term": "environment",
+              "definition": "outside of the system being studied"
+            },
+            {
+              "id": "96b420ae458a",
+              "term": "equation of state",
+              "definition": "describes properties of matter under given physical conditions"
+            },
+            {
+              "id": "43136a6b3dca",
+              "term": "equilibrium",
+              "definition": "thermal balance established between two objects or parts within a system"
+            },
+            {
+              "id": "7c5e4e643001",
+              "term": "extensive variable",
+              "definition": "variable that is proportional to the amount of matter in the system"
+            },
+            {
+              "id": "fee501a37db2",
+              "term": "intensive variable",
+              "definition": "variable that is independent of the amount of matter in the system"
+            },
+            {
+              "id": "dce21035286d",
+              "term": "open system",
+              "definition": "system that can exchange energy and/or matter with its surroundings"
+            },
+            {
+              "id": "3319492f4309",
+              "term": "surroundings",
+              "definition": "environment that interacts with an open system"
+            },
+            {
+              "id": "6a9a4397822d",
+              "term": "thermodynamic system",
+              "definition": "object and focus of thermodynamic study"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58396",
+          "title": "Work, Heat, and Internal Energy",
+          "objectives": [
+            "Describe the work done by a system, heat transfer between objects, and internal energy change of a system",
+            "Calculate the work, heat transfer, and internal energy change in a simple process"
+          ],
+          "excerpt": "We discussed the concepts of work and energy earlier in mechanics. Examples and related issues of heat transfer between different objects have also been discussed in the preceding chapters. Here, we want to expand these concepts to a thermodynamic system and its environment. Specifically, we elaborated on the concepts of heat and heat transfer in the previous two chapters. Here, we want to understand how work is done by or to a thermodynamic system; how heat is transferred between a system and its environment; and how the total energy of the system changes under the influence of the work done and heat transfer.",
+          "concepts": [
+            {
+              "id": "2626eb083a0e",
+              "term": "internal energy",
+              "definition": "average of the total mechanical energy of all the molecules or entities in the system"
+            },
+            {
+              "id": "787ed1b2dd62",
+              "term": "quasi-static process",
+              "definition": "evolution of a system that goes so slowly that the system involved is always in thermodynamic equilibrium"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58397",
+          "title": "First Law of Thermodynamics",
+          "objectives": [
+            "State the first law of thermodynamics and explain how it is applied",
+            "Explain how heat transfer, work done, and internal energy change are related in any thermodynamic process"
+          ],
+          "excerpt": "The first law is a statement of energy conservation. It tells us that a system can exchange energy with its surroundings by the transmission of heat and by the performance of work. The net energy exchanged is then equal to the change in the total mechanical energy of the molecules of the system (i.e., the system’s internal energy). Thus, if a system is isolated, its internal energy must remain constant.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58399",
+          "title": "Thermodynamic Processes",
+          "objectives": [
+            "Define a thermodynamic process",
+            "Distinguish between quasi-static and non-quasi-static processes",
+            "Calculate physical quantities, such as the heat transferred, work done, and internal energy change for isothermal, adiabatic, and cyclical thermodynamic processes"
+          ],
+          "excerpt": "In solving mechanics problems, we isolate the body under consideration, analyze the external forces acting on it, and then use Newton’s laws to predict its behavior. In thermodynamics, we take a similar approach. We start by identifying the part of the universe we wish to study; it is also known as our system. (We defined a system at the beginning of this chapter as anything whose properties are of interest to us; it can be a single atom or the entire Earth.) Once our system is selected, we determine how the environment, or surroundings, interact with the system. Finally, with the interaction understood, we study the thermal behavior of the system with the help of the laws of thermodynamics.",
+          "concepts": [
+            {
+              "id": "1cb30dbe6e91",
+              "term": "adiabatic process",
+              "definition": "process during which no heat is transferred to or from the system"
+            },
+            {
+              "id": "228a019f5c84",
+              "term": "cyclic process",
+              "definition": "process in which the state of the system at the end is same as the state at the beginning"
+            },
+            {
+              "id": "cc35c5fdc6af",
+              "term": "isobaric process",
+              "definition": "process during which the system’s pressure does not change"
+            },
+            {
+              "id": "20e4d38b45a4",
+              "term": "isochoric process",
+              "definition": "process during which the system’s volume does not change"
+            },
+            {
+              "id": "44b9b2210fa1",
+              "term": "isothermal process",
+              "definition": "process during which the system’s temperature remains constant"
+            },
+            {
+              "id": "ba54893616f6",
+              "term": "reversible process",
+              "definition": "process that can be reverted to restore both the system and its environment back to their original states together"
+            },
+            {
+              "id": "b36c8fdbb649",
+              "term": "thermodynamic process",
+              "definition": "manner in which a state of a system can change from initial state to final state"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58400",
+          "title": "Heat Capacities of an Ideal Gas",
+          "objectives": [
+            "Define heat capacity of an ideal gas for a specific process",
+            "Calculate the specific heat of an ideal gas for either an isobaric or isochoric process",
+            "Explain the difference between the heat capacities of an ideal gas and a real gas",
+            "Estimate the change in specific heat of a gas over temperature ranges"
+          ],
+          "excerpt": "We learned about specific heat and molar heat capacity in Temperature and Heat; however, we have not considered a process in which heat is added. We do that in this section. First, we examine a process where the system has a constant volume, then contrast it with a system at constant pressure and show how their specific heats are related.",
+          "concepts": [
+            {
+              "id": "6950d4570b24",
+              "term": "molar heat capacity at constant pressure",
+              "definition": "quantifies the ratio of the amount of heat added removed to the temperature while measuring at constant pressure"
+            },
+            {
+              "id": "462783438ff6",
+              "term": "molar heat capacity at constant volume",
+              "definition": "quantifies the ratio of the amount of heat added removed to the temperature while measuring at constant volume"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58401",
+          "title": "Adiabatic Processes for an Ideal Gas",
+          "objectives": [
+            "Define adiabatic expansion of an ideal gas",
+            "Demonstrate the qualitative difference between adiabatic and isothermal expansions"
+          ],
+          "excerpt": "If the gas is ideal, the internal energy depends only on the temperature. Therefore, when an ideal gas expands freely, its temperature does not change.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9b5532f3fc8d",
+      "title": "The Second Law of Thermodynamics",
+      "sections": [
+        {
+          "id": "m58403",
+          "title": "Reversible and Irreversible Processes",
+          "objectives": [
+            "Define reversible and irreversible processes",
+            "State the second law of thermodynamics via an irreversible process"
+          ],
+          "excerpt": "All of this discussion is based on what we have learned so far and makes sense. Here is what puzzles us: Can all the molecules go backward to the original half of the container in some future time? Our intuition tells us that this is going to be very unlikely, even though nothing we have learned so far prevents such an event from happening, regardless of how small the probability is. What we are really asking is whether the expansion into the vacuum half of the container is reversible.",
+          "concepts": [
+            {
+              "id": "628e0dde23a8",
+              "term": "Clausius statement of the second law of thermodynamics",
+              "definition": "heat never flows spontaneously from a colder object to a hotter object"
+            },
+            {
+              "id": "dca6271b36bc",
+              "term": "irreversibility",
+              "definition": "phenomenon associated with a natural process"
+            },
+            {
+              "id": "f0fc325c59b2",
+              "term": "irreversible process",
+              "definition": "process in which neither the system nor its environment can be restored to their original states at the same time"
+            },
+            {
+              "id": "ba54893616f6",
+              "term": "reversible process",
+              "definition": "process in which both the system and the external environment theoretically can be returned to their original states"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58404",
+          "title": "Heat Engines",
+          "objectives": [
+            "Describe the function and components of a heat engine",
+            "Explain the efficiency of an engine",
+            "Calculate the efficiency of an engine for a given cycle of an ideal gas"
+          ],
+          "excerpt": "A heat engine is a device used to extract heat from a source and then convert it into mechanical work that is used for all sorts of applications. For example, a steam engine on an old-style train can produce the work needed for driving the train. Several questions emerge from the construction and application of heat engines. For example, what is the maximum percentage of the heat extracted that can be used to do work? This turns out to be a question that can only be answered through the second law of thermodynamics.",
+          "concepts": [
+            {
+              "id": "55f548d48460",
+              "term": "cold reservoir",
+              "definition": "sink of heat used by a heat engine"
+            },
+            {
+              "id": "f9603dc3217c",
+              "term": "efficiency (e)",
+              "definition": "output work from the engine over the input heat to the engine from the hot reservoir"
+            },
+            {
+              "id": "95d97bc45e49",
+              "term": "heat engine",
+              "definition": "device that converts heat into work"
+            },
+            {
+              "id": "255d96e08f4c",
+              "term": "hot reservoir",
+              "definition": "source of heat used by a heat engine"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58653",
+          "title": "Refrigerators and Heat Pumps",
+          "objectives": [
+            "Describe a refrigerator and a heat pump and list their differences",
+            "Calculate the performance coefficients of simple refrigerators and heat pumps"
+          ],
+          "excerpt": "The cycles we used to describe the engine in the preceding section are all reversible, so each sequence of steps can just as easily be performed in the opposite direction. In this case, the engine is known as a refrigerator or a heat pump, depending on what is the focus: the heat removed from the cold reservoir or the heat dumped to the hot reservoir. Either a refrigerator or a heat pump is an engine running in reverse. For a refrigerator, the focus is on removing heat from a specific area. For a heat pump, the focus is on dumping heat to a specific area.",
+          "concepts": [
+            {
+              "id": "9b7e562a6f18",
+              "term": "coefficient of performance",
+              "definition": "measure of effectiveness of a refrigerator or heat pump"
+            },
+            {
+              "id": "e28d26d67110",
+              "term": "heat pump",
+              "definition": "device that delivers heat to a hot reservoir"
+            },
+            {
+              "id": "0cf35ab8cf8d",
+              "term": "refrigerator",
+              "definition": "device that removes heat from a cold reservoir"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58405",
+          "title": "Statements of the Second Law of Thermodynamics",
+          "objectives": [
+            "Contrast the second law of thermodynamics statements according to Kelvin and Clausius formulations",
+            "Interpret the second of thermodynamics via irreversibility"
+          ],
+          "excerpt": "Using the second law of thermodynamics, we now prove two important properties of heat engines operating between two heat reservoirs. The first property is that any reversible engine operating between two reservoirs has a greater efficiency than any irreversible engine operating between the same two reservoirs.",
+          "concepts": [
+            {
+              "id": "abf892d0a5a4",
+              "term": "Kelvin statement of the second law of thermodynamics",
+              "definition": "it is impossible to convert the heat from a single source into work without any other effect"
+            },
+            {
+              "id": "92589619189a",
+              "term": "perfect refrigerator (heat pump)",
+              "definition": "refrigerator (heat pump) that can remove (dump) heat without any input of work"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58406",
+          "title": "The Carnot Cycle",
+          "objectives": [
+            "Describe the Carnot cycle with the roles of all four processes involved",
+            "Outline the Carnot principle and its implications",
+            "Demonstrate the equivalence of the Carnot principle and the second law of thermodynamics"
+          ],
+          "excerpt": "In the early 1820s, Sadi Carnot (1786−1832), a French engineer, became interested in improving the efficiencies of practical heat engines. In 1824, his studies led him to propose a hypothetical working cycle with the highest possible efficiency between the same two reservoirs, known now as the Carnot cycle. An engine operating in this cycle is called a Carnot engine. The Carnot cycle is of special importance for a variety of reasons. At a practical level, this cycle represents a reversible model for the steam power plant and the refrigerator or heat pump. Yet, it is also very important theoretically, for it plays a major role in the development of another important statement of the second law of thermodynamics. Finally, because only two reservoirs are involved in its operation, it can be used along with the second law of thermodynamics to define an absolute temperature scale that is truly independent of any substance used for temperature measurement.",
+          "concepts": [
+            {
+              "id": "8b1d42524bc6",
+              "term": "Carnot cycle",
+              "definition": "cycle that consists of two isotherms at the temperatures of two reservoirs and two adiabatic processes connecting the isotherms"
+            },
+            {
+              "id": "601e486836cb",
+              "term": "Carnot engine",
+              "definition": "Carnot heat engine, refrigerator, or heat pump that operates on a Carnot cycle"
+            },
+            {
+              "id": "31258ec6e955",
+              "term": "Carnot principle",
+              "definition": "principle governing the efficiency or performance of a heat device operating on a Carnot cycle: any reversible heat device working between two reservoirs must have the same efficiency or performance coefficient, greater than that of an irreversible heat device operating between the same two reservoirs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58407",
+          "title": "Entropy",
+          "objectives": [
+            "Describe the meaning of entropy",
+            "Calculate the change of entropy for some simple processes"
+          ],
+          "excerpt": "where the integral is taken between the initial state A and the final state B. This equation is valid only if the transition from A to B is reversible.",
+          "concepts": [
+            {
+              "id": "67671a2f53dd",
+              "term": "entropy",
+              "definition": "state function of the system that changes when heat is transferred between the system and the environment"
+            },
+            {
+              "id": "bbdc253a0829",
+              "term": "entropy statement of the second law of thermodynamics",
+              "definition": "entropy of a closed system or the entire universe never decreases"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58408",
+          "title": "Entropy on a Microscopic Scale",
+          "objectives": [
+            "Interpret the meaning of entropy at a microscopic scale",
+            "Calculate a change in entropy for an irreversible process of a system and contrast with the change in entropy of the universe",
+            "Explain the third law of thermodynamics"
+          ],
+          "excerpt": "This process also results in a more disordered universe. The ice changes from a solid with molecules located at specific sites to a liquid whose molecules are much freer to move. The molecular arrangement has therefore become more randomized. Although the change in average kinetic energy of the molecules of the heat reservoir is negligible, there is nevertheless a significant decrease in the entropy of the reservoir because it has many more molecules than the melted ice cube. However, the reservoir’s decrease in entropy is still not as large as the increase in entropy of the ice. The increased disorder of the ice more than compensates for the increased order of the reservoir, and the entropy of the universe increases by 4.6 J/K.",
+          "concepts": [
+            {
+              "id": "4dbaa586691a",
+              "term": "disorder",
+              "definition": "measure of order in a system; the greater the disorder is, the higher the entropy"
+            },
+            {
+              "id": "4de2c7d94026",
+              "term": "isentropic",
+              "definition": "reversible adiabatic process where the process is frictionless and no heat is transferred"
+            },
+            {
+              "id": "9057687d2f69",
+              "term": "third law of thermodynamics",
+              "definition": "absolute zero temperature cannot be reached through any finite number of cooling steps"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b52ee5bbbf83",
+      "title": "Electric Charges and Fields",
+      "sections": [
+        {
+          "id": "m58412",
+          "title": "Electric Charge",
+          "objectives": [
+            "Describe the concept of electric charge",
+            "Explain qualitatively the force electric charge creates"
+          ],
+          "excerpt": "You are certainly familiar with electronic devices that you activate with the click of a switch, from computers to cell phones to television. And you have certainly seen electricity in a flash of lightning during a heavy thunderstorm. But you have also most likely experienced electrical effects in other ways, maybe without realizing that an electric force was involved. Let’s take a look at some of these activities and see what we can learn from them about electric charges and forces.",
+          "concepts": [
+            {
+              "id": "40cec26fdb4d",
+              "term": "coulomb",
+              "definition": "SI unit of electric charge"
+            },
+            {
+              "id": "a6d8fc33990e",
+              "term": "electric charge",
+              "definition": "physical property of an object that causes it to be attracted toward or repelled from another charged object; each charged object generates and is influenced by a force called an electric force"
+            },
+            {
+              "id": "b93f1a064836",
+              "term": "electric force",
+              "definition": "noncontact force observed between electrically charged objects"
+            },
+            {
+              "id": "88b1deea6a18",
+              "term": "electron",
+              "definition": "particle surrounding the nucleus of an atom and carrying the smallest unit of negative charge"
+            },
+            {
+              "id": "d2304a193ba2",
+              "term": "electrostatic attraction",
+              "definition": "phenomenon of two objects with opposite charges attracting each other"
+            },
+            {
+              "id": "b58ebb73f17f",
+              "term": "electrostatic repulsion",
+              "definition": "phenomenon of two objects with like charges repelling each other"
+            },
+            {
+              "id": "d6806158f753",
+              "term": "ion",
+              "definition": "atom or molecule with more or fewer electrons than protons"
+            },
+            {
+              "id": "712f1f74de14",
+              "term": "law of conservation of charge",
+              "definition": "net electric charge of a closed system is constant"
+            },
+            {
+              "id": "37e1d3b95593",
+              "term": "neutron",
+              "definition": "neutral particle in the nucleus of an atom, with (nearly) the same mass as a proton"
+            },
+            {
+              "id": "469dfc0b18c7",
+              "term": "proton",
+              "definition": "particle in the nucleus of an atom and carrying a positive charge equal in magnitude to the amount of negative charge carried by an electron"
+            },
+            {
+              "id": "bd7257390837",
+              "term": "static electricity",
+              "definition": "buildup of electric charge on the surface of an object; the arrangement of the charge remains constant (“static”)"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58413",
+          "title": "Conductors, Insulators, and Charging by Induction",
+          "objectives": [
+            "Explain what a conductor is",
+            "Explain what an insulator is",
+            "List the differences and similarities between conductors and insulators",
+            "Describe the process of charging by induction"
+          ],
+          "excerpt": "As discussed in the previous section, electrons surround the tiny nucleus in the form of a (comparatively) vast cloud of negative charge. However, this cloud does have a definite structure to it. Let’s consider an atom of the most commonly used conductor, copper.",
+          "concepts": [
+            {
+              "id": "cc87d304348c",
+              "term": "charging by induction",
+              "definition": "process by which an electrically charged object brought near a neutral object creates a charge separation in that object"
+            },
+            {
+              "id": "27510790b90a",
+              "term": "conduction electron",
+              "definition": "electron that is free to move away from its atomic orbit"
+            },
+            {
+              "id": "0380db97ec50",
+              "term": "conductor",
+              "definition": "material that allows electrons to move separately from their atomic orbits; object with properties that allow charges to move about freely within it"
+            },
+            {
+              "id": "5409b497e529",
+              "term": "dipole",
+              "definition": "two equal and opposite charges that are fixed close to each other"
+            },
+            {
+              "id": "a4b521220c71",
+              "term": "insulator",
+              "definition": "material that holds electrons securely within their atomic orbits"
+            },
+            {
+              "id": "8d671a110013",
+              "term": "polarization",
+              "definition": "slight shifting of positive and negative charges to opposite sides of an object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58415",
+          "title": "Coulomb's Law",
+          "objectives": [
+            "Describe the electric force, both qualitatively and quantitatively",
+            "Calculate the force that charges exert on each other",
+            "Determine the direction of the electric force for different source charges",
+            "Correctly describe and apply the superposition principle for multiple source charges"
+          ],
+          "excerpt": "Experiments with electric charges have shown that if two objects each have electric charge, then they exert an electric force on each other. The magnitude of the force is linearly proportional to the net charge on each object and inversely proportional to the square of the distance between them. (Interestingly, the force does not depend on the mass of the objects.) The direction of the force vector is along the imaginary line joining the two objects and is dictated by the signs of the charges involved.",
+          "concepts": [
+            {
+              "id": "3a60c0ea53e5",
+              "term": "Coulomb force",
+              "definition": "another term for the electrostatic force"
+            },
+            {
+              "id": "3df472b1ea25",
+              "term": "Coulomb’s law",
+              "definition": "mathematical equation calculating the electrostatic force vector between two charged particles"
+            },
+            {
+              "id": "2e4faa30f154",
+              "term": "electrostatic force",
+              "definition": "amount and direction of attraction or repulsion between two charged bodies; the assumption is that the source charges have no acceleration"
+            },
+            {
+              "id": "bb50705c2191",
+              "term": "electrostatics",
+              "definition": "study of charged objects which are not in motion"
+            },
+            {
+              "id": "cb9d89227d24",
+              "term": "permittivity of vacuum",
+              "definition": "also called the permittivity of free space, and constant describing the strength of the electric force in a vacuum"
+            },
+            {
+              "id": "8f3cd0078521",
+              "term": "principle of superposition",
+              "definition": "useful fact that we can simply add up all of the forces due to charges acting on an object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58722",
+          "title": "Electric Field",
+          "objectives": [
+            "Explain the purpose of the electric field concept",
+            "Describe the properties of the electric field",
+            "Calculate the field of a collection of source charges of either sign"
+          ],
+          "excerpt": "As we showed in the preceding section, the net electric force on a test charge is the vector sum of all the electric forces acting on it, from all of the various source charges, located at their various positions. But what if we use a different test charge, one with a different magnitude, or sign, or both? Or suppose we have a dozen different test charges we wish to try at the same location? We would have to calculate the sum of the forces from scratch. Fortunately, it is possible to define a quantity, called the electric field, which is independent of the test charge. It only depends on the configuration of the source charges, and once found, allows us to calculate the force on any test charge.",
+          "concepts": [
+            {
+              "id": "1d19f4967106",
+              "term": "electric field",
+              "definition": "physical phenomenon created by a charge; it “transmits” a force between two charges"
+            },
+            {
+              "id": "f2cb73a7b411",
+              "term": "superposition",
+              "definition": "concept that states that the net electric field of multiple source charges is the vector sum of the field of each source charge calculated individually"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58416",
+          "title": "Calculating Electric Fields of Charge Distributions",
+          "objectives": [
+            "Explain what a continuous source charge distribution is and how it is related to the concept of quantization of charge",
+            "Describe line charges, surface charges, and volume charges",
+            "Calculate the field of a continuous source charge distribution of either sign"
+          ],
+          "excerpt": "The charge distributions we have seen so far have been discrete: made up of individual point particles. This is in contrast with a continuous charge distribution, which has at least one nonzero dimension. If a charge distribution is continuous rather than discrete, we can generalize the definition of the electric field. We simply divide the charge into infinitesimal pieces and treat each piece as a point charge.",
+          "concepts": [
+            {
+              "id": "70da5198e65f",
+              "term": "continuous charge distribution",
+              "definition": "total source charge composed of so large a number of elementary charges that it must be treated as continuous, rather than discrete"
+            },
+            {
+              "id": "4a68f14e5855",
+              "term": "infinite plane",
+              "definition": "flat sheet in which the dimensions making up the area are much, much greater than its thickness, and also much, much greater than the distance at which the field is to be calculated; its field is constant"
+            },
+            {
+              "id": "99014c23dcf9",
+              "term": "infinite straight wire",
+              "definition": "straight wire whose length is much, much greater than either of its other dimensions, and also much, much greater than the distance at which the field is to be calculated"
+            },
+            {
+              "id": "3875f776b17f",
+              "term": "linear charge density",
+              "definition": "amount of charge in an element of a charge distribution that is essentially one-dimensional (the width and height are much, much smaller than its length); its units are C/m"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58417",
+          "title": "Electric Field Lines",
+          "objectives": [
+            "Explain the purpose of an electric field diagram",
+            "Describe the relationship between a vector diagram and a field line diagram",
+            "Explain the rules for creating a field diagram and why these rules make physical sense",
+            "Sketch the field of an arbitrary source charge"
+          ],
+          "excerpt": "Now that we have some experience calculating electric fields, let’s try to gain some insight into the geometry of electric fields. As mentioned earlier, our model is that the charge on an object (the source charge) alters space in the region around it in such a way that when another charged object (the test charge) is placed in that region of space, that test charge experiences an electric force. The concept of electric field lines, and of electric field line diagrams, enables us to visualize the way in which the space is altered, allowing us to visualize the field. The purpose of this section is to enable you to create sketches of this geometry, so we will list the specific steps and rules involved in creating an accurate and useful sketch of an electric field.",
+          "concepts": [
+            {
+              "id": "29ef02e91055",
+              "term": "field line",
+              "definition": "smooth, usually curved line that indicates the direction of the electric field"
+            },
+            {
+              "id": "700f2061c028",
+              "term": "field line density",
+              "definition": "number of field lines per square meter passing through an imaginary area; its purpose is to indicate the field strength at different points in space"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58418",
+          "title": "Electric Dipoles",
+          "objectives": [
+            "Describe a permanent dipole",
+            "Describe an induced dipole",
+            "Define and calculate an electric dipole moment",
+            "Explain the physical meaning of the dipole moment"
+          ],
+          "concepts": [
+            {
+              "id": "1373113f9a1a",
+              "term": "dipole moment",
+              "definition": "property of a dipole; it characterizes the combination of distance between the opposite charges, and the magnitude of the charges"
+            },
+            {
+              "id": "5c4de0bba0f0",
+              "term": "induced dipole",
+              "definition": "typically an atom, or a spherically symmetric molecule; a dipole created due to opposite forces displacing the positive and negative charges"
+            },
+            {
+              "id": "106c31310310",
+              "term": "permanent dipole",
+              "definition": "typically a molecule; a dipole created by the arrangement of the charged particles from which the dipole is created"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e60819610b89",
+      "title": "Gauss's Law",
+      "sections": [
+        {
+          "id": "m58423",
+          "title": "Electric Flux",
+          "objectives": [
+            "Define the concept of flux",
+            "Describe electric flux",
+            "Calculate electric flux for a given situation"
+          ],
+          "excerpt": "A macroscopic analogy that might help you imagine this is to put a hula hoop in a flowing river. As you change the angle of the hoop relative to the direction of the current, more or less of the flow will go through the hoop. Similarly, the amount of flow through the hoop depends on the strength of the current and the size of the hoop. Again, flux is a general concept; we can also use it to describe the amount of sunlight hitting a solar panel or the amount of energy a telescope receives from a distant star, for example.",
+          "concepts": [
+            {
+              "id": "27600f97eda9",
+              "term": "area vector",
+              "definition": "vector with magnitude equal to the area of a surface and direction perpendicular to the surface"
+            },
+            {
+              "id": "75f49208a51c",
+              "term": "electric flux",
+              "definition": "dot product of the electric field and the area through which it is passing"
+            },
+            {
+              "id": "a2e10207c7be",
+              "term": "flux",
+              "definition": "quantity of something passing through a given area"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58424",
+          "title": "Explaining Gauss’s Law",
+          "objectives": [
+            "State Gauss’s law",
+            "Explain the conditions under which Gauss’s law may be used",
+            "Apply Gauss’s law in appropriate systems"
+          ],
+          "excerpt": "We can now determine the electric flux through an arbitrary closed surface due to an arbitrary charge distribution. We found that if a closed surface does not have any charge inside where an electric field line can terminate, then any electric field line entering the surface at one point must necessarily exit at some other point of the surface. Therefore, if a closed surface does not have any charges inside the enclosed volume, then the electric flux through the surface is zero. Now, what happens to the electric flux if there are some charges inside the enclosed volume? Gauss’s law gives a quantitative answer to this question.",
+          "concepts": [
+            {
+              "id": "3bc77be3914e",
+              "term": "Gaussian surface",
+              "definition": "any enclosed (usually imaginary) surface"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58425",
+          "title": "Applying Gauss’s Law",
+          "objectives": [
+            "Explain what spherical, cylindrical, and planar symmetry are",
+            "Recognize whether or not a given system possesses one of these symmetries",
+            "Apply Gauss’s law to determine the electric field of a system with one of these symmetries"
+          ],
+          "excerpt": "To exploit the symmetry, we perform the calculations in appropriate coordinate systems and use the right kind of Gaussian surface for that symmetry, applying the remaining four steps.",
+          "concepts": [
+            {
+              "id": "2fe23d4a0aca",
+              "term": "cylindrical symmetry",
+              "definition": "system only varies with distance from the axis, not direction"
+            },
+            {
+              "id": "6b1242366b1e",
+              "term": "planar symmetry",
+              "definition": "system only varies with distance from a plane"
+            },
+            {
+              "id": "c55870e5dac4",
+              "term": "spherical symmetry",
+              "definition": "system only varies with the distance from the origin, not in direction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58426",
+          "title": "Conductors in Electrostatic Equilibrium",
+          "objectives": [
+            "Describe the electric field within a conductor at equilibrium",
+            "Describe the electric field immediately outside the surface of a charged conductor at equilibrium",
+            "Explain why if the field is not as described in the first two objectives, the conductor is not at equilibrium"
+          ],
+          "excerpt": "So far, we have generally been working with charges occupying a volume within an insulator. We now study what happens when free charges are placed on a conductor. Generally, in the presence of a (generally external) electric field, the free charge in a conductor redistributes and very quickly reaches electrostatic equilibrium. The resulting charge distribution and its electric field have many interesting properties, which we can investigate with the help of Gauss’s law.",
+          "concepts": [
+            {
+              "id": "36e84f37344f",
+              "term": "free electrons",
+              "definition": "also called conduction electrons, these are the electrons in a conductor that are not bound to any particular atom, and hence are free to move around"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "32f034001b62",
+      "title": "Electric Potential",
+      "sections": [
+        {
+          "id": "m58429",
+          "title": "Electric Potential Energy",
+          "objectives": [
+            "Define the work done by an electric force",
+            "Define electric potential energy",
+            "Apply work and potential energy in systems with electric charges"
+          ],
+          "excerpt": "The electrostatic or Coulomb force is conservative, which means that the work done on q is independent of the path taken, as we will demonstrate later. This is exactly analogous to the gravitational force. When a force is conservative, it is possible to define a potential energy associated with the force. It is usually easier to work with the potential energy (because it depends only on position) than to calculate the work directly.",
+          "concepts": [
+            {
+              "id": "879075d0cdd0",
+              "term": "electric potential energy",
+              "definition": "potential energy stored in a system of charged objects due to the charges"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58430",
+          "title": "Electric Potential and Potential Difference",
+          "objectives": [
+            "Define electric potential, voltage, and potential difference",
+            "Define the electron-volt",
+            "Calculate electric potential and potential difference from potential energy and electric field",
+            "Describe systems in which the electron-volt is a useful unit",
+            "Apply conservation of energy to electric systems"
+          ],
+          "excerpt": "The familiar term voltage is the common name for electric potential difference. Keep in mind that whenever a voltage is quoted, it is understood to be the potential difference between two points. For example, every battery has two terminals, and its voltage is the potential difference between them. More fundamentally, the point you choose to be zero volts is arbitrary. This is analogous to the fact that gravitational potential energy has an arbitrary zero, such as sea level or perhaps a lecture hall floor. It is worthwhile to emphasize the distinction between potential difference and electrical potential energy.",
+          "concepts": [
+            {
+              "id": "918cd29e81cc",
+              "term": "electric potential",
+              "definition": "potential energy per unit charge"
+            },
+            {
+              "id": "18a0dd3865ee",
+              "term": "electric potential difference",
+              "definition": "the change in potential energy of a charge q moved between two points, divided by the charge."
+            },
+            {
+              "id": "c21f7e1a5659",
+              "term": "electron-volt",
+              "definition": "energy given to a fundamental charge accelerated through a potential difference of one volt"
+            },
+            {
+              "id": "01112e706d9e",
+              "term": "voltage",
+              "definition": "change in potential energy of a charge moved from one point to another, divided by the charge; units of potential difference are joules per coulomb, known as volt"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58431",
+          "title": "Calculations of Electric Potential",
+          "objectives": [
+            "Calculate the potential due to a point charge",
+            "Calculate the potential of a system of multiple point charges",
+            "Describe an electric dipole",
+            "Define dipole moment",
+            "Calculate the potential of a continuous charge distribution"
+          ],
+          "excerpt": "Point charges, such as electrons, are among the fundamental building blocks of matter. Furthermore, spherical charge distributions (such as charge on a metal sphere) create external electric fields exactly like a point charge. The electric potential due to a point charge is, thus, a case we need to consider.",
+          "concepts": [
+            {
+              "id": "4d5035e18214",
+              "term": "electric dipole",
+              "definition": "system of two equal but opposite charges a fixed distance apart"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58433",
+          "title": "Determining Field from Potential",
+          "objectives": [
+            "Explain how to calculate the electric field in a system from the given potential",
+            "Calculate the electric field in a given direction from a given potential",
+            "Calculate the electric field throughout space from a given potential"
+          ],
+          "excerpt": "a process we call calculating the gradient of the potential.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58723",
+          "title": "Equipotential Surfaces and Conductors",
+          "objectives": [
+            "Define equipotential surfaces and equipotential lines",
+            "Explain the relationship between equipotential lines and electric field lines",
+            "Map equipotential lines for one or two point charges",
+            "Describe the potential of a conductor",
+            "Compare and contrast equipotential lines and elevation lines on topographic maps"
+          ],
+          "excerpt": "One of the rules for static electric fields and conductors is that the electric field must be perpendicular to the surface of any conductor. This implies that a conductor is an equipotential surface in static situations. There can be no voltage difference across the surface of a conductor, or charges will flow. One of the uses of this fact is that a conductor can be fixed at what we consider zero volts by connecting it to the earth with a good conductor—a process called grounding. Grounding can be a useful safety tool. For example, grounding the metal case of an electrical appliance ensures that it is at zero volts relative to Earth.",
+          "concepts": [
+            {
+              "id": "6803b5a51917",
+              "term": "equipotential line",
+              "definition": "two-dimensional representation of an equipotential surface"
+            },
+            {
+              "id": "a528bf105676",
+              "term": "equipotential surface",
+              "definition": "surface (usually in three dimensions) on which all points are at the same potential"
+            },
+            {
+              "id": "a77e39d1098d",
+              "term": "grounding",
+              "definition": "process of attaching a conductor to the earth to ensure that there is no potential difference between it and Earth"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58778",
+          "title": "Applications of Electrostatics",
+          "objectives": [
+            "Describe some of the many practical applications of electrostatics, including several printing technologies",
+            "Relate these applications to Newton’s second law and the electric force"
+          ],
+          "excerpt": "The study of electrostatics has proven useful in many areas. This module covers just a few of the many applications of electrostatics.",
+          "concepts": [
+            {
+              "id": "a575c3b9ca4c",
+              "term": "electrostatic precipitators",
+              "definition": "filters that apply charges to particles in the air, then attract those charges to a filter, removing them from the airstream"
+            },
+            {
+              "id": "48c86bf668b8",
+              "term": "ink jet printer",
+              "definition": "small ink droplets sprayed with an electric charge are controlled by electrostatic plates to create images on paper"
+            },
+            {
+              "id": "c84a36b2c938",
+              "term": "photoconductor",
+              "definition": "substance that is an insulator until it is exposed to light, when it becomes a conductor"
+            },
+            {
+              "id": "09a4b459bb49",
+              "term": "Van de Graaff generator",
+              "definition": "machine that produces a large amount of excess charge, used for experiments with high voltage"
+            },
+            {
+              "id": "da673a1d05dd",
+              "term": "xerography",
+              "definition": "dry copying process based on electrostatics"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c71f35c1d8d3",
+      "title": "Capacitance",
+      "sections": [
+        {
+          "id": "m58448",
+          "title": "Capacitors and Capacitance",
+          "objectives": [
+            "Explain the concepts of a capacitor and its capacitance",
+            "Describe how to evaluate the capacitance of a system of conductors"
+          ],
+          "excerpt": "We can calculate the capacitance of a pair of conductors with the standard approach that follows.",
+          "concepts": [
+            {
+              "id": "74badef58b2f",
+              "term": "capacitance",
+              "definition": "amount of charge stored per unit volt"
+            },
+            {
+              "id": "da38bb593bb3",
+              "term": "capacitor",
+              "definition": "device that stores electrical charge and electrical energy"
+            },
+            {
+              "id": "88e0b2895575",
+              "term": "dielectric",
+              "definition": "insulating material used to fill the space between two plates"
+            },
+            {
+              "id": "02f89256ae0e",
+              "term": "parallel-plate capacitor",
+              "definition": "system of two identical parallel conducting plates separated by a distance"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58449",
+          "title": "Capacitors in Series and in Parallel",
+          "objectives": [
+            "Explain how to determine the equivalent capacitance of capacitors in series and in parallel combinations",
+            "Compute the potential difference across the plates and the charge on the plates for a capacitor in a network and determine the net capacitance of a network of capacitors"
+          ],
+          "excerpt": "Several capacitors can be connected together to be used in a variety of applications. Multiple connections of capacitors behave as a single equivalent capacitor. The total capacitance of this equivalent single capacitor depends both on the individual capacitors and how they are connected. Capacitors can be arranged in two simple and common types of connections, known as series and parallel, for which we can easily calculate the total capacitance. These two basic combinations, series and parallel, can also be used as part of more complex connections.",
+          "concepts": [
+            {
+              "id": "abb0a3d1e7ec",
+              "term": "parallel combination",
+              "definition": "components in a circuit arranged with one side of each component connected to one side of the circuit and the other sides of the components connected to the other side of the circuit"
+            },
+            {
+              "id": "f605d7b4b596",
+              "term": "series combination",
+              "definition": "components in a circuit arranged in a row one after the other in a circuit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58450",
+          "title": "Energy Stored in a Capacitor",
+          "objectives": [
+            "Explain how energy is stored in a capacitor",
+            "Use energy relations to determine the energy stored in a capacitor network"
+          ],
+          "concepts": [
+            {
+              "id": "ad29e5afd5b9",
+              "term": "energy density",
+              "definition": "energy stored in a capacitor divided by the volume between the plates"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58451",
+          "title": "Capacitor with a Dielectric",
+          "objectives": [
+            "Describe the effects a dielectric in a capacitor has on capacitance and other properties",
+            "Calculate the capacitance of a capacitor containing a dielectric"
+          ],
+          "concepts": [
+            {
+              "id": "af05b300f51d",
+              "term": "dielectric constant",
+              "definition": "factor by which capacitance increases when a dielectric is inserted between the plates of a capacitor"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58452",
+          "title": "Molecular Model of a Dielectric",
+          "objectives": [
+            "Explain the polarization of a dielectric in a uniform electrical field",
+            "Describe the effect of a polarized dielectric on the electrical field between capacitor plates",
+            "Explain dielectric breakdown"
+          ],
+          "excerpt": "Not all substances listed in the table are good insulators, despite their high dielectric constants. Water, for example, consists of polar molecules and has a large dielectric constant of about 80. In a water molecule, electrons are more likely found around the oxygen nucleus than around the hydrogen nuclei. This makes the oxygen end of the molecule slightly negative and leaves the hydrogens end slightly positive, which makes the molecule easy to align along an external electrical field, and thus water has a large dielectric constant. However, the polar nature of water molecules also makes water a good solvent for many substances, which produces undesirable effects, because any concentration of free ions in water conducts electricity.",
+          "concepts": [
+            {
+              "id": "2ecc96c0f0f0",
+              "term": "dielectric breakdown",
+              "definition": "phenomenon that occurs when an insulator becomes a conductor in a strong electrical field"
+            },
+            {
+              "id": "4645e620fee7",
+              "term": "dielectric strength",
+              "definition": "critical electrical field strength above which molecules in insulator begin to break down and the insulator starts to conduct"
+            },
+            {
+              "id": "d22eb3df1021",
+              "term": "induced electric-dipole moment",
+              "definition": "dipole moment that a nonpolar molecule may acquire when it is placed in an electrical field"
+            },
+            {
+              "id": "b48d758c0ca1",
+              "term": "induced electrical field",
+              "definition": "electrical field in the dielectric due to the presence of induced charges"
+            },
+            {
+              "id": "d149611f223a",
+              "term": "induced surface charges",
+              "definition": "charges that occur on a dielectric surface due to its polarization"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "bcf18b9d89fc",
+      "title": "Current and Resistance",
+      "sections": [
+        {
+          "id": "m58729",
+          "title": "Electrical Current",
+          "objectives": [
+            "Describe an electrical current",
+            "Define the unit of electrical current",
+            "Explain the direction of current flow"
+          ],
+          "excerpt": "Up to now, we have considered primarily static charges. When charges did move, they were accelerated in response to an electrical field created by a voltage difference. The charges lost potential energy and gained kinetic energy as they traveled through a potential difference where the electrical field did work on the charge.",
+          "concepts": [
+            {
+              "id": "4666a3f66bc6",
+              "term": "circuit",
+              "definition": "complete path that an electrical current travels along"
+            },
+            {
+              "id": "f16254379294",
+              "term": "conventional current",
+              "definition": "current that flows through a circuit from the positive terminal of a battery through the circuit to the negative terminal of the battery"
+            },
+            {
+              "id": "6604afd98a39",
+              "term": "schematic",
+              "definition": "graphical representation of a circuit using standardized symbols for components and solid lines for the wire connecting the components"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58730",
+          "title": "Model of Conduction in Metals",
+          "objectives": [
+            "Define the drift velocity of charges moving through a metal",
+            "Define the vector current density",
+            "Describe the operation of an incandescent lamp"
+          ],
+          "excerpt": "When electrons move through a conducting wire, they do not move at a constant velocity, that is, the electrons do not move in a straight line at a constant speed. Rather, they interact with and collide with atoms and other free electrons in the conductor. Thus, the electrons move in a zig-zag fashion and drift through the wire. We should also note that even though it is convenient to discuss the direction of current, current is a scalar quantity. When discussing the velocity of charges in a current, it is more appropriate to discuss the current density. We will come back to this idea at the end of this section.",
+          "concepts": [
+            {
+              "id": "1f9afd542a94",
+              "term": "current density",
+              "definition": "flow of charge through a cross-sectional area divided by the area"
+            },
+            {
+              "id": "dd5a364ea93d",
+              "term": "drift velocity",
+              "definition": "velocity of a charge as it moves nearly randomly through a conductor, experiencing multiple collisions, averaged over a length of a conductor, whose magnitude is the length of conductor traveled divided by the time it takes for the charges to travel the length"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58731",
+          "title": "Resistivity and Resistance",
+          "objectives": [
+            "Differentiate between resistance and resistivity",
+            "Define the term conductivity",
+            "Describe the electrical component known as a resistor",
+            "State the relationship between resistance of a resistor and its length, cross-sectional area, and resistivity",
+            "State the relationship between resistivity and temperature"
+          ],
+          "excerpt": "What drives current? We can think of various devices—such as batteries, generators, wall outlets, and so on—that are necessary to maintain a current. All such devices create a potential difference and are referred to as voltage sources. When a voltage source is connected to a conductor, it applies a potential difference V that creates an electrical field. The electrical field, in turn, exerts force on free charges, causing current. The amount of current depends not only on the magnitude of the voltage, but also on the characteristics of the material that the current is flowing through. The material can resist the flow of the charges, and the measure of how much a material resists the flow of charges is known as the resistivity. This resistivity is crudely analogous to the friction between two materials that resists motion.",
+          "concepts": [
+            {
+              "id": "3ca65ab2ad7e",
+              "term": "electrical conductivity",
+              "definition": "measure of a material’s ability to conduct or transmit electricity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58732",
+          "title": "Ohm's Law",
+          "objectives": [
+            "Describe Ohm’s law",
+            "Recognize when Ohm’s law applies and when it does not"
+          ],
+          "excerpt": "We have been discussing three electrical properties so far in this chapter: current, voltage, and resistance. It turns out that many materials exhibit a simple relationship among the values for these properties, known as Ohm’s law. Many other materials do not show this relationship, so despite being called Ohm’s law, it is not considered a law of nature, like Newton’s laws or the laws of thermodynamics. But it is very useful for calculations involving materials that do obey Ohm’s law.",
+          "concepts": [
+            {
+              "id": "7a6c9ccf4494",
+              "term": "diode",
+              "definition": "nonohmic circuit device that allows current flow in only one direction"
+            },
+            {
+              "id": "c085fe599ad1",
+              "term": "ohmic",
+              "definition": "type of a material for which Ohm’s law is valid, that is, the voltage drop across the device is equal to the current times the resistance"
+            },
+            {
+              "id": "394ecc567254",
+              "term": "nonohmic",
+              "definition": "type of a material for which Ohm’s law is not valid"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58734",
+          "title": "Electrical Energy and Power",
+          "objectives": [
+            "Express electrical power in terms of the voltage and the current",
+            "Describe the power dissipated by a resistor in an electric circuit",
+            "Calculate the energy efficiency and cost effectiveness of appliances and equipment"
+          ],
+          "excerpt": "In an electric circuit, electrical energy is continuously converted into other forms of energy. For example, when a current flows in a conductor, electrical energy is converted into thermal energy within the conductor. The electrical field, supplied by the voltage source, accelerates the free electrons, increasing their kinetic energy for a short time. This increased kinetic energy is converted into thermal energy through collisions with the ions of the lattice structure of the conductor. In Work and Kinetic Energy, we defined power as the rate at which work is done by a force measured in watts. Power can also be defined as the rate at which energy is transferred. In this section, we discuss the time rate of energy transfer, or power, in an electric circuit.",
+          "concepts": [
+            {
+              "id": "6124a674f6fa",
+              "term": "electrical power",
+              "definition": "time rate of change of energy in an electric circuit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58735",
+          "title": "Superconductors",
+          "objectives": [
+            "Describe the phenomenon of superconductivity",
+            "List applications of superconductivity"
+          ],
+          "excerpt": "An interesting consequence of the resistance going to zero is that once a current is established in a superconductor, it persists without an applied voltage source. Current loops in a superconductor have been set up and the current loops have been observed to persist for years without decaying.",
+          "concepts": [
+            {
+              "id": "c853e9c82726",
+              "term": "critical temperature",
+              "definition": "temperature at which a material reaches superconductivity"
+            },
+            {
+              "id": "2f3b8eb48aab",
+              "term": "Josephson junction",
+              "definition": "junction of two pieces of superconducting material separated by a thin layer of insulating material, which can carry a supercurrent"
+            },
+            {
+              "id": "f71b801873fb",
+              "term": "Meissner effect",
+              "definition": "phenomenon that occurs in a superconducting material where all magnetic fields are expelled"
+            },
+            {
+              "id": "55fc817fb483",
+              "term": "SQUID",
+              "definition": "(Superconducting Quantum Interference Device) device that is a very sensitive magnetometer, used to measure extremely subtle magnetic fields"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c7bf1f577327",
+      "title": "Direct-Current Circuits",
+      "sections": [
+        {
+          "id": "m58453",
+          "title": "Electromotive Force",
+          "objectives": [
+            "Describe the electromotive force (emf) and the internal resistance of a battery",
+            "Explain the basic operation of a battery"
+          ],
+          "excerpt": "Battery life is an essential consideration for every user of mobile phones, laptop computers, and electric vehicles. The reliability of a battery and its ability to hold a charge can impact every aspect of our day. For many people, battery reliability is even more important.",
+          "concepts": [
+            {
+              "id": "aa4ea3a4dd7e",
+              "term": "electromotive force (emf)",
+              "definition": "energy produced per unit charge, drawn from a source that produces an electrical current"
+            },
+            {
+              "id": "5f480b5dbb2f",
+              "term": "internal resistance",
+              "definition": "amount of resistance to the flow of current within the voltage source"
+            },
+            {
+              "id": "89296025cb92",
+              "term": "potential difference",
+              "definition": "difference in electric potential between two points in an electric circuit, measured in volts"
+            },
+            {
+              "id": "929585f721e4",
+              "term": "potential drop",
+              "definition": "loss of electric potential energy as a current travels across a resistor, wire, or other component"
+            },
+            {
+              "id": "d628511d657b",
+              "term": "terminal voltage",
+              "definition": "potential difference measured across the terminals of a source when there is no load attached"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58454",
+          "title": "Resistors in Series and Parallel",
+          "objectives": [
+            "Define the term equivalent resistance",
+            "Calculate the equivalent resistance of resistors connected in series",
+            "Calculate the equivalent resistance of resistors connected in parallel"
+          ],
+          "excerpt": "Since the current through each component is the same, the equality can be simplified to an equivalent resistance, which is just the sum of the resistances of the individual resistors.",
+          "concepts": [
+            {
+              "id": "06716a17053b",
+              "term": "equivalent resistance",
+              "definition": "resistance of a combination of resistors; it can be thought of as the resistance of a single resistor that can replace a combination of resistors in a series and/or parallel circuit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58455",
+          "title": "Kirchhoff's Rules",
+          "objectives": [
+            "State Kirchhoff’s junction rule",
+            "State Kirchhoff’s loop rule",
+            "Analyze complex circuits using Kirchhoff’s rules"
+          ],
+          "excerpt": "Even though this circuit cannot be analyzed using the methods already learned, two circuit analysis rules can be used to analyze any circuit, simple or complex. The rules are known as Kirchhoff’s rules, after their inventor Gustav Kirchhoff (1824–1887).",
+          "concepts": [
+            {
+              "id": "8b110a2d5cd3",
+              "term": "junction rule",
+              "definition": "sum of all currents entering a junction must equal the sum of all currents leaving the junction"
+            },
+            {
+              "id": "dd20fee0382d",
+              "term": "Kirchhoff’s rules",
+              "definition": "set of two rules governing current and changes in potential in an electric circuit"
+            },
+            {
+              "id": "8c75dfcd2acc",
+              "term": "loop rule",
+              "definition": "algebraic sum of changes in potential around any closed circuit path (loop) must be zero"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58456",
+          "title": "Electrical Measuring Instruments",
+          "objectives": [
+            "Describe how to connect a voltmeter in a circuit to measure voltage",
+            "Describe how to connect an ammeter in a circuit to measure current",
+            "Describe the use of an ohmmeter"
+          ],
+          "excerpt": "Ohm’s law and Kirchhoff’s method are useful to analyze and design electrical circuits, providing you with the voltages across, the current through, and the resistance of the components that compose the circuit. To measure these parameters require instruments, and these instruments are described in this section.",
+          "concepts": [
+            {
+              "id": "59ace3a32da1",
+              "term": "ammeter",
+              "definition": "instrument that measures current"
+            },
+            {
+              "id": "9eacbcea274d",
+              "term": "voltmeter",
+              "definition": "instrument that measures voltage"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58457",
+          "title": "RC Circuits",
+          "objectives": [
+            "Describe the charging process of a capacitor",
+            "Describe the discharging process of a capacitor",
+            "List some applications of RC circuits"
+          ],
+          "excerpt": "When you use a flash camera, it takes a few seconds to charge the capacitor that powers the flash. The light flash discharges the capacitor in a tiny fraction of a second. Why does charging take longer than discharging? This question and several other phenomena that involve charging and discharging capacitors are discussed in this module.",
+          "concepts": [
+            {
+              "id": "94b7f8983e94",
+              "term": "RC circuit",
+              "definition": "circuit that contains both a resistor and a capacitor"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58458",
+          "title": "Household Wiring and Electrical Safety",
+          "objectives": [
+            "List the basic concepts involved in house wiring",
+            "Define the terms thermal hazard and shock hazard",
+            "Describe the effects of electrical shock on human physiology and their relationship to the amount of current through the body",
+            "Explain the function of fuses and circuit breakers"
+          ],
+          "excerpt": "Electricity presents two known hazards: thermal and shock. A thermal hazard is one in which an excessive electric current causes undesired thermal effects, such as starting a fire in the wall of a house. A shock hazard occurs when an electric current passes through a person. Shocks range in severity from painful, but otherwise harmless, to heart-stopping lethality. In this section, we consider these hazards and the various factors affecting them in a quantitative manner. We also examine systems and devices for preventing electrical hazards.",
+          "concepts": [
+            {
+              "id": "ac1785a4c9ca",
+              "term": "shock hazard",
+              "definition": "hazard in which an electric current passes through a person"
+            },
+            {
+              "id": "9afbb4e80d5d",
+              "term": "thermal hazard",
+              "definition": "hazard in which an excessive electric current causes undesired thermal effects"
+            },
+            {
+              "id": "de51435a857c",
+              "term": "three-wire system",
+              "definition": "wiring system used at present for safety reasons, with live, neutral, and ground wires"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b1ff95f64317",
+      "title": "Magnetic Forces and Fields",
+      "sections": [
+        {
+          "id": "m58738",
+          "title": "Magnetism and Its Historical Discoveries",
+          "objectives": [
+            "Explain attraction and repulsion by magnets",
+            "Describe the historical and contemporary applications of magnetism"
+          ],
+          "excerpt": "Magnetism has been known since the time of the ancient Greeks, but it has always been a bit mysterious. You can see electricity in the flash of a lightning bolt, but when a compass needle points to magnetic north, you can’t see any force causing it to rotate. People learned about magnetic properties gradually, over many years, before several physicists of the nineteenth century connected magnetism with electricity. In this section, we review the basic ideas of magnetism and describe how they fit into the picture of a magnetic field.",
+          "concepts": [
+            {
+              "id": "301fafcffc4b",
+              "term": "north magnetic pole",
+              "definition": "currently where a compass points to north, near the geographic North Pole; this is the effective south pole of a bar magnet but has flipped between the effective north and south poles of a bar magnet multiple times over the age of Earth"
+            },
+            {
+              "id": "42c996e0faa6",
+              "term": "south magnetic pole",
+              "definition": "currently where a compass points to the south, near the geographic South Pole; this is the effective north pole of a bar magnet but has flipped just like the north magnetic pole"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58739",
+          "title": "Magnetic Fields and Lines",
+          "objectives": [
+            "Define the magnetic field based on a moving charge experiencing a force",
+            "Apply the right-hand rule to determine the direction of a magnetic force based on the motion of a charge in a magnetic field",
+            "Sketch magnetic field lines to understand which way the magnetic field points and how strong it is in a region of space"
+          ],
+          "excerpt": "We have outlined the properties of magnets, described how they behave, and listed some of the applications of magnetic properties. Even though there are no such things as isolated magnetic charges, we can still define the attraction and repulsion of magnets as based on a field. In this section, we define the magnetic field, determine its direction based on the right-hand rule, and discuss how to draw magnetic field lines.",
+          "concepts": [
+            {
+              "id": "2f8911346c09",
+              "term": "magnetic field lines",
+              "definition": "continuous curves that show the direction of a magnetic field; these lines point in the same direction as a compass points, toward the magnetic south pole of a bar magnet"
+            },
+            {
+              "id": "e969032a12f4",
+              "term": "magnetic force",
+              "definition": "force applied to a charged particle moving through a magnetic field"
+            },
+            {
+              "id": "76214ac7cff0",
+              "term": "right-hand rule-1",
+              "definition": "using your right hand to determine the direction of either the magnetic force, velocity of a charged particle, or magnetic field"
+            },
+            {
+              "id": "7358bd4ec877",
+              "term": "tesla",
+              "definition": "SI unit for magnetic field: 1 T = 1 N/A-m"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58740",
+          "title": "Motion of a Charged Particle in a Magnetic Field",
+          "objectives": [
+            "Explain how a charged particle in an external magnetic field undergoes circular motion",
+            "Describe how to determine the radius of the circular motion of a charged particle in a magnetic field"
+          ],
+          "excerpt": "A charged particle experiences a force when moving through a magnetic field. What happens if this field is uniform over the motion of the charged particle? What path does the particle follow? In this section, we discuss the circular motion of the charged particle as well as other motion that results from a charged particle entering a magnetic field.",
+          "concepts": [
+            {
+              "id": "3022353f105f",
+              "term": "cosmic rays",
+              "definition": "comprised of particles that originate mainly from outside the solar system and reach Earth"
+            },
+            {
+              "id": "57eb680b036e",
+              "term": "helical motion",
+              "definition": "superposition of circular motion with a straight-line motion that is followed by a charged particle moving in a region of magnetic field at an angle to the field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58742",
+          "title": "Magnetic Force on a Current-Carrying Conductor",
+          "objectives": [
+            "Determine the direction in which a current-carrying wire experiences a force in an external magnetic field",
+            "Calculate the force on a current-carrying wire in an external magnetic field"
+          ],
+          "excerpt": "Moving charges experience a force in a magnetic field. If these moving charges are in a wire—that is, if the wire is carrying a current—the wire should also experience a force. However, before we discuss the force exerted on a current by a magnetic field, we first examine the magnetic field generated by an electric current. We are studying two separate effects here that interact closely: A current-carrying wire generates a magnetic field and the magnetic field exerts a force on the current-carrying wire.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58743",
+          "title": "Force and Torque on a Current Loop",
+          "objectives": [
+            "Evaluate the net force on a current loop in an external magnetic field",
+            "Evaluate the net torque on a current loop in an external magnetic field",
+            "Define the magnetic dipole moment of a current loop"
+          ],
+          "excerpt": "Notice that this torque is independent of x; it is therefore independent of where point O is located in the plane of the current loop. Consequently, the loop experiences the same torque from the magnetic field about any axis in the plane of the loop and parallel to the x-axis.",
+          "concepts": [
+            {
+              "id": "298485a5f87c",
+              "term": "magnetic dipole",
+              "definition": "closed-current loop"
+            },
+            {
+              "id": "86bbd0c00808",
+              "term": "motor (dc)",
+              "definition": "loop of wire in a magnetic field; when current is passed through the loops, the magnetic field exerts torque on the loops, which rotates a shaft; electrical energy is converted into mechanical work in the process"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58744",
+          "title": "The Hall Effect",
+          "objectives": [
+            "Explain a scenario where the magnetic and electric fields are crossed and their forces balance each other as a charged particle moves through a velocity selector",
+            "Compare how charge carriers move in a conductive material and explain how this relates to the Hall effect"
+          ],
+          "excerpt": "In 1879, E.H. Hall devised an experiment that can be used to identify the sign of the predominant charge carriers in a conducting material. From a historical perspective, this experiment was the first to demonstrate that the charge carriers in most metals are negative.",
+          "concepts": [
+            {
+              "id": "34db3b659586",
+              "term": "Hall effect",
+              "definition": "creation of voltage across a current-carrying conductor by a magnetic field"
+            },
+            {
+              "id": "5e64887eb99d",
+              "term": "velocity selector",
+              "definition": "apparatus where the crossed electric and magnetic fields produce equal and opposite forces on a charged particle moving with a specific velocity; this particle moves through the velocity selector not affected by either field while particles moving with different velocities are deflected by the apparatus"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58745",
+          "title": "Applications of Magnetic Forces and Fields",
+          "objectives": [
+            "Explain how a mass spectrometer works to separate charges",
+            "Explain how a cyclotron works"
+          ],
+          "excerpt": "Being able to manipulate and sort charged particles allows deeper experimentation to understand what matter is made of. We first look at a mass spectrometer to see how we can separate ions by their charge-to-mass ratio. Then we discuss cyclotrons as a method to accelerate charges to very high energies.",
+          "concepts": [
+            {
+              "id": "a8b712904143",
+              "term": "cyclotron",
+              "definition": "device used to accelerate charged particles to large kinetic energies"
+            },
+            {
+              "id": "dead17353d9c",
+              "term": "dees",
+              "definition": "large metal containers used in cyclotrons that serve contain a stream of charged particles as their speed is increased"
+            },
+            {
+              "id": "2d843a6f4463",
+              "term": "mass spectrometer",
+              "definition": "device that separates ions according to their charge-to-mass ratios"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8641b92bbd10",
+      "title": "Sources of Magnetic Fields",
+      "sections": [
+        {
+          "id": "m58460",
+          "title": "The Biot-Savart Law",
+          "objectives": [
+            "Explain how to derive a magnetic field from an arbitrary current in a line segment",
+            "Calculate magnetic field from the Biot-Savart law in specific geometries, such as a current in a line and a current in a circular arc"
+          ],
+          "excerpt": "We have seen that mass produces a gravitational field and also interacts with that field. Charge produces an electric field and also interacts with that field. Since moving charge (that is, current) interacts with a magnetic field, we might expect that it also creates that field—and it does.",
+          "concepts": [
+            {
+              "id": "8422da08723d",
+              "term": "Biot-Savart law",
+              "definition": "an equation giving the magnetic field at a point produced by a current-carrying wire"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58461",
+          "title": "Magnetic Field Due to a Thin Straight Wire",
+          "objectives": [
+            "Explain how the Biot-Savart law is used to determine the magnetic field due to a thin, straight wire.",
+            "Determine the dependence of the magnetic field from a thin, straight wire based on the distance from it and the current flowing in the wire.",
+            "Sketch the magnetic field created from a thin, straight wire by using the second right-hand rule."
+          ],
+          "excerpt": "How much current is needed to produce a significant magnetic field, perhaps as strong as Earth’s field? Surveyors will tell you that overhead electric power lines create magnetic fields that interfere with their compass readings. Indeed, when Oersted discovered in 1820 that a current in a wire affected a compass needle, he was not dealing with extremely large currents. How does the shape of wires carrying current affect the shape of the magnetic field created? We noted in Magnetic Forces and Fields that a current loop created a magnetic field similar to that of a bar magnet, but what about a straight wire? We can use the Biot-Savart law to answer all of these questions, including determining the magnetic field of a long straight wire.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58462",
+          "title": "Magnetic Force between Two Parallel Currents",
+          "objectives": [
+            "Explain how parallel wires carrying currents can attract or repel each other",
+            "Define the ampere and describe how it is related to current-carrying wires",
+            "Calculate the force of attraction or repulsion between two current-carrying wires"
+          ],
+          "excerpt": "You might expect that two current-carrying wires generate significant forces between them, since ordinary currents produce magnetic fields and these fields exert significant forces on ordinary currents. But you might not expect that the force between wires is used to define the ampere. It might also surprise you to learn that this force has something to do with why large circuit breakers burn up when they attempt to interrupt large currents.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58464",
+          "title": "Magnetic Field of a Current Loop",
+          "objectives": [
+            "Explain how the Biot-Savart law is used to determine the magnetic field due to a current in a loop of wire at a point along a line perpendicular to the plane of the loop.",
+            "Determine the magnetic field of an arc of current."
+          ],
+          "excerpt": "We can use the Biot-Savart law to find the magnetic field due to a current. We first consider arbitrary segments on opposite sides of the loop to qualitatively show by the vector results that the net magnetic field direction is along the central axis from the loop. From there, we can use the Biot-Savart law to derive the expression for magnetic field.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58465",
+          "title": "Ampère’s Law",
+          "objectives": [
+            "Explain how Ampère’s law relates the magnetic field produced by a current to the value of the current",
+            "Calculate the magnetic field from a long straight wire, either thin or thick, by Ampère’s law"
+          ],
+          "excerpt": "The extension of this result to the general case is Ampère’s law.",
+          "concepts": [
+            {
+              "id": "7e29f9c64af4",
+              "term": "Ampère’s law",
+              "definition": "physical law that states that the line integral of the magnetic field around an electric current is proportional to the current"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58466",
+          "title": "Solenoids and Toroids",
+          "objectives": [
+            "Establish a relationship for how the magnetic field of a solenoid varies with distance and current by using both the Biot-Savart law and Ampère’s law",
+            "Establish a relationship for how the magnetic field of a toroid varies with distance and current by using Ampère’s law"
+          ],
+          "excerpt": "Two of the most common and useful electromagnetic devices are called solenoids and toroids. In one form or another, they are part of numerous instruments, both large and small. In this section, we examine the magnetic field typical of these devices.",
+          "concepts": [
+            {
+              "id": "ac160a618eb3",
+              "term": "solenoid",
+              "definition": "thin wire wound into a coil that produces a magnetic field when an electric current is passed through it"
+            },
+            {
+              "id": "e97ee660b9e7",
+              "term": "toroid",
+              "definition": "donut-shaped coil closely wound around that is one continuous wire"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58467",
+          "title": "Magnetism in Matter",
+          "objectives": [
+            "Classify magnetic materials as paramagnetic, diamagnetic, or ferromagnetic, based on their response to a magnetic field",
+            "Sketch how magnetic dipoles align with the magnetic field in each type of substance",
+            "Define hysteresis and magnetic susceptibility, which determines the type of magnetic material"
+          ],
+          "excerpt": "Why are certain materials magnetic and others not? And why do certain substances become magnetized by a field, whereas others are unaffected? To answer such questions, we need an understanding of magnetism on a microscopic level.",
+          "concepts": [
+            {
+              "id": "b31b2cb7c38f",
+              "term": "diamagnetic materials",
+              "definition": "their magnetic dipoles align oppositely to an applied magnetic field; when the field is removed, the material is unmagnetized"
+            },
+            {
+              "id": "c4e9e0d70ffa",
+              "term": "ferromagnetic materials",
+              "definition": "contain groups of dipoles, called domains, that align with the applied magnetic field; when this field is removed, the material is still magnetized"
+            },
+            {
+              "id": "d02dc865763e",
+              "term": "hysteresis",
+              "definition": "property of ferromagnets that is seen when a material’s magnetic field is examined versus the applied magnetic field; a loop is created resulting from sweeping the applied field forward and reverse"
+            },
+            {
+              "id": "045ad02dff81",
+              "term": "magnetic susceptibility",
+              "definition": "ratio of the magnetic field in the material over the applied field at that time; positive susceptibilities are either paramagnetic or ferromagnetic (aligned with the field) and negative susceptibilities are diamagnetic (aligned oppositely with the field)"
+            },
+            {
+              "id": "8311ddf40710",
+              "term": "magnetic domains",
+              "definition": "groups of magnetic dipoles that are all aligned in the same direction and are coupled together quantum mechanically"
+            },
+            {
+              "id": "cce2dcc1cd81",
+              "term": "paramagnetic materials",
+              "definition": "their magnetic dipoles align partially in the same direction as the applied magnetic field; when this field is removed, the material is unmagnetized"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "10ee21a2ab4a",
+      "title": "Electromagnetic Induction",
+      "sections": [
+        {
+          "id": "m58472",
+          "title": "Faraday’s Law",
+          "objectives": [
+            "Determine the magnetic flux through a surface, knowing the strength of the magnetic field, the surface area, and the angle between the normal to the surface and the magnetic field",
+            "Use Faraday’s law to determine the magnitude of induced emf in a closed loop due to changing magnetic flux through the loop"
+          ],
+          "excerpt": "The negative sign describes the direction in which the induced emf drives current around a circuit. However, that direction is most easily determined with a rule known as Lenz’s law, which we will discuss shortly.",
+          "concepts": [
+            {
+              "id": "0b6f9775a112",
+              "term": "Faraday’s law",
+              "definition": "induced emf is created in a closed loop due to a change in magnetic flux through the loop"
+            },
+            {
+              "id": "ec328f518585",
+              "term": "induced emf",
+              "definition": "short-lived voltage generated by a conductor or coil moving in a magnetic field"
+            },
+            {
+              "id": "30467674d12c",
+              "term": "magnetic flux",
+              "definition": "measurement of the amount of magnetic field lines through a given area"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58476",
+          "title": "Lenz's Law",
+          "objectives": [
+            "Use Lenz’s law to determine the direction of induced emf whenever a magnetic flux changes",
+            "Use Faraday’s law with Lenz’s law to determine the induced emf in a coil and in a solenoid"
+          ],
+          "excerpt": "Lenz’s law can also be considered in terms of conservation of energy. If pushing a magnet into a coil causes current, the energy in that current must have come from somewhere. If the induced current causes a magnetic field opposing the increase in field of the magnet we pushed in, then the situation is clear. We pushed a magnet against a field and did work on the system, and that showed up as current. If it were not the case that the induced field opposes the change in the flux, the magnet would be pulled in and produce a current without any work. Electric potential energy would have been created, violating the conservation of energy.",
+          "concepts": [
+            {
+              "id": "1254311fc021",
+              "term": "Lenz’s law",
+              "definition": "direction of an induced emf opposes the change in magnetic flux that produced it; this is the negative sign in Faraday’s law"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58477",
+          "title": "Motional Emf",
+          "objectives": [
+            "Determine the magnitude of an induced emf in a wire moving at a constant speed through a magnetic field"
+          ],
+          "excerpt": "Magnetic flux depends on three factors: the strength of the magnetic field, the area through which the field lines pass, and the orientation of the field with the surface area. If any of these quantities varies, a corresponding variation in magnetic flux occurs. So far, we’ve only considered flux changes due to a changing field. Now we look at another possibility: a changing area through which the field lines pass including a change in the orientation of the area.",
+          "concepts": [
+            {
+              "id": "30433e9e8719",
+              "term": "motionally induced emf",
+              "definition": "voltage produced by the movement of a conducting wire in a magnetic field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58479",
+          "title": "Induced Electric Fields",
+          "objectives": [
+            "Connect the relationship between an induced emf from Faraday’s law to an electric field, thereby showing that a changing magnetic flux creates an electric field",
+            "Solve for the electric field based on a changing magnetic flux in time"
+          ],
+          "concepts": [
+            {
+              "id": "091dbf2fd8fb",
+              "term": "induced electric field",
+              "definition": "created based on the changing magnetic flux with time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58480",
+          "title": "Eddy Currents",
+          "objectives": [
+            "Explain how eddy currents are created in metals",
+            "Describe situations where eddy currents are beneficial and where they are not helpful"
+          ],
+          "excerpt": "As discussed two sections earlier, a motional emf is induced when a conductor moves in a magnetic field or when a magnetic field moves relative to a conductor. If motional emf can cause a current in the conductor, we refer to that current as an eddy current.",
+          "concepts": [
+            {
+              "id": "d3bd7a30ad17",
+              "term": "magnetic damping",
+              "definition": "drag produced by eddy currents"
+            },
+            {
+              "id": "c6580f5d3b5f",
+              "term": "eddy current",
+              "definition": "current loop in a conductor caused by motional emf"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58481",
+          "title": "Electric Generators and Back Emf",
+          "objectives": [
+            "Explain how an electric generator works",
+            "Determine the induced emf in a loop at any time interval, rotating at a constant rate in a magnetic field",
+            "Show that rotating coils have an induced emf; in motors this is called back emf because it opposes the emf input to the motor"
+          ],
+          "excerpt": "A variety of important phenomena and devices can be understood with Faraday’s law. In this section, we examine two of these.",
+          "concepts": [
+            {
+              "id": "3d9d1acf2cb1",
+              "term": "back emf",
+              "definition": "emf generated by a running motor, because it consists of a coil turning in a magnetic field; it opposes the voltage powering the motor"
+            },
+            {
+              "id": "8090841d4d70",
+              "term": "peak emf",
+              "definition": "maximum emf produced by a generator"
+            },
+            {
+              "id": "4a31cc1e50f3",
+              "term": "electric generator",
+              "definition": "device for converting mechanical work into electric energy; it induces an emf by rotating a coil in a magnetic field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58482",
+          "title": "Applications of Electromagnetic Induction",
+          "objectives": [
+            "Explain how computer hard drives and graphic tablets operate using magnetic induction",
+            "Explain how hybrid/electric vehicles and transcranial magnetic stimulation use magnetic induction to their advantage"
+          ],
+          "excerpt": "Modern society has numerous applications of Faraday’s law of induction, as we will explore in this chapter and others. At this juncture, let us mention several that involve recording information using magnetic fields.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9ac621b9553b",
+      "title": "Inductance",
+      "sections": [
+        {
+          "id": "m58747",
+          "title": "Mutual Inductance",
+          "objectives": [
+            "Correlate two nearby circuits that carry time-varying currents with the emf induced in each circuit",
+            "Describe examples in which mutual inductance may or may not be desirable"
+          ],
+          "excerpt": "Inductance is the property of a device that tells us how effectively it induces an emf in another device. In other words, it is a physical quantity that expresses the effectiveness of a given device.",
+          "concepts": [
+            {
+              "id": "d0e0b7017332",
+              "term": "inductance",
+              "definition": "property of a device that tells how effectively it induces an emf in another device"
+            },
+            {
+              "id": "da4d855f28c7",
+              "term": "mutual inductance",
+              "definition": "geometric quantity that expresses how effective two devices are at inducing emfs in one another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58748",
+          "title": "Self-Inductance and Inductors",
+          "objectives": [
+            "Correlate the rate of change of current to the induced emf created by that current in the same circuit",
+            "Derive the self-inductance for a cylindrical solenoid",
+            "Derive the self-inductance for a rectangular toroid"
+          ],
+          "excerpt": "Mutual inductance arises when a current in one circuit produces a changing magnetic field that induces an emf in another circuit. But can the magnetic field affect the current in the original circuit that produced the field? The answer is yes, and this is the phenomenon called self-inductance.",
+          "concepts": [
+            {
+              "id": "64670336ec9b",
+              "term": "inductor",
+              "definition": "part of an electrical circuit to provide self-inductance, which is symbolized by a coil of wire"
+            },
+            {
+              "id": "bc8da1822e12",
+              "term": "self-inductance",
+              "definition": "effect of the device inducing emf in itself"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58751",
+          "title": "Energy in a Magnetic Field",
+          "objectives": [
+            "Explain how energy can be stored in a magnetic field",
+            "Derive the equation for energy stored in a coaxial cable given the magnetic energy density"
+          ],
+          "concepts": [
+            {
+              "id": "5451618c3903",
+              "term": "magnetic energy density",
+              "definition": "energy stored per volume in a magnetic field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58754",
+          "title": "Oscillations in an LC Circuit",
+          "objectives": [
+            "Explain why charge or current oscillates between a capacitor and inductor, respectively, when wired in series",
+            "Describe the relationship between the charge and current oscillating between a capacitor and inductor wired in series"
+          ],
+          "excerpt": "When the switch is closed, the capacitor begins to discharge, producing a current in the circuit. The current, in turn, creates a magnetic field in the inductor. The net effect of this process is a transfer of energy from the capacitor, with its diminishing electric field, to the inductor, with its increasing magnetic field.",
+          "concepts": [
+            {
+              "id": "641052c1d148",
+              "term": "LC circuit",
+              "definition": "circuit composed of an ac source, inductor, and capacitor"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "3e6b2704ab1d",
+      "title": "Alternating-Current Circuits",
+      "sections": [
+        {
+          "id": "m58484",
+          "title": "AC Sources",
+          "objectives": [
+            "Explain the differences between direct current (dc) and alternating current (ac)",
+            "Define characteristic features of alternating current and voltage, such as the amplitude or peak and the frequency"
+          ],
+          "excerpt": "Most examples dealt with so far in this book, particularly those using batteries, have constant-voltage sources. Thus, once the current is established, it is constant. Direct current (dc) is the flow of electric charge in only one direction. It is the steady state of a constant-voltage circuit.",
+          "concepts": [
+            {
+              "id": "bb167712e92b",
+              "term": "ac current",
+              "definition": "current that fluctuates sinusoidally with time at a fixed frequency"
+            },
+            {
+              "id": "c9a900b2dac3",
+              "term": "ac voltage",
+              "definition": "voltage that fluctuates sinusoidally with time at a fixed frequency"
+            },
+            {
+              "id": "8cc58c655e89",
+              "term": "alternating current (ac)",
+              "definition": "flow of electric charge that periodically reverses direction"
+            },
+            {
+              "id": "4d4ccb3437f5",
+              "term": "direct current (dc)",
+              "definition": "flow of electric charge in only one direction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58485",
+          "title": "Simple AC Circuits",
+          "objectives": [
+            "Interpret phasor diagrams and apply them to ac circuits with resistors, capacitors, and inductors",
+            "Define the reactance for a resistor, capacitor, and inductor to help understand how current in the circuit behaves compared to each of these devices"
+          ],
+          "concepts": [
+            {
+              "id": "6731d54fe876",
+              "term": "capacitive reactance",
+              "definition": "opposition of a capacitor to a change in current"
+            },
+            {
+              "id": "789a0060ac7d",
+              "term": "inductive reactance",
+              "definition": "opposition of an inductor to a change in current"
+            },
+            {
+              "id": "c7e2ca550fd3",
+              "term": "rms current",
+              "definition": "root mean square of the current"
+            },
+            {
+              "id": "70461aeae87a",
+              "term": "rms voltage",
+              "definition": "root mean square of the voltage"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58658",
+          "title": "RLC Series Circuits with AC",
+          "objectives": [
+            "Describe how the current varies in a resistor, a capacitor, and an inductor while in series with an ac power source",
+            "Use phasors to understand the phase angle of a resistor, capacitor, and inductor ac circuit and to understand what that phase angle means",
+            "Calculate the impedance of a circuit"
+          ],
+          "concepts": [
+            {
+              "id": "fd237f3d1274",
+              "term": "impedance",
+              "definition": "ac analog to resistance in a dc circuit, which measures the combined effect of resistance, capacitive reactance, and inductive reactance"
+            },
+            {
+              "id": "43e6e9acbbc6",
+              "term": "phase angle",
+              "definition": "amount by which the voltage and current are out of phase with each other in a circuit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58490",
+          "title": "Power in an AC Circuit",
+          "objectives": [
+            "Describe how average power from an ac circuit can be written in terms of peak current and voltage and of rms current and voltage",
+            "Determine the relationship between the phase angle of the current and voltage and the average power, known as the power factor"
+          ],
+          "excerpt": "which designates that the power produced by the generator is dissipated in the resistor. As we can see, Ohm’s law for the rms ac is found by dividing the rms voltage by the impedance.",
+          "concepts": [
+            {
+              "id": "450bf2c236a4",
+              "term": "average power",
+              "definition": "time average of the instantaneous power over one cycle"
+            },
+            {
+              "id": "501774e77212",
+              "term": "power factor",
+              "definition": "amount by which the power delivered in the circuit is less than the theoretical maximum of the circuit due to voltage and current being out of phase"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58492",
+          "title": "Resonance in an AC Circuit",
+          "objectives": [
+            "Determine the peak ac resonant angular frequency for a RLC circuit",
+            "Explain the width of the average power versus angular frequency curve and its significance using terms like bandwidth and quality factor"
+          ],
+          "excerpt": "Therefore, at resonance, an RLC circuit is purely resistive, with the applied emf and current in phase.",
+          "concepts": [
+            {
+              "id": "2c7210c5b950",
+              "term": "bandwidth",
+              "definition": "range of angular frequencies over which the average power is greater than one-half the maximum value of the average power"
+            },
+            {
+              "id": "b3f9a29859e1",
+              "term": "quality factor",
+              "definition": "dimensionless quantity that describes the sharpness of the peak of the bandwidth; a high quality factor is a sharp or narrow resonance peak"
+            },
+            {
+              "id": "9395154c6aa5",
+              "term": "resonant frequency",
+              "definition": "frequency at which the amplitude of the current is a maximum and the circuit would oscillate if not driven by a voltage source"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58494",
+          "title": "Transformers",
+          "objectives": [
+            "Explain why power plants transmit electricity at high voltages and low currents and how they do this",
+            "Develop relationships among current, voltage, and the number of windings in step-up and step-down transformers"
+          ],
+          "excerpt": "which shows that the ratio of the secondary to primary voltages in a transformer equals the ratio of the number of turns in their windings. For a step-up transformer, which increases voltage and decreases current, this ratio is greater than one; for a step-down transformer, which decreases voltage and increases current, this ratio is less than one.",
+          "concepts": [
+            {
+              "id": "0d8f2f61d66b",
+              "term": "step-down transformer",
+              "definition": "transformer that decreases voltage and increases current"
+            },
+            {
+              "id": "8a5b2a158f3d",
+              "term": "step-up transformer",
+              "definition": "transformer that increases voltage and decreases current"
+            },
+            {
+              "id": "361b904b2761",
+              "term": "transformer",
+              "definition": "device that transforms voltages from one value to another using induction"
+            },
+            {
+              "id": "67a131383c07",
+              "term": "transformer equation",
+              "definition": "equation showing that the ratio of the secondary to primary voltages in a transformer equals the ratio of the number of turns in their windings"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "2264f52af6d6",
+      "title": "Electromagnetic Waves",
+      "sections": [
+        {
+          "id": "m58496",
+          "title": "Maxwell’s Equations and Electromagnetic Waves",
+          "objectives": [
+            "Explain Maxwell’s correction of Ampère’s law by including the displacement current",
+            "State and apply Maxwell’s equations in integral form",
+            "Describe how the symmetry between changing electric and changing magnetic fields explains Maxwell’s prediction of electromagnetic waves",
+            "Describe how Hertz confirmed Maxwell’s prediction of electromagnetic waves"
+          ],
+          "excerpt": "The four basic laws of electricity and magnetism had been discovered experimentally through the work of physicists such as Oersted, Coulomb, Gauss, and Faraday. Maxwell discovered logical inconsistencies in these earlier results and identified the incompleteness of Ampère’s law as their cause.",
+          "concepts": [
+            {
+              "id": "632e5fc28986",
+              "term": "displacement current",
+              "definition": "extra term in Maxwell’s equations that is analogous to a real current but accounts for a changing electric field producing a magnetic field, even when the real current is present"
+            },
+            {
+              "id": "b40834243303",
+              "term": "Maxwell’s equations",
+              "definition": "set of four equations that comprise a complete, overarching theory of electromagnetism"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58498",
+          "title": "Plane Electromagnetic Waves",
+          "objectives": [
+            "Describe how Maxwell’s equations predict the relative directions of the electric fields and magnetic fields, and the direction of propagation of plane electromagnetic waves",
+            "Explain how Maxwell’s equations predict that the speed of propagation of electromagnetic waves in free space is exactly the speed of light",
+            "Calculate the relative magnitude of the electric and magnetic fields in an electromagnetic plane wave",
+            "Describe how electromagnetic waves are produced and detected"
+          ],
+          "excerpt": "Mechanical waves travel through a medium such as a string, water, or air. Perhaps the most significant prediction of Maxwell’s equations is the existence of combined electric and magnetic (or electromagnetic) fields that propagate through space as electromagnetic waves. Because Maxwell’s equations hold in free space, the predicted electromagnetic waves, unlike mechanical waves, do not require a medium for their propagation.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58500",
+          "title": "Energy Carried by Electromagnetic Waves",
+          "objectives": [
+            "Express the time-averaged energy density of electromagnetic waves in terms of their electric and magnetic field amplitudes",
+            "Calculate the Poynting vector and the energy intensity of electromagnetic waves",
+            "Explain how the energy of an electromagnetic wave depends on its amplitude, whereas the energy of a photon is proportional to its frequency"
+          ],
+          "excerpt": "Anyone who has used a microwave oven knows there is energy in electromagnetic waves. Sometimes this energy is obvious, such as in the warmth of the summer Sun. Other times, it is subtle, such as the unfelt energy of gamma rays, which can destroy living cells.",
+          "concepts": [
+            {
+              "id": "be1994981c86",
+              "term": "Poynting vector",
+              "definition": "vector equal to the cross product of the electric-and magnetic fields, that describes the flow of electromagnetic energy through a surface"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58501",
+          "title": "Momentum and Radiation Pressure",
+          "objectives": [
+            "Describe the relationship of the radiation pressure and the energy density of an electromagnetic wave",
+            "Explain how the radiation pressure of light, while small, can produce observable astronomical effects"
+          ],
+          "excerpt": "Maxwell predicted that an electromagnetic wave carries momentum. An object absorbing an electromagnetic wave would experience a force in the direction of propagation of the wave. The force corresponds to radiation pressure exerted on the object by the wave. The force would be twice as great if the radiation were reflected rather than absorbed.",
+          "concepts": [
+            {
+              "id": "ad3b3dd99099",
+              "term": "radiation pressure",
+              "definition": "force divided by area applied by an electromagnetic wave on a surface"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58503",
+          "title": "The Electromagnetic Spectrum",
+          "objectives": [
+            "Explain how electromagnetic waves are divided into different ranges, depending on wavelength and corresponding frequency",
+            "Describe how electromagnetic waves in different categories are produced",
+            "Describe some of the many practical everyday applications of electromagnetic waves"
+          ],
+          "excerpt": "Electromagnetic waves have a vast range of practical everyday applications that includes such diverse uses as communication by cell phone and radio broadcasting, WiFi, cooking, vision, medical imaging, and treating cancer. In this module, we discuss how electromagnetic waves are classified into categories such as radio, infrared, ultraviolet, and so on. We also summarize some of the main applications for each range.",
+          "concepts": [
+            {
+              "id": "379795b09802",
+              "term": "microwaves",
+              "definition": "electromagnetic waves with wavelengths in the range from 1 mm to 1 m; they can be produced by currents in macroscopic circuits and devices"
+            },
+            {
+              "id": "ff2e963ff6d0",
+              "term": "radar",
+              "definition": "common application of microwaves; radar can determine the distance to objects as diverse as clouds and aircraft, as well as determine the speed of a car or the intensity of a rainstorm"
+            },
+            {
+              "id": "3779e83a97c7",
+              "term": "radio waves",
+              "definition": "electromagnetic waves with wavelengths in the range from 1 mm to 100 km; they are produced by currents in wires and circuits and by astronomical phenomena"
+            },
+            {
+              "id": "4834803cf8eb",
+              "term": "thermal agitation",
+              "definition": "thermal motion of atoms and molecules in any object at a temperature above absolute zero, which causes them to emit and absorb radiation"
+            },
+            {
+              "id": "e53d709d78b0",
+              "term": "ultraviolet radiation",
+              "definition": "electromagnetic radiation in the range extending upward in frequency from violet light and overlapping with the lowest X-ray frequencies, with wavelengths from 400 nm down to about 10 nm"
+            },
+            {
+              "id": "90b7b8654171",
+              "term": "visible light",
+              "definition": "narrow segment of the electromagnetic spectrum to which the normal human eye responds, from about 400 to 750 nm"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

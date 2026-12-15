@@ -1,0 +1,1267 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-prealgebra-bundle",
+  "commit": "bba5f5244066884797f730149d918e33f2beefd1",
+  "date": "2024-12-20",
+  "slug": "prealgebra-2e",
+  "domain": "arithmetic",
+  "title": "Prealgebra 2e",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m81241",
+  "chapters": [
+    {
+      "id": "3dd747a93c6c",
+      "title": "Whole Numbers",
+      "sections": [
+        {
+          "id": "m81243",
+          "title": "Introduction to Whole Numbers",
+          "objectives": [
+            "Identify counting numbers and whole numbers",
+            "Model whole numbers",
+            "Identify the place value of a digit",
+            "Use place value to name whole numbers",
+            "Use place value to write whole numbers",
+            "Round whole numbers"
+          ],
+          "excerpt": "The discovery of the number zero was a big step in the history of mathematics. Including zero with the counting numbers gives a new set of numbers called the whole numbers.",
+          "concepts": [
+            {
+              "id": "ac7f1c227985",
+              "term": "coordinate",
+              "definition": "A number paired with a point on a number line is called the coordinate of the point."
+            },
+            {
+              "id": "f158bc795f69",
+              "term": "counting numbers",
+              "definition": "The counting numbers are the numbers 1, 2, 3, …."
+            },
+            {
+              "id": "4f1860d2eb5f",
+              "term": "number line",
+              "definition": "A number line is used to visualize numbers. The numbers on the number line get larger as they go from left to right, and smaller as they go from right to left."
+            },
+            {
+              "id": "181fdd46fc4a",
+              "term": "origin",
+              "definition": "The origin is the point labeled 0 on a number line."
+            },
+            {
+              "id": "dcd2a79ec534",
+              "term": "place value system",
+              "definition": "Our number system is called a place value system because the value of a digit depends on its position, or place, in a number."
+            },
+            {
+              "id": "19d6f9338c22",
+              "term": "rounding",
+              "definition": "The process of approximating a number is called rounding."
+            },
+            {
+              "id": "2b3ec66e73e4",
+              "term": "whole numbers",
+              "definition": "The whole numbers are the numbers 0, 1, 2, 3, …."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81244",
+          "title": "Add Whole Numbers",
+          "objectives": [
+            "Use addition notation",
+            "Model addition of whole numbers",
+            "Add whole numbers without models",
+            "Translate word phrases to math notation",
+            "Add whole numbers in applications"
+          ],
+          "excerpt": "Now that we have used models to add numbers, we can move on to adding without models. Before we do that, make sure you know all the one digit addition facts. You will need to use these number facts when you add larger numbers.",
+          "concepts": [
+            {
+              "id": "09f5ffef2830",
+              "term": "sum",
+              "definition": "The sum is the result of adding two or more numbers."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81245",
+          "title": "Subtract Whole Numbers",
+          "objectives": [
+            "Use subtraction notation",
+            "Model subtraction of whole numbers",
+            "Subtract whole numbers",
+            "Translate word phrases to math notation",
+            "Subtract whole numbers in applications"
+          ],
+          "excerpt": "Addition and subtraction are inverse operations. Addition undoes subtraction, and subtraction undoes addition.",
+          "concepts": [
+            {
+              "id": "69ea741e98fd",
+              "term": "difference",
+              "definition": "The difference is the result of subtracting two or more numbers."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81255",
+          "title": "Multiply Whole Numbers",
+          "objectives": [
+            "Use multiplication notation",
+            "Model multiplication of whole numbers",
+            "Multiply whole numbers",
+            "Translate word phrases to math notation",
+            "Multiply whole numbers in applications"
+          ],
+          "excerpt": "In order to multiply without using models, you need to know all the one digit multiplication facts. Make sure you know them fluently before proceeding in this section.",
+          "concepts": [
+            {
+              "id": "a8792157cb4f",
+              "term": "product",
+              "definition": "The product is the result of multiplying two or more numbers."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81256",
+          "title": "Divide Whole Numbers",
+          "objectives": [
+            "Use division notation",
+            "Model division of whole numbers",
+            "Divide whole numbers",
+            "Translate word phrases to math notation",
+            "Divide whole numbers in applications"
+          ],
+          "excerpt": "As we did with multiplication, we will model division using counters. The operation of division helps us organize items into equal groups as we start with the number of items in the dividend and subtract the number in the divisor repeatedly.",
+          "concepts": [
+            {
+              "id": "f7539a338b96",
+              "term": "dividend",
+              "definition": "When dividing two numbers, the dividend is the number being divided."
+            },
+            {
+              "id": "039d927ee7a9",
+              "term": "divisor",
+              "definition": "When dividing two numbers, the divisor is the number dividing the dividend."
+            },
+            {
+              "id": "d861ee362e38",
+              "term": "quotient",
+              "definition": "The quotient is the result of dividing two numbers."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "bdf005e41ef9",
+      "title": "The Language of Algebra",
+      "sections": [
+        {
+          "id": "m81268",
+          "title": "Use the Language of Algebra",
+          "objectives": [
+            "Use variables and algebraic symbols",
+            "Identify expressions and equations",
+            "Simplify expressions with exponents",
+            "Simplify expressions using the order of operations"
+          ],
+          "excerpt": "To write algebraically, we need some symbols as well as numbers and variables. There are several types of symbols we will be using. In Whole Numbers, we introduced the symbols for the four basic arithmetic operations: addition, subtraction, multiplication, and division. We will summarize them here, along with words we use for the operations and the result.",
+          "concepts": [
+            {
+              "id": "18bc3007d6d2",
+              "term": "expressions",
+              "definition": "An expression is a number, a variable, or a combination of numbers and variables and operation symbols."
+            },
+            {
+              "id": "edfc47701c05",
+              "term": "equation",
+              "definition": "An equation is made up of two expressions connected by an equal sign."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81270",
+          "title": "Evaluate, Simplify, and Translate Expressions",
+          "objectives": [
+            "Evaluate algebraic expressions",
+            "Identify terms, coefficients, and like terms",
+            "Simplify expressions by combining like terms",
+            "Translate word phrases to algebraic expressions"
+          ],
+          "excerpt": "To evaluate an algebraic expression means to find the value of the expression when the variable is replaced by a given number. To evaluate an expression, we substitute the given number for the variable in the expression and then simplify the expression using the order of operations.",
+          "concepts": [
+            {
+              "id": "599f7703547e",
+              "term": "term",
+              "definition": "A term is a constant or the product of a constant and one or more variables."
+            },
+            {
+              "id": "7ef50ace94f8",
+              "term": "coefficient",
+              "definition": "The constant that multiplies the variable(s) in a term is called the coefficient."
+            },
+            {
+              "id": "85c094b9bcae",
+              "term": "like terms",
+              "definition": "Terms that are either constants or have the same variables with the same exponents are like terms."
+            },
+            {
+              "id": "10aca1d8b724",
+              "term": "evaluate",
+              "definition": "To evaluate an algebraic expression means to find the value of the expression when the variable is replaced by a given number."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81271",
+          "title": "Solving Equations Using the Subtraction and Addition Properties of Equality",
+          "objectives": [
+            "Determine whether a number is a solution of an equation",
+            "Model the Subtraction Property of Equality",
+            "Solve equations using the Subtraction Property of Equality",
+            "Solve equations using the Addition Property of Equality",
+            "Translate word phrases to algebraic equations",
+            "Translate to an equation and solve"
+          ],
+          "excerpt": "When some people hear the word algebra, they think of solving equations. The applications of solving equations are limitless and extend to all careers and fields. In this section, we will begin solving equations. We will start by solving basic equations, and then as we proceed through the course we will build up our skills to cover many different forms of equations.",
+          "concepts": [
+            {
+              "id": "6965afbcf4c9",
+              "term": "solution of an equation",
+              "definition": "A solution to an equation is a value of a variable that makes a true statement when substituted into the equation. The process of finding the solution to an equation is called solving the equation."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81272",
+          "title": "Find Multiples and Factors",
+          "objectives": [
+            "Identify multiples of numbers",
+            "Use common divisibility tests",
+            "Find all the factors of a number",
+            "Identify prime and composite numbers"
+          ],
+          "excerpt": "In algebra, it can be useful to determine all of the factors of a number. This is called factoring a number, and it can help us solve many kinds of problems.",
+          "concepts": [
+            {
+              "id": "309031fa47e3",
+              "term": "prime number",
+              "definition": "A prime number is a counting number greater than 1 whose only factors are 1 and itself."
+            },
+            {
+              "id": "291a818eb2fb",
+              "term": "composite number",
+              "definition": "A composite number is a counting number that is not prime."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81273",
+          "title": "Prime Factorization and the Least Common Multiple",
+          "objectives": [
+            "Find the prime factorization of a composite number",
+            "Find the least common multiple (LCM) of two numbers"
+          ],
+          "excerpt": "One of the reasons we look at multiples and primes is to use these techniques to find the least common multiple of two numbers. This will be useful when we add and subtract fractions with different denominators.",
+          "concepts": [
+            {
+              "id": "b96dc73ad056",
+              "term": "least common multiple",
+              "definition": "The smallest number that is a multiple of two numbers is called the least common multiple (LCM)."
+            },
+            {
+              "id": "064ac19c1d2d",
+              "term": "prime factorization",
+              "definition": "The prime factorization of a number is the product of prime numbers that equals the number."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "23b7e1b9a494",
+      "title": "Integers",
+      "sections": [
+        {
+          "id": "m81275",
+          "title": "Introduction to Integers",
+          "objectives": [
+            "Locate positive and negative numbers on the number line",
+            "Order positive and negative numbers",
+            "Find opposites",
+            "Simplify expressions with absolute value",
+            "Translate word phrases to expressions with integers"
+          ],
+          "excerpt": "Temperatures are not the only negative numbers. A bank overdraft is another example of a negative number. If a person writes a check for more than he has in his account, his balance will be negative.",
+          "concepts": [
+            {
+              "id": "a9c1029adde3",
+              "term": "absolute value",
+              "definition": "The absolute value of a number is its distance from 0 on the number line."
+            },
+            {
+              "id": "f1dd6683235e",
+              "term": "integers",
+              "definition": "Integers are counting numbers, their opposites, and zero ... –3, –2, –1, 0, 1, 2, 3 ..."
+            },
+            {
+              "id": "70f183cb5d82",
+              "term": "negative number",
+              "definition": "A negative number is less than zero."
+            },
+            {
+              "id": "0cd98673c05e",
+              "term": "opposites",
+              "definition": "The opposite of a number is the number that is the same distance from zero on the number line, but on the opposite side of zero."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81276",
+          "title": "Add Integers",
+          "objectives": [
+            "Model addition of integers",
+            "Simplify expressions with integers",
+            "Evaluate variable expressions with integers",
+            "Translate word phrases to algebraic expressions",
+            "Add integers in applications"
+          ],
+          "excerpt": "Now that we have located positive and negative numbers on the number line, it is time to discuss arithmetic operations with integers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81277",
+          "title": "Subtract Integers",
+          "objectives": [
+            "Model subtraction of integers",
+            "Simplify expressions with integers",
+            "Evaluate variable expressions with integers",
+            "Translate words phrases to algebraic expressions",
+            "Subtract integers in applications"
+          ],
+          "excerpt": "Remember the story in the last section about the toddler and the cookies? Children learn how to subtract numbers through their everyday experiences. Real-life experiences serve as models for subtracting positive numbers, and in some cases, such as temperature, for adding negative as well as positive numbers. But it is difficult to relate subtracting negative numbers to common life experiences. Most people do not have an intuitive understanding of subtraction when negative numbers are involved. Math teachers use several different models to explain subtracting negative numbers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81278",
+          "title": "Multiply and Divide Integers",
+          "objectives": [
+            "Multiply integers",
+            "Divide integers",
+            "Simplify expressions with integers",
+            "Evaluate variable expressions with integers",
+            "Translate word phrases to algebraic expressions"
+          ],
+          "excerpt": "Since multiplication is mathematical shorthand for repeated addition, our counter model can easily be applied to show multiplication of integers. Let’s look at this concrete model to see what patterns we notice. We will use the same examples that we used for addition and subtraction.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81281",
+          "title": "Solve Equations Using Integers; The Division Property of Equality",
+          "objectives": [
+            "Determine whether an integer is a solution of an equation",
+            "Solve equations with integers using the Addition and Subtraction Properties of Equality",
+            "Model the Division Property of Equality",
+            "Solve equations using the Division Property of Equality",
+            "Translate to an equation and solve"
+          ],
+          "excerpt": "In Solve Equations with the Subtraction and Addition Properties of Equality, we saw that a solution of an equation is a value of a variable that makes a true statement when substituted into that equation. In that section, we found solutions that were whole numbers. Now that we’ve worked with integers, we’ll find integer solutions to equations.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "487aaa977933",
+      "title": "Fractions",
+      "sections": [
+        {
+          "id": "m81285",
+          "title": "Visualize Fractions",
+          "objectives": [
+            "Understand the meaning of fractions",
+            "Model improper fractions and mixed numbers",
+            "Convert between improper fractions and mixed numbers",
+            "Model equivalent fractions",
+            "Find equivalent fractions",
+            "Locate fractions and mixed numbers on the number line"
+          ],
+          "excerpt": "Andy and Bobby love pizza. On Monday night, they share a pizza equally. How much of the pizza does each one get? Are you thinking that each boy gets half of the pizza? That’s right. There is one whole pizza, evenly divided into two parts, so each boy gets one of the two equal parts.",
+          "concepts": [
+            {
+              "id": "b0581a2bae10",
+              "term": "equivalent fractions",
+              "definition": "Equivalent fractions are two or more fractions that have the same value."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81286",
+          "title": "Multiply and Divide Fractions",
+          "objectives": [
+            "Simplify fractions",
+            "Multiply fractions",
+            "Find reciprocals",
+            "Divide fractions"
+          ],
+          "excerpt": "In working with equivalent fractions, you saw that there are many ways to write fractions that have the same value, or represent the same part of the whole. How do you know which one to use? Often, we’ll use the fraction that is in simplified form.",
+          "concepts": [
+            {
+              "id": "a152eb537500",
+              "term": "simplified fraction",
+              "definition": "A fraction is considered simplified if there are no common factors in the numerator and denominator."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81287",
+          "title": "Multiply and Divide Mixed Numbers and Complex Fractions",
+          "objectives": [
+            "Multiply and divide mixed numbers",
+            "Translate phrases to expressions with fractions",
+            "Simplify complex fractions",
+            "Simplify expressions written with a fraction bar"
+          ],
+          "excerpt": "In the previous section, you learned how to multiply and divide fractions. All of the examples there used either proper or improper fractions. What happens when you are asked to multiply or divide mixed numbers? Remember that we can convert a mixed number to an improper fraction. And you learned how to do that in Visualize Fractions.",
+          "concepts": [
+            {
+              "id": "361864fd4c31",
+              "term": "complex fraction",
+              "definition": "A complex fraction is a fraction in which the numerator or the denominator contains a fraction."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81288",
+          "title": "Add and Subtract Fractions with Common Denominators",
+          "objectives": [
+            "Model fraction addition",
+            "Add fractions with a common denominator",
+            "Model fraction subtraction",
+            "Subtract fractions with a common denominator"
+          ],
+          "excerpt": "We subtract fractions with a common denominator in much the same way as we add fractions with a common denominator.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81289",
+          "title": "Add and Subtract Fractions with Different Denominators",
+          "objectives": [
+            "Find the least common denominator (LCD)",
+            "Convert fractions to equivalent fractions with the LCD",
+            "Add and subtract fractions with different denominators",
+            "Identify and use fraction operations",
+            "Use the order of operations to simplify complex fractions",
+            "Evaluate variable expressions with fractions"
+          ],
+          "excerpt": "In the previous section, we explained how to add and subtract fractions with a common denominator. But how can we add and subtract fractions with unlike denominators?",
+          "concepts": [
+            {
+              "id": "eb387c9ed0b9",
+              "term": "least common denominator (LCD)",
+              "definition": "The least common denominator (LCD) of two fractions is the least common multiple (LCM) of their denominators."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81290",
+          "title": "Add and Subtract Mixed Numbers",
+          "objectives": [
+            "Model addition of mixed numbers with a common denominator",
+            "Add mixed numbers with a common denominator",
+            "Model subtraction of mixed numbers",
+            "Subtract mixed numbers with a common denominator",
+            "Add and subtract mixed numbers with different denominators"
+          ],
+          "excerpt": "So far, we’ve added and subtracted proper and improper fractions, but not mixed numbers. Let’s begin by thinking about addition of mixed numbers using money.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81291",
+          "title": "Solve Equations with Fractions",
+          "objectives": [
+            "Determine whether a fraction is a solution of an equation",
+            "Solve equations with fractions using the Addition, Subtraction, and Division Properties of Equality",
+            "Solve equations using the Multiplication Property of Equality",
+            "Translate sentences to equations and solve"
+          ],
+          "excerpt": "As we saw in Solve Equations with the Subtraction and Addition Properties of Equality and Solve Equations Using Integers; The Division Property of Equality, a solution of an equation is a value that makes a true statement when substituted for the variable in the equation. In those sections, we found whole number and integer solutions to equations. Now that we have worked with fractions, we are ready to find fraction solutions to equations.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "74672912045e",
+      "title": "Decimals",
+      "sections": [
+        {
+          "id": "m81293",
+          "title": "Decimals",
+          "objectives": [
+            "Name decimals",
+            "Write decimals",
+            "Convert decimals to fractions or mixed numbers",
+            "Locate decimals on the number line",
+            "Order decimals",
+            "Round decimals"
+          ],
+          "excerpt": "Now we will translate the name of a decimal number into decimal notation. We will reverse the procedure we just used.",
+          "concepts": [
+            {
+              "id": "6c42ad0675a5",
+              "term": "equivalent decimals",
+              "definition": "Two decimals are equivalent decimals if they convert to equivalent fractions."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81295",
+          "title": "Decimal Operations",
+          "objectives": [
+            "Add and subtract decimals",
+            "Multiply decimals",
+            "Divide decimals",
+            "Use decimals in money applications"
+          ],
+          "excerpt": "Let’s take one more look at the lunch order from the start of Decimals, this time noticing how the numbers were added together.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81298",
+          "title": "Decimals and Fractions",
+          "objectives": [
+            "Convert fractions to decimals",
+            "Order decimals and fractions",
+            "Simplify expressions using the order of operations",
+            "Find the circumference and area of circles"
+          ],
+          "excerpt": "In Decimals, we compared two decimals and determined which was larger. To compare a decimal to a fraction, we will first convert the fraction to a decimal and then compare the decimals.",
+          "concepts": [
+            {
+              "id": "6d26e5aea6a0",
+              "term": "circumference of a circle",
+              "definition": "The distance around a circle is called its circumference."
+            },
+            {
+              "id": "df1b2179aa14",
+              "term": "diameter of a circle",
+              "definition": "A diameter of a circle is a line segment that passes through a circle’s center connecting two points on the circle."
+            },
+            {
+              "id": "c868a8989eb6",
+              "term": "radius of a circle",
+              "definition": "A radius of a circle is a line segment from the center to any point on the circle."
+            },
+            {
+              "id": "755aa1d2eacd",
+              "term": "repeating decimal",
+              "definition": "A repeating decimal is a decimal in which the last digit or group of digits repeats endlessly."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81300",
+          "title": "Solve Equations with Decimals",
+          "objectives": [
+            "Determine whether a decimal is a solution of an equation",
+            "Solve equations with decimals",
+            "Translate to an equation and solve"
+          ],
+          "excerpt": "Solving equations with decimals is important in our everyday lives because money is usually written with decimals. When applications involve money, such as shopping for yourself, making your family’s budget, or planning for the future of your business, you’ll be solving equations with decimals.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81302",
+          "title": "Averages and Probability",
+          "objectives": [
+            "Calculate the mean of a set of numbers",
+            "Find the median of a set of numbers",
+            "Find the mode of a set of numbers",
+            "Apply the basic definition of probability"
+          ],
+          "excerpt": "One application of decimals that arises often is finding the average of a set of numbers. What do you think of when you hear the word average? Is it your grade point average, the average rent for an apartment in your city, the batting average of a player on your favorite baseball team? The average is a typical value in a set of numerical data. Calculating an average sometimes involves working with decimal numbers. In this section, we will look at three different ways to calculate an average.",
+          "concepts": [
+            {
+              "id": "e642b12901a6",
+              "term": "mode",
+              "definition": "The mode of a set of numbers is the number with the highest frequency."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81303",
+          "title": "Ratios and Rate",
+          "objectives": [
+            "Write a ratio as a fraction",
+            "Write a rate as a fraction",
+            "Find unit rates",
+            "Find unit price",
+            "Translate phrases to expressions with fractions"
+          ],
+          "excerpt": "When writing a fraction as a rate, we put the first given amount with its units in the numerator and the second amount with its units in the denominator. When rates are simplified, the units remain in the numerator and denominator.",
+          "concepts": [
+            {
+              "id": "c549779d79e5",
+              "term": "rate",
+              "definition": "A rate compares two quantities of different units. A rate is usually written as a fraction."
+            },
+            {
+              "id": "e3b833e7d263",
+              "term": "unit rate",
+              "definition": "A unit rate is a rate with denominator of 1 unit."
+            },
+            {
+              "id": "ddf02bda9a62",
+              "term": "unit price",
+              "definition": "A unit price is a unit rate that gives the price of one item."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81304",
+          "title": "Simplify and Use Square Roots",
+          "objectives": [
+            "Simplify expressions with square roots",
+            "Estimate square roots",
+            "Approximate square roots",
+            "Simplify variable expressions with square roots",
+            "Use square roots in applications"
+          ],
+          "excerpt": "To start this section, we need to review some important vocabulary and notation.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "70d032afde50",
+      "title": "Percents",
+      "sections": [
+        {
+          "id": "m81306",
+          "title": "Understand Percent",
+          "objectives": [
+            "Use the definition of percent",
+            "Convert percents to fractions and decimals",
+            "Convert decimals and fractions to percents"
+          ],
+          "excerpt": "In Decimals, we learned how to convert fractions to decimals. To convert a percent to a decimal, we first convert it to a fraction and then change the fraction to a decimal.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81313",
+          "title": "Solve General Applications of Percent",
+          "objectives": [
+            "Translate and solve basic percent equations",
+            "Solve applications of percent",
+            "Find percent increase and percent decrease"
+          ],
+          "excerpt": "We will solve percent equations by using the methods we used to solve equations with fractions or decimals. In the past, you may have solved percent problems by setting them up as proportions. That was the best method available when you did not have the tools of algebra. Now as a prealgebra student, you can translate word sentences into algebraic equations, and then solve the equations.",
+          "concepts": [
+            {
+              "id": "820f644e0061",
+              "term": "percent increase",
+              "definition": "The percent increase is the percent the amount of increase is of the original amount."
+            },
+            {
+              "id": "8f01ecee6849",
+              "term": "percent decrease",
+              "definition": "The percent decrease is the percent the amount of decrease is of the original amount."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81307",
+          "title": "Solve Sales Tax, Commission, and Discount Applications",
+          "objectives": [
+            "Solve sales tax applications",
+            "Solve commission applications",
+            "Solve discount applications",
+            "Solve mark-up applications"
+          ],
+          "excerpt": "Sales tax and commissions are applications of percent in our everyday lives. To solve these applications, we will follow the same strategy we used in the section on decimal operations. We show it again here for easy reference.",
+          "concepts": [
+            {
+              "id": "22c2ada68577",
+              "term": "commission",
+              "definition": "A commission is a percentage of total sales as determined by the rate of commission."
+            },
+            {
+              "id": "221617318bcf",
+              "term": "discount",
+              "definition": "An amount of discount is a percent off the original price, determined by the discount rate."
+            },
+            {
+              "id": "46d5c5ae5e03",
+              "term": "mark-up",
+              "definition": "The mark-up is the amount added to the wholesale price, determined by the mark-up rate."
+            },
+            {
+              "id": "35ce64b616e4",
+              "term": "sales tax",
+              "definition": "The sales tax is a percent of the purchase price."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81308",
+          "title": "Solve Simple Interest Applications",
+          "objectives": [
+            "Use the simple interest formula",
+            "Solve simple interest applications"
+          ],
+          "excerpt": "In the next example, we will use the simple interest formula to find the principal.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81311",
+          "title": "Solve Proportions and their Applications",
+          "objectives": [
+            "Use the definition of proportion",
+            "Solve proportions",
+            "Solve applications using proportions",
+            "Write percent equations as proportions",
+            "Translate and solve percent proportions"
+          ],
+          "excerpt": "In the section on Ratios and Rates we saw some ways they are used in our daily lives. When two ratios or rates are equal, the equation relating them is called a proportion.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "29e55cc6dae9",
+      "title": "The Properties of Real Numbers",
+      "sections": [
+        {
+          "id": "m81315",
+          "title": "Rational and Irrational Numbers",
+          "objectives": [
+            "Identify rational numbers and irrational numbers",
+            "Classify different types of real numbers"
+          ],
+          "excerpt": "Congratulations! You have completed the first six chapters of this book! It's time to take stock of what you have done so far in this course and think about what is ahead. You have learned how to add, subtract, multiply, and divide whole numbers, fractions, integers, and decimals. You have become familiar with the language and symbols of algebra, and have simplified and evaluated algebraic expressions. You have solved many different types of applications. You have established a good solid foundation that you need so you can be successful in algebra.",
+          "concepts": [
+            {
+              "id": "4918cf368f3c",
+              "term": "Irrational number",
+              "definition": "An irrational number is a number that cannot be written as the ratio of two integers. Its decimal form does not stop and does not repeat."
+            },
+            {
+              "id": "429f40ebf81a",
+              "term": "Real number",
+              "definition": "a real number is a number that is either rational or irrational."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81316",
+          "title": "Commutative and Associative Properties",
+          "objectives": [
+            "Use the commutative and associative properties",
+            "Evaluate expressions using the commutative and associative properties",
+            "Simplify expressions using the commutative and associative properties"
+          ],
+          "excerpt": "In the next few sections, we will take a look at the properties of real numbers. Many of these properties will describe things you already know, but it will help to give names to the properties and define them formally. This way we’ll be able to refer to them and use them as we solve equations in the next chapter.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81317",
+          "title": "Distributive Property",
+          "objectives": [
+            "Simplify expressions using the distributive property",
+            "Evaluate expressions using the distributive property"
+          ],
+          "excerpt": "If you think about doing the math in this way, you are using the Distributive Property.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81318",
+          "title": "Properties of Identity, Inverses, and Zero",
+          "objectives": [
+            "Recognize the identity properties of addition and multiplication",
+            "Use the inverse properties of addition and multiplication",
+            "Use the properties of zero",
+            "Simplify expressions using the properties of identities, inverses, and zero"
+          ],
+          "excerpt": "Notice that in each case, the missing number was the opposite of the number.",
+          "concepts": [
+            {
+              "id": "22c4ece00942",
+              "term": "Additive Identity",
+              "definition": "The additive identity is 0. When zero is added to any number, it does not change the value."
+            },
+            {
+              "id": "86a3ca60abe0",
+              "term": "Multiplicative Identity",
+              "definition": "The multiplicative identity is 1. When one multiplies any number, it does not change the value."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81330",
+          "title": "Systems of Measurement",
+          "objectives": [
+            "Make unit conversions in the U.S. system",
+            "Use mixed units of measurement in the U.S. system",
+            "Make unit conversions in the metric system",
+            "Use mixed units of measurement in the metric system",
+            "Convert between the U.S. and the metric systems of measurement",
+            "Convert between Fahrenheit and Celsius temperatures"
+          ],
+          "excerpt": "There are two systems of measurement commonly used around the world. Most countries use the metric system. The United States uses a different system of measurement, usually called the U.S. system. We will look at the U.S. system first.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f2f1dfeb40f1",
+      "title": "Solving Linear Equations",
+      "sections": [
+        {
+          "id": "m81320",
+          "title": "Solve Equations Using the Subtraction and Addition Properties of Equality",
+          "objectives": [
+            "Solve equations using the Subtraction and Addition Properties of Equality",
+            "Solve equations that need to be simplified",
+            "Translate an equation and solve",
+            "Translate and solve applications"
+          ],
+          "excerpt": "We began our work solving equations in previous chapters. It has been a while since we have seen an equation, so we will review some of the key concepts before we go any further.",
+          "concepts": [
+            {
+              "id": "6965afbcf4c9",
+              "term": "solution of an equation",
+              "definition": "A solution of an equation is a value of a variable that makes a true statement when substituted into the equation."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81321",
+          "title": "Solve Equations Using the Division and Multiplication Properties of Equality",
+          "objectives": [
+            "Solve equations using the Division and Multiplication Properties of Equality",
+            "Solve equations that need to be simplified"
+          ],
+          "excerpt": "We introduced the Multiplication and Division Properties of Equality in Solve Equations Using Integers; The Division Property of Equality and Solve Equations with Fractions. We modeled how these properties worked using envelopes and counters and then applied them to solving equations (See Solve Equations Using Integers; The Division Property of Equality). We restate them again here as we prepare to use these properties again.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81322",
+          "title": "Solve Equations with Variables and Constants on Both Sides",
+          "objectives": [
+            "Solve an equation with constants on both sides",
+            "Solve an equation with variables on both sides",
+            "Solve an equation with variables and constants on both sides",
+            "Solve equations using a general strategy"
+          ],
+          "excerpt": "You may have noticed that in all the equations we have solved so far, all the variable terms were on only one side of the equation with the constants on the other side. This does not happen all the time—so now we’ll see how to solve equations where the variable terms and/or constant terms are on both sides of the equation.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81323",
+          "title": "Solve Equations with Fraction or Decimal Coefficients",
+          "objectives": [
+            "Solve equations with fraction coefficients",
+            "Solve equations with decimal coefficients"
+          ],
+          "excerpt": "This method worked fine, but many students don’t feel very confident when they see all those fractions. So we are going to show an alternate method to solve equations with fractions. This alternate method eliminates the fractions.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4ff56002dadc",
+      "title": "Math Models and Geometry",
+      "sections": [
+        {
+          "id": "m81324",
+          "title": "Use a Problem Solving Strategy",
+          "objectives": [
+            "Approach word problems with a positive attitude",
+            "Use a problem solving strategy for word problems",
+            "Solve number problems"
+          ],
+          "excerpt": "The world is full of word problems. How much money do I need to fill the car with gas? How much should I tip the server at a restaurant? How many socks should I pack for vacation? How big a turkey do I need to buy for Thanksgiving dinner, and what time do I need to put it in the oven? If my sister and I buy our mother a present, how much will each of us pay?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81325",
+          "title": "Solve Money Applications",
+          "objectives": [
+            "Solve coin word problems",
+            "Solve ticket and stamp word problems"
+          ],
+          "excerpt": "Imagine taking a handful of coins from your pocket or purse and placing them on your desk. How would you determine the value of that pile of coins?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81326",
+          "title": "Use Properties of Angles, Triangles, and the Pythagorean Theorem",
+          "objectives": [
+            "Use the properties of angles",
+            "Use the properties of triangles",
+            "Use the Pythagorean Theorem"
+          ],
+          "excerpt": "So far in this chapter, we have focused on solving word problems, which are similar to many real-world applications of algebra. In the next few sections, we will apply our problem-solving strategies to some common geometry problems.",
+          "concepts": [
+            {
+              "id": "49387897bee2",
+              "term": "angle",
+              "definition": "An angle is formed by two rays that share a common endpoint. Each ray is called a side of the angle."
+            },
+            {
+              "id": "eefd68e8c0a2",
+              "term": "hypotenuse",
+              "definition": "The side of the triangle opposite the 90° angle is called the hypotenuse."
+            },
+            {
+              "id": "31df35687433",
+              "term": "legs of a right triangle",
+              "definition": "The sides of a right triangle adjacent to the right angle are called the legs."
+            },
+            {
+              "id": "fd7da55cf506",
+              "term": "similar figures",
+              "definition": "In geometry, if two figures have exactly the same shape but different sizes, we say they are similar figures."
+            },
+            {
+              "id": "0a3f13c673af",
+              "term": "triangle",
+              "definition": "A triangle is a geometric figure with three sides and three angles."
+            },
+            {
+              "id": "c6c4025b5aa0",
+              "term": "vertex of an angle",
+              "definition": "When two rays meet to form an angle, the common endpoint is called the vertex of the angle."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81332",
+          "title": "Use Properties of Rectangles, Triangles, and Trapezoids",
+          "objectives": [
+            "Understand linear, square, and cubic measure",
+            "Use properties of rectangles",
+            "Use properties of triangles",
+            "Use properties of trapezoids"
+          ],
+          "excerpt": "Many geometry applications will involve finding the perimeter or the area of a figure. There are also many applications of perimeter and area in everyday life, so it is important to make sure you understand what they each mean.",
+          "concepts": [
+            {
+              "id": "4a91ee5f0106",
+              "term": "area",
+              "definition": "The area is a measure of the surface covered by a figure."
+            },
+            {
+              "id": "42dc5d1744b5",
+              "term": "equilateral triangle",
+              "definition": "A triangle with all three sides of equal length is called an equilateral triangle."
+            },
+            {
+              "id": "8be68c3581ce",
+              "term": "isosceles triangle",
+              "definition": "A triangle with two sides of equal length is called an isosceles triangle."
+            },
+            {
+              "id": "6dc449e2bfbd",
+              "term": "perimeter",
+              "definition": "The perimeter is a measure of the distance around a figure."
+            },
+            {
+              "id": "32dfed947e8b",
+              "term": "rectangle",
+              "definition": "A rectangle is a geometric figure that has four sides and four right angles."
+            },
+            {
+              "id": "61cb621515d5",
+              "term": "trapezoid",
+              "definition": "A trapezoid is four-sided figure, a quadrilateral, with two sides that are parallel and two sides that are not."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81327",
+          "title": "Solve Geometry Applications: Circles and Irregular Figures",
+          "objectives": [
+            "Use the properties of circles",
+            "Find the area of irregular figures"
+          ],
+          "excerpt": "Do you remember the properties of circles from Decimals and Fractions Together? We’ll show them here again to refer to as we use them to solve applications.",
+          "concepts": [
+            {
+              "id": "b3ccfbe3e198",
+              "term": "irregular figure",
+              "definition": "An irregular figure is a figure that is not a standard geometric shape. Its area cannot be calculated using any of the standard area formulas."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81328",
+          "title": "Solve Geometry Applications: Volume and Surface Area",
+          "objectives": [
+            "Find volume and surface area of rectangular solids",
+            "Find volume and surface area of spheres",
+            "Find volume and surface area of cylinders",
+            "Find volume of cones"
+          ],
+          "excerpt": "To find the surface area of a rectangular solid, think about finding the area of each of its faces. How many faces does the rectangular solid above have? You can see three of them.",
+          "concepts": [
+            {
+              "id": "cff179e7721e",
+              "term": "cone",
+              "definition": "A cone is a solid figure with one circular base and a vertex."
+            },
+            {
+              "id": "4f3c4172a4fe",
+              "term": "cube",
+              "definition": "A cube is a rectangular solid whose length, width, and height are equal."
+            },
+            {
+              "id": "05fa0965c7c3",
+              "term": "cylinder",
+              "definition": "A cylinder is a solid figure with two parallel circles of the same size at the top and bottom."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81329",
+          "title": "Solve a Formula for a Specific Variable",
+          "objectives": [
+            "Use the distance, rate, and time formula",
+            "Solve a formula for a specific variable"
+          ],
+          "excerpt": "Let’s try a few examples, starting with the distance, rate, and time formula we used above.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "808fd08c7599",
+      "title": "Polynomials",
+      "sections": [
+        {
+          "id": "m81334",
+          "title": "Add and Subtract Polynomials",
+          "objectives": [
+            "Identify polynomials, monomials, binomials, and trinomials",
+            "Determine the degree of polynomials",
+            "Add and subtract monomials",
+            "Add and subtract polynomials",
+            "Evaluate a polynomial for a given value"
+          ],
+          "excerpt": "Notice that every monomial, binomial, and trinomial is also a polynomial. They are special members of the family of polynomials and so they have special names. We use the words ‘monomial’, ‘binomial’, and ‘trinomial’ when referring to these special polynomials and just call all the rest ‘polynomials’.",
+          "concepts": [
+            {
+              "id": "3db0548b7d9c",
+              "term": "binomial",
+              "definition": "A binomial is a polynomial with exactly two terms."
+            },
+            {
+              "id": "d316df2c2b2d",
+              "term": "degree of a polynomial",
+              "definition": "The degree of a polynomial is the highest degree of all its terms."
+            },
+            {
+              "id": "1070f575cae6",
+              "term": "degree of a term",
+              "definition": "The degree of a term of a polynomial is the exponent of its variable."
+            },
+            {
+              "id": "61890d2331f4",
+              "term": "polynomial",
+              "definition": "A polynomial is a monomial, or two or more monomials, combined by addition or subtraction."
+            },
+            {
+              "id": "619c48a7dd1f",
+              "term": "trinomial",
+              "definition": "A trinomial is a polynomial with exactly three terms."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81335",
+          "title": "Use Multiplication Properties of Exponents",
+          "objectives": [
+            "Simplify expressions with exponents",
+            "Simplify expressions using the Product Property of Exponents",
+            "Simplify expressions using the Power Property of Exponents",
+            "Simplify expressions using the Product to a Power Property",
+            "Simplify expressions by applying several properties",
+            "Multiply monomials"
+          ],
+          "excerpt": "Before we begin working with variable expressions containing exponents, let’s simplify a few expressions involving only numbers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81336",
+          "title": "Multiply Polynomials",
+          "objectives": [
+            "Multiply a polynomial by a monomial",
+            "Multiply a binomial by a binomial",
+            "Multiply a trinomial by a binomial"
+          ],
+          "excerpt": "Multiplying a monomial by a trinomial works in much the same way.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81337",
+          "title": "Divide Monomials",
+          "objectives": [
+            "Simplify expressions using the Quotient Property of Exponents",
+            "Simplify expressions with zero exponents",
+            "Simplify expressions using the Quotient to a Power Property",
+            "Simplify expressions by applying several properties",
+            "Divide monomials"
+          ],
+          "excerpt": "Earlier in this chapter, we developed the properties of exponents for multiplication. We summarize these properties here.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81342",
+          "title": "Integer Exponents and Scientific Notation",
+          "objectives": [
+            "Use the definition of a negative exponent",
+            "Simplify expressions with integer exponents",
+            "Convert from decimal notation to scientific notation",
+            "Convert scientific notation to decimal form",
+            "Multiply and divide using scientific notation"
+          ],
+          "excerpt": "The Quotient Property of Exponents, introduced in Divide Monomials, had two forms depending on whether the exponent in the numerator or denominator was larger.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81347",
+          "title": "Introduction to Factoring Polynomials",
+          "objectives": [
+            "Find the greatest common factor of two or more expressions",
+            "Factor the greatest common factor from a polynomial"
+          ],
+          "excerpt": "Earlier we multiplied factors together to get a product. Now, we will be reversing this process; we will start with a product and then break it down into its factors. Splitting a product into factors is called factoring.",
+          "concepts": [
+            {
+              "id": "6be54fe92522",
+              "term": "greatest common factor",
+              "definition": "The greatest common factor (GCF) of two or more expressions is the largest expression that is a factor of all the expressions."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "49df72d3d6df",
+      "title": "Graphs",
+      "sections": [
+        {
+          "id": "m81340",
+          "title": "Use the Rectangular Coordinate System",
+          "objectives": [
+            "Plot points on a rectangular coordinate system",
+            "Identify points on a graph",
+            "Verify solutions to an equation in two variables",
+            "Complete a table of solutions to a linear equation",
+            "Find solutions to linear equations in two variables"
+          ],
+          "excerpt": "Just as maps use a grid system to identify locations, a grid system is used in algebra to show a relationship between two variables in a rectangular coordinate system. To create a rectangular coordinate system, start with a horizontal number line. Show both positive and negative numbers as you did before, using a convenient scale unit. This horizontal number line is called the x-axis.",
+          "concepts": [
+            {
+              "id": "4a2b49d8b510",
+              "term": "x-axis",
+              "definition": "The x-axis is the horizontal axis in a rectangular coordinate system."
+            },
+            {
+              "id": "9a4ff81d56b2",
+              "term": "y-axis",
+              "definition": "The y-axis is the vertical axis on a rectangular coordinate system."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m81345",
+          "title": "Graphing Linear Equations",
+          "objectives": [
+            "Recognize the relation between the solutions of an equation and its graph",
+            "Graph a linear equation by plotting points",
+            "Graph vertical and horizontal lines"
+          ],
+          "excerpt": "Every point on the line is a solution of the equation. Also, every solution of this equation is a point on this line. Points not on the line are not solutions!",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m81350",
+          "title": "Graphing with Intercepts",
+          "objectives": [
+            "Identify the intercepts on a graph",
+            "Find the intercepts from an equation of a line",
+            "Graph a line using the intercepts",
+            "Choose the most convenient method to graph a line"
+          ],
+          "excerpt": "Every linear equation has a unique line that represents all the solutions of the equation. When graphing a line by plotting points, each person who graphs the line can choose any three points, so two people graphing the line might use different sets of points.",
+          "concepts": [
+            {
+              "id": "338f3d4e1640",
+              "term": "intercepts of a line",
+              "definition": "Each of the points at which a line crosses the x-axis and the y-axis is called an intercept of the line."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

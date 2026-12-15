@@ -9,7 +9,12 @@
   async function loadBooks() {
     const bytes=Uint8Array.from(atob($('#corpus').textContent),c=>c.charCodeAt(0));
     const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-    base.reference=Books.index(await new Response(stream).json(),base.domains);
+    const corpus=await new Response(stream).json();
+    base.reference=Books.index(corpus.books,base.domains,corpus.classification);
+    base.reference.concepts=Concepts.index(base.reference,corpus.references,base.domains,corpus.comparisons);
+    base.reference.graph=Graph.index(base.reference,base.domains,corpus.graph,corpus.bridges);
+    db.reference=base.reference;
+    if ($('#library-caption')) $('#library-caption').textContent=libraryCaption();
     if ($('#reading-next')) $('#reading-next').innerHTML=readingNext(idea);
     if (goal && !modal.open && !$('.detail')?.contains(document.activeElement)) render();
   }
@@ -41,6 +46,7 @@
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href),1000);
   }
+  modal.addEventListener('close',()=>{ if (!modal.open) modal.replaceChildren(); });
   function popup(label,body) {
     modal.innerHTML = `<div class="spread"><span class="eyebrow">${esc(label)}</span>
       ${button('close','Close ×','','plain')}</div><div class="stack">${body}</div>`;
@@ -59,6 +65,10 @@
   function study(g) {
     return Learner.curriculum(db,[{id:g.id,level:level(g)}],profile);
   }
+  function libraryCaption() {
+    const n=base.reference?.concepts?.counts;
+    return n ? 'Explore '+n.labels.toLocaleString('en-US')+' concepts →' : 'Browse the library →';
+  }
   function home() {
     $('#toast').hidden=true;
     goal = null;
@@ -71,7 +81,8 @@
       <p class="sub">Start with a question. Find your next step and skip what you already know.</p>
       <form class="ask" id="ask"><input required maxlength="600" aria-label="Your question" placeholder="How do plants generate oxygen?" autocomplete="off">
       <button class="primary">Find my path →</button></form></section>
-      <div class="spread"><h2>Explore a path</h2>${button('books','Browse the library →','','plain')}</div>
+      ${location.hostname==='marcinb-pwr.github.io'?'<p class="small"><a href="./">← Explore the knowledge atlas</a></p>':''}
+      <div class="spread"><h2>Explore a path</h2><button data-action="books" class="plain" id="library-caption">${libraryCaption()}</button></div>
       <div class="collection">${paths.slice(0,12).map(g => {
         const p = study(g);
         const n = p.steps.filter(s => s.state === 'done').length;
@@ -168,7 +179,7 @@
     const header=next ? (next.kind==='practice'?'Next step · practice':'Your next step') :
       state==='ready'?'Ready to learn':state==='waiting'?'Later step':label[credit];
     return `<article class="panel detail"><div class="spread"><span class="eyebrow">${header}</span>
-      <small>${esc(domains.slice(-2).join(' / '))}</small></div>
+      <small>${esc(domains.slice(-2).join(' / '))} · Prerequisite depth ${s.depth}</small></div>
       <h2>${esc(s.title)}</h2>
       ${next ? `<div class="reason"><strong>Why now?</strong> ${esc(next.why)}
         ${next.unlocks.length ? '<p><strong>Unlocks</strong> '+esc(next.unlocks.map(id=>db.skills.get(id).title).join(' · '))+'</p>' : ''}</div>`:''}
@@ -183,6 +194,7 @@
       ${s.readings?.length && base.reference?'<details><summary>Read in the library</summary>'+
         s.readings.map(id=>'<p>'+button('read',base.reference.sections.get(id).title,id,'toplink')+'</p>').join('')+'</details>':''}
       ${sources(s)}
+      ${s.status!=='draft' ? tutor(s.id) : ''}
       <hr><div class="row">${state==='done' && credit!=='inferred'?'':button('pass','I can do this ✓',s.id,'primary')}
       ${s.quiz?button('quiz','Try this check',s.id):''}
       ${state==='done'?button('practice','Reopen for practice',s.id):''}</div>
@@ -220,6 +232,114 @@
         }).join('')}</div>${sources(s)}${button('close',plan.recommendation?'Next → '+plan.recommendation.title:'See my progress','','primary')}`);
     };
   }
+  function conceptList(query,limit=8,exact=false) {
+    const index=base.reference?.concepts;
+    if (!index) return '';
+    const items=exact ? index.exact(query).slice(0,limit) : index.search(query,limit);
+    if (!items.length) return '';
+    return `<section class="panel term-list"><div class="spread"><h3>Study a concept</h3><span class="small">Recall · Distinguish · Apply</span></div>
+      ${items.map(termRow).join('')}</section>`;
+  }
+  function termRow(r) {
+    return `<button data-action="term" data-id="${esc(r.id)}" class="term-link"><span>${esc(r.term)}
+      <small>${esc(r.title)} · ${esc(r.context)}</small><small>${esc(r.path.join(' / '))} · ${esc(Graph.describe(base.reference.graph.nodes.get(r.id)))}</small></span><span>${profile.study?.[r.id]?profile.study[r.id]+'/3 ':''}→</span></button>`;
+  }
+  function termGraph(id) {
+    const {concepts,graph}=base.reference;
+    const node=graph.read(id), related=concepts.byId;
+    const go=k=>button('term',related.get(k).term,k,'toplink');
+    const trail=node.chain.length>1 ? `<p class="trail">${node.chain.map(k=>k===id?esc(node.term):go(k)).join(' → ')}</p>` : '';
+    const explain={unknown:'Prerequisites have not been established for this meaning.',
+      foundation:'A starting point in the current graph.',
+      mapped:'One step above the deepest required concept. The chain shows a longest route.',
+      estimate:'This estimate uses suggested prerequisites. They carry no credit.',
+      minimum:'The proposed chain reaches an unassessed starting point. Its length is provisional.'};
+    const items=node.links.map(l=>`<div class="edge">
+      <small>${node.suggested.includes(l.id)?'Suggested prerequisite · ':''}${Graph.kinds[l.kind]}</small>
+      <p>${go(l.id)}</p><small>${esc(l.path.join(' / '))}${l.crossField?' ↗':''}</small>
+      ${l.question?'<p>'+esc(l.question)+'</p>':''}</div>`).join('');
+    const back=node.incoming.filter(k=>!node.links.some(l=>l.id===k));
+    return `<section class="graph"><p class="eyebrow">${esc(node.path.join(' / '))}</p>
+      <p><strong>${esc(node.summary)}</strong> · ${esc(explain[node.basis])}</p>${trail}
+      <details><summary>Explore connections (${node.links.length})</summary>${items}
+        ${back.length ? `<p class="small">Also linked from ${back.slice(0,6).map(go).join(', ')}${back.length>6?' and '+(back.length-6)+' more':''}.</p>`:''}
+      </details></section>`;
+  }
+  function studyTerm(id) {
+    const index=base.reference.concepts;
+    const {entry:r,tasks,done,next}=index.study(id,profile);
+    const {others,broader,narrower,peers}=index.related(id);
+    const definition=c=>`<p><b>${esc(c.term)}</b> · ${esc(c.definition)}</p>
+      <p class="small">${esc(c.credit)} <a href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.title)} ↗</a>
+      · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noreferrer">${esc(c.license)}</a>
+      ${c.section?button('read','Read the section',c.section,'toplink'):''}</p>`;
+    const relation=(title,list,open=false)=>list.length?`<details ${open?'open':''}><summary>${title} (${list.length})</summary>
+      ${list.map(termRow).join('')}</details>`:'';
+    popup('Concept practice · '+base.domains.get(r.domain).label,`<h2>${esc(r.term)}</h2>
+      <p class="small">${esc(r.title)} · ${esc(r.context)}${r.aliases.length?' · Also called '+esc(r.aliases.join(', ')):''}</p>
+      ${termGraph(id)}
+      <div class="stages">${tasks.map((t,i)=>`<span class="${done===i?'current':done>i?'finished':''}">${done>i?'✓':i+1} ${t.title}</span>`).join('')}</div>
+      ${next?`<div class="task"><p class="eyebrow">${next.title}</p>${esc(next.task)}</div>`:'<p class="callout">All three practice steps are complete for this definition.</p>'}
+      <details class="definition" ${next?'':'open'}><summary>${next?.compareWith?'Compare the definitions':'Reveal the definition'}</summary>
+        ${definition(r)}${next?.compareWith?'<hr>'+definition(next.compareWith):''}
+        ${next?`<p>${esc(next.check)}</p>`:''}</details>
+      <div class="row">${next?button('advance','I can do this ✓',r.id,'primary'):''}${done?button('restart','Start again',id):''}
+      ${button('term-path','Build a path',id,'plain')}</div>
+      <p class="small">Progress records your own assessment of this meaning. It leaves curriculum credit unchanged.</p>
+      ${tutor(id)}
+      ${relation('Other definitions of this term',others,true)}
+      ${relation('Broader concepts',broader,true)}${relation('More specific concepts',narrower)}
+      ${relation('In the same section',peers)}`);
+  }
+
+  // Access codes are for this server only. They are read once per request.
+  const accessInput=()=>document.body.dataset.locked==='yes' ?
+    '<label><strong>HKO access code</strong><input class="access" type="password" maxlength="128" autocomplete="off" placeholder="Site code only"></label>' : '';
+  async function askModel(path,body,container) {
+    const headers={'Content-Type':'application/json'};
+    if (document.body.dataset.locked==='yes') {
+      const field=container.querySelector('.access');
+      const code=field.value.trim();
+      field.value='';
+      if (!/^[a-zA-Z0-9_-]{32,128}$/.test(code) || code.startsWith('sk-'))
+        throw Error('Enter the private HKO site code. Never enter your provider key here.');
+      headers.Authorization='Bearer '+code;
+    }
+    const result=await fetch(path,{method:'POST',headers,body:JSON.stringify(body),redirect:'error',credentials:'omit'});
+    const response=await result.json();
+    if (!result.ok) throw Error(response.error);
+    return response;
+  }
+  function tutor(id) {
+    if (document.body.dataset.generate!=='yes') return '';
+    return `<details class="tutor"><summary>Ask the AI tutor</summary>
+      <p class="small">Each question sends your text and the selected study material to OpenAI. Charges may apply. Leave out personal information. Answers can be wrong. Check the original source.</p>
+      <form class="stack" data-lesson="${esc(id)}">
+        <textarea required maxlength="600" aria-label="Ask the AI tutor" placeholder="Can you illustrate this with an everyday example?"></textarea>
+        ${accessInput()}<button class="primary">Send question</button>
+        <div class="reply" role="status"></div>
+      </form></details>`;
+  }
+  document.addEventListener('submit',async e=>{
+    const form=e.target;
+    if (!form.matches('form[data-lesson]')) return;
+    e.preventDefault();
+    const button=form.querySelector('button'), output=form.querySelector('.reply');
+    const question=form.querySelector('textarea').value.trim();
+    if (!question || button.disabled) return;
+    button.disabled=true;
+    output.textContent='Thinking…';
+    try {
+      const answer=await askModel('/explain',{id:form.dataset.lesson,question},form);
+      output.textContent=answer.answer;
+      const list=document.createElement('p');
+      list.className='small';
+      list.textContent='Reference material · '+answer.sources.map(s=>s.title).join(' · ');
+      output.append(list);
+    } catch (error) { output.textContent=error.message; }
+    finally { button.disabled=false; }
+  });
+
   function resultList(query,limit=8,exclude) {
     const matches=base.reference.search(query,limit).filter(r=>r.id!==exclude);
     if (!matches.length) return '';
@@ -231,19 +351,21 @@
     if (!base.reference) return toast('The library is still loading. Try again in a moment.');
     goal=null;
     const bank=base.reference;
-    el.innerHTML=`<section class="stack"><p class="eyebrow">Knowledge library · OpenStax</p>
+    el.innerHTML=`<section class="stack"><p class="eyebrow">Knowledge library · ${bank.concepts.counts.sources} sources</p>
       <h1>Explore the subjects</h1>
-      <p class="sub">${bank.counts.chapters} chapters · ${bank.counts.sections.toLocaleString('en-US')} sections · ${bank.counts.concepts.toLocaleString('en-US')} definitions. Explore a book or search across fields.</p>
-      <form class="ask" id="lookup"><input aria-label="Search books" placeholder="Search for tides, opportunity cost, memory…" value="${esc(bookQuery)}">
+      <p class="sub">${bank.concepts.counts.labels.toLocaleString('en-US')} distinct terms · ${bank.concepts.counts.definitions.toLocaleString('en-US')} definitions · ${bank.counts.sections.toLocaleString('en-US')} textbook sections. Choose the meaning that fits your question.</p>
+      <form class="ask" id="lookup"><input aria-label="Search books and concepts" placeholder="Search for gravity, violin, solar energy…" value="${esc(bookQuery)}">
       <button class="primary">Search</button></form>
-      <div id="results"></div><div class="collection">${bank.books.map(b =>
+      <div class="row"><small>Try</small>${['gravity','violin','glacier','solar energy','opportunity cost'].map(q=>button('lookup',q,q)).join('')}</div>
+      <div id="results" class="stack"></div>
+      <h2>Books</h2><div class="collection">${bank.books.map(b =>
         `<button class="tile" data-action="book" data-id="${b.slug}"><span>${esc(b.title)}<small>${esc(base.domains.get(b.domain).label)} · ${b.chapters.length} chapters</small></span><i>→</i></button>`).join('')}</div>
-      <p class="small">Selected text adapted from OpenStax, Rice University and credited authors under <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a>. Excerpts omit figures, math markup and some material. Check the original context before relying on an answer.</p></section>`;
+      <p class="small">Selected dictionary entries from <a href="https://en-word.net/" target="_blank" rel="noreferrer">Open English Wordnet</a> (CC BY 4.0) and the <a href="https://www.eia.gov/tools/glossary/" target="_blank" rel="noreferrer">U.S. Energy Information Administration</a> (public domain). Selected text adapted from OpenStax, Rice University and credited authors under <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a>. Excerpts omit figures, math markup and some material. Check the original context before relying on an answer.</p></section>`;
     function lookup() {
       bookQuery = $('#lookup input').value.trim();
       try {
         HKO.guard(bookQuery);
-        $('#results').innerHTML=bookQuery ? resultList(bookQuery,12) || '<p>No matching section. Try a different phrase.</p>' : '';
+        $('#results').innerHTML=bookQuery ? (conceptList(bookQuery,16)+resultList(bookQuery,10)) || '<p>No match. Try a shorter phrase.</p>' : '';
       } catch (e) { $('#results').textContent=e.message; }
     }
     $('#lookup').onsubmit=e=>{e.preventDefault();lookup();};
@@ -267,13 +389,15 @@
   }
   function readSection(id) {
     const r=base.reference.sections.get(id), s=r.section, b=base.reference.shelves.get(r.book);
-    const definition=c=>`<details><summary>${esc(c.term)}</summary><p>${esc(c.definition)}</p></details>`;
+    const definition=c=>`<details><summary>${esc(c.term)}</summary><p>${esc(c.definition)}</p>
+      ${button('term','Practice this definition →',Concepts.entryId(id,c),'toplink')}</details>`;
     const exercise=q=>`<div class="task stack"><p>${esc(q.question)}</p>
       ${q.options?'<ol type="A">'+q.options.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ol>':''}
       <details><summary>Compare with the source answer</summary>
       <p>${esc(q.answer || String.fromCharCode(65+q.correctIndex)+'. '+q.options[q.correctIndex])}</p></details></div>`;
     popup('Reading · '+b.title,`<h2>${esc(s.title)}</h2><p class="small">${esc(r.chapter)} · ${esc(id)}</p>
       ${s.summary||s.excerpt?'<p>'+esc(s.summary||s.excerpt)+'</p>':''}
+      ${tutor(id)}
       ${s.objectives.length?'<h3>Learning objectives</h3><ul>'+s.objectives.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ul>':''}
       ${s.concepts.length?'<h3>Recall the definitions</h3><p class="small">Try to explain a term before revealing its meaning.</p>'+s.concepts.map(definition).join(''):''}
       ${s.checks.length?'<h3>Practice questions</h3>'+s.checks.map(exercise).join(''):''}
@@ -284,8 +408,9 @@
   function readingNext(query,source) {
     const r=base.reference.recommend(query,source ? [source] : undefined);
     const results=resultList(query,4,r?.id);
-    if (!r) return '<p class="small">No close exercise found. Try a more specific subject or describe one thing you want to do below.</p>'+results;
-    return `<div class="panel stack"><p class="eyebrow">Suggested first exercise · ${esc(r.book)}</p>
+    const terms=source?'':conceptList(query,5,true);
+    if (!r) return (terms || '<p class="small">No close exercise found. Try a more specific subject or describe one thing you want to do below.</p>')+results;
+    return terms+`<div class="panel stack"><p class="eyebrow">Suggested first exercise · ${esc(r.book)}</p>
       <h2>${esc(r.title)}</h2><p class="small">${esc(r.why)}</p>
       <div class="task">${esc(r.task)}</div>
       ${button('read','Read the section →',r.id,'primary')}
@@ -301,17 +426,19 @@
     const hits = HKO.matches(db,idea).slice(0,3);
     const online = document.body.dataset.generate === 'yes';
     el.innerHTML = `<section class="narrow stack">
-      <span class="eyebrow">New question · draft a learning path</span>
+      <span class="eyebrow">New question · explore a topic</span>
       <h1>${esc(idea)}</h1>
-      <p>A full path for this question needs a draft. Choose what you want to be able to do and add what you already know.</p>
+
       ${hits.length?'<div class="row"><small>Related paths</small>'+hits.map(h=>button('path',h.goal.title,h.goal.id)).join('')+'</div>':''}
       <div id="reading-next" class="stack">${base.reference ? readingNext(idea,source) : ''}</div>
       <div class="panel stack">
+      <h2>Draft a full learning path</h2>
       <label class="spread"><strong>What should you be able to do?</strong>
       <select id="type">${Object.entries({explain:'Explain how it works',perform:'Perform a task',decide:'Make a decision',prove:'Follow a proof',create:'Create something'}).map(([v,l]) =>
         `<option value="${v}" ${v===type?'selected':''}>${l}</option>`).join('')}</select></label>
       <label><strong>Optional context</strong><textarea id="context" maxlength="1600" placeholder="I know basic algebra. I want a visual explanation I can give in five minutes."></textarea></label>
       <p class="small">${online?'Generate sends the question, context and curriculum references to the configured OpenAI model. API charges may apply.':'Copy the prompt into a model of your choice. Paste the resulting JSON below to use your new path. No API connection is needed in this file.'} Your private progress is applied locally.</p>
+      ${online?accessInput():''}
       <div class="row">${online?button('generate','Generate draft','','primary'):''}
       ${button('copy','Copy model prompt','',online?'light':'primary')}${button('paste','Paste draft')}${button('import','Open JSON','','plain')}</div>
       <p role="status" id="status" class="small"></p></div>
@@ -340,6 +467,7 @@
   function showProfile() {
     const {direct,via,gaps} = Learner.infer(db,profile);
     const earned = Learner.milestones(db,profile);
+    const practice=Object.keys(profile.study || {}).map(id=>base.reference?.concepts?.byId.get(id)).filter(Boolean);
     const rated = Object.values(profile.evidence).filter(e=>e.fit);
     const count = v => rated.filter(e=>e.fit===v).length;
     const list = [...direct,...gaps,...via.keys()].map(id =>
@@ -351,13 +479,14 @@
       <div class="row">${earned.map(m=>'<span class="badge">★ '+m+'</span>').join('')}</div>
       ${rated.length ? `<div class="callout"><strong>${count('useful')} of ${rated.length} rated steps marked useful</strong>
         <p class="small">${count('easy')} too easy · ${count('hard')} too hard · Latest rating per skill, saved privately.</p></div>` : ''}
+      ${practice.length?`<details><summary>Concept practice (${practice.length})</summary>${practice.map(termRow).join('')}</details>`:''}
       <details><summary>Learning milestones</summary><ul class="small">
       <li><b>First check</b> — pass a select-all check.</li>
       <li><b>Second wind</b> — correct a previously missed check.</li>
       <li><b>Shared foundation</b> — complete a self-assessed task used in multiple paths.</li></ul></details>
       <p class="small">Provisional inferences follow required skills only. Practice overrides a guess. No points or certification come from inference. Progress files contain your notes.</p>
       <div class="row">${button('backup','Download progress')}${button('restore','Restore file')}</div>
-      ${list?'<hr>'+list:'<p>Try a check or complete a task to begin.</p>'}`);
+      ${list?'<hr>'+list:practice.length?'':'<p>Try a check or complete a task to begin.</p>'}`);
   }
   document.addEventListener('click',async e => {
     const btn = e.target.closest('button[data-action]');
@@ -366,6 +495,26 @@
     try {
       if (action==='home') home();
       if (action==='books') browse();
+      if (action==='lookup') {
+        $('#lookup input').value=id;
+        $('#lookup').requestSubmit();
+      }
+      if (action==='term') studyTerm(id);
+      if (action==='advance' || action==='restart') {
+        profile.study ||= {};
+        if (action==='advance') profile.study[id]=Math.min(3,(profile.study[id]||0)+1);
+        else delete profile.study[id];
+        save();
+        studyTerm(id);
+        if ($('#results') && $('#lookup input').value.trim()) $('#lookup').requestSubmit();
+      }
+      if (action==='term-path') {
+        const r=base.reference.concepts.byId.get(id);
+        modal.close();
+        workshop('I want to understand '+r.term);
+        context='Use the sense from '+r.title+' in '+r.context+'. Source '+r.url;
+        $('#context').value=context;
+      }
       if (action==='read') readSection(id);
       if (action==='book') { modal.close();book(id); }
       if (action==='use') {
@@ -430,11 +579,8 @@
         const status = $('#status');
         btn.disabled=true;
         status.textContent='Drafting and checking the new path…';
-        const result=await fetch('/draft',{method:'POST',headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({idea,context,type})});
-        const pack=await result.json();
+        const pack=await askModel('/draft',{idea,context,type},el);
         if (!status.isConnected) return;
-        if (!result.ok) throw Error(pack.error);
         importPack(pack);
       }
     } catch (error) {
@@ -457,5 +603,13 @@
     } catch (error) { popup('Unable to open file','<p>'+esc(error.message)+'</p>'); }
   };
   home();
-  loadBooks().catch(()=>toast('The library needs a modern browser with gzip support. The paths still work.'));
+  loadBooks().then(()=>{
+    const params=new URLSearchParams(location.hash.slice(1));
+    const id=params.get('term'), q=params.get('ask');
+    if (id && base.reference.concepts.byId.has(id)) studyTerm(id);
+    else if (q) {
+      $('#ask input').value=q.slice(0,600);
+      $('#ask').requestSubmit();
+    }
+  }).catch(()=>toast('The library needs a modern browser with gzip support. The paths still work.'));
 })();

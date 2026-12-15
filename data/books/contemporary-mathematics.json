@@ -1,0 +1,1393 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-contemporary-mathematics",
+  "commit": "02cd091fb071addd43ce5bb2a6715d19b863d36b",
+  "date": "2024-10-08",
+  "slug": "contemporary-mathematics",
+  "domain": "math",
+  "title": "Contemporary Mathematics",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m00134",
+  "chapters": [
+    {
+      "id": "fbb0f1b48888",
+      "title": "Sets",
+      "sections": [
+        {
+          "id": "m00011",
+          "title": "Basic Set Concepts",
+          "objectives": [
+            "Represent sets in a variety of ways.",
+            "Represent well-defined sets and the empty set with proper set notation.",
+            "Compute the cardinal value of a set.",
+            "Differentiate between finite and infinite sets.",
+            "Differentiate between equal and equivalent sets."
+          ],
+          "excerpt": "All the sets we have considered so far have been well-defined sets. A well-defined set clearly communicates whether an element is a member of the set or not. The members of a well-defined set are fixed and do not change over time. Consider the following question. What are your top 10 songs of 2021? You could create a list of your top 10 favorite songs from 2021, but the list your friend creates will not necessarily contain the same 10 songs. So, the set of your top 10 songs of 2021 is not a well-defined set. On the other hand, the set of the letters in your name is a well-defined set because it does not vary (unless of course you change your name). The NFL wide receiver, Chad Johnson, famously changed his name to Chad Ochocinco to match his jersey number of 85.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00012",
+          "title": "Subsets",
+          "objectives": [
+            "Represent subsets and proper subsets symbolically.",
+            "Compute the number of subsets of a set.",
+            "Apply concepts of subsets and equivalent sets to finite and infinite sets."
+          ],
+          "excerpt": "The rules of Major League Soccer (MLS) allow each team to have up to 30 players on their team. However, only 18 of these players can be listed on the game day roster, and of the 18 listed, 11 players must be selected to start the game. How the coaches and general managers form the team and choose the starters for each game will determine the success of the team in any given year.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00013",
+          "title": "Understanding Venn Diagrams",
+          "objectives": [
+            "Utilize a universal set with two sets to interpret a Venn diagram.",
+            "Utilize a universal set with two sets to create a Venn diagram.",
+            "Determine the complement of a set."
+          ],
+          "excerpt": "Have you ever ordered a new dresser or bookcase that required assembly? When your package arrives you excitedly open it and spread out the pieces. Then you check the assembly guide and verify that you have all the parts required to assemble your new dresser. Now, the work begins. Luckily for you, the assembly guide includes step-by-step instructions with images that show you how to put together your product. If you are really lucky, the manufacturer may even provide a URL or QR code connecting you to an online video that demonstrates the complete assembly process. We can likely all agree that assembly instructions are much easier to follow when they include images or videos, rather than just written directions. The same goes for the relationships between sets.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00014",
+          "title": "Set Operations with Two Sets",
+          "objectives": [
+            "Determine the intersection of two sets.",
+            "Determine the union of two sets.",
+            "Determine the cardinality of the union of two sets.",
+            "Apply the concepts of AND and OR to set operations.",
+            "Draw conclusions from Venn diagrams with two sets."
+          ],
+          "excerpt": "The movie Yours, Mine, and Ours was originally released in 1968 and starred Lucille Ball and Henry Fonda. This movie, which is loosely based on a true story, is about the marriage of Helen, a widow with eight children, and Frank, a widower with ten children, who then have an additional child together. The movie is a comedy that plays on the interpersonal and organizational struggles of feeding, bathing, and clothing twenty people in one household.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00015",
+          "title": "Set Operations with Three Sets",
+          "objectives": [
+            "Interpret Venn diagrams with three sets.",
+            "Create Venn diagrams with three sets.",
+            "Apply set operations to three sets.",
+            "Prove equality of sets using Venn diagrams."
+          ],
+          "excerpt": "Have you ever searched for something on the Internet and then soon after started seeing multiple advertisements for that item while browsing other web pages? Large corporations have built their business on data collection and analysis. As we start working with larger data sets, the analysis becomes more complex. In this section, we will extend our knowledge of set relationships by including a third set.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "7c400199bada",
+      "title": "Logic",
+      "sections": [
+        {
+          "id": "m00017",
+          "title": "Statements and Quantifiers",
+          "objectives": [
+            "Identify logical statements.",
+            "Represent statements in symbolic form.",
+            "Negate statements in words.",
+            "Negate statements symbolically.",
+            "Translate negations between words and symbols.",
+            "Express statements with quantifiers of all, some, and none."
+          ],
+          "excerpt": "Have you ever built a club house, tree house, or fort with your friends? If so, you and your friends likely started by gathering some tools and supplies to work with, such as hammers, saws, screwdrivers, wood, nails, and screws. Hopefully, at least one member of your group had some knowledge of how to use the tools correctly and helped to direct the construction project. After all, if your house isn't built on a strong foundation, it will be weak and could possibly fall apart during the next big storm. This same foundation is important in logic.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00018",
+          "title": "Compound Statements",
+          "objectives": [
+            "Translate compound statements into symbolic form.",
+            "Translate compound statements in symbolic form with parentheses into words.",
+            "Apply the dominance of connectives."
+          ],
+          "excerpt": "Understanding the following logical connectives, along with their properties, symbols, and names, will be key to applying the topics presented in this chapter. The chapter will discuss each connective introduced here in more detail.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00019",
+          "title": "Constructing Truth Tables",
+          "objectives": [
+            "Interpret and apply negations, conjunctions, and disjunctions.",
+            "Construct a truth table using negations, conjunctions, and disjunctions.",
+            "Construct a truth table for a compound statement and interpret its validity."
+          ],
+          "excerpt": "Are you familiar with the Choose Your Own Adventure book series written by Edward Packard? These gamebooks allow the reader to become one of the characters and make decisions that affect what happens next, resulting in different sequences of events in the story and endings based on the choices made. Writing a computer program is a little like what it must be like to write one of these books. The programmer must consider all the possible inputs that a user can put into the program and decide what will happen in each case, then write their program to account for each of these possible outcomes.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00020",
+          "title": "Truth Tables for the Conditional and Biconditional",
+          "objectives": [
+            "Use and apply the conditional to construct a truth table.",
+            "Use and apply the biconditional to construct a truth table.",
+            "Use truth tables to determine the validity of conditional and biconditional statements."
+          ],
+          "excerpt": "Now, suppose the child does not start their homework right away, and then struggles to complete it. They eventually finish and show it to their parent. The parent again thanks the child for completing their homework, but then informs the child that it is too late in the evening to play video games, and that they must begin to get ready for bed. Now, the child is really upset. They held up their part of the contract, but they did not receive the promised reward. The contract was broken; true implies false is false.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00021",
+          "title": "Equivalent Statements",
+          "objectives": [
+            "Determine whether two statements are logically equivalent using a truth table.",
+            "Compose the converse, inverse, and contrapositive of a conditional statement"
+          ],
+          "excerpt": "Have you ever had a conversation with or sent a note to someone, only to have them misunderstand what you intended to convey? The way you choose to express your ideas can be as, or even more, important than what you are saying. If your goal is to convince someone that what you are saying is correct, you will not want to alienate them by choosing your words poorly.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00022",
+          "title": "De Morgan’s Laws",
+          "objectives": [
+            "Use De Morgan’s Laws to negate conjunctions and disjunctions.",
+            "Construct the negation of a conditional statement.",
+            "Use truth tables to evaluate De Morgan’s Laws."
+          ],
+          "excerpt": "The contributions to logic made by Augustus De Morgan and George Boole during the 19th century acted as a bridge to the development of computers, which may be the greatest invention of the 20th century. Boolean logic is the basis for computer science and digital electronics, and without it the technological revolution of the late 20th and early 21st centuries—including the creation of computer chips, microprocessors, and the Internet—would not have been possible. Every modern computer language uses Boolean logic statements, which are translated into commands understood by the underlying electronic circuits enabling computers to operate. But how did this logic get its name?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00023",
+          "title": "Logical Arguments",
+          "objectives": [
+            "Apply the law of detachment to determine the conclusion of a pair of statements.",
+            "Apply the law of denying the consequent to determine the conclusion for pairs of statements.",
+            "Apply the chain rule to determine valid conclusions for pairs of true statements."
+          ],
+          "excerpt": "The previous sections of this chapter provide the foundational skills for constructing and analyzing logical arguments. All logical arguments include a set of premises that support a claim or conclusion; but not all logical arguments are valid and sound. A logical argument is valid if its conclusion follows from the premises, and it is sound if it is valid and all of its premises are true. A false or deceptive argument is called a fallacy. Many types of fallacies are so common that they have been named.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "d53530cbf7fc",
+      "title": "Real Number Systems and Number Theory",
+      "sections": [
+        {
+          "id": "m00041",
+          "title": "Prime and Composite Numbers",
+          "objectives": [
+            "Apply divisibility rules.",
+            "Define and identify numbers that are prime or composite.",
+            "Find the prime factorization of composite numbers.",
+            "Find the greatest common divisor.",
+            "Use the greatest common divisor to solve application problems.",
+            "Find the least common multiple."
+          ],
+          "excerpt": "Encryption, which is needed for the secure exchange of information (i.e., online banking or shopping) is based on prime numbers. Encryption uses a composite number that is the product of two very large prime numbers. To break the encryption, the two primes that were used to form the composite number need to be determined. If the two prime numbers used are sufficiently large, even the fastest computer cannot determine those two prime numbers in a reasonable amount of time. It would take a computer 300 trillion years to crack the current encryption standard.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00042",
+          "title": "The Integers",
+          "objectives": [
+            "Define and identify numbers that are integers.",
+            "Graph integers on a number line.",
+            "Compare integers.",
+            "Compute the absolute value of an integer.",
+            "Add and subtract integers.",
+            "Multiply and divide integers."
+          ],
+          "excerpt": "Positive net wealth is when the total value of a person’s assets, such as their home, their 401(k), their car, and savings account balance, exceed that of their debts, such as car loans, mortgages, or credit card debt. However, when the total value of debt exceeds the total value of assets, then the person has negative net wealth. Expressing the negative net wealth as a negative number allows people to work with the positive net values and negative net values with the same mathematical processes, and in the same applications. This section introduces the integers and operations with integers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00043",
+          "title": "Order of Operations",
+          "objectives": [
+            "Simplify expressions using order of operations.",
+            "Simplify expressions using order of operations involving grouping symbols."
+          ],
+          "excerpt": "Calculates else sure someone be rules expect explicit we what that needs to need make, we to that them what be calculate to calculated first.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00044",
+          "title": "Rational Numbers",
+          "objectives": [
+            "Define and identify numbers that are rational.",
+            "Simplify rational numbers and express in lowest terms.",
+            "Add and subtract rational numbers.",
+            "Convert between improper fractions and mixed numbers.",
+            "Convert rational numbers between decimal and fraction form.",
+            "Multiply and divide rational numbers."
+          ],
+          "excerpt": "We are often presented with percentages or fractions to explain how much of a population has a certain feature. For example, the 6-year graduation rate of college students at public institutions is 57.6%, or 72/125. That fraction may be unsettling. But without the context, the percentage is hard to judge. So how does that compare to private institutions? There, the 6-year graduation rate is 65.4%, or 327/500. Comparing the percentages is straightforward, but the fractions are harder to interpret due to different denominators. For more context, historical data could be found. One study reported that the 6-year graduation rate in 1995 was 56.4%. Comparing that historical number to the recent 6-year graduation rate at public institutions of 57.6% shows that there hasn't been much change in that rate.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00045",
+          "title": "Irrational Numbers",
+          "objectives": [
+            "Define and identify numbers that are irrational.",
+            "Simplify irrational numbers and express in lowest terms.",
+            "Add and subtract irrational numbers.",
+            "Multiply and divide irrational numbers.",
+            "Rationalize fractions with irrational denominators."
+          ],
+          "excerpt": "The Pythagoreans were a philosophical sect in ancient Greece. Their philosophy included reincarnation and purifying the mind through the study and contemplation of mathematics and science. One of their principles was the cosmos is ruled by order, specifically mathematics and music. They even held mystic beliefs about specific numbers and figures. For example, the number 1 was associated with the mind and essence. Four represented justice, as it is the first product of two even numbers. Most famously, though, is the association with the Pythagorean Theorem, which states that in a right triangle, the sum of the squares of the shorter sides of the triangle (the legs) equals the square of the longer side (the hypotenuse). Even the ancient Egyptians used this relationship, as triangles with side measures 3, 4, and 5 were often used in surveying following the flooding of the Nile.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00046",
+          "title": "Real Numbers",
+          "objectives": [
+            "Define and identify numbers that are real numbers.",
+            "Identify subsets of the real numbers.",
+            "Recognize properties of real numbers."
+          ],
+          "excerpt": "Have you ever been impressed by the speed at which someone can do math in their head? Most of us at one time or another have witnessed a person speed through mental math, an impressive feat that often bests calculators. One such person is Neelkantha Bhanu Prakash. As of September 20, 2020, he is considered the world’s fastest human calculator. He currently holds four world records. How does someone do that, though? Have they memorized lots of arithmetic facts? Are they simply brilliant?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00047",
+          "title": "Clock Arithmetic",
+          "objectives": [
+            "Add, subtract, and multiply using clock arithmetic.",
+            "Apply clock arithmetic to calculate real-world applications."
+          ],
+          "excerpt": "Online shopping requires you to enter your credit card number, which is then sent electronically to the vendor. Using an ATM involves sliding your bank card into a reader, which then reads, sends, and verifies your card. Swiping or tapping for a purchase in a brick–and-mortar store is how your card sends its information to the machine, which is then communicated to the store’s computer and your credit card company. This information is read, recorded, and transferred many times. Each instance provides one more opportunity for error to creep into the process, a misrecorded digit, transposed digits, or missing digits. Fortunately, these card numbers have a built-in error checking system that relies on modular arithmetic, which is often referred to as clock arithmetic. In this section, we explore clock, or modular, arithmetic.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00048",
+          "title": "Exponents",
+          "objectives": [
+            "Apply the rules of exponents to simplifying expressions."
+          ],
+          "excerpt": "And that’s the role that exponents play in mathematics. They are shorthand for multiplying a number by itself a number of times. Without it, calculations would become a mess and we’d have to write a lot more.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00049",
+          "title": "Scientific Notation",
+          "objectives": [
+            "Write numbers in standard or scientific notation.",
+            "Convert numbers between standard and scientific notation.",
+            "Add and subtract numbers in scientific notation.",
+            "Multiply and divide numbers in scientific notation.",
+            "Use scientific notation in computing real-world applications."
+          ],
+          "excerpt": "The amount of information available on the Internet is simply incomprehensible. One estimate for the amount of data that will be on the Internet by 2025 is 175 Zettabytes. A single zettabyte is one billion trillion. Written out, it is 1,000,000,000,000,000,000,000. One estimate is that we’re producing 2.5 quintillion bytes of data per day. A quintillion is a trillion trillion, or, written out, 1,000,000,000,000,000,000. To determine how many days it takes to increase the amount of information that is on the Internet by 1 zettabyte, divide these two numbers, a zettabyte being 1,000,000,000,000,000,000,000, and 2.5 quintillion, being 2,500,000,000,000,000,000, shows it takes 400 days to generate 1 zettabyte of information. But doing that calculation is awkward with a calculator. Keeping track of the zeros can be tedious, and a mistake can easily be made.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00050",
+          "title": "Arithmetic Sequences",
+          "objectives": [
+            "Identify arithmetic sequences.",
+            "Find a given term in an arithmetic sequence.",
+            "Find the sum of a finite arithmetic sequence.",
+            "Use arithmetic sequences to solve real- world applications"
+          ],
+          "excerpt": "As we saw in the previous section, we are adding about 2.5 quintillion bytes of data per day to the Internet. If there are 550 quintillion bytes of data today, then there will be 552.5 quintillion bytes tomorrow, and 555 quintillion bytes in 2 days. This is an example of an arithmetic sequence. There are many situations where this concept of fixed increases comes into play, such as raises or table arrangements.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00051",
+          "title": "Geometric Sequences",
+          "objectives": [
+            "Identify geometric sequences.",
+            "Find a given term in a geometric sequence.",
+            "Find the sum of a finite geometric sequence.",
+            "Use geometric sequences to solve real-world applications."
+          ],
+          "excerpt": "Each term in this arithmetic sequence is the previous term plus 5.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8d261d373b08",
+      "title": "Number Representation and Calculation",
+      "sections": [
+        {
+          "id": "m00052",
+          "title": "Hindu-Arabic Positional System",
+          "objectives": [
+            "Evaluate an exponential expression.",
+            "Convert a Hindu-Arabic numeral to expanded form.",
+            "Convert a number in expanded form to a Hindu-Arabic numeral."
+          ],
+          "excerpt": "The modern system of counting and computing isn’t necessarily natural. That different symbols are used to indicate different quantities or amounts is a relatively new invention. Simple marking by scratches or dots, one for each item being counted, was the norm long into human history. The modern system doesn’t use repeated symbols to indicate more than one of a thing. It uses the place of a digit in a numeral to determine what that digit represents. A numeral is a symbol used to represent a number. A number is an abstract idea that represents quantity or amount.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00053",
+          "title": "Early Numeration Systems",
+          "objectives": [
+            "Understand and convert Babylonian numerals to Hindu-Arabic numerals.",
+            "Understand and convert Mayan numerals to Hindu-Arabic numerals.",
+            "Understand and convert between Roman numerals and Hindu-Arabic numerals."
+          ],
+          "excerpt": "Each culture throughout history had to develop its own method of counting and recording quantity. The system used in Australia would necessarily differ from the system developed in Babylon that would, in turn, differ from the system developed in sub-Saharan Africa. These differences arose due to cultural differences. In nearly all societies, knowing the difference between one and two would be useful. But it might not be useful to know the difference between 145 and 167, as those quantities never had a practical use. For example, a shepherd likely didn't manage more than 100 sheep, so quantities larger than 100 might never have been encountered. This can even be seen in our use of the term few, which is an inexact quantity that most would agree means more than two. However, as societies became more complex, as commerce arose, as military bodies developed, so did the need for a system to handle large numbers. No matter the system, the issues of representing multiple values and how many symbols to use had to be addressed. In this section, we explore how the Babylonians, Mayans, and Romans addressed these issues.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00054",
+          "title": "Converting with Base Systems",
+          "objectives": [
+            "Convert another base to base 10.",
+            "Write numbers in different base systems.",
+            "Convert base 10 to other bases.",
+            "Determine errors in converting between bases."
+          ],
+          "excerpt": "In our system of numbers, we use base 10, but using base 10 was not a given within other systems. There were other systems that used bases other than 10, as we saw with the Mayans and the Babylonians. The base 10 system comes down to grouping objects in sets of 10, but grouping in sets of 10 only happens if the culture values grouping by that many. We feel 10 is natural because we have 10 fingers. There are other systems using other grouping values, such as 4 or 20.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00055",
+          "title": "Addition and Subtraction in Base Systems",
+          "objectives": [
+            "Add and subtract in bases 2–9 and 12.",
+            "Identify errors in adding and subtracting in bases 2–9 and 12."
+          ],
+          "excerpt": "Now that we understand what it means for numbers to be expressed in a base other than 10, we can look at arithmetic using other bases, starting with addition. When you think back to when you first learned addition, it is very likely you learned the addition table. Once you knew the addition table, you moved on to addition of numbers with more than one digit. The same process holds for addition in other bases. We begin with an addition table, and then move on to adding numbers with two or more digits.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00056",
+          "title": "Multiplication and Division in Base Systems",
+          "objectives": [
+            "Multiply and divide in bases other than 10.",
+            "Identify errors in multiplying and dividing in bases other than 10."
+          ],
+          "excerpt": "Just as in Addition and Subtraction in Base Systems, once we decide on a system for counting, we need to establish rules for combining the numbers we’re using. This includes the rules for multiplication and division. We are familiar with those operations in base 10. How do they change if we instead use a different base? A larger base? A smaller one?",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "578caa841399",
+      "title": "Algebra",
+      "sections": [
+        {
+          "id": "m00098",
+          "title": "Algebraic Expressions",
+          "objectives": [
+            "Convert between written and symbolic algebraic expressions and equations.",
+            "Simplify and evaluate algebraic expressions.",
+            "Add and subtract algebraic expressions.",
+            "Multiply and divide algebraic expressions."
+          ],
+          "excerpt": "Xavier and Yasenia have the same birthday, but they were born in different years. This year Xavier is 20 years old and Yasenia is 23, so Yasenia is three years older than Xavier. When Xavier was 15, Yasenia was 18. When Xavier will be 33, Yasenia will be 36. No matter what Xavier’s age is, Yasenia’s age will always be 3 years more.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00099",
+          "title": "Linear Equations in One Variable with Applications",
+          "objectives": [
+            "Solve linear equations in one variable using properties of equations.",
+            "Construct a linear equation to solve applications.",
+            "Determine equations with no solution or infinitely many solutions.",
+            "Solve a formula for a given variable."
+          ],
+          "excerpt": "To solve a linear equation, it is a good idea to have an overall strategy that can be used to solve any linear equation. In the Example 5.12, we will give the steps of a general strategy for solving any linear equation. Simplifying each side of the equation as much as possible first makes the rest of the steps easier.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00100",
+          "title": "Linear Inequalities in One Variable with Applications",
+          "objectives": [
+            "Graph inequalities in one variable.",
+            "Solve linear inequalities in one variable.",
+            "Construct a linear inequality to solve applications."
+          ],
+          "excerpt": "We used the left parenthesis symbol to show that the endpoint of the inequality is not included. Parentheses are used when the endpoints are not included as a possible answer to the inequality. The notation for inequalities on a number line and in interval notation use the same symbols to express the endpoints of intervals.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00101",
+          "title": "Ratios and Proportions",
+          "objectives": [
+            "Construct ratios to express comparison of two quantities.",
+            "Use and apply proportional relationships to solve problems.",
+            "Determine and apply a constant of proportionality.",
+            "Use proportions to solve scaling problems."
+          ],
+          "excerpt": "One piece of information that we can derive from the constant of proportionality is a unit rate. In our example (cups of flour divided by cookies), the constant of proportionality is telling us that it takes 0.0375 cups of flour to make one cookie. What if we had performed the calculation the other way (cookies divided by cups of flour)?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00104",
+          "title": "Graphing Linear Equations and Inequalities",
+          "objectives": [
+            "Graph linear equations and inequalities in two variables.",
+            "Solve applications of linear equations and inequalities."
+          ],
+          "excerpt": "We can plot these solutions in the rectangular coordinate system. The points will line up perfectly in a straight line. We connect the points with a straight line to get the graph of the linear equation. We put arrows on the ends of each side of the line to indicate that the line continues in both directions.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00102",
+          "title": "Quadratic Equations In One Variable with Applications",
+          "objectives": [
+            "Multiply binomials.",
+            "Factor trinomials.",
+            "Solve quadratic equations by graphing.",
+            "Solve quadratic equations by factoring.",
+            "Solve quadratic equations using square root method.",
+            "Solve quadratic equations using the quadratic formula."
+          ],
+          "excerpt": "The last term in the trinomial came from multiplying the last term in each binomial. So, the last terms must multiply to 6. What two numbers multiply to 6? The factors of 6 could be 1 and 6, or 2 and 3. How do you know which pair to use? Consider the middle term. It came from adding the outer and inner terms. So the numbers that must have a product of 6 will need a sum of 5.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00103",
+          "title": "Functions",
+          "objectives": [
+            "Use function notation.",
+            "Determine if a relation is a function with different representations.",
+            "Apply the vertical line test.",
+            "Determine the domain and range of a function."
+          ],
+          "excerpt": "We can determine whether a relation is a function by identifying the input and the output values. If each input value leads to only one output value, classify the relation as a function. If any input value leads to two or more outputs, do not classify the relation as a function.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00105",
+          "title": "Graphing Functions",
+          "objectives": [
+            "Graph functions using intercepts.",
+            "Compute slope.",
+            "Graph horizontal and vertical lines.",
+            "Interpret graphs of functions."
+          ],
+          "excerpt": "When graphing linear equations, you may notice that some lines tilt up as they go from left to right and some lines tilt down. Some lines are very steep and some lines are flatter. In mathematics, the measure of the steepness of a line is called the slope of the line. To find the slope of a line, we locate two points on the line whose coordinates are integers. Then we sketch a right triangle where the two points are vertices of the triangle and one side is horizontal and one side is vertical. Next, we measure or calculate the distance along the vertical and horizontal sides of the triangle. The vertical distance is called the rise and the horizontal distance is called the run.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00106",
+          "title": "Systems of Linear Equations in Two Variables",
+          "objectives": [
+            "Determine and show whether an ordered pair is a solution to a system of equations.",
+            "Solve systems of linear equations using graphical methods.",
+            "Solve systems of linear equations using substitution.",
+            "Solve systems of linear equations using elimination.",
+            "Identify systems with no solution or infinitely many solutions.",
+            "Solve applications of systems of linear equations."
+          ],
+          "excerpt": "When we solved linear equations in Linear Equations in One Variable with Applications and Linear Inequalities in One Variable with Applications, we learned how to solve linear equations with one variable. Now we will work with two or more linear equations grouped together, which is known as a system of linear equations.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00107",
+          "title": "Systems of Linear Inequalities in Two Variables",
+          "objectives": [
+            "Demonstrate whether an ordered pair is a solution to a system of linear inequalities.",
+            "Solve systems of linear inequalities using graphical methods.",
+            "Graph systems of linear inequalities.",
+            "Interpret and solve applications of linear inequalities."
+          ],
+          "excerpt": "Consider Ming who has two jobs to help her pay for college. She works at a local coffee shop for $7.50 per hour and at a research lab on campus for $12 per hour. Due to her busy class schedule, she cannot work more than 15 hours per week. If she needs to make at least $150 per week, can she work seven hours at the coffee shop and eight hours in the lab?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00108",
+          "title": "Linear Programming",
+          "objectives": [
+            "Compose an objective function to be minimized or maximized.",
+            "Compose inequalities representing a system application.",
+            "Apply linear programming to solve application problems."
+          ],
+          "excerpt": "Imagine you hear about some natural disaster striking a far-away country; it could be an earthquake, a fire, a tsunami, a tornado, a hurricane, or any other type of natural disaster. The survivors of this disaster need help—they especially need food, water, and medical supplies. You work for a company that has these supplies, and your company has decided to help by flying the needed supplies into the disaster area. They want to maximize the number of people they can help. However, there are practical constraints that need to be taken into consideration; the size of the airplanes, how much weight each airplane can carry, and so on. How do you solve this dilemma? This is where linear programming comes into play. Linear programming is a mathematical technique to solve problems involving finding maximums or minimums where a linear function is limited by various constraints.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "fbfed9fe227d",
+      "title": "Money Management",
+      "sections": [
+        {
+          "id": "m00057",
+          "title": "Understanding Percent",
+          "objectives": [
+            "Define and calculate percent.",
+            "Convert between percent, decimal, and fractional values.",
+            "Calculate the total, percent, or part.",
+            "Solve application problems involving percents."
+          ],
+          "excerpt": "In 2020, the U.S. federal government budgeted $3.5 billion for the National Park Service, which appears to be a very large number (and is!) and a large portion of the total federal budget. However, the total outlays from the U.S. federal government in 2020 was $6.6 trillion. So, the amount budgeted for the National Park Service was less than one-tenth of 1 percent, or 1/10%, of the total outlays. This percent describes a specific number. Understanding that ratio puts the $3.5 billion budgeted to the National Park Service in perspective.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00058",
+          "title": "Discounts, Markups, and Sales Tax",
+          "objectives": [
+            "Calculate discounts.",
+            "Solve application problems involving discounts.",
+            "Calculate markups.",
+            "Solve application problems involving markups.",
+            "Compute sales tax.",
+            "Solve application problems involving sales tax."
+          ],
+          "excerpt": "Many people first encounter percentages during a retail transaction such as a percent discount (SALE! 25% off!!), or through sales tax (\"Wait, I thought this was $1.99?\"), a report that something has increased by some percentage of the previous value (NOW! 20% more!!). These are examples of percent decreases and percent increases. In this section, we discuss decrease, increase, and then the case of sales tax.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00059",
+          "title": "Simple Interest",
+          "objectives": [
+            "Compute simple interest.",
+            "Understand and compute future value.",
+            "Compute simple interest loans with partial payments.",
+            "Understand and compute present value."
+          ],
+          "excerpt": "When money is borrowed, the person borrowing the money (borrower) typically has to pay the person or entity that lent the money (the lender) more than the amount of money that was borrowed. This extra money is the interest that is to be paid. Interest is sometimes referred to as the cost to borrow, the cost of the loan, or the finance cost.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00060",
+          "title": "Compound Interest",
+          "objectives": [
+            "Compute compound interest.",
+            "Determine the difference in interest between simple and compound calculations.",
+            "Understand and compute future value.",
+            "Compute present value.",
+            "Compute and interpret effective annual yield."
+          ],
+          "excerpt": "For a very long time in certain parts of the world, interest was not charged due to religious dictates. Once this restriction was relaxed, loans that earned interest became possible. Initially, such loans had short terms, so only simple interest was applied to the loan. However, when loans began to stretch out for years, it was natural to add the interest at the end of each year, and add the interest to the principal of the loan. After another year, the interest was calculated on the initial principal plus the interest from year 1, or, the interest earned interest. Each year, more interest was added to the money owed, and that interest continued to earn interest.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00061",
+          "title": "Making a Personal Budget",
+          "objectives": [
+            "Create a personal budget with the categories of expenses and income.",
+            "Apply general guidelines for a budget."
+          ],
+          "excerpt": "“We need to figure out our budget and stick to it.”",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00062",
+          "title": "Methods of Savings",
+          "objectives": [
+            "Distinguish various basic forms of savings plans.",
+            "Compute return on investment for basic forms of savings plans.",
+            "Compute payment to reach a financial goal."
+          ],
+          "excerpt": "The stock market crash of 1929 led to the Great Depression, a decade-long global downturn in productivity and employment. A state of shock swept through the United States; the damage to people’s lives was immeasurable. Americans no longer trusted established financial institutions. By October 1931, the banking industry’s biggest challenge was restoring confidence to the American public. In the next 10 years, the federal government would impose strict regulations and guidelines on the financial industry. The Emergency Banking Act of 1933 created the Federal Deposit Insurance Corporation (FDIC), which insures bank deposits. The new federal guidelines helped ease suspicions among the general public about the banking industry. Gradually, things returned to normal, and today we have more investment instruments, many insured through the FDIC, than ever before.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00063",
+          "title": "Investments",
+          "objectives": [
+            "Distinguish between basic forms of investments including stocks, bonds, and mutual funds.",
+            "Understand what bonds are and how bond investments work.",
+            "Understand how stocks are purchased and gain or lose value.",
+            "Read and derive information from a stock table.",
+            "Define a mutual fund and how to invest.",
+            "Compute return on investment for basic forms of investments."
+          ],
+          "excerpt": "You can save your money in a safe or a vault (or worse, under the mattress!), but that money does not grow. It would be hard to save enough for retirement that way. What can be done to increase the value of the money you already have?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00064",
+          "title": "The Basics of Loans",
+          "objectives": [
+            "Describe various reasons for loans.",
+            "Describe the terminology associated with loans.",
+            "Understand how credit scoring works.",
+            "Calculate the payment necessary to pay off a loan.",
+            "Read an amortization table.",
+            "Determine the cost to finance for a loan."
+          ],
+          "excerpt": "New car envy is real. Some people look at a new car and feel that they too should have a new car. The search begins. They find the model they want, in the color they want, with the features they want, and then they look at the price. That’s often the point where the new car fever breaks and the reality of borrowing money to purchase the car enters the picture. This borrowing takes the form of a loan.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00065",
+          "title": "Understanding Student Loans",
+          "objectives": [
+            "Describe how to obtain a student loan.",
+            "Distinguish between federal and private student loans and state distinctions.",
+            "Understand the limits on student loans.",
+            "Summarize the standard prepayment plan.",
+            "Understand student loan consolidation.",
+            "Summarize and describe benefits or drawbacks of other repayment plans."
+          ],
+          "excerpt": "All college students are eligible to apply for a loan regardless of their financial situation or credit rating. Federal student loans do not require a co-signer or a credit check. Most students do not have a credit history when they begin college, and the federal government is aware of this. However, private loans will generally require a co-signer as well as a credit check. The co-signer will assume responsibility for paying off the loan if the student cannot make the payments.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00066",
+          "title": "Credit Cards",
+          "objectives": [
+            "Apply for a credit card armed with basic knowledge.",
+            "Distinguish between three basic types of credit cards.",
+            "Compare and contrast the benefits and drawbacks of credit cards.",
+            "Read and understand the basic parts of a credit card statement.",
+            "Compute interest, balance due, and minimum payment due for a credit card."
+          ],
+          "excerpt": "Being granted a credits card is a privilege. Used unwisely that privilege can become a curse and the privilege may be withdrawn. In this section, we will talk about the different types of credit cards and their advantages and disadvantages. The more knowledge a cardholder has about the credit card industry, the better able credit accounts can be managed, and that knowledge may cause major adjustments to a cardholder’s lifestyle.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00067",
+          "title": "Buying or Leasing a Car",
+          "objectives": [
+            "Evaluate basics of car purchasing.",
+            "Compute purchase payments and identify the related interest cost.",
+            "Evaluate the basics of leasing a car.",
+            "Identify and contrast the pros and cons of purchasing versus leasing a car.",
+            "Investigate the types of car insurance.",
+            "Solve application problems involving owning and maintaining a car."
+          ],
+          "excerpt": "There are people who don’t need a car and won’t purchase one. But for many people, whether or not to have a car is not a question. Having a car is a basic necessity for these people.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00068",
+          "title": "Renting and Homeownership",
+          "objectives": [
+            "Evaluate advantages and disadvantages of renting.",
+            "Evaluate advantages and disadvantages of homeownership.",
+            "Calculate the monthly payment for a mortgage and related interest cost.",
+            "Read and interpret an amortization schedule.",
+            "Solve application problems involving affordability of a mortgage."
+          ],
+          "excerpt": "After renting an apartment for 10 years, you realize that it may be time to purchase a home. Your job is stable, and you could use more space. It is time to investigate becoming a homeowner. What are the things that you must consider, and what is the financial benefit of owning as opposed to renting? This section is about the advantages, disadvantages, and costs of homeownership as opposed to renting.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00133",
+          "title": "Income Tax",
+          "objectives": [
+            "Determine gross, adjusted gross, and taxable income.",
+            "Apply exemptions, deductions, and credits to basic income tax calculations.",
+            "Compute FICA tax.",
+            "Solve tax application problems for working students."
+          ],
+          "excerpt": "Before the start of the American Civil War in 1861, most of the country’s revenue came from tariffs on trade and excise taxes. However, this fell far short of the high cost of the war. Because of this, the federal government enacted the nation’s first income tax with the Revenue Act of 1861, which created the Internal Revenue Service as we know it today.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9c9be01ba212",
+      "title": "Probability",
+      "sections": [
+        {
+          "id": "m00086",
+          "title": "Permutations",
+          "objectives": [
+            "Use the Multiplication Rule for Counting to determine the number of permutations.",
+            "Compute expressions containing factorials.",
+            "Compute permutations.",
+            "Apply permutations to solve problems."
+          ],
+          "excerpt": "Swimming events are some of the most popular events at the summer Olympic Games. In the finals of each event, 8 swimmers compete at the same time, making for some exciting finishes. How many different orders of finish are possible in these events? In this section, we’ll extend the Multiplication Rule for Counting to help answer questions like this one, which relate to permutations. A permutation is an ordered list of objects taken from a given population. The length of the list is given, and the list cannot contain any repeated items.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00087",
+          "title": "Combinations",
+          "objectives": [
+            "Distinguish between permutation and combination uses.",
+            "Compute combinations.",
+            "Apply combinations to solve applications."
+          ],
+          "excerpt": "In Permutations, we studied permutations, which we use to count the number of ways to generate an ordered list of a given length from a group of objects. An important property of permutations is that the order of the list matters: The results of a race and the selection of club officers are examples of lists where the order is important. In other situations, the order is not important. For example, in most card games where a player receives a hand of cards, the order in which the cards are received is irrelevant; in fact, players often rearrange the cards in a way that helps them keep the cards organized.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00088",
+          "title": "Tree Diagrams, Tables, and Outcomes",
+          "objectives": [
+            "Determine the sample space of single stage experiment.",
+            "Use tables to list possible outcomes of a multistage experiment.",
+            "Use tree diagrams to list possible outcomes of a multistage experiment."
+          ],
+          "excerpt": "In the 19th century, an Augustinian friar and scientist named Gregor Mendel used his observations of pea plants to set out his theory of genetic propagation. In his work, he looked at the offspring that resulted from breeding plants with different characteristics together. For applications like this, it is often insufficient to only know in how many ways a process might end; we need to be able to list all of the possibilities. As we’ve seen, the number of possible outcomes can be very large! Thus, it’s important to have a strategy that allows us to systematically list these possibilities to make sure we don’t leave any out. In this section, we’ll look at two of these strategies.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00089",
+          "title": "Basic Concepts of Probability",
+          "objectives": [
+            "Define probability including impossible and certain events.",
+            "Calculate basic theoretical probabilities.",
+            "Calculate basic empirical probabilities.",
+            "Distinguish among theoretical, empirical, and subjective probability.",
+            "Calculate the probability of the complement of an event."
+          ],
+          "excerpt": "Uncertainty is, almost by definition, a nebulous concept. In order to put enough constraints on it that we can mathematically study it, we will focus on uncertainty strictly in the context of experiments. Recall that experiments are processes whose outcomes are unknown; the sample space for the experiment is the collection of all those possible outcomes. When we want to talk about the likelihood of particular outcomes, we sometimes group outcomes together; for example, in the Monopoly example at the beginning of this section, we were interested in the roll of 2 dice that might fall as a 4, 5, or 7. A grouping of outcomes that we’re interested in is called an event. In other words, an event is a subset of the sample space of an experiment; it often consists of the outcomes of interest to the experimenter.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00090",
+          "title": "Probability with Permutations and Combinations",
+          "objectives": [
+            "Calculate probabilities with permutations.",
+            "Calculate probabilities with combinations."
+          ],
+          "excerpt": "Luckily, the formula for theoretical probabilities doesn’t require us to know every outcome in the sample space; we just need to know how many outcomes there are. In this section, we’ll apply the techniques we learned earlier in the chapter (The Multiplication Rule for Counting, permutations, and combinations) to compute probabilities.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00091",
+          "title": "What Are the Odds?",
+          "objectives": [
+            "Compute odds.",
+            "Determine odds from probabilities.",
+            "Determine probabilities from odds."
+          ],
+          "excerpt": "A particular lottery instant-win game has 2 million tickets available. Of those, 500,000 win a prize. If there are 500,000 winners, then it follows that there are 1,500,000 losing tickets. When we evaluate the risk associated with a game like this, it can be useful to compare the number of ways to win the game to the number of ways to lose. In the case of this game, we would compare the 500,000 wins to the 1,500,000 losses. In other words, there are 3 losing tickets for every winning ticket. Comparisons of this type are the focus of this section.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00092",
+          "title": "The Addition Rule for Probability",
+          "objectives": [
+            "Identify mutually exclusive events.",
+            "Apply the Addition Rule to compute probability.",
+            "Use the Inclusion/Exclusion Principle to compute probability."
+          ],
+          "excerpt": "Up to this point, we have looked at the probabilities of simple events. Simple events are those with a single, simple characterization. Sometimes, though, we want to investigate more complicated situations. For example, if we are choosing a college student at random, we might want to find the probability that the chosen student is a varsity athlete or in a Greek organization. This is a compound event: there are two possible criteria that might be met. We might instead try to identify the probability that the chosen student is both a varsity athlete and in a Greek organization. In this section and the next, we’ll cover probabilities of two types of compound events: those build using “or” and those built using “and.” We’ll deal with the former first.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00093",
+          "title": "Conditional Probability and the Multiplication Rule",
+          "objectives": [
+            "Calculate conditional probabilities.",
+            "Apply the Multiplication Rule for Probability to compute probabilities."
+          ],
+          "excerpt": "Understanding how probabilities can shift as we learn new information is critical in the analysis of our second type of compound events: those built with “and.” This section will explain how to compute probabilities of those compound events.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00094",
+          "title": "The Binomial Distribution",
+          "objectives": [
+            "Identify binomial experiments.",
+            "Use the binomial distribution to analyze binomial experiments."
+          ],
+          "excerpt": "The tools of this section apply to multistage experiments that satisfy some pretty specific criteria. Before we move on to the analysis, we need to introduce and explain those criteria so that we can recognize experiments that fall into this category. Experiments that satisfy each of these criteria are called binomial experiments. A binomial experiment is an experiment with a fixed number of repeated independent binomial trials, where each trial has the same probability of success.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00097",
+          "title": "Expected Value",
+          "objectives": [
+            "Calculate the expected value of an experiment.",
+            "Interpret the expected value of an experiment.",
+            "Use expected value to analyze applications."
+          ],
+          "excerpt": "As we noted, the expected value of an experiment is the mean of the values we would observe if we repeated the experiment a large number of times. (This interpretation is due to an important theorem in the theory of probability called the Law of Large Numbers.) Let’s use that to interpret the results of the previous example.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a656107e99c7",
+      "title": "Statistics",
+      "sections": [
+        {
+          "id": "m00002",
+          "title": "Gathering and Organizing Data",
+          "objectives": [
+            "Distinguish among sampling techniques.",
+            "Organize data using an appropriate method.",
+            "Create frequency distributions."
+          ],
+          "excerpt": "When a polling organization wants to try to establish which candidate will win an upcoming election, the first steps are to write questions for the survey and to choose which people will be asked to respond to the survey. These can seem like simple steps, but they have far-reaching implications in the analysis the pollsters will later carry out. The process by which samples (or groups of units from which we collect data) are chosen can strongly affect the data that are collected. Units are anything that can be measured or surveyed (such as people, animals, objectives, or experiments) and data are observations made on units.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00003",
+          "title": "Visualizing Data",
+          "objectives": [
+            "Create charts and graphs to appropriately represent data.",
+            "Interpret visual representations of data.",
+            "Determine misleading components in data displayed visually."
+          ],
+          "excerpt": "Summarizing raw data is the first step we must take when we want to communicate the results of a study or experiment to a broad audience. However, even organized data can be difficult to read; for example, if a frequency table is large, it can be tough to compare the first row to the last row. As the old saying goes: a picture is worth a thousand words (or, in this case, summary statistics)! Just as our techniques for organizing data depended on the type of data we were looking at, the methods we’ll use for creating visualizations will vary. Let’s start by considering categorical data.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00004",
+          "title": "Mean, Median and Mode",
+          "objectives": [
+            "Calculate the mode of a dataset.",
+            "Calculate the median of a dataset.",
+            "Calculate the mean of a dataset.",
+            "Contrast measures of central tendency to identify the most representative average.",
+            "Solve application problems involving mean, median, and mode."
+          ],
+          "excerpt": "What exactly do we mean when we describe something as \"average\"? Is the height of an average person the height that more people share than any other? What if we line up every person in the world, in order from shortest to tallest, and find the person right in the middle: Is that person’s height the average? Or maybe it’s something more complicated.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00005",
+          "title": "Range and Standard Deviation",
+          "objectives": [
+            "Calculate the range of a dataset",
+            "Calculate the standard deviation of a dataset"
+          ],
+          "excerpt": "Measures of centrality like the mean can give us only part of the picture that a dataset paints. For example, let’s say you’ve just gotten the results of a standardized test back, and your score was 138. The mean score on the test is 120. So, your score is above average! But how good is it really? If all the scores were between 100 and 140, then you know your score must be among the best. But if the scores ranged from 0 to 200, then maybe 140 is good, but not great (though still above average). Knowing information about how the data are spread out can help us put a particular data value in better context. In this section, we’ll look at two numbers that help us describe the spread in the data: the range and the standard deviation. These numbers are called measures of dispersion.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00006",
+          "title": "Percentiles",
+          "objectives": [
+            "Compute percentiles.",
+            "Solve application problems involving percentiles."
+          ],
+          "excerpt": "In Mean, Median, and Mode, we defined the median as a number that is greater than no more than half of the data in a dataset and is less than no more than half of the data in the dataset. With our new term, we can more easily define it: The median is the value at the 50th percentile (or second quartile).",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00007",
+          "title": "The Normal Distribution",
+          "objectives": [
+            "Describe the characteristics of the normal distribution.",
+            "Apply the 68-95-99.7 percent groups to normal distribution datasets.",
+            "Find and interpret percentiles and quartiles."
+          ],
+          "excerpt": "We can still see that 70 is a really unusual observation, though we came close in another trial (one that had 68 heads). Now, the distribution is coming more into focus: It looks quite symmetric and bell-shaped. Let’s just go ahead and take this thought experiment to an extreme conclusion: 10,000 trials.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00008",
+          "title": "Applications of the Normal Distribution",
+          "objectives": [
+            "Apply the normal distribution to real-world scenarios."
+          ],
+          "excerpt": "Whenever we’re working with a dataset that has a distribution that looks symmetric and bell-shaped, we can use techniques associated with the normal distribution to analyze the data.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00009",
+          "title": "Scatter Plots, Correlation, and Regression Lines",
+          "objectives": [
+            "Construct a scatter plot for a dataset.",
+            "Interpret a scatter plot.",
+            "Distinguish among positive, negative and no correlation.",
+            "Compute the correlation coefficient.",
+            "Estimate and interpret regression lines."
+          ],
+          "excerpt": "One of the most powerful tools statistics gives us is the ability to explore relationships between two datasets containing quantitative values, and then use that relationship to make predictions. For example, a student who wants to know how well they can expect to score on an upcoming final exam may consider reviewing the data on midterm and final exam scores for students who have previously taken the class. It seems reasonable to expect that there is a relationship between those two datasets: If a student did well on the midterm, they were probably more likely to do well on the final than the average student. Similarly, if a student did poorly on the midterm, they probably also did poorly on the final exam.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f8d81e4bad68",
+      "title": "Metric Measurement",
+      "sections": [
+        {
+          "id": "m00069",
+          "title": "The Metric System",
+          "objectives": [
+            "Identify units of measurement in the metric system and their uses.",
+            "Order the six common prefixes of the metric system.",
+            "Convert between like unit values."
+          ],
+          "excerpt": "Even if you don’t travel outside of the United States, many specialty grocery stores utilize the metric system. For example, if you want to make authentic tamales you might visit the nearest Hispanic grocery store. While shopping, you discover that there are two brands of masa for the same price, but one bag is marked 1,200 g and the other 1 kg. Which one is the better deal? Understanding the metric system allows you to understand that 1,200 grams is equivalent to 1.2 kg, so the 1,200 g bag is the better deal.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00070",
+          "title": "Measuring Area",
+          "objectives": [
+            "Identify reasonable values for area applications.",
+            "Convert units of measures of area.",
+            "Solve application problems involving area."
+          ],
+          "excerpt": "Area is the size of a surface. It could be a piece of land, a rug, a wall, or any other two-dimensional surface with attributes that can be measured in the metric unit for distance-meters. Determining the area of a surface is important to many everyday activities. For example, when purchasing paint, you’ll need to know how many square units of surface area need to be painted to determine how much paint to buy.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00071",
+          "title": "Measuring Volume",
+          "objectives": [
+            "Identify reasonable values for volume applications.",
+            "Convert between like units of measures of volume.",
+            "Convert between different unit values.",
+            "Solve application problems involving volume."
+          ],
+          "excerpt": "Volume is a measure of the space contained within or occupied by three-dimensional objects. It could be a box, a pool, a storage unit, or any other three-dimensional object with attributes that can be measured in the metric unit for distance–meters. For example, when purchasing an SUV, you may want to compare how many cubic units of cargo the SUV can hold.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00072",
+          "title": "Measuring Weight",
+          "objectives": [
+            "Identify reasonable values for weight applications.",
+            "Convert units of measures of weight.",
+            "Solve application problems involving weight."
+          ],
+          "excerpt": "In the metric system, weight is expressed in terms of grams or kilograms, with a kilogram being equal to 1,000 grams. A paper clip weighs about 1 gram. A liter of water weighs about 1 kilogram. In fact, in the same way that 1 liter is equal in volume to 1 cubic decimeter, the kilogram was originally defined as the mass of 1 liter of water. In some cases, particularly in scientific or medical settings where small amounts of materials are used, the milligram is used to express weight. At the other end of the scale is the metric ton (mt), which is equivalent to 1,000 kilograms. The average car weighs about 2 metric tons.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00073",
+          "title": "Measuring Temperature",
+          "objectives": [
+            "Convert between Fahrenheit and Celsius.",
+            "Identify reasonable values for temperature applications.",
+            "Solve application problems involving temperature."
+          ],
+          "excerpt": "When you touch something and it feels warm or cold, what is that really telling you about that substance? Temperature is a measure of how fast atoms and molecules are moving in a substance, whether that be the air, a stove top, or an ice cube. The faster those atoms and molecules move, the higher the temperature.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "fa9da5754ccf",
+      "title": "Geometry",
+      "sections": [
+        {
+          "id": "m00126",
+          "title": "Angles",
+          "objectives": [
+            "Identify and express angles using proper notation.",
+            "Classify angles by their measurement.",
+            "Solve application problems involving angles.",
+            "Compute angles formed by transversals to parallel lines.",
+            "Solve application problems involving angles formed by parallel lines."
+          ],
+          "excerpt": "Unusual perspectives on architecture can reveal some extremely creative images. For example, aerial views of cities reveal some exciting and unexpected angles. Add reflections on glass or steel, lighting, and impressive textures, and the structure is a work of art. Understanding angles is critical to many fields, including engineering, architecture, landscaping, space planning, and so on. This is the topic of this section.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00127",
+          "title": "Triangles",
+          "objectives": [
+            "Identify triangles by their sides.",
+            "Identify triangles by their angles.",
+            "Determine if triangles are congruent.",
+            "Determine if triangles are similar.",
+            "Find the missing side of similar triangles."
+          ],
+          "excerpt": "How were the ancient Greeks able to calculate the radius of Earth? How did soldiers gauge their target? How was it possible centuries ago to estimate the height of a sail at sea? Triangles have always played a significant role in how we find heights of objects too high to measure or distances between objects too far away to calculate. In particular, the concept of similar triangles has countless applications in the real world, and we shall explore some of those applications in this section.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00128",
+          "title": "Polygons, Perimeter, and Circumference",
+          "objectives": [
+            "Identify polygons by their sides.",
+            "Identify polygons by their characteristics.",
+            "Calculate the perimeter of a polygon.",
+            "Calculate the sum of the measures of a polygon’s interior angles.",
+            "Calculate the sum of the measures of a polygon’s exterior angles.",
+            "Calculate the circumference of a circle."
+          ],
+          "excerpt": "In our homes, on the road, everywhere we go, polygonal shapes are so common that we cannot count the many uses. Traffic signs, furniture, lighting, clocks, books, computers, phones, and so on, the list is endless. Many applications of polygonal shapes are for practical use, because the shapes chosen are the best for the purpose.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00129",
+          "title": "Tessellations",
+          "objectives": [
+            "Apply translations, rotations, and reflections.",
+            "Determine if a shape tessellates."
+          ],
+          "excerpt": "We will explore how tessellations are created and experiment with making some of our own as well. The topic of tessellations belongs to a field in mathematics called transformational geometry, which is a study of the ways objects can be moved while retaining the same shape and size. These movements are termed rigid motions and symmetries.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00130",
+          "title": "Area",
+          "objectives": [
+            "Calculate the area of triangles.",
+            "Calculate the area of quadrilaterals.",
+            "Calculate the area of other polygons.",
+            "Calculate the area of circles."
+          ],
+          "excerpt": "Some areas carry more importance than other areas. Did you know that in a baseball game, when the player hits the ball and runs to first base that he must run within a 6-foot wide path? If he veers off slightly to the right, he is out. In other words, a few inches can be the difference in winning or losing a game. Another example is real estate. On Manhattan Island, one square foot of real estate is worth far more than real estate in practically any other area of the country. In other words, we place a value on area. As the context changes, so does the value.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00131",
+          "title": "Volume and Surface Area",
+          "objectives": [
+            "Calculate the surface area of right prisms and cylinders.",
+            "Calculate the volume of right prisms and cylinders.",
+            "Solve application problems involving surface area and volume."
+          ],
+          "excerpt": "Volume and surface area are two measurements that are part of our daily lives. We use volume every day, even though we do not focus on it. When you purchase groceries, volume is the key to pricing. Judging how much paint to buy or how many square feet of siding to purchase is based on surface area. The list goes on. An example is a three-dimensional rendering of a floor plan. These types of drawings make building layouts far easier to understand for the client. It allows the viewer a realistic idea of the product at completion; you can see the natural space, the volume of the rooms. This section gives you practical information you will use consistently. You may not remember every formula, but you will remember the concepts, and you will know where to go should you want to calculate volume or surface area in the future.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00132",
+          "title": "Right Triangle Trigonometry",
+          "objectives": [
+            "Apply the Pythagorean Theorem to find the missing sides of a right triangle.",
+            "Apply trigonometric ratios to find missing parts of a right triangle.",
+            "Solve application problems involving trigonometric ratios."
+          ],
+          "excerpt": "This is another excerpt from Raphael’s The School of Athens. The man writing in the book represents Pythagoras, the namesake of one of the most widely used formulas in geometry, engineering, architecture, and many other fields, the Pythagorean Theorem. However, there is evidence that the theorem was known as early as 1900–1100 BC by the Babylonians. The Pythagorean Theorem is a formula used for finding the lengths of the sides of right triangles.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "6a16f15bbd0f",
+      "title": "Voting and Apportionment",
+      "sections": [
+        {
+          "id": "m00025",
+          "title": "Voting Methods",
+          "objectives": [
+            "Apply plurality voting to determine a winner.",
+            "Apply runoff voting to determine a winner.",
+            "Apply ranked-choice voting to determine a winner.",
+            "Apply Borda count voting to determine a winner.",
+            "Apply pairwise comparison and Condorcet voting to determine a winner.",
+            "Apply approval voting to determine a winner."
+          ],
+          "excerpt": "Today is the day that you begin your quest to collaborate on the constitution of Imaginaria! Let’s begin by thinking about the selection of a leader who can serve as president. It seems straightforward; if the majority of citizens prefer a particular candidate, that candidate should win. But not all votes are decided by a simple majority. Why not? What are the options?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00026",
+          "title": "Fairness in Voting Methods",
+          "objectives": [
+            "Compare and contrast fairness of voting using majority criterion.",
+            "Compare and contrast fairness of voting using head-to-head criterion.",
+            "Compare and contrast fairness of voting using monotonicity criterion.",
+            "Compare and contrast fairness of voting using irrelevant alternatives criterion.",
+            "Apply Arrow’s Impossibility Theorem when evaluating voting fairness."
+          ],
+          "excerpt": "Now that we’ve covered a variety of voting methods and discussed their differences and similarities, you might be leaning toward one method over another. You will need to convince the other founders of Imaginaria that your preference will be the best for the country. Before your collaborators approve the inclusion of a voting method in the constitution, they will want to know that the voting method is a fair method. In this section, we will formally define the characteristics of a fair system. We will analyze each voting previously discussed to determine which characteristics of fairness they have, and which they do not. In order to guarantee one ideal, we must often sacrifice others.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00027",
+          "title": "Standard Divisors, Standard Quotas, and the Apportionment Problem",
+          "objectives": [
+            "Analyze the apportionment problem and applications to representation.",
+            "Evaluate applications of standard divisors.",
+            "Evaluate applications of standard quotas."
+          ],
+          "excerpt": "In the new democracy of Imaginaria, there are four states: Fictionville, Pretendstead, Illusionham, and Mythbury. Each state will have representatives in the Imaginarian Legislature. You might now have an agreement on which voting method your citizens will use to elect representatives. However, before that process can even begin, you must decided on how many representatives each state will receive. This decision will present its own challenges.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00028",
+          "title": "Apportionment Methods",
+          "objectives": [
+            "Describe and interpret the apportionment problem.",
+            "Apply Hamilton’s Method.",
+            "Describe and interpret the quota rule.",
+            "Apply Jefferson’s Method.",
+            "Apply Adams’s Method.",
+            "Apply Webster’s Method."
+          ],
+          "excerpt": "In Standard Divisors, Standard Quotas, and the Apportionment Problem we calculated the standard divisor and the standard quotas in various apportionment scenarios. The results of those calculations routinely led to fractions and decimals of units. However, the seats in the House of Representatives, laptops in a classroom, or a variety of other resources, are indivisible, meaning they cannot be divided up into fractional parts. This leaves a decision to be made. For example, if the standard quota for the number of laptops to be distributed to a classroom is 12.44 units, how do we deal with the fractional part of 0.44? It is unclear if the classroom should receive 12 units, 13 units, or some other value. Let’s try traditional rounding to the nearest whole number value.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00029",
+          "title": "Fairness in Apportionment Methods",
+          "objectives": [
+            "Describe and illustrate the Alabama paradox.",
+            "Describe and illustrate the population paradox.",
+            "Describe and illustrate the new-states paradox.",
+            "Identify ways to promote fairness in apportionment methods."
+          ],
+          "excerpt": "The citizens of Imaginaria will want the apportionment method to be as fair as possible. There are certain characteristics that they would reasonably expect from a fair apportionment.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "08f5150110e7",
+      "title": "Graph Theory",
+      "sections": [
+        {
+          "id": "m00109",
+          "title": "Graph Basics",
+          "objectives": [
+            "Identify parts of a graph.",
+            "Model applications of graph basics."
+          ],
+          "excerpt": "To sum up, a simple graph is a collection of vertices and any edges that may connect them, such that every edge connects two vertices with no loops and no two vertices are joined by more than one edge. A multigraph is a graph in which there may be loops or pairs of vertices that are joined by more than one edge. In this chapter, most of our work will be with simple graphs, which we will call graphs for convenience.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00110",
+          "title": "Graph Structures",
+          "objectives": [
+            "Describe and interpret relationships in graphs.",
+            "Model relationships with graphs."
+          ],
+          "excerpt": "Another topic of interest to sociologists, as well as computer scientists and scientists in many fields, is the concept of a clique. In a social group, a clique is a subgroup who are all friends. A triad is an example of a clique with three people, but there can be cliques of any size. In graph theory, a clique is a complete subgraph.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00111",
+          "title": "Comparing Graphs",
+          "objectives": [
+            "Identify the characteristics used to compare graphs.",
+            "Determine when two graphs represent the same relationships",
+            "Explore real-world examples of graph isomorphisms",
+            "Find the complement of a graph"
+          ],
+          "excerpt": "Maps of the same region may not always look the same. For example, a map of Earth on a flat surface looks distorted at the poles. When the same regions are mapped on a spherical globe, the countries that are closer to the polls appear smaller without the distortion. Despite these differences, the two maps still communicate the same relationships between nations such as shared boundaries, and relative position on the earth. In essence, they are the same map. This means that for every point on one map, there is a corresponding point on the other map in the same relative location. In this section, we will determine exactly what characteristics need to be the shared by two graphs in order for us to consider them “the same.”",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00117",
+          "title": "Navigating Graphs",
+          "objectives": [
+            "Describe and identify walks, trails, paths, and circuits.",
+            "Solve application problems using walks, trails, paths, and circuits.",
+            "Identify the chromatic number of a graph.",
+            "Describe the Four-Color Problem.",
+            "Solve applications using graph colorings."
+          ],
+          "excerpt": "Now that we know the basic parts of graphs and we can distinguish one graph from another, it is time to really put our graphs to work for us. Many applications of graph theory involve navigating through a graph very much like you would navigate through a maze. Imagine that you are at the entrance to a maze. Your goal is to get from one point to another as efficiently as possible. Maybe there are treasures hidden along the way that make straying from the shortest path worthwhile, or maybe you just need to get to the end fast. Either way, you definitely want to avoid any wrong turns that would cause unnecessary backtracking. Luckily, graph theory is here to help!",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00119",
+          "title": "Euler Circuits",
+          "objectives": [
+            "Determine if a graph is connected.",
+            "State the Chinese postman problem.",
+            "Describe and identify Euler Circuits.",
+            "Apply the Euler Circuits Theorem.",
+            "Eulerize graphs in real-world applications."
+          ],
+          "excerpt": "The delivery of goods is a huge part of our daily lives. From the factory to the distribution center, to the local vendor, or to your front door, nearly every product that you buy has been shipped multiple times to get to you. If the cost and time of that delivery is too great, you will not be able to afford the product. Delivery personnel have to leave from one location, deliver the goods to various places, and then return to their original location and do all of this in an organized way without losing money. How do delivery services find the most efficient delivery route? The answer lies in graph theory.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00120",
+          "title": "Euler Trails",
+          "objectives": [
+            "Describe and identify Euler trails.",
+            "Solve applications using Euler trails theorem.",
+            "Identify bridges in a graph.",
+            "Apply Fleury’s algorithm.",
+            "Evaluate Euler trails in real-world applications."
+          ],
+          "excerpt": "We used Euler circuits to help us solve problems in which we needed a route that started and ended at the same place. In many applications, it is not necessary for the route to end where it began. In other words, we may not be looking at circuits, but trails, like the old Pony Express trail that led from Sacramento, California in the west to St. Joseph, Missouri in the east, never backtracking.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00121",
+          "title": "Hamilton Cycles",
+          "objectives": [
+            "Describe and identify Hamilton cycles.",
+            "Compute the number of Hamilton cycles in a complete graph.",
+            "Apply and evaluate weighted graphs."
+          ],
+          "excerpt": "In Euler Circuits and Euler Trails, we looked for circuits and paths that visited each edge of a graph exactly once. In this section, we will look for circuits that visit each vertex exactly once. Like many concepts in graph theory, the idea of a circuit that visits each vertex once was inspired by games and puzzles. As early as the 9th century, Indian and Islamic intellectuals wondered whether it was possible for a knight to visit every space on a chess board of a given size, which is equivalent to visiting every vertex of a graph that represents the chess board.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00122",
+          "title": "Hamilton Paths",
+          "objectives": [
+            "Describe and identify Hamilton paths.",
+            "Evaluate Hamilton paths in real-world applications.",
+            "Distinguish between Hamilton paths and Euler trails."
+          ],
+          "excerpt": "The problem the Quantum Team tackled involves graph theory. Imagine a graph in which vertices are the bus depot, the school, and the bus stops along a particular route. The bus must start at the depot, visit every stop exactly once, and end at the school. The route is a special kind of path that visits every vertex exactly once. Can you guess what those paths are called?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00123",
+          "title": "Traveling Salesperson Problem",
+          "objectives": [
+            "Distinguish between brute force algorithms and greedy algorithms.",
+            "List all distinct Hamilton cycles of a complete graph.",
+            "Apply brute force method to solve traveling salesperson applications.",
+            "Apply nearest neighbor method to solve traveling salesperson applications."
+          ],
+          "excerpt": "Before we look at approaches to solving applications like these, let's discuss the two types of algorithms we will use.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00124",
+          "title": "Trees",
+          "objectives": [
+            "Describe and identify trees.",
+            "Determine a spanning tree for a connected graph.",
+            "Find the minimum spanning tree for a weighted graph.",
+            "Solve application problems involving trees."
+          ],
+          "excerpt": "We saved the best for last! In this last section, we will discuss arguably the most fun kinds of graphs, trees. Have you every researched your family tree? Family trees are a perfect example of the kind of trees we study in graph theory. One of the characteristics of a family tree graph is that it never loops back around, because no one is their own grandparent!",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b65ca5a2cbae",
+      "title": "Math and...",
+      "sections": [
+        {
+          "id": "m00112",
+          "title": "Math and Art",
+          "objectives": [
+            "Identify and describe the golden ratio.",
+            "Identify and describe the Fibonacci sequence and its application to nature.",
+            "Apply the golden ratio and the Fibonacci sequence relationship.",
+            "Identify and compute golden rectangles."
+          ],
+          "excerpt": "Art is the expression or application of human creative skill and imagination, typically in a visual form such as painting or sculpture, producing works to be appreciated primarily for their beauty or emotional power.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00113",
+          "title": "Math and the Environment",
+          "objectives": [
+            "Compute how conserving water can positively impact climate change.",
+            "Discuss the history of solar energy.",
+            "Compute power needs for common devices in a home.",
+            "Explore advantages of solar power as it applies to home use."
+          ],
+          "excerpt": "The good news is, there are small steps that each of us can do that collectively can positively impact climate change.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00114",
+          "title": "Math and Medicine",
+          "objectives": [
+            "Describe how mathematical modeling is used to track the spread of a virus."
+          ],
+          "excerpt": "The pandemic that rocked the world starting in 2020 turned attention to finding a cure for the Covid-19 strain into a world race and dominated conversations from major news channels to households around the globe. News reports decreeing the number of new cases and deaths locally as well as around the world were part of the daily news for over a year and progress on vaccines soon followed. How was a vaccine able to be found so quickly? Is the vaccine safe? Is the vaccine effective? These and other questions have been raised through communities near and far and some remain debatable. However, we can educate ourselves on the foundations of these discussions and be more equipped to analyze new information related to these questions as it becomes available.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00115",
+          "title": "Math and Music",
+          "objectives": [
+            "Describe the basics of frequency related to sound.",
+            "Describe the basics of pitch as it relates to music.",
+            "Describe and evaluate musical notes, half-steps, whole steps, and octaves.",
+            "Describe and find frequencies of octaves."
+          ],
+          "excerpt": "“The world’s most famous and popular language is music.”",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00116",
+          "title": "Math and Sports",
+          "objectives": [
+            "Describe why data analytics (statistics) is crucial to advance a team’s success.",
+            "Describe single round-robin method of tournaments.",
+            "Describe single-elimination method of tournaments.",
+            "Explore math in baseball, fantasy football, hockey, and soccer (projects at the end of the section)."
+          ],
+          "excerpt": "Sports are big business and entertainment around the world. In the United States alone, the revenue from professional sports is projected to bring in over $77 billion, which includes admission ticket costs, merchandise, media coverage access rights, and advertising. So, whether or not you enjoy watching professional sports, you probably know someone who does. Some celebrities compete to be part of half-time shows and large companies vie for commercial spots that are costly but reach a staggering number of viewers, some who only watch the half-time shows and advertisements.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

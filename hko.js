@@ -4,6 +4,8 @@
 const fs = require('node:fs');
 const {gzipSync} = require('node:zlib');
 const Books = require('./lib/books');
+const Concepts = require('./lib/concepts');
+const Graph = require('./lib/graph');
 const path = require('node:path');
 const {parseArgs} = require('node:util');
 const HKO = require('./lib/core');
@@ -20,6 +22,9 @@ const help = `HKO · learning paths (Node 20+)
 node hko.js serve --model MODEL
 node hko.js list
 node hko.js books
+node hko.js concepts "gravity"
+node hko.js study "violin"
+node hko.js graph "violin" --json
 node hko.js find "ocean tides"
 node hko.js read astronomy-2e/m59775
 node hko.js next "How do plants generate oxygen?" --level 3 --known water
@@ -37,11 +42,11 @@ node hko.js outline "Why do leaves release oxygen?" --library master.json --topi
 
 --profile progress.json reads local evidence. --level 1..5 defaults to 3 unless saved. --per-session sets the number of uncredited skills per study session. Repeat --also goal:level to combine goals.
 --library reads an optional legacy master locally. --pack previews a draft.
-Only generate and the optional draft button in serve contact an API. It requires OPENAI_API_KEY and an explicit --model.
+Only generate and the optional draft and tutor buttons in serve contact an API. It requires OPENAI_API_KEY and an explicit --model.
 prompt and generate include up to eight matching old records if you supply --library.`;
 
 let reference;
-function load(file, extra) {
+function load(file, extra, unlinked=false) {
   const packs = fs.readdirSync(here('data/packs')).filter(f => f.endsWith('.json')).sort()
     .map(f => json(here('data/packs/' + f)));
   const topics = file ? Library.project(json(file)) : [];
@@ -49,7 +54,15 @@ function load(file, extra) {
   if (!reference) {
     const books = fs.readdirSync(here('data/books')).filter(f=>f.endsWith('.json')).sort()
       .map(f=>json(here('data/books/'+f)));
-    reference = Books.index(books,db.domains);
+    reference = Books.index(books,db.domains,json(here('data/classification.json')));
+    const references=fs.readdirSync(here('data/references')).filter(f=>f.endsWith('.json')).sort()
+      .map(f=>json(here('data/references/'+f)));
+    reference.concepts=Concepts.index(reference,references,db.domains,json(here('data/comparisons.json')));
+  }
+  if (!unlinked && !reference.graph) {
+    const rows=fs.readdirSync(here('data/graph')).filter(f=>f.endsWith('.jsonl')).sort()
+      .flatMap(f=>read(here('data/graph/'+f)).trim().split('\n').map(line=>JSON.parse(line)));
+    reference.graph=Graph.index(reference,db.domains,rows,json(here('data/bridges.json')));
   }
   db.reference = reference;
   for (const s of db.skills.values()) for (const id of s.readings || [])
@@ -60,8 +73,10 @@ function load(file, extra) {
 function build(db) {
   const data = JSON.stringify({schema, packs:db.packs, topics:db.topics.size ? [...db.topics.values()] : []})
     .replace(/</g, '\\u003c');
-  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'APP':'web/app.js'};
-  const corpus = gzipSync(JSON.stringify(db.reference.books),{level:9}).toString('base64');
+  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'APP':'web/app.js'};
+  const corpus = gzipSync(JSON.stringify({books:db.reference.books,classification:db.reference.classification,
+    references:db.reference.concepts.references,comparisons:db.reference.concepts.comparisons,
+    graph:[...db.reference.graph.nodes.values()],bridges:db.reference.graph.bridges}),{level:9}).toString('base64');
   return read(here('web/template.html')).replace(/@@([A-Z]+)@@/g, (_,tag) =>
     tag === 'DATA' ? data : tag === 'CORPUS' ? corpus : read(here(files[tag])));
 }
@@ -71,7 +86,7 @@ async function generate(db, prompt, model, key, request = fetch) {
   const response = await request('https://api.openai.com/v1/responses', {
     method:'POST', headers:{'Content-Type':'application/json', Authorization:'Bearer ' + key},
     signal:AbortSignal.timeout(180000),
-    body:JSON.stringify({model, store:false, input:prompt, text:{format:{type:'json_object'}}})
+    body:JSON.stringify({model, store:false, max_output_tokens:12000, input:prompt, text:{format:{type:'json_object'}}})
   });
   HKO.assert(response.ok, 'Generation failed (HTTP ' + response.status + '). No pack installed.');
   const body = await response.json();
@@ -100,7 +115,10 @@ async function run(args) {
   const db = load(v.library, v.pack || (cmd === 'validate' && query));
   if (cmd === 'serve') {
     const {serve} = require('./lib/server');
-    return serve({db,html:build(db),model:v.model,key:process.env.OPENAI_API_KEY,generate});
+    const origin=process.env.HKO_SITE_ORIGIN;
+    HKO.assert(!origin || (!v.library && !v.pack),'Use the public catalog for a shared web server.');
+    return serve({db,html:build(db),model:v.model,key:process.env.OPENAI_API_KEY,generate,
+      origin,token:process.env.HKO_ACCESS_TOKEN,maxCalls:Number(process.env.HKO_MAX_CALLS ?? 20)});
   }
   if (cmd === 'validate') {
     const links = [...db.skills.values()].flatMap(s => s.relatedTopics || []);
@@ -114,7 +132,7 @@ async function run(args) {
       }
     }
     return pretty({goals:db.goals.size, levels:db.goals.size*5, skills:db.skills.size,
-      reference:db.reference.counts, domains:db.domains.size, sources:db.sources.size, legacyReferences:links.length,
+      reference:db.reference.counts, concepts:db.reference.concepts.counts, graph:db.reference.graph.counts, domains:db.domains.size, sources:db.sources.size, legacyReferences:links.length,
       legacyReferencesChecked:Boolean(v.library)});
   }
   if (cmd === 'books') return pretty(db.reference.books.map(b=>({
@@ -131,6 +149,29 @@ async function run(args) {
   }
   HKO.assert(query, 'Supply a question or goal ID. See node hko.js help.');
   HKO.guard(query);
+  if (cmd === 'concepts' || cmd === 'study' || cmd === 'graph') {
+    const index=db.reference.concepts;
+    const matches=cmd==='concepts' ? index.search(query,20) : index.exact(query);
+    if (cmd==='concepts' || matches.length!==1) {
+      if (v.json) return pretty(cmd==='concepts' ? matches : {status:matches.length?'choose':'unmatched',matches});
+      const rows=matches.map(r=>r.id+' · '+r.term+' · '+r.path.join(' / ')+' · '+r.title+' / '+r.context).join('\n');
+      return (cmd==='study' && matches.length ? 'Choose the intended meaning and use its ID with study.\n' : '')+
+        (rows || 'No concept match. Try concepts with a shorter phrase.');
+    }
+    const id=matches[0].id;
+    const node=db.reference.graph.read(id);
+    if (cmd==='graph') return v.json ? pretty(node) : [node.term+' · '+node.summary,
+      node.path.join(' / '),node.chain.map(id=>index.byId.get(id).term).join(' → '),
+      ...node.links.map(l=>Graph.kinds[l.kind]+' · '+l.term+' · '+l.id+(l.question?' · '+l.question:''))].join('\n');
+    const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty();
+    const result=index.study(id,p), relations=index.related(id);
+    if (v.json) return pretty({...result,relations,node});
+    const r=result.entry;
+    return ['# '+r.term+' · '+r.context,node.path.join(' / ')+' · '+node.summary, ...result.tasks.map((t,i)=>
+      '- ['+(i<result.done?'x':' ')+'] '+t.title+' · '+t.task+' '+t.check+
+      (t.compareWith?'\n  - '+t.compareWith.term+' · '+t.compareWith.definition+' ('+t.compareWith.url+')':'')),
+      '',r.definition,r.title+' · '+r.credit+' '+r.url+' · '+r.licenseUrl].join('\n');
+  }
   if (cmd === 'find') {
     const rows=db.reference.search(query,12).map(({section,...r})=>r);
     return v.json ? pretty(rows) : rows.map(r=>r.id+' · '+r.chapter+' / '+r.title).join('\n') || 'No reference match';
@@ -147,14 +188,28 @@ async function run(args) {
       const o = Library.outline(db,query,v.topic,v.type);
       const matches=db.reference.search(query,4);
       const readings=matches.map(({section,...r})=>r);
+      const entries=db.reference.concepts.exact(query);
       const recommendation=db.reference.recommend(query,matches);
+      const concepts=entries.map(({id,term,title,context})=>({id,term,title,context}));
       const r=recommendation;
       const start=r ? '## Suggested exercise · OpenStax / '+r.book+' / '+r.title+'\n\n'+r.why+'\n\n'+r.task+
         '\n\nOpen the section with \x60node hko.js read '+r.id+'\x60.' :
         'No close exercise found. Name one specific outcome and a subject, or use prompt to draft a path.';
-      if (cmd==='next') return v.json ? pretty(recommendation) : start;
-      return v.json ? pretty({status:'outline', ...o,readings,recommendation}) :
-        'No authored path matched.\n\n' + start + '\n\n' + Library.worksheet(o) +
+      const list=concepts.length ? '\n\n## Study a concept\n\n'+concepts.map(c=>
+        '- '+c.term+' · '+c.title+' / '+c.context+' · '+ '\x60node hko.js study '+c.id+'\x60').join('\n') : '';
+      let suggested=recommendation, intro=start;
+      if (!recommendation && entries.length) {
+        intro='Choose a meaning to practice from its source.';
+        if (entries.length===1) {
+          const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty();
+          const s=db.reference.concepts.study(entries[0].id,p);
+          suggested=s.next ? {kind:'concept',id:s.entry.id,title:s.entry.term,task:s.next.task,url:s.entry.url} : null;
+          intro=s.next ? s.next.task : 'You have completed this concept check.';
+        }
+      }
+      if (cmd==='next') return v.json ? pretty(suggested) : intro+list;
+      return v.json ? pretty({status:'outline', ...o,readings,concepts,recommendation:suggested}) :
+        'No authored path matched.\n\n' + intro + list + '\n\n' + Library.worksheet(o) +
         (readings.length ? '\n## Possible reading in the local library\n\n'+readings.map(r=>
           '- ['+r.title+']('+r.url+') · \x60node hko.js read '+r.id+'\x60').join('\n') : '');
     }

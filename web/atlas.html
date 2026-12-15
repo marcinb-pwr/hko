@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HKO · The knowledge atlas</title>
+<meta name="description" content="Explore connections between @@TERMS@@ terms. Follow prerequisites, compare definitions and find your next learning step.">
+<link rel="stylesheet" href="web/atlas.css">
+<script defer src="web/atlas.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./" aria-label="HKO home">
+<svg width="43" height="33" viewBox="-6 -6 54 37" stroke="#77ddc2" stroke-width="3" fill="#77ddc2" aria-hidden="true"><path d="M0 0L42 25V0L0 25Z" fill="none"/>
+<circle r="5"/><circle cx="42" cy="25" r="5"/><circle cx="42" r="5"/><circle cy="25" r="5"/><circle cx="21" cy="12.5" r="6" fill="#edab71" stroke="none"/></svg>HKO</a>
+<nav><a href="#guide">How it works</a><a href="https://github.com/marcinb-pwr/hko">GitHub</a><a class="launch" href="HKO.html">Open HKO →</a></nav>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="intro">
+<p class="kicker"><i></i> Human Knowledge Organizer</p>
+<h1>The knowledge<br><em>atlas</em></h1>
+<p class="introtext">Explore how ideas connect across fields. Pick a concept to see what it depends on and what you can learn next.</p>
+<form id="search" role="search">
+<input id="query" type="search" autocomplete="off" maxlength="160" placeholder="Find a concept or ask a question" aria-label="Find a concept or ask a question">
+<button class="submit" aria-label="Search">→</button>
+</form>
+<div class="suggestions"><span>Try</span><button data-try="violin">Violin</button><button data-try="kinetic energy">Kinetic energy</button><button data-try="memory">Memory</button></div>
+<div class="numbers"><div><strong>@@TERMS@@</strong>Terms</div><div><strong>@@LINKS@@</strong>Links</div><div><strong>@@SOURCES@@</strong>Sources</div></div>
+</div>
+<div class="stage">
+<svg id="map" viewBox="0 0 768 640" role="group" aria-label="Interactive diagram of connections across thirteen knowledge fields">@@MAP@@</svg>
+<div class="caption"><span id="hint">Select a field to explore its concepts</span><button id="reset" hidden>All fields ×</button></div>
+</div>
+</section>
+<section class="wrap explore" id="explore" hidden>
+<div class="topline"><div><p class="kicker" id="results-label"></p><h2 id="heading" tabindex="-1"></h2></div><button id="close">Back to atlas ↑</button></div>
+<div id="results" aria-live="polite"></div>
+</section>
+<section class="guide" id="guide"><div class="wrap">
+<p class="kicker">Reading the map</p><h2>One idea, several ways in.</h2>
+<div class="columns"><div><b>01</b><h3>Choose a meaning</h3><p>Each field counts definitions. The same word can appear in several fields. “Memory” in psychology and computing leads to different exercises.</p></div>
+<div><b>02</b><h3>Trace a dependency</h3><p>Depth starts at zero for a mapped foundation and increases along the longest prerequisite chain. Estimates and gaps are marked.</p></div>
+<div><b>03</b><h3>Cross a boundary</h3><p>More strands connect fields with more links. A violin leads to the physics of sound. You can explore that connection at any time.</p></div></div>
+<img src="assets/depth.svg" alt="The violin path goes from musical instrument to stringed instrument, bowed stringed instrument and violin. Sound is a cross-field exercise." loading="lazy">
+<a class="cta" href="HKO.html">Start learning in HKO →</a>
+</div></section>
+</main>
+<footer class="wrap bar"><span>HKO · Your study progress stays in this browser.</span><a href="https://github.com/marcinb-pwr/hko/blob/main/docs/SOURCES.md">Sources and credits →</a></footer>
+<script id="index" type="application/json">@@DATA@@</script>
+</body></html>

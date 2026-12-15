@@ -1,0 +1,51 @@
+{
+  "sources": {
+    "oewn": {
+      "id": "oewn",
+      "title": "Open English Wordnet 2026",
+      "provider": "Open English Wordnet",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://en-word.net/downloads/english-wordnet-2026.xml.gz",
+      "credit": "McCrae, Rademaker, Bond, Rudnicka, Fellbaum and the Open English Wordnet community, derived from Princeton WordNet. Selected noun senses, synonyms and broader terms."
+    },
+    "eia": {
+      "id": "eia",
+      "title": "Energy Glossary",
+      "provider": "U.S. Energy Information Administration",
+      "license": "US-Public-Domain",
+      "licenseUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "source": "https://www.eia.gov/tools/glossary/",
+      "credit": "U.S. Energy Information Administration, Glossary, accessed 2026-12-15. Selected text with whitespace and markup normalized. No endorsement implied."
+    }
+  },
+  "sha256": {
+    "oewn.xml.gz": "4be64823834af267cb311995bcd46fca7a64f1c7d5b5f21c3fd747f78b861c5c",
+    "eia/A.html": "3f6cb0ab9413c60407f797a2c6a72573b12db41dae3458b5cbbec8b79532d924",
+    "eia/B.html": "9b4a22372398af9113bed80e356578e8f5acf22697b163aa080ac0f4dbaf1dfb",
+    "eia/C.html": "20f2a4815dd795c3c2d1c52b3a671fd622b76ed974d59feae36150fc610b094c",
+    "eia/D.html": "0dff47d496e6fda07d2f4d2db57a38656ff5234f366cc186dbc8f46a53420ce5",
+    "eia/E.html": "218f1d3d2121f7acc715467441ae287e63de882a54f557646356b5ae29998de0",
+    "eia/F.html": "0b6d703b74d45f6d574708e3830d79680517772f84e9c183874c85ccb4fdb217",
+    "eia/G.html": "aa10cb248fb2015d6c3872d266052d2b65b0a1dda39836b4d6673f4c0a5fb9b5",
+    "eia/H.html": "311a5b101e4a3a8228e6cbbcf36814df5ed449292bfc74589aa1dce2256e30fd",
+    "eia/I.html": "48de12e8d3bafbdbe80ba8b203ede3cc3f6c75add3c0dd40c78c685459a07175",
+    "eia/J.html": "47b813fcddb963f84ed8be514f7c4ffe0e24fe551b44f848097d277286ca991c",
+    "eia/K.html": "feb17b3c87f56f3af89da86fa0363b74b143de82e953a9a4937aab1ab1fd2de4",
+    "eia/L.html": "4d70a3524369c26c83fc4176e591dd3c5bdfd38cd4d29a080e57f3917dbcb6d2",
+    "eia/M.html": "92bf5e30a92b6801e6937fc76f29d5a0dfce7a20dd98efb676358dc52c2ae454",
+    "eia/N.html": "64ba907ddcf5965198d5b4c109390db90a442ba8596dc2f4f33b9e5708633001",
+    "eia/O.html": "0442607661b273ad4e0498327246fc981963a3be274a144d1ca953ec66c727fd",
+    "eia/P.html": "d13f5ff91485cc6bbfa91de1c0046ec2adbfb299563cbbce32a42b0c88554c61",
+    "eia/Q.html": "6b82b97090a69a51d1a9059d2270166bf396ebf9b7078d44ac6974707a950abe",
+    "eia/R.html": "2a94b2b362a12036e9e3a3946ecc7920f0c5a10636180f5d6a4d3e3abfb893ab",
+    "eia/S.html": "0adc03d3cf95df3b807e52864b82f719b54bb40a5eb5ac10fc0a73f18c91a8e5",
+    "eia/T.html": "13df922048b0b512f082270b663139dc77b5c6974b2f91ae058a1b67507e2dd7",
+    "eia/U.html": "9761e761a7daa7ad1d7575c66930572a7156f18eca856a30119c0b383e179228",
+    "eia/V.html": "9927ead67afeb11b30431c45dcb305355c5de347ebe4e3dbe62c656f89cdbf89",
+    "eia/W.html": "9147d36401dee3758587d5a8e6e8a0bb12e4a8bf31be7a484e7b4928fe4cb9a4",
+    "eia/X.html": "95240e79326d56e1d261bc22730827d8c6135dbd6e1ee1075535c8bbafac8474",
+    "eia/Y.html": "70b467aa40d711eec9ae5ca88da174f8c08b2a4c9c1a1fd6708b0811ee2241dd",
+    "eia/Z.html": "152b477ef4ef139360caea93c7e4e1388294a8012e1b9a8ce152fe752d2c5980"
+  }
+}

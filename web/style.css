@@ -123,3 +123,25 @@ a,button,li,h1,h2,h3,p,summary{overflow-wrap:anywhere}
 }
 
 @media(max-width:390px){.brand svg{display:none}nav button,nav button.plain{font-size:12px;padding:8px 6px}}
+.term-link{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;border-top:1px solid var(--line);border-radius:0;padding:13px 4px;gap:12px}
+.term-link>span:last-child{white-space:nowrap;color:var(--green)}
+.term-link small{display:block;font-weight:400;margin-top:3px}
+.term-list .spread{margin-bottom:12px}
+.stages{display:flex;gap:6px;flex-wrap:wrap}
+.stages span{padding:7px 10px;border-radius:8px;font-size:13px;background:var(--paper);color:var(--muted)}
+.stages .current{background:var(--green);color:white}
+.stages .finished{background:var(--mint);color:var(--green)}
+.tutor{padding:14px;background:var(--mint);border-radius:10px}
+.tutor label{display:block}
+.reply{white-space:pre-wrap;overflow-wrap:anywhere}
+.reply .small{margin-top:12px}
+.reply:empty{display:none}
+@media(max-width:450px){.stages span{padding:6px 7px;font-size:12px}}
+.graph{font-size:14px;padding:14px 16px;background:#f2f6f1;border-radius:12px}
+.graph>p+*,.graph .edge{margin-top:9px}
+.graph .edge{padding-top:10px;border-top:1px solid #d2ded2}
+.graph .edge small{display:block}
+.graph .edge p{margin:4px 0}
+.graph .trail{line-height:1.75;color:var(--green)}
+.graph .toplink{padding:1px;text-underline-offset:3px}
+.term-link small+small{font-size:12px;color:#32604d;margin-top:3px}

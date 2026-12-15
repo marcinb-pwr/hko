@@ -10,13 +10,13 @@ HKO succeeds if a learner can attempt an appropriate task, see what is missing a
 | Source book | Slug and pinned commit | A particular edition with credit, license and primary domain. |
 | Chapter | Book slug and chapter ID | Source grouping in book order. |
 | Section | Book slug and original module ID, such as `astronomy-2e/m59789` | Objectives, summary or excerpt, definitions and practice material. |
-| Concept | Section ID and local concept ID | One contextual definition. A term can appear with different meanings in different disciplines. |
+| Concept | Unique source entry ID | One contextual definition. A term can appear with different meanings in different disciplines. |
 | Source question | Section ID and local question ID | A question with a written answer or a single correct option from the book. |
 | Skill | Stable lowercase ID | One observable act, micro-lesson, diagnostic, pass criterion and sources. |
 | Goal | Stable lowercase ID | One interpretation of a question, its scope, aliases and five cumulative sets of targets. |
 | Learner evidence | Local profile and skill ID | Status, evidence time, optional notes, quiz history flags, suggested prerequisite IDs and latest usefulness rating. |
 
-Use the [reference schema](../schema/book.schema.json), [learning pack schema](../schema/pack.schema.json) and [profile schema](../schema/profile.schema.json). The JSON files are the materialized data. The in-memory maps, book search index and compressed browser copy can all be rebuilt. No external graph database is required.
+Use the [book schema](../schema/book.schema.json), [reference schema](../schema/reference.schema.json), [learning pack schema](../schema/pack.schema.json) and [profile schema](../schema/profile.schema.json). The JSON files are the materialized data. The in-memory maps, book search index and compressed browser copy can all be rebuilt. No external graph database is required.
 
 ### Three different relationships
 
@@ -37,6 +37,36 @@ flowchart LR
 ```
 
 The example shows the graph after a learner challenges one inference. The next session includes atom tracking again. Reopening that skill leaves evidence on the other skills intact.
+
+## The concept graph
+
+A [directory entry](../data/concepts.jsonl) groups definition IDs by normalized term. Normalization supports lookup, including case and punctuation variants. A **node** represents one source meaning. The [JSON Lines files](../data/graph/) are split by top-level field. Each line follows the [node schema](../schema/node.schema.json). Look up a node with `node hko.js graph violin --json` and see its source and exercise with `node hko.js study violin --json`. Pass an ID instead of a term to select a particular sense.
+
+| Attribute | How to interpret it |
+|---|---|
+| `id`, `term` | Stable source locator and display label. OpenStax combines book, module and local concept IDs. Additional references use prefixed entry IDs. |
+| `domain` | Primary field ID from the [hierarchy](../data/packs/fields.json). [Classification](../data/classification.json) assigns every book chapter a field and allows entry-level overrides. Reference entries carry their own fields. |
+| `requires` | IDs of explicitly mapped conceptual prerequisites. An author records them in [dependencies](../data/dependencies.json). These are independent of assessed skills. |
+| `suggested` | Candidate study dependencies. The builder proposes a broader term for a comparison task or terms from early in the definition in the same field. Cyclic suggestions are removed. |
+| `depth`, `basis` | Number of dependency steps and how the number was obtained. An absent mapping can leave depth unknown. |
+| `links` | Directed pairs of relationship and destination ID. The builder retains one relationship per target, with explicit prerequisites first. Reverse lookups are derived. |
+
+### Computing depth
+
+The value belongs to the source meaning and remains the same for every learner. An explicitly declared starting point has `depth = 0` and `basis = foundation`. Otherwise take one plus the largest depth among its dependencies. Use `mapped` for explicit chains. Use `estimate` if a suggestion leads back to a known starting point. Use `minimum` if a proposed chain reaches a meaning with unknown prerequisites. That number counts visible steps, provisionally treating an unknown end as zero. It is a lower bound **conditional on the proposed edges being correct**. An unmapped node with no proposed prerequisites has `depth = null` and `basis = unknown`. No depth measures intelligence, grade, learning time or personal mastery.
+
+![A mapped depth of three for violin and a separate link to sound](../assets/depth.svg)
+
+For skills the same longest-chain rule applies, taking the minimum depth within each group of valid alternatives before taking the maximum across groups. A learner may follow a different valid route using their own evidence. The five outcomes for a goal specify what the learner wants to accomplish.
+
+### Reviewing a new connection
+
+1. Check the definition in its original source. Resolve ambiguous terms first. Look at [memory in two domains](https://marcinb-pwr.github.io/hko/#search=memory). Correct an exceptional entry in `classification.entries` when its chapter is too broad.
+2. Ask whether the learner could explain the target without the candidate prerequisite. If they could, choose a reading, comparison or application. For an explicit dependency, add the target and its parents to `data/dependencies.json`. Use an empty list only for an intentional starting point.
+3. Inspect the kind. `broader` and `narrower` record lexical relations. `mentions`, `same-label`, `same-section`, `same-chapter` and `referenced-by` help discovery. `compare` points to a [worked source pair](../data/comparisons.json). An `application` uses an [exercise shared by a field](../data/bridges.json). A generic exercise or automatic mention can be a poor fit for a particular entry. Test it with concrete examples before using it as a lesson.
+4. Run `npm run refresh` and `node --test`. The [builder](../scripts/connect.js) and [validator](../lib/graph.js) check target IDs, prerequisites, depth and links. Review the diff, the generated atlas and the study task. Link coverage is a structural check. It cannot verify the relevance of every connection.
+
+Self-assessed concept practice stores a stage from one to three in `profile.study[entryId]`. Recall the idea, distinguish it from a neighbor, then apply it to a new case. Other senses of the word keep their own progress. Completing a practice sequence leaves the skill evidence unchanged.
 
 ## How to author a path for an unfamiliar X
 
@@ -109,7 +139,7 @@ The `next` command returns just the recommended activity. Add `--json` for its o
 - Keep the same skill ID only while the meaning and pass standard stay stable. Assign a new ID when the assessed performance changes. Use topic-specific IDs to avoid collisions between separate drafts. Evidence is local to one browser profile and is not isolated between people sharing it.
 - Screen both the question and the resulting material. Exclude explicit sexual content and operational help for harm or illegal activity. Keep protective, historical or ethical education at an appropriate level. A keyword filter is incomplete, especially outside English. Do not deploy the local demo as an unattended child-facing service.
 - For medicine, finance or law, distinguish educational scenarios from individual advice. For unresolved research, require the learner to distinguish measurement, assumptions and unresolved engineering. Identify what evidence would change a conclusion.
-- Check every source against its claim. Work the numerical examples. Confirm that at least one novice and one experienced learner can reach a sensible next task. Look for an unnecessary prerequisite and a missing bridge between subjects. Record corrections and rerun `node hko.js validate`, `node hko.js build`, `node scripts/catalog.js` and `node --test`.
+- Check every source against its claim. Work the numerical examples. Confirm that at least one novice and one experienced learner can reach a sensible next task. Look for an unnecessary prerequisite and a missing bridge between subjects. Record corrections and rerun `node hko.js validate`, `npm run refresh` and `node --test`.
 
 ## What the earlier experiment taught us
 

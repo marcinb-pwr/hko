@@ -1,0 +1,799 @@
+{
+  "chemistry-2e-m68674-0f82aca66af9": [],
+  "astronomy-2e-m59776-4084a32b9bba": [],
+  "chemistry-2e-m68667-4084a32b9bba": [],
+  "physics-m54138-4084a32b9bba": [],
+  "physics-m54108-5a452459503b": [],
+  "university-physics-volume-1-m58282-5a452459503b": [],
+  "physics-m54135-32500d7500ce": [],
+  "university-physics-volume-1-m58295-32500d7500ce": [],
+  "physics-m54271-381cfb6e1e42": [],
+  "chemistry-2e-m68724-381cfb6e1e42": [],
+  "physics-m54287-b314ae60cb74": [],
+  "university-physics-volume-2-m58412-a6d8fc33990e": [],
+  "prealgebra-2e-m81326-49387897bee2": [],
+  "prealgebra-2e-m81332-4a91ee5f0106": [],
+  "oewn-00873254-n": [],
+  "oewn-00872590-n": [],
+  "prealgebra-2e-m81244-09f5ffef2830": [],
+  "prealgebra-2e-m81245-69ea741e98fd": [],
+  "prealgebra-2e-m81303-c549779d79e5": [],
+  "college-algebra-2e-m51239-3b325109deb0": [],
+  "introductory-statistics-2e-m46942-4e80abb5b146": [],
+  "introductory-statistics-2e-m46909-5b828861aec1": [],
+  "introductory-statistics-2e-m46882-16b6668d9831": [],
+  "principles-economics-3e-m63601-683b531f41ec": [],
+  "principles-economics-3e-m63580-c3c00aafd4e6": [],
+  "principles-economics-3e-m63584-e4d693d24e64": [],
+  "principles-finance-m00047-828408e40d4f": [],
+  "principles-economics-3e-m63713-d59386e0ae43": [],
+  "introduction-business-m67761-74f63d2e2712": [],
+  "entrepreneurship-m71157-8bf729ffe074": [],
+  "principles-economics-3e-m63679-d2b36292639e": [],
+  "principles-economics-3e-m63679-562faa65e991": [],
+  "principles-economics-3e-m63862-2c6ef0f0d0e4": [],
+  "psychology-2e-m82206-a4ef304ba42a": [],
+  "psychology-2e-m82199-edd95740e339": [],
+  "biology-2e-m66699-08bf2418cca9": [],
+  "psychology-2e-m82162-f054cfcb3f1c": [],
+  "psychology-2e-m82192-595f053100ff": [],
+  "astronomy-2e-m59770-cb5815fe5c3c": [],
+  "oewn-09467004-n": [],
+  "biology-2e-m66701-570dd38dc5ba": [],
+  "oewn-03806455-n": [],
+  "oewn-03086983-n": [],
+  "psychology-2e-m82207-b1eb2ec8ac9f": [],
+  "oewn-05855965-n": [],
+  "introduction-philosophy-m00028-7ca7e06b7809": [],
+  "introduction-philosophy-m00028-89db2ad881f2": [],
+  "introduction-sociology-3e-m90142-f1947f79fdfb": [],
+  "american-government-3e-m90378-ab5e9e376f95": [],
+  "introduction-political-science-m00003-4ba69735ca53": [],
+  "chemistry-2e-m68667-1bf521836de9": [],
+  "physics-m54057-1bf521836de9": [],
+  "oewn-11470244-n": [],
+  "physics-m54108-63e6ce93e1bc": [
+    "chemistry-2e-m68674-0f82aca66af9"
+  ],
+  "physics-m54108-dcd2d24e4ae9": [
+    "physics-m54108-5a452459503b"
+  ],
+  "university-physics-volume-1-m58282-dcd2d24e4ae9": [
+    "physics-m54108-5a452459503b"
+  ],
+  "physics-m54104-bbccb9c002d5": [
+    "physics-m54108-63e6ce93e1bc",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54104-7d2857159e30": [
+    "physics-m54108-dcd2d24e4ae9",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54094-8da078cc2a03": [
+    "physics-m54104-7d2857159e30",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54135-b8ed780f0b28": [
+    "physics-m54135-32500d7500ce"
+  ],
+  "physics-m54142-0844df8fee9e": [
+    "physics-m54138-4084a32b9bba",
+    "astronomy-2e-m59777-d4e3fc7b0477"
+  ],
+  "astronomy-2e-m59777-d4e3fc7b0477": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54135-32500d7500ce"
+  ],
+  "oewn-11484542-n": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54135-32500d7500ce"
+  ],
+  "astronomy-2e-m59775-4fa1a13ac468": [
+    "astronomy-2e-m59777-d4e3fc7b0477"
+  ],
+  "astronomy-2e-m59778-dc4b4e203f9d": [
+    "astronomy-2e-m59775-4fa1a13ac468"
+  ],
+  "university-physics-volume-1-m58318-446be308664e": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54104-7d2857159e30"
+  ],
+  "physics-m54271-00e13ed7af55": [
+    "physics-m54135-32500d7500ce",
+    "physics-m54108-dcd2d24e4ae9"
+  ],
+  "university-physics-volume-1-m58719-00e13ed7af55": [
+    "physics-m54135-32500d7500ce",
+    "physics-m54108-dcd2d24e4ae9"
+  ],
+  "oewn-11473837-n": [
+    "physics-m54135-32500d7500ce",
+    "physics-m54108-dcd2d24e4ae9"
+  ],
+  "physics-m54271-07d715edb696": [
+    "physics-m54271-00e13ed7af55",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "university-physics-volume-1-m58310-07d715edb696": [
+    "physics-m54271-00e13ed7af55",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "oewn-11473433-n": [
+    "physics-m54271-00e13ed7af55",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54271-a055e89869bd": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54104-bbccb9c002d5",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "university-physics-volume-1-m58308-a055e89869bd": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54104-bbccb9c002d5",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "eia-70511f715b19": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54104-bbccb9c002d5",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "oewn-11490892-n": [
+    "physics-m54138-4084a32b9bba",
+    "physics-m54104-bbccb9c002d5",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "physics-m54271-d8725eaff83f": [
+    "physics-m54271-381cfb6e1e42",
+    "physics-m54108-5a452459503b"
+  ],
+  "university-physics-volume-1-m58312-d8725eaff83f": [
+    "physics-m54271-381cfb6e1e42",
+    "physics-m54108-5a452459503b"
+  ],
+  "physics-m54271-a9560de39035": [
+    "physics-m54271-a055e89869bd",
+    "physics-m54271-d8725eaff83f"
+  ],
+  "university-physics-volume-1-m58314-a9560de39035": [
+    "physics-m54271-a055e89869bd",
+    "physics-m54271-d8725eaff83f"
+  ],
+  "physics-m54287-5a2a0ed9aa3a": [
+    "physics-m54271-381cfb6e1e42",
+    "physics-m54287-b314ae60cb74"
+  ],
+  "university-physics-volume-2-m58387-5a2a0ed9aa3a": [
+    "physics-m54271-381cfb6e1e42",
+    "physics-m54287-b314ae60cb74"
+  ],
+  "oewn-11486442-n": [
+    "physics-m54271-381cfb6e1e42",
+    "physics-m54287-b314ae60cb74"
+  ],
+  "physics-m54290-4cad17910bd7": [
+    "physics-m54287-5a2a0ed9aa3a"
+  ],
+  "university-physics-volume-2-m58389-4cad17910bd7": [
+    "physics-m54287-5a2a0ed9aa3a"
+  ],
+  "physics-m54290-db5e18d0a154": [
+    "physics-m54287-5a2a0ed9aa3a"
+  ],
+  "university-physics-volume-2-m58389-db5e18d0a154": [
+    "physics-m54287-5a2a0ed9aa3a"
+  ],
+  "physics-m54287-71a4ad695c49": [
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "chemistry-2e-m68750-b667446e6eb2": [
+    "physics-m54135-32500d7500ce",
+    "prealgebra-2e-m81332-4a91ee5f0106",
+    "oewn-00872590-n"
+  ],
+  "physics-m54305-b667446e6eb2": [
+    "physics-m54135-32500d7500ce",
+    "prealgebra-2e-m81332-4a91ee5f0106",
+    "oewn-00872590-n"
+  ],
+  "university-physics-volume-1-m58342-b667446e6eb2": [
+    "physics-m54135-32500d7500ce",
+    "prealgebra-2e-m81332-4a91ee5f0106",
+    "oewn-00872590-n"
+  ],
+  "university-physics-volume-1-m58353-b667446e6eb2": [
+    "physics-m54135-32500d7500ce",
+    "prealgebra-2e-m81332-4a91ee5f0106",
+    "oewn-00872590-n"
+  ],
+  "physics-m54314-4b125ec99a74": [
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "university-physics-volume-1-m58368-4b125ec99a74": [
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "physics-m54154-514cb13f6034": [
+    "physics-m54314-4b125ec99a74"
+  ],
+  "astronomy-2e-m59792-2e9089fefc7a": [
+    "physics-m54314-4b125ec99a74",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54154-2e9089fefc7a": [
+    "physics-m54314-4b125ec99a74",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54331-dd29442deca6": [
+    "physics-m54314-4b125ec99a74"
+  ],
+  "university-physics-volume-1-m58375-dd29442deca6": [
+    "physics-m54314-4b125ec99a74"
+  ],
+  "physics-m54333-4fea05be302d": [
+    "physics-m54314-4b125ec99a74",
+    "physics-m54108-dcd2d24e4ae9"
+  ],
+  "astronomy-2e-m59792-cbf73350941b": [
+    "physics-m54314-4b125ec99a74",
+    "chemistry-2e-m68674-0f82aca66af9"
+  ],
+  "physics-m54321-cbf73350941b": [
+    "physics-m54314-4b125ec99a74",
+    "chemistry-2e-m68674-0f82aca66af9"
+  ],
+  "university-physics-volume-1-m58368-cbf73350941b": [
+    "physics-m54314-4b125ec99a74",
+    "chemistry-2e-m68674-0f82aca66af9"
+  ],
+  "astronomy-2e-m59799-61b27e15e6ab": [
+    "astronomy-2e-m59792-2e9089fefc7a",
+    "physics-m54104-7d2857159e30"
+  ],
+  "physics-m54334-61b27e15e6ab": [
+    "astronomy-2e-m59792-2e9089fefc7a",
+    "physics-m54104-7d2857159e30"
+  ],
+  "university-physics-volume-1-m58381-61b27e15e6ab": [
+    "astronomy-2e-m59792-2e9089fefc7a",
+    "physics-m54104-7d2857159e30"
+  ],
+  "oewn-11533612-n": [
+    "astronomy-2e-m59792-2e9089fefc7a",
+    "physics-m54104-7d2857159e30"
+  ],
+  "physics-m54318-f30409c51a78": [
+    "physics-m54314-4b125ec99a74"
+  ],
+  "physics-m54318-3e0aa7edd444": [
+    "physics-m54314-4b125ec99a74"
+  ],
+  "physics-m54369-b767a98a02bc": [
+    "physics-m54314-4b125ec99a74"
+  ],
+  "physics-m54428-1d19f4967106": [
+    "physics-m54135-32500d7500ce",
+    "university-physics-volume-2-m58412-a6d8fc33990e"
+  ],
+  "university-physics-volume-2-m58722-1d19f4967106": [
+    "physics-m54135-32500d7500ce",
+    "university-physics-volume-2-m58412-a6d8fc33990e"
+  ],
+  "physics-m54426-918cd29e81cc": [
+    "physics-m54271-d8725eaff83f",
+    "university-physics-volume-2-m58412-a6d8fc33990e"
+  ],
+  "university-physics-volume-2-m58430-918cd29e81cc": [
+    "physics-m54271-d8725eaff83f",
+    "university-physics-volume-2-m58412-a6d8fc33990e"
+  ],
+  "university-physics-volume-2-m58430-01112e706d9e": [
+    "physics-m54426-918cd29e81cc"
+  ],
+  "eia-3bee108598c3": [
+    "physics-m54426-918cd29e81cc"
+  ],
+  "physics-m54437-e1a0b925fa3b": [
+    "university-physics-volume-2-m58412-a6d8fc33990e",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "eia-4b6cee37c9d0": [
+    "university-physics-volume-2-m58412-a6d8fc33990e",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m54599-fbe4a0869947": [
+    "physics-m54437-e1a0b925fa3b"
+  ],
+  "eia-3a3c20790135": [
+    "physics-m54437-e1a0b925fa3b"
+  ],
+  "physics-m54437-be970d090a9b": [
+    "physics-m54437-e1a0b925fa3b",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "oewn-11524062-n": [
+    "physics-m54437-e1a0b925fa3b",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "physics-m54446-bd20d7f1ba7a": [
+    "physics-m54271-381cfb6e1e42",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "eia-abbd64e0f7c2": [
+    "physics-m54271-381cfb6e1e42",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "physics-m63179-da38bb593bb3": [
+    "university-physics-volume-2-m58412-a6d8fc33990e",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "university-physics-volume-2-m58448-da38bb593bb3": [
+    "university-physics-volume-2-m58412-a6d8fc33990e",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "university-physics-volume-2-m58448-74badef58b2f": [
+    "physics-m63179-da38bb593bb3",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "oewn-11453660-n": [
+    "physics-m63179-da38bb593bb3",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "physics-m54437-306e696ae497": [
+    "physics-m54437-e1a0b925fa3b"
+  ],
+  "oewn-11444066-n": [
+    "physics-m54437-e1a0b925fa3b"
+  ],
+  "physics-m54437-373b8825da2e": [
+    "physics-m54437-e1a0b925fa3b"
+  ],
+  "oewn-11467249-n": [
+    "physics-m54437-e1a0b925fa3b"
+  ],
+  "university-physics-volume-2-m58658-fd237f3d1274": [
+    "physics-m54437-306e696ae497",
+    "university-physics-volume-2-m58430-01112e706d9e"
+  ],
+  "chemistry-2e-m68687-469dfc0b18c7": [
+    "chemistry-2e-m68667-1bf521836de9"
+  ],
+  "chemistry-2e-m68687-37e1d3b95593": [
+    "chemistry-2e-m68667-1bf521836de9"
+  ],
+  "chemistry-2e-m68687-88b1deea6a18": [
+    "chemistry-2e-m68667-1bf521836de9"
+  ],
+  "chemistry-2e-m68692-d6806158f753": [
+    "chemistry-2e-m68667-1bf521836de9",
+    "university-physics-volume-2-m58412-a6d8fc33990e"
+  ],
+  "physics-m54580-1b046c85ff06": [
+    "chemistry-2e-m68687-469dfc0b18c7"
+  ],
+  "astronomy-2e-m59794-3baac24f680c": [
+    "physics-m54580-1b046c85ff06",
+    "chemistry-2e-m68687-37e1d3b95593"
+  ],
+  "physics-m54580-3baac24f680c": [
+    "physics-m54580-1b046c85ff06",
+    "chemistry-2e-m68687-37e1d3b95593"
+  ],
+  "chemistry-2e-m68667-445929267209": [
+    "chemistry-2e-m68667-1bf521836de9"
+  ],
+  "chemistry-2e-m68667-cd282cd375dc": [
+    "chemistry-2e-m68667-1bf521836de9"
+  ],
+  "chemistry-2e-m68667-ee0df97cece4": [
+    "chemistry-2e-m68667-445929267209"
+  ],
+  "chemistry-2e-m68696-a2b03eba8d12": [
+    "chemistry-2e-m68692-d6806158f753"
+  ],
+  "chemistry-2e-m68696-64149f4e584c": [
+    "chemistry-2e-m68687-88b1deea6a18",
+    "chemistry-2e-m68667-1bf521836de9"
+  ],
+  "oewn-13888765-n": [
+    "prealgebra-2e-m81326-49387897bee2"
+  ],
+  "prealgebra-2e-m81326-0a3f13c673af": [
+    "oewn-13888765-n"
+  ],
+  "oewn-13901977-n": [
+    "oewn-13888765-n"
+  ],
+  "prealgebra-2e-m81332-42dc5d1744b5": [
+    "prealgebra-2e-m81326-0a3f13c673af"
+  ],
+  "oewn-13902604-n": [
+    "prealgebra-2e-m81326-0a3f13c673af"
+  ],
+  "prealgebra-2e-m81332-32dfed947e8b": [
+    "oewn-13888765-n",
+    "prealgebra-2e-m81326-49387897bee2"
+  ],
+  "oewn-13906003-n": [
+    "oewn-13888765-n",
+    "prealgebra-2e-m81326-49387897bee2"
+  ],
+  "oewn-13901273-n": [
+    "prealgebra-2e-m81332-32dfed947e8b"
+  ],
+  "college-algebra-2e-m51239-edfc47701c05": [
+    "college-algebra-2e-m51239-3b325109deb0"
+  ],
+  "prealgebra-2e-m81268-edfc47701c05": [
+    "college-algebra-2e-m51239-3b325109deb0"
+  ],
+  "college-algebra-2e-m51261-78f9ac018e55": [
+    "college-algebra-2e-m51239-3b325109deb0"
+  ],
+  "oewn-13806028-n": [
+    "college-algebra-2e-m51239-3b325109deb0"
+  ],
+  "college-algebra-2e-m51253-fb1acd449622": [
+    "prealgebra-2e-m81303-c549779d79e5",
+    "prealgebra-2e-m81245-69ea741e98fd"
+  ],
+  "college-algebra-2e-m51270-2707c967d39b": [
+    "college-algebra-2e-m51261-78f9ac018e55",
+    "college-algebra-2e-m51253-fb1acd449622"
+  ],
+  "oewn-92436704-n": [
+    "college-algebra-2e-m51261-78f9ac018e55",
+    "college-algebra-2e-m51253-fb1acd449622"
+  ],
+  "college-algebra-2e-m51253-9c0b85d6954b": [
+    "college-algebra-2e-m51239-edfc47701c05"
+  ],
+  "college-algebra-2e-m51246-61890d2331f4": [
+    "college-algebra-2e-m51239-3b325109deb0"
+  ],
+  "college-algebra-2e-m51256-0172d5f04122": [
+    "college-algebra-2e-m51239-edfc47701c05",
+    "college-algebra-2e-m51246-61890d2331f4"
+  ],
+  "introductory-statistics-2e-m46909-b38ae2c5b845": [
+    "prealgebra-2e-m81244-09f5ffef2830",
+    "oewn-00872590-n"
+  ],
+  "introductory-statistics-2e-m46928-5e23ec6a300d": [
+    "introductory-statistics-2e-m46882-16b6668d9831"
+  ],
+  "prealgebra-2e-m81302-e642b12901a6": [
+    "introductory-statistics-2e-m46882-16b6668d9831"
+  ],
+  "principles-finance-m00078-e642b12901a6": [
+    "introductory-statistics-2e-m46882-16b6668d9831"
+  ],
+  "principles-marketing-m00036-e642b12901a6": [
+    "introductory-statistics-2e-m46882-16b6668d9831"
+  ],
+  "principles-finance-m00079-7c0766a4cdd8": [
+    "introductory-statistics-2e-m46909-b38ae2c5b845",
+    "prealgebra-2e-m81245-69ea741e98fd"
+  ],
+  "introductory-statistics-2e-m46922-9166847fad21": [
+    "principles-finance-m00079-7c0766a4cdd8"
+  ],
+  "principles-finance-m00079-366b910bc6d0": [
+    "principles-finance-m00079-7c0766a4cdd8"
+  ],
+  "college-algebra-2e-m49450-6475fefaf43c": [
+    "introductory-statistics-2e-m46942-4e80abb5b146"
+  ],
+  "introductory-statistics-2e-m46942-70840993dc73": [
+    "introductory-statistics-2e-m46942-4e80abb5b146"
+  ],
+  "college-algebra-2e-m49450-b8e1f80bd70a": [
+    "college-algebra-2e-m49450-6475fefaf43c"
+  ],
+  "introductory-statistics-2e-m46942-4e1f49a9c8ae": [
+    "college-algebra-2e-m49450-6475fefaf43c"
+  ],
+  "college-algebra-2e-m49450-3955f8fd92cd": [
+    "college-algebra-2e-m49450-b8e1f80bd70a",
+    "introductory-statistics-2e-m46942-4e80abb5b146"
+  ],
+  "introductory-statistics-2e-m46909-9c9be01ba212": [
+    "college-algebra-2e-m49450-b8e1f80bd70a",
+    "introductory-statistics-2e-m46942-4e80abb5b146"
+  ],
+  "entrepreneurship-m71150-af2bdbe1aa9b": [
+    "introductory-statistics-2e-m46909-5b828861aec1"
+  ],
+  "introductory-statistics-2e-m46909-95a2f1edb08a": [
+    "introductory-statistics-2e-m46909-5b828861aec1"
+  ],
+  "introductory-statistics-2e-m46909-855c126e96f9": [
+    "introductory-statistics-2e-m46909-95a2f1edb08a"
+  ],
+  "introductory-statistics-2e-m46909-dd066ec1bf1d": [
+    "introductory-statistics-2e-m46909-5b828861aec1"
+  ],
+  "introduction-philosophy-m00059-6faad6ac90a0": [
+    "principles-economics-3e-m63580-c3c00aafd4e6"
+  ],
+  "principles-economics-3e-m63594-1b7bbb8854d4": [
+    "principles-economics-3e-m63580-c3c00aafd4e6"
+  ],
+  "principles-finance-m00050-1b7bbb8854d4": [
+    "principles-economics-3e-m63580-c3c00aafd4e6"
+  ],
+  "principles-finance-m00121-1b7bbb8854d4": [
+    "principles-economics-3e-m63580-c3c00aafd4e6"
+  ],
+  "introduction-business-m67636-dffc177fd0bb": [
+    "principles-economics-3e-m63584-e4d693d24e64",
+    "principles-economics-3e-m63601-683b531f41ec"
+  ],
+  "introduction-business-m67636-f30dfe1cfb6d": [
+    "principles-economics-3e-m63584-e4d693d24e64",
+    "principles-economics-3e-m63601-683b531f41ec"
+  ],
+  "principles-economics-3e-m63601-5132dbe5b932": [
+    "introduction-business-m67636-dffc177fd0bb"
+  ],
+  "principles-economics-3e-m63601-a433f11a8953": [
+    "introduction-business-m67636-f30dfe1cfb6d"
+  ],
+  "introduction-business-m67636-43136a6b3dca": [
+    "introduction-business-m67636-dffc177fd0bb",
+    "introduction-business-m67636-f30dfe1cfb6d"
+  ],
+  "principles-economics-3e-m63601-43136a6b3dca": [
+    "introduction-business-m67636-dffc177fd0bb",
+    "introduction-business-m67636-f30dfe1cfb6d"
+  ],
+  "principles-economics-3e-m63916-5ff40de774f0": [
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "principles-economics-3e-m63916-04174cd0d1f7": [
+    "principles-economics-3e-m63916-5ff40de774f0",
+    "principles-economics-3e-m63601-5132dbe5b932",
+    "principles-economics-3e-m63601-683b531f41ec"
+  ],
+  "principles-economics-3e-m63679-15b876237e84": [
+    "principles-economics-3e-m63679-562faa65e991",
+    "principles-economics-3e-m63679-d2b36292639e"
+  ],
+  "introduction-business-m67639-371f7e422380": [
+    "principles-economics-3e-m63601-683b531f41ec"
+  ],
+  "principles-marketing-m00076-e664e830e376": [
+    "principles-economics-3e-m63601-683b531f41ec"
+  ],
+  "introduction-business-m67639-d23be8d11414": [
+    "principles-marketing-m00076-e664e830e376",
+    "principles-economics-3e-m63679-15b876237e84"
+  ],
+  "eia-8b415b037863": [
+    "principles-marketing-m00076-e664e830e376",
+    "principles-economics-3e-m63679-15b876237e84"
+  ],
+  "principles-economics-3e-m63597-cf8322b96839": [
+    "principles-finance-m00047-828408e40d4f",
+    "prealgebra-2e-m81303-c549779d79e5"
+  ],
+  "college-algebra-2e-m49361-62ca5125ebd2": [
+    "principles-economics-3e-m63597-cf8322b96839"
+  ],
+  "principles-economics-3e-m63863-62ca5125ebd2": [
+    "principles-economics-3e-m63597-cf8322b96839"
+  ],
+  "principles-finance-m00058-9222f7df28d0": [
+    "college-algebra-2e-m49361-62ca5125ebd2"
+  ],
+  "principles-finance-m00050-3661aa030cd5": [
+    "principles-economics-3e-m63597-cf8322b96839"
+  ],
+  "principles-finance-m00058-bdae62547cb0": [
+    "principles-finance-m00058-9222f7df28d0",
+    "principles-finance-m00050-3661aa030cd5"
+  ],
+  "introduction-business-m67762-deba85ac9a19": [
+    "entrepreneurship-m71157-8bf729ffe074"
+  ],
+  "principles-finance-m00032-deba85ac9a19": [
+    "entrepreneurship-m71157-8bf729ffe074"
+  ],
+  "introduction-business-m67762-19e286a197c4": [
+    "introduction-business-m67761-74f63d2e2712"
+  ],
+  "principles-finance-m00032-19e286a197c4": [
+    "introduction-business-m67761-74f63d2e2712"
+  ],
+  "introduction-business-m67765-8db76e93a029": [
+    "introduction-business-m67762-deba85ac9a19",
+    "introduction-business-m67762-19e286a197c4",
+    "oewn-00872590-n"
+  ],
+  "principles-finance-m00042-8db76e93a029": [
+    "introduction-business-m67762-deba85ac9a19",
+    "introduction-business-m67762-19e286a197c4",
+    "oewn-00872590-n"
+  ],
+  "eia-4c9c5e635173": [
+    "introduction-business-m67762-deba85ac9a19",
+    "introduction-business-m67762-19e286a197c4",
+    "oewn-00872590-n"
+  ],
+  "principles-economics-3e-m63861-08c4242b5f58": [
+    "principles-economics-3e-m63713-d59386e0ae43"
+  ],
+  "principles-economics-3e-m63861-f21dea74d898": [
+    "principles-economics-3e-m63713-d59386e0ae43"
+  ],
+  "principles-finance-m00094-0e6a8e0b849e": [
+    "principles-economics-3e-m63713-d59386e0ae43"
+  ],
+  "principles-economics-3e-m63862-8c4b981006ce": [
+    "principles-finance-m00094-0e6a8e0b849e",
+    "principles-economics-3e-m63862-2c6ef0f0d0e4"
+  ],
+  "principles-finance-m00094-8c4b981006ce": [
+    "principles-finance-m00094-0e6a8e0b849e",
+    "principles-economics-3e-m63862-2c6ef0f0d0e4"
+  ],
+  "principles-economics-3e-m63850-3d3b5e8171bb": [
+    "principles-economics-3e-m63719-ab12699f27bd",
+    "principles-economics-3e-m64146-6d731a5ed145"
+  ],
+  "principles-economics-3e-m63719-ab12699f27bd": [],
+  "principles-economics-3e-m64146-6d731a5ed145": [],
+  "psychology-2e-m82206-e05eb8a4a255": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "oewn-06184139-n": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "lifespan-development-m00011-93b8edb0066d": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "psychology-2e-m82206-93b8edb0066d": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "oewn-06186038-n": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "psychology-2e-m82206-904b1fdcdeee": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "psychology-2e-m82206-2c52a7f126bc": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "psychology-2e-m82206-42e0313d8f0b": [
+    "psychology-2e-m82206-a4ef304ba42a"
+  ],
+  "psychology-2e-m82192-9327b46b590a": [
+    "psychology-2e-m82192-595f053100ff"
+  ],
+  "psychology-2e-m82213-c064fbca9d9d": [
+    "psychology-2e-m82213-e8424ea5339b",
+    "psychology-2e-m82213-49a25f9feefa",
+    "psychology-2e-m82213-6e51d6a3d90b"
+  ],
+  "psychology-2e-m82213-e8424ea5339b": [],
+  "psychology-2e-m82213-49a25f9feefa": [],
+  "psychology-2e-m82213-6e51d6a3d90b": [],
+  "lifespan-development-m00031-36c3576c3e1d": [
+    "psychology-2e-m82213-c064fbca9d9d"
+  ],
+  "psychology-2e-m82201-86032604836b": [
+    "biology-2e-m66699-08bf2418cca9"
+  ],
+  "psychology-2e-m82201-e9e2233d401d": [
+    "psychology-2e-m82201-86032604836b",
+    "psychology-2e-m82199-edd95740e339"
+  ],
+  "oewn-06578068-n": [
+    "oewn-03086983-n"
+  ],
+  "oewn-06581154-n": [
+    "oewn-03086983-n"
+  ],
+  "oewn-06580310-n": [
+    "oewn-06578068-n"
+  ],
+  "oewn-06585776-n": [
+    "oewn-06581154-n"
+  ],
+  "oewn-06588108-n": [
+    "oewn-06581154-n"
+  ],
+  "oewn-03749767-n": [
+    "oewn-03086983-n"
+  ],
+  "oewn-04059869-n": [
+    "oewn-03749767-n"
+  ],
+  "biology-2e-m66419-e5e72beb4e3c": [],
+  "oewn-11545095-n": [],
+  "biology-2e-m66419-10db699812d0": [
+    "biology-2e-m66419-e5e72beb4e3c"
+  ],
+  "biology-2e-m66419-2c4e580c1d49": [
+    "physics-m54287-5a2a0ed9aa3a"
+  ],
+  "eia-cf7241c723b6": [
+    "oewn-09467004-n",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "oewn-11530485-n": [
+    "oewn-09467004-n",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "eia-6e221942c9e4": [
+    "eia-cf7241c723b6"
+  ],
+  "oewn-11530115-n": [
+    "eia-cf7241c723b6"
+  ],
+  "astronomy-2e-m59828-97f64d5e8839": [
+    "eia-6e221942c9e4",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "astronomy-2e-m59989-97f64d5e8839": [
+    "eia-6e221942c9e4",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "eia-cc370a7ba99d": [
+    "eia-6e221942c9e4",
+    "physics-m54271-381cfb6e1e42"
+  ],
+  "biology-2e-m66701-c12e5cb36896": [
+    "biology-2e-m66701-570dd38dc5ba"
+  ],
+  "biology-2e-m66701-01a738908913": [
+    "biology-2e-m66701-c12e5cb36896"
+  ],
+  "oewn-04345614-n": [
+    "oewn-03806455-n"
+  ],
+  "oewn-02883788-n": [
+    "oewn-04345614-n"
+  ],
+  "oewn-04544161-n": [
+    "oewn-02883788-n"
+  ],
+  "oewn-03472449-n": [
+    "oewn-04345614-n"
+  ],
+  "oewn-02679420-n": [
+    "oewn-03472449-n"
+  ],
+  "oewn-03276921-n": [
+    "oewn-03472449-n"
+  ],
+  "introduction-philosophy-m00003-481da3a767b1": [
+    "introduction-philosophy-m00028-7ca7e06b7809",
+    "introduction-philosophy-m00028-89db2ad881f2"
+  ],
+  "introduction-philosophy-m00028-481da3a767b1": [
+    "introduction-philosophy-m00028-7ca7e06b7809",
+    "introduction-philosophy-m00028-89db2ad881f2"
+  ],
+  "introduction-philosophy-m00029-9c3050e867bf": [
+    "introduction-philosophy-m00028-481da3a767b1"
+  ],
+  "american-government-3e-m90378-5138a960e3e1": [
+    "american-government-3e-m90378-ab5e9e376f95"
+  ],
+  "introduction-political-science-m00002-5138a960e3e1": [
+    "american-government-3e-m90378-ab5e9e376f95"
+  ],
+  "american-government-3e-m90390-bbd84dc00640": [
+    "american-government-3e-m90378-ab5e9e376f95",
+    "introduction-political-science-m00003-4ba69735ca53"
+  ],
+  "introduction-political-science-m00074-bbd84dc00640": [
+    "american-government-3e-m90378-ab5e9e376f95",
+    "introduction-political-science-m00003-4ba69735ca53"
+  ],
+  "introduction-political-science-m00060-f7a8465f59c4": [
+    "introduction-political-science-m00003-4ba69735ca53"
+  ],
+  "introduction-sociology-3e-m90152-9e5e0d654783": [
+    "introduction-sociology-3e-m90142-f1947f79fdfb"
+  ]
+}

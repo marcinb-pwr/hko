@@ -221,7 +221,7 @@ test('all books resolve to pinned revisions, credits, well-formed records and us
 
 test('open-ended retrieval ranks the relevant section without creating prerequisite edges', async () => {
   const examples={'ocean tides':'Ocean Tides and the Moon','Python lists':'List basics',
-    'Newton’s second law':"Newton's Second Law of Motion",'photosynthesis':'Overview of Photosynthesis'};
+    'Newton’s second law':"Newton's Second Law",'photosynthesis':'Overview of Photosynthesis'};
   for (const [query,title] of Object.entries(examples)) assert.equal(db.reference.search(query)[0].title,title);
   assert.deepEqual(db.reference.search('fusion jazz'),[]);
   const plan=JSON.parse(await run(['plan','How do ocean tides work?','--json']));

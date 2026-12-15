@@ -150,6 +150,13 @@ def convert(directory, source):
         title = clean(sub.find('title'),240)
         if not title or re.search(r'\b(reproductive|viruses|virus|immunity|immune system|prokaryotes|infectious|microbial|nuclear physics|bacteria|virology|gene regulation|molecular cloning|genomes|DNA replication)\b',title,re.I):
             continue
+        if source['slug']=='chemistry-2e' and not re.search(
+                r'^(Essential Ideas|Atoms, Molecules, and Ions|Electronic Structure|Chemical Bonding|'
+                r'Advanced Theories of Covalent Bonding|Gases|Liquids and Solids|Thermochemistry|'
+                r'Solutions and Colloids|Fundamental Equilibrium Concepts|Thermodynamics|Acid-Base Equilibria)', title):
+            continue
+        if source['slug']=='lifespan-development' and re.search(r'Genetic|Prenatal|Death, Dying',title):
+            continue
         if source['slug']=='biology-2e' and not re.search(
                 r'Photosynthesis|Plant Form|Plant Nutrition|Animal Body|Nervous System|'
                 r'Endocrine System|Respiratory System|Circulatory System|Sensory Systems|'

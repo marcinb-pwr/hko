@@ -1,0 +1,3512 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-lifespan-development",
+  "commit": "1c853e96cf5bac32670eebfe3ce5fc9d288bdefe",
+  "date": "2024-10-08",
+  "slug": "lifespan-development",
+  "domain": "psychology",
+  "title": "Lifespan Development",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m00022",
+  "chapters": [
+    {
+      "id": "b8c51498ba19",
+      "title": "Lifespan Psychology and Developmental Theories",
+      "sections": [
+        {
+          "id": "m00017",
+          "title": "Psychology and Human Development",
+          "objectives": [
+            "Describe the differences, similarities, and intersections between the fields of psychology, lifespan development, and human development",
+            "Identify major questions of interest and topics of research within the field of lifespan development",
+            "Differentiate between the various domains within the field of lifespan development"
+          ],
+          "summary": "Lifespan development is a subfield of the discipline of psychology; human development adds a multidisciplinary approach to the study of the lifespan.",
+          "concepts": [
+            {
+              "id": "1fe289205936",
+              "term": "application",
+              "definition": "process of translating evidence-based research and ideas into practical solutions to influence and improve human life"
+            },
+            {
+              "id": "c00732758deb",
+              "term": "child study movement",
+              "definition": "social and historical consensus that combined several interests to focus the scientific community’s interest on child development"
+            },
+            {
+              "id": "2b9161b62bd3",
+              "term": "human development",
+              "definition": "scientific perspective that incorporates a multidisciplinary approach to understanding the development process"
+            },
+            {
+              "id": "46fff55ee080",
+              "term": "lifespan development",
+              "definition": "scientific study of growth, change and stability in humans from conception until death"
+            },
+            {
+              "id": "0f07765be28e",
+              "term": "maturation",
+              "definition": "growth and change in an individual based on underlying biological processes"
+            },
+            {
+              "id": "f054cfcb3f1c",
+              "term": "psychology",
+              "definition": "scientific study of the mind and all the behavior it produces"
+            },
+            {
+              "id": "b1e79532d5b9",
+              "term": "stability",
+              "definition": "state in which characteristics and abilities remain the same or function similarly across broad portions of the lifespan"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00018",
+          "title": "Themes of Development",
+          "objectives": [
+            "Explain the difference between continuous and discontinuous development",
+            "Describe nature and nurture as sources for developmental change",
+            "Explain the importance of the timing of opportunities for development"
+          ],
+          "summary": "Lifespan development is especially interested in the timing of developmental events and their impact on development.",
+          "concepts": [
+            {
+              "id": "1519adc8ab6c",
+              "term": "continuous development",
+              "definition": "gradual day-by-day or week-over-week progression of change"
+            },
+            {
+              "id": "4ef645cb24ab",
+              "term": "critical period",
+              "definition": "developmental age range in which certain experiences are required for the development of a psychological or physical ability"
+            },
+            {
+              "id": "42b4e97b5e81",
+              "term": "discontinuous development",
+              "definition": "changes in kind, form or degree that do not directly follow from what came before"
+            },
+            {
+              "id": "011d8ba94cbe",
+              "term": "epigenetics",
+              "definition": "process by which environmental influences can modify an individual’s genetic expression"
+            },
+            {
+              "id": "d904685013f4",
+              "term": "gene-environment correlation",
+              "definition": "the complex interplay between our genes and the environments we experience in contributing to development"
+            },
+            {
+              "id": "f5dc7e1c7e15",
+              "term": "heritability estimate",
+              "definition": "extent to which a genetic component explains difference"
+            },
+            {
+              "id": "cf9883a26525",
+              "term": "nature and nurture",
+              "definition": "psychologists’ way of recognizing that most development has both genetic (nature) and environmental (nurture) sources of influence"
+            },
+            {
+              "id": "5858ab692f66",
+              "term": "normative",
+              "definition": "identification of typical or expected developments across the lifespan"
+            },
+            {
+              "id": "f49b3fd00773",
+              "term": "reaction range",
+              "definition": "idea that for many of our characteristics, our genes likely set parameters such as minimal and maximum levels of particular traits, behaviors or abilities, as well as how sensitive the development of these are to environmental forces"
+            },
+            {
+              "id": "f274537aaf2c",
+              "term": "regression",
+              "definition": "process of moving backward to an early stage or lower capability"
+            },
+            {
+              "id": "b8cbc700577c",
+              "term": "resilience",
+              "definition": "an individual’s capacity for and “process of adapting well in the face of adversity, trauma, tragedy, threats or even significant sources of stress” (APA, 2014)"
+            },
+            {
+              "id": "03f0ee8284d6",
+              "term": "sensitive period",
+              "definition": "age range when the development of a characteristic is particularly open to inputs and influences from the environment"
+            },
+            {
+              "id": "cc302a364177",
+              "term": "stage theory",
+              "definition": "explanation for brief periods of rapid development following longer stretches of stability"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00019",
+          "title": "Major Theories and Theorists",
+          "objectives": [
+            "Describe the major theoretical perspectives of lifespan development",
+            "Connect each theoretical perspective with the themes of lifespan development",
+            "List the similarities and differences among the major theoretical perspectives",
+            "Provide examples of developmental concepts present in the lifespan"
+          ],
+          "summary": "Lifespan psychologists use many different theoretical perspectives to study development, including cognitive, biological and evolutionary, and behaviorist perspectives.",
+          "concepts": [
+            {
+              "id": "26d1bde0636d",
+              "term": "associative learning",
+              "definition": "learning process in which the repeated presentation of two stimuli results in the linking of the two stimuli, making the meanings synonymous"
+            },
+            {
+              "id": "602a5e69c302",
+              "term": "attachment",
+              "definition": "enduring, emotionally significant bond that forms between two individuals, often in a caregiving context"
+            },
+            {
+              "id": "a5773abfc300",
+              "term": "behavioral genetics",
+              "definition": "field of inquiry most directly concerned with exploring the intersection between nature and nurture, with an aim toward determining the degree to which behavior and development are driven by genetic influences"
+            },
+            {
+              "id": "22b733dd2f8f",
+              "term": "behaviorist perspective",
+              "definition": "perspective, also known as learning theory, that focuses on the role the environment plays in influencing behavior and behavioral change."
+            },
+            {
+              "id": "47a829be604f",
+              "term": "classical conditioning",
+              "definition": "learning process whereby a previously neutral or meaningless stimulus, via accidental or intentional pairing with a natural stimulus takes on the same meaning for the learner as the natural stimulus"
+            },
+            {
+              "id": "061aa67350c7",
+              "term": "conditioned stimulus",
+              "definition": "previously neutral or meaningless stimulus (an environmental trigger)"
+            },
+            {
+              "id": "c5a8af81a156",
+              "term": "ethology",
+              "definition": "study of animal behavior"
+            },
+            {
+              "id": "379db3dded77",
+              "term": "evolutionary psychology",
+              "definition": "looks to the theory of natural selection to explain the emergence, development and persistence of various psychological characteristics in humans"
+            },
+            {
+              "id": "2e3f84b0e27d",
+              "term": "kinship study",
+              "definition": "method of studying naturally-occurring variation in genetic similarities of individuals and comparing that information with what we know about the degree of similarity or dissimilarity in the environments of these same individuals"
+            },
+            {
+              "id": "cdc56a0bac14",
+              "term": "observational learning",
+              "definition": "set of principles that outline the way in which learning can occur through the social act of observing others who are themselves undergoing learning"
+            },
+            {
+              "id": "e9e2233d401d",
+              "term": "operant conditioning",
+              "definition": "learning process whereby feedback from the environment shapes an individual’s behavior"
+            },
+            {
+              "id": "a3a8d8a29e48",
+              "term": "private speech",
+              "definition": "self-talk, in particular to guide progress on a difficult task"
+            },
+            {
+              "id": "c7a8ecc6f4ca",
+              "term": "psychosocial crisis",
+              "definition": "age-based developmental challenge posed by society"
+            },
+            {
+              "id": "fb96fc7ed6d3",
+              "term": "psychosocial theory of development",
+              "definition": "theory that views human development occurring in stepwise fashion as a result of resolving age-graded challenges posed by the social environment"
+            },
+            {
+              "id": "6fb778f0a581",
+              "term": "punishment",
+              "definition": "process of applying a consequence that has as its effect the decreased frequency of that behavior"
+            },
+            {
+              "id": "86032604836b",
+              "term": "reinforcement",
+              "definition": "process of applying a consequence that has as its effect the increased frequency of that behavior"
+            },
+            {
+              "id": "4dba5aba09f0",
+              "term": "scaffolding",
+              "definition": "helping learners achieve beyond their current level, with a gradual withdrawing of such support"
+            },
+            {
+              "id": "ef35596f0e7d",
+              "term": "shaping",
+              "definition": "learning process where successive approximations of a desired target behavior are reinforced thereby producing progressively more complex behavior"
+            },
+            {
+              "id": "657530a94ebb",
+              "term": "sociocultural theory of cognitive development",
+              "definition": "view of cognitive development that emphasizes the embeddedness of the development of thinking abilities within the social and cultural context of the individual"
+            },
+            {
+              "id": "81edc28ce116",
+              "term": "stage theory of cognitive development",
+              "definition": "theory that children’s thinking skills change in distinct steps or stages as they grow, with each stage building on the previous one"
+            },
+            {
+              "id": "6913ce8751fd",
+              "term": "twin study",
+              "definition": "type of kinship study in which the correspondence between the genetic relatedness of twins specifically (both identical and fraternal) and resulting psychological characteristics are examined"
+            },
+            {
+              "id": "5f121cf35172",
+              "term": "unconditioned stimulus",
+              "definition": "environmental trigger that has inherent meaning that does not have to be learned"
+            },
+            {
+              "id": "c2ecc74a70eb",
+              "term": "zone of proximal development (ZPD)",
+              "definition": "notion that there are concepts and ideas just beyond our current abilities that we are ready to learn and master, if only we had a little help, often in the form of others"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00020",
+          "title": "Contexts and Settings of Development",
+          "objectives": [
+            "Explain the meaning of a contextual perspective on development",
+            "Identify the various contextual settings of the ecological systems model",
+            "Identify sources of influences that lead to individual differences and similarities across the lifespan",
+            "Describe and give examples of cohort, identity, social, and cultural contexts"
+          ],
+          "summary": "The study of the individual across the lifespan has benefitted from an ecological systems model in which each system is made up of contexts (distinct environments) in which development can be influenced.",
+          "concepts": [
+            {
+              "id": "2787dfa9459d",
+              "term": "chronosystem",
+              "definition": "idea that all other contexts within the ecological systems model are moving and changing through historical time"
+            },
+            {
+              "id": "c8944823e468",
+              "term": "cohort effect",
+              "definition": "idea that people live, interact and develop within a similar time period"
+            },
+            {
+              "id": "f1947f79fdfb",
+              "term": "culture",
+              "definition": "set of adaptations to the physical and social world that have shared meaning for a group and are transmitted across generations"
+            },
+            {
+              "id": "68a7230c974e",
+              "term": "ecological systems model",
+              "definition": "proposes that a person’s development is shaped by different layers of their environment, from their immediate family and friends to their broader culture and society"
+            },
+            {
+              "id": "78d733c8223c",
+              "term": "ethnicity",
+              "definition": "one’s cultural and/or national heritage"
+            },
+            {
+              "id": "ca71100d98cb",
+              "term": "ethnoracial",
+              "definition": "term combining the elements of race and ethnicity"
+            },
+            {
+              "id": "a81b6616a5c0",
+              "term": "exosystem",
+              "definition": "social and physical settings (contexts) in the ecological systems model that indirectly impact the developing individual and are even further removed from the immediate experience or even knowledge of the individual"
+            },
+            {
+              "id": "107dfc76d1c9",
+              "term": "gender identity",
+              "definition": "an individual’s psychological sense of their gender, including ideas about masculinity, femininity, non-binary and other dimensions"
+            },
+            {
+              "id": "bb43e2befdf1",
+              "term": "generalizability",
+              "definition": "the extent to which findings from a specific study or context can be applied to other populations or settings"
+            },
+            {
+              "id": "198a50b0b17e",
+              "term": "macrosystem",
+              "definition": "set of contexts in the ecological systems model that contain all the beliefs and ideologies of one’s culture"
+            },
+            {
+              "id": "627b9462e3ba",
+              "term": "mesosystem",
+              "definition": "interactions in the ecological systems model between the microsystem contexts that do not directly involve the developing individual"
+            },
+            {
+              "id": "bd6ce08f67ad",
+              "term": "microsystem",
+              "definition": "distinct contexts (environmental settings) in the ecological systems model wherein individual development occurs via direct interaction"
+            },
+            {
+              "id": "129ce50dd90b",
+              "term": "race",
+              "definition": "socially constructed concept that is a highly variable mix of physical characteristics, heritage, culture of origin, and self and other identification"
+            },
+            {
+              "id": "139d14b61cae",
+              "term": "religion",
+              "definition": "formal system of beliefs, values, and practices organized around the worship of a higher being or power"
+            },
+            {
+              "id": "6cb23145d8e7",
+              "term": "religiosity",
+              "definition": "religious behaviors, such as praying, giving money to a place of worship or religious organization, and being active within a religious community"
+            },
+            {
+              "id": "0f5eae21697a",
+              "term": "society",
+              "definition": "recognized group of people who live within a formal system of rules and institutions"
+            },
+            {
+              "id": "a928dc9eced6",
+              "term": "socioeconomic status (SES)",
+              "definition": "measure of one’s position in society and level of access to resources"
+            },
+            {
+              "id": "1a28e463423d",
+              "term": "spirituality",
+              "definition": "individual’s personal search for the sacred"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00021",
+          "title": "Lifespan Development as a Science: Research Methods",
+          "objectives": [
+            "Identify the major research methods for studying individuals across the lifespan",
+            "Describe the strengths and weaknesses of different research methods",
+            "Compare and contrast correlation and causation",
+            "Discuss ethical considerations in lifespan developmental research"
+          ],
+          "summary": "Psychological science has many scientific tools to explore developmental questions.",
+          "concepts": [
+            {
+              "id": "ff3ca99b40da",
+              "term": "attrition",
+              "definition": "gradual loss or dropout of participants from your original pool"
+            },
+            {
+              "id": "2dbbb2155262",
+              "term": "case study",
+              "definition": "investigation where a great amount of detail is gathered about one or more individuals of interest with the aim of gaining a thorough understanding of each person"
+            },
+            {
+              "id": "577bf0c4f4ee",
+              "term": "correlation",
+              "definition": "statistical technique used to determine degree of relation or association among two or more variables"
+            },
+            {
+              "id": "291fc94f76f0",
+              "term": "cross-sectional design",
+              "definition": "type of developmental research where groups of participants composed of different ages are studied at a single point in time"
+            },
+            {
+              "id": "3b965a8eea90",
+              "term": "cross-sequential design",
+              "definition": "type of developmental research that combines the benefits of both cross-sectional and longitudinal designs"
+            },
+            {
+              "id": "66af4b6d3b53",
+              "term": "dependent variable",
+              "definition": "resulting outcome behavior that is measured in an experiment; depends on another variable"
+            },
+            {
+              "id": "a1fd3a71ea5f",
+              "term": "experimental method",
+              "definition": "research design used to determine cause-and-effect relationships including specific design requirements"
+            },
+            {
+              "id": "5b23fe1a7645",
+              "term": "external validity",
+              "definition": "degree to which an experiment’s results and reality match"
+            },
+            {
+              "id": "7beb7f4a5725",
+              "term": "hypothesis",
+              "definition": "testable prediction about how the world will behave if our idea is correct; often worded as an if-then statement"
+            },
+            {
+              "id": "af61fbb9b7e2",
+              "term": "independent variable",
+              "definition": "variable that is altered in an experiment and is expected or implied to be the cause of or influence some outcome behavior"
+            },
+            {
+              "id": "886c95199f71",
+              "term": "informed consent",
+              "definition": "process whereby study participants are fully informed of the purpose of the study, what will be required of their participation, potential risks, including any harms, and what the benefits to science and themselves are anticipated to be"
+            },
+            {
+              "id": "7f6035b903d3",
+              "term": "longitudinal design",
+              "definition": "type of developmental research where a group of participants are followed over a period of time, and reassessed at various points"
+            },
+            {
+              "id": "8dc8bdff58ea",
+              "term": "naturalistic observation",
+              "definition": "observation of research participants in real-life settings"
+            },
+            {
+              "id": "0c9e879edcb3",
+              "term": "quasi-experimental design",
+              "definition": "research method that seeks to determine the relationship between independent and dependent variables by studying conditions as they arise through the natural course of life"
+            },
+            {
+              "id": "1c7f1db7cfde",
+              "term": "random assignment",
+              "definition": "process whereby each participant has an equal chance of being placed in each condition"
+            },
+            {
+              "id": "819bb986f419",
+              "term": "reliability",
+              "definition": "consistency and reproducibility of a given result"
+            },
+            {
+              "id": "2625d9963cdb",
+              "term": "structured observation",
+              "definition": "type of observation where people are observed while engaging in set, specific tasks"
+            },
+            {
+              "id": "f4397b4805e0",
+              "term": "theory",
+              "definition": "well-developed set of ideas that propose an explanation for observed phenomena"
+            },
+            {
+              "id": "0cc0463340f6",
+              "term": "third variable problem",
+              "definition": "idea that another variable, one you did not measure, is what is actually independently influencing the two variables you did study"
+            },
+            {
+              "id": "915f03836aee",
+              "term": "validity",
+              "definition": "accuracy of a given result in measuring what it is designed to measure"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "bf831341080b",
+      "title": "Physical and Cognitive Development in Infants and Toddlers (Birth to Age 3)",
+      "sections": [
+        {
+          "id": "m00028",
+          "title": "Physical Development in Infants and Toddlers",
+          "objectives": [
+            "Identify patterns of physical growth in infants and toddlers",
+            "Describe sleep patterns and safe practices for putting a young child to sleep",
+            "Describe eating patterns and factors that influence eating preferences",
+            "Describe typical brain growth and maturation in infancy and toddlerhood",
+            "Identify health risks in the first two years of life"
+          ],
+          "summary": "Significant physical developmental changes occur during the first two years of life. Growth charts help document developmental patterns and identify signs of abnormal growth.",
+          "concepts": [
+            {
+              "id": "bfca791a0bd9",
+              "term": "biopsychosocial",
+              "definition": "change influenced by biological, psychological, and social factors"
+            },
+            {
+              "id": "0b5cc9ae21af",
+              "term": "co-sleeping",
+              "definition": "practice in which caregivers share a bed or a room with the infant or toddler"
+            },
+            {
+              "id": "c8733ad61e05",
+              "term": "electroencephalogram (EEG)",
+              "definition": "test that measures electrical activity in the brain"
+            },
+            {
+              "id": "f3a1bb196efd",
+              "term": "frontal lobe",
+              "definition": "portion of the brain that controls thinking, planning, memory, and judgment"
+            },
+            {
+              "id": "bf6159201d9f",
+              "term": "gray matter",
+              "definition": "outer layer of the brain"
+            },
+            {
+              "id": "d55c38f46e66",
+              "term": "growth chart",
+              "definition": "chart used to identify typical weight, height, and head circumference for boys and girls"
+            },
+            {
+              "id": "cdc101fa38a2",
+              "term": "infant mortality",
+              "definition": "death before the age of one year"
+            },
+            {
+              "id": "20a34c9a9091",
+              "term": "kwashiorkor",
+              "definition": "severe malnutrition, with a loss of appetite and swelling of the abdomen as the body breaks down organs as a source of protein"
+            },
+            {
+              "id": "4c6a6e222e90",
+              "term": "lateralization",
+              "definition": "process in which different functions become localized to one side of the brain"
+            },
+            {
+              "id": "75e35b1db5ee",
+              "term": "marasmus",
+              "definition": "starvation due to lack of calories and protein"
+            },
+            {
+              "id": "4711c1f3bf34",
+              "term": "myelination",
+              "definition": "process by which the axon develops the myelin sheath"
+            },
+            {
+              "id": "3317cc40b1ac",
+              "term": "neurogenesis",
+              "definition": "development of new neurons"
+            },
+            {
+              "id": "9807b0bde450",
+              "term": "neuron",
+              "definition": "cell in the brain that sends messages"
+            },
+            {
+              "id": "c00f8cd55019",
+              "term": "NREM",
+              "definition": "non–rapid eye movement sleep, characterized by slowed heart rate and respiration"
+            },
+            {
+              "id": "cd9e4967b83a",
+              "term": "occipital lobe",
+              "definition": "portion of the brain that processes visual information"
+            },
+            {
+              "id": "4f6842c283c7",
+              "term": "parietal lobe",
+              "definition": "portion of the brain that processes sensory information such as touch and spatial awareness"
+            },
+            {
+              "id": "18fefc248539",
+              "term": "plasticity",
+              "definition": "brain’s ability to change, physically and chemically, in response to environmental input and to compensate for injury"
+            },
+            {
+              "id": "20871eecdbbc",
+              "term": "prefrontal cortex",
+              "definition": "front of the frontal lobe that regulates emotions and is involved in planning and judgment"
+            },
+            {
+              "id": "fcc54d5b1690",
+              "term": "reflex",
+              "definition": "involuntary movement in response to a stimulation"
+            },
+            {
+              "id": "ca1a9546e25a",
+              "term": "REM",
+              "definition": "rapid eye movement sleep, sometimes called active sleep"
+            },
+            {
+              "id": "5ba56dec7113",
+              "term": "sudden infant death syndrome (SIDS)",
+              "definition": "death of a healthy infant that is sudden and unexpected and cannot be explained"
+            },
+            {
+              "id": "3e39aa478851",
+              "term": "sudden unexpected infant death (SUID)",
+              "definition": "death from sudden infant death syndrome (SIDS), accidental suffocation or strangulation, or an unknown cause"
+            },
+            {
+              "id": "f208248e5969",
+              "term": "synapse",
+              "definition": "gap between neurons where neurotransmitters are released from the axon to the dendrite of the next neuron"
+            },
+            {
+              "id": "d134fa6e0fd1",
+              "term": "synaptic pruning",
+              "definition": "process by which unused connections of neurons die off"
+            },
+            {
+              "id": "25cb176ba844",
+              "term": "synaptogenesis",
+              "definition": "process in which neurons connect with other, nearby neurons"
+            },
+            {
+              "id": "60d1ceb0bb68",
+              "term": "temporal lobe",
+              "definition": "portion of the brain associated with hearing and language"
+            },
+            {
+              "id": "3c1d77bfe88e",
+              "term": "undernutrition",
+              "definition": "intake of inadequate calories and/or nutrition"
+            },
+            {
+              "id": "265fc3b192b5",
+              "term": "white matter",
+              "definition": "brain matter composed of many bundles of axons that connect neurons to different regions with functional circuits/pathways"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00029",
+          "title": "Motor Development in Infants and Toddlers",
+          "objectives": [
+            "Describe infants’ reflexes",
+            "Identify the typical milestones of motor development",
+            "Distinguish between gross and fine motor development",
+            "Explain influences on motor development in infancy and toddlerhood"
+          ],
+          "summary": "Motor development progresses rapidly from infancy, starting with the ability to lift the head and advancing to jumping and climbing by two years of age.",
+          "concepts": [
+            {
+              "id": "36a3e15f1f61",
+              "term": "dynamic systems theory",
+              "definition": "theory that developmental behaviors and milestones are the result of interactions between systems, including those within the individual"
+            },
+            {
+              "id": "6eba041b508f",
+              "term": "fine motor skills",
+              "definition": "coordinated movements performed by small muscles to manipulate and control objects or perform precise tasks like reaching for and grasping an object"
+            },
+            {
+              "id": "fe122cef3978",
+              "term": "gross motor skills",
+              "definition": "voluntary movements that rely on large muscle groups and typically activate the arms, legs, head, and torso"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00030",
+          "title": "Sensory Development in Infants and Toddlers",
+          "objectives": [
+            "Explain how sensation and perception typically develop in infants and toddlers",
+            "Define the relationship between sensation and perception in infants and toddlers",
+            "Describe influences on sensation and perception among infants and toddlers"
+          ],
+          "summary": "In the first two years of life, sensory abilities improve significantly.",
+          "concepts": [
+            {
+              "id": "de40926dd1dc",
+              "term": "intermodal perception",
+              "definition": "awareness of the world gained through multiple senses at the same time"
+            },
+            {
+              "id": "9327b46b590a",
+              "term": "perception",
+              "definition": "interpretation of sensory information"
+            },
+            {
+              "id": "595f053100ff",
+              "term": "sensation",
+              "definition": "detection of sensory stimuli"
+            },
+            {
+              "id": "8fca2d48e1ee",
+              "term": "smell",
+              "definition": "perception of odors via the nose and part of olfactory system"
+            },
+            {
+              "id": "814e6bcc4167",
+              "term": "taste",
+              "definition": "perception of flavor from receptors in mouth and tongue"
+            },
+            {
+              "id": "31ce13fd82ab",
+              "term": "visual cliff",
+              "definition": "test of depth perception that uses a table with the appearance of a drop-off from a shallow to deep surface"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00031",
+          "title": "Cognition and Memory in Infants and Toddlers",
+          "objectives": [
+            "Identify milestones in cognitive development in infants and toddlers",
+            "Describe the different methods for studying infant cognition",
+            "Describe the types of memory and what is known about memory development in infancy",
+            "Compare the major theories of cognitive development in infants and toddlers",
+            "Describe variations in cognitive development in terms of environmental factors"
+          ],
+          "summary": "Piaget’s theory explains cognitive development in terms of stages, with changes happening through schema development. During the sensorimotor stage, infants go through six substages as senses, motor skills, and coordination develop.",
+          "concepts": [
+            {
+              "id": "6e661a2f18f2",
+              "term": "A not B error",
+              "definition": "error in which an infant searches for an object in the original rather than the new hiding place"
+            },
+            {
+              "id": "a05744e1bf9b",
+              "term": "accommodation",
+              "definition": "process by which we alter an existing schema to fit new information"
+            },
+            {
+              "id": "2312b01419b0",
+              "term": "assimilation",
+              "definition": "process by which we incorporate new information into an existing schema"
+            },
+            {
+              "id": "44dae9d9b33d",
+              "term": "circular reaction",
+              "definition": "repeated movement observed during the sensorimotor stage"
+            },
+            {
+              "id": "2d84b06d90a3",
+              "term": "deferred imitation",
+              "definition": "repetition of a behavior after some time has passed"
+            },
+            {
+              "id": "de04f524aac7",
+              "term": "explicit memory",
+              "definition": "type of memory that we consciously try to remember and recall"
+            },
+            {
+              "id": "680b4d90392c",
+              "term": "habituation",
+              "definition": "decreased interest in and response to repeatedly presented stimuli"
+            },
+            {
+              "id": "1e37d9cdd649",
+              "term": "implicit memory",
+              "definition": "type of memory that is not part of our consciousness"
+            },
+            {
+              "id": "36c3576c3e1d",
+              "term": "long-term memory",
+              "definition": "relatively permanent storage of information"
+            },
+            {
+              "id": "c15aa68203d8",
+              "term": "object permanence",
+              "definition": "ability to recognize that an object exists even when we cannot observe it"
+            },
+            {
+              "id": "df0ad6e43880",
+              "term": "schema",
+              "definition": "a mental framework used to organize and interpret information"
+            },
+            {
+              "id": "79c14d874188",
+              "term": "sensorimotor development",
+              "definition": "first stage of Piaget’s theory of cognitive development theory, focused on children’s early experiences of the world"
+            },
+            {
+              "id": "a87013824795",
+              "term": "social referencing",
+              "definition": "process in which children use information from another to determine their own response"
+            },
+            {
+              "id": "7c91c8be547a",
+              "term": "sustained attention",
+              "definition": "extended focus on an activity or stimulus"
+            },
+            {
+              "id": "9c8e92812704",
+              "term": "symbolic thought",
+              "definition": "ability to mentally represent objects, people, or events that are not present"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00032",
+          "title": "Language in Infants and Toddlers",
+          "objectives": [
+            "Describe the differences between language and communication",
+            "Identify the features of language and language development",
+            "Describe the milestones of language development in infancy and toddlerhood",
+            "Compare the major theories of language development",
+            "Identify factors that influence language development"
+          ],
+          "summary": "Language and communication development follow a rapid progression in the first years of life.",
+          "concepts": [
+            {
+              "id": "cbf2c593c7aa",
+              "term": "babbling",
+              "definition": "repeated sequence of consonant-vowel sounds"
+            },
+            {
+              "id": "61b68e465f9a",
+              "term": "child-directed speech",
+              "definition": "speech with a sing-song intonation, simple words, and exaggerated pronunciation"
+            },
+            {
+              "id": "4fd910011a3e",
+              "term": "cooing",
+              "definition": "deliberate generation of vowel sounds"
+            },
+            {
+              "id": "bbbf14daf2d3",
+              "term": "expressive style",
+              "definition": "use of language for social reasons, to express feelings and needs"
+            },
+            {
+              "id": "36c12f78cfd7",
+              "term": "fast mapping",
+              "definition": "process by which children quickly connect words and their meanings"
+            },
+            {
+              "id": "842f9cbdf3ff",
+              "term": "holophrase",
+              "definition": "speech that uses a single word to express an idea"
+            },
+            {
+              "id": "15f46a887314",
+              "term": "infinite generativity",
+              "definition": "capacity to create an unlimited number of meaningful messages"
+            },
+            {
+              "id": "ba640a5306eb",
+              "term": "interactionist approach",
+              "definition": "approach to language development highlighting the complex interactions between the biological readiness of children and the environment in which they are raised"
+            },
+            {
+              "id": "a4ef304ba42a",
+              "term": "language",
+              "definition": "communication system that uses words and rules to allow the transmission of information between individuals"
+            },
+            {
+              "id": "697c8c1e94fb",
+              "term": "learning approach",
+              "definition": "approach to language development that highlights the contribution of caregivers"
+            },
+            {
+              "id": "2c52a7f126bc",
+              "term": "morpheme",
+              "definition": "smallest meaningful unit of language"
+            },
+            {
+              "id": "69fcf8ada57d",
+              "term": "nativist approach",
+              "definition": "approach to language development asserting that humans are born with the innate ability to learn language and that experience plays a very limited role"
+            },
+            {
+              "id": "d38d0aed576e",
+              "term": "overextension",
+              "definition": "tendency of young children to use words to inappropriately name something else"
+            },
+            {
+              "id": "42e0313d8f0b",
+              "term": "phoneme",
+              "definition": "smallest unit of sound"
+            },
+            {
+              "id": "fff8c8b800c6",
+              "term": "referential style",
+              "definition": "use of language to talk about objects and things"
+            },
+            {
+              "id": "c7e37ec6842c",
+              "term": "telegraphic speech",
+              "definition": "speech that uses few words and does not rely on grammar rules"
+            },
+            {
+              "id": "709d95a2a7c1",
+              "term": "underextension",
+              "definition": "tendency of young children to inappropriately restrict the use of a word"
+            },
+            {
+              "id": "4a6c41d6b93c",
+              "term": "universal listener",
+              "definition": "infant who can distinguish the sounds of both native and non-native languages"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f1252573413a",
+      "title": "Social and Emotional Development in Infants and Toddlers (Birth to Age 3)",
+      "sections": [
+        {
+          "id": "m00033",
+          "title": "Autonomy and Sense of Self in Infants and Toddlers",
+          "objectives": [
+            "Describe the concepts of autonomy and sense of self",
+            "Identify the early milestones of self-awareness and development of self",
+            "Describe the beginnings of gender identity and the role of gender socialization in development"
+          ],
+          "summary": "Infants start to develop a sense of self as separate from others through understanding what they can and cannot control in their environment.",
+          "concepts": [
+            {
+              "id": "e94d787f61ea",
+              "term": "autonomy",
+              "definition": "sense of independence or freedom to control yourself and your actions"
+            },
+            {
+              "id": "1df8adea38c0",
+              "term": "body-as-obstacle test",
+              "definition": "test of self-awareness in which an infant needs to move their body to accomplish a goal"
+            },
+            {
+              "id": "bce178999c40",
+              "term": "gender socialization",
+              "definition": "the process by which individuals are exposed to and learn gender roles and expectations in their culture"
+            },
+            {
+              "id": "2e0058353cb2",
+              "term": "mirror test",
+              "definition": "(also, rouge test) test of infant visual self-recognition in which the baby is placed in front of a mirror with a red mark on their nose"
+            },
+            {
+              "id": "30845e528991",
+              "term": "self-recognition",
+              "definition": "ability to visually identify ourselves when looking at a mirror or a photo"
+            },
+            {
+              "id": "218220fc8ed1",
+              "term": "sense of self",
+              "definition": "awareness of self as different from others"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00034",
+          "title": "Temperament and Personality in Infants and Toddlers",
+          "objectives": [
+            "Distinguish between temperament and personality, and describe models and types of temperament",
+            "Describe the major environmental influences on temperament and early personality",
+            "Explain Erikson’s first and second stage of psychosocial development"
+          ],
+          "summary": "Infants are born with biologically based components of individuality known as temperament.",
+          "concepts": [
+            {
+              "id": "c892ed867b22",
+              "term": "autonomy versus doubt",
+              "definition": "second stage in Erikson’s theory of personality development, in which the toddler forms a sense of autonomy based on whether they are encouraged to try new skills and tasks"
+            },
+            {
+              "id": "1d6cb6282a9c",
+              "term": "difficult temperament (undercontrolled/exuberant)",
+              "definition": "temperament in which the infant has an irregular routine, high intensity, and negative mood and is slow to adapt to new experiences"
+            },
+            {
+              "id": "d7c92f1b12fd",
+              "term": "easy temperament (resilient)",
+              "definition": "temperament in which an infant may be more adaptable and able to thrive in a variety of contexts, establishes a routine quickly, and typically has a positive mood"
+            },
+            {
+              "id": "e9fee0565c4a",
+              "term": "effortful control",
+              "definition": "includes traits related to impulse control and inhibition, including the ability to maintain attention and control responses to experiences"
+            },
+            {
+              "id": "f728dc23f97a",
+              "term": "goodness of fit",
+              "definition": "degree to which an infant’s temperament and their surrounding environment match and complement each other"
+            },
+            {
+              "id": "f927174e0aa1",
+              "term": "negative affectivity",
+              "definition": "tendency to experience and express distress, discomfort, and avoidance behavior; associated with lower emotion regulation"
+            },
+            {
+              "id": "f046cfb2d078",
+              "term": "personality",
+              "definition": "long-lasting pattern of behavior, attitudes, thoughts, and emotions consistent across childhood, adolescence, and adulthood"
+            },
+            {
+              "id": "7cc95ea9cf6f",
+              "term": "slow-to-warm-up temperament (overcontrolled/inhibited)",
+              "definition": "temperament in which infant may be more prone to anxious or fearful behavior and have a lower activity level and lower mood intensity"
+            },
+            {
+              "id": "409c9b8a3a12",
+              "term": "surgency (also, extraversion)",
+              "definition": "a trait characterized by high levels of physical activity, sociability, and spontaneity"
+            },
+            {
+              "id": "7cccee777651",
+              "term": "temperament",
+              "definition": "innate, biological components of individuality present as consistent patterns of behavior shortly after birth"
+            },
+            {
+              "id": "267b76808721",
+              "term": "trust versus mistrust",
+              "definition": "first stage in Erikson’s theory of personality development, in which infants form a sense of trust toward others based on how reliably their caregivers meet their needs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00035",
+          "title": "Emotional Development in Infants and Toddlers",
+          "objectives": [
+            "Discuss the relationship between emotion, mood, and emotion regulation",
+            "Distinguish between primary and secondary emotions",
+            "Identify the important early milestones in emotion regulation"
+          ],
+          "summary": "Moods are long-lasting levels of arousal and pleasure, in contrast to emotions, which are temporary states.",
+          "concepts": [
+            {
+              "id": "02f250452410",
+              "term": "attentional distraction",
+              "definition": "emotion regulation strategy that consists of turning away from a stressful sound, sight, or event"
+            },
+            {
+              "id": "68e28ab66d76",
+              "term": "attention-seeking behavior",
+              "definition": "emotion regulation strategy that consists of an effort to obtain a caregiver’s attention for comfort and support"
+            },
+            {
+              "id": "13e11d1e34d6",
+              "term": "dyadic regulation",
+              "definition": "process of calming an infant down through touch, feeding, or distraction"
+            },
+            {
+              "id": "3b9c4346fbea",
+              "term": "emotion",
+              "definition": "temporary affective state or feeling that influences an individual’s physiology, facial expressions, and motivations"
+            },
+            {
+              "id": "3a9ff0cebb86",
+              "term": "emotion regulation",
+              "definition": "ability to calm ourselves and move from a state of high arousal to a state of lower arousal"
+            },
+            {
+              "id": "ba98701c1bad",
+              "term": "emotional awareness",
+              "definition": "insight into one’s own emotional state and that of others"
+            },
+            {
+              "id": "bd6a7d97d359",
+              "term": "emotional labeling",
+              "definition": "process of recognizing and identifying one’s own current affective state"
+            },
+            {
+              "id": "28ece1bb56bc",
+              "term": "escape behavior",
+              "definition": "emotion regulation strategy that consists of distancing or removing ourselves from an upsetting event or experience"
+            },
+            {
+              "id": "25dc46a98e12",
+              "term": "moods",
+              "definition": "long-lasting dispositions that describe an individual’s level of arousal and pleasure"
+            },
+            {
+              "id": "e4bc12ee50c5",
+              "term": "primary emotions",
+              "definition": "biologically based feelings that appear early in the first year of life and are associated with distinct and universal facial expressions"
+            },
+            {
+              "id": "5597af198e09",
+              "term": "secondary emotions",
+              "definition": "situationally specific emotions that start to develop in the second year of life and require infants to have a sense of self"
+            },
+            {
+              "id": "d11bb2607a23",
+              "term": "self-conscious emotions",
+              "definition": "secondary emotions that respond to an individual’s awareness of how others view them"
+            },
+            {
+              "id": "c9a7cf012704",
+              "term": "self-soothing",
+              "definition": "emotion regulation strategy that consists of calming ourselves through sucking, breathing, and relaxation"
+            },
+            {
+              "id": "059368f98deb",
+              "term": "synchrony",
+              "definition": "interaction between caregiver and child involving responding to each other’s emotions in reciprocal and sensitive ways"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00036",
+          "title": "Social Development in Infants and Toddlers",
+          "objectives": [
+            "Identify milestones in social development in infancy and toddlerhood",
+            "Describe the major elements of attachment theory",
+            "Describe the development of the major attachment styles",
+            "Explain environmental and cultural variation in attachment"
+          ],
+          "summary": "Imitation—first involuntary and later voluntary—fosters an emotional bond between infants and their caregivers.",
+          "concepts": [
+            {
+              "id": "602a5e69c302",
+              "term": "attachment",
+              "definition": "emotional and affective bond between an infant and their primary caregiver"
+            },
+            {
+              "id": "f9ea8fc2e39c",
+              "term": "disorganized attachment",
+              "definition": "pattern of behavior in which infants are confused or inconsistent in their response to the absence of their caregiver"
+            },
+            {
+              "id": "c07c95b259b0",
+              "term": "insecure ambivalent attachment",
+              "definition": "pattern of behavior in which infants become especially distressed during both the absence of their caregiver and their return"
+            },
+            {
+              "id": "57c4b2d32a5f",
+              "term": "insecure avoidant attachment",
+              "definition": "pattern of behavior in which infants show indifference to the absence and return of their caregiver"
+            },
+            {
+              "id": "e28f3a4a4d77",
+              "term": "internal working model",
+              "definition": "infants’ cognitive understanding of how relationships work and their expectations"
+            },
+            {
+              "id": "1915ae4c9887",
+              "term": "involuntary imitation",
+              "definition": "immediate, reflexive imitation that occurs in infants between two and four months of age"
+            },
+            {
+              "id": "ba483c8098c1",
+              "term": "joint attention",
+              "definition": "when infants focus their attention on the same object, person, or experience as a social partner"
+            },
+            {
+              "id": "87a8fe5f77ab",
+              "term": "kewpie doll effect",
+              "definition": "motivation to care for an infant because of their rounded features"
+            },
+            {
+              "id": "82d656cd05b3",
+              "term": "mirror neurons",
+              "definition": "neurons that react when individuals observe another individual and then perform the same action"
+            },
+            {
+              "id": "65638e32dc97",
+              "term": "object-relations theory",
+              "definition": "theory about the way infants begin to understand their world through their relationship with their primary caregiver"
+            },
+            {
+              "id": "fa8614fb4b9d",
+              "term": "primary caregiver",
+              "definition": "individual who spends the most time caring for an infant in the first year of life"
+            },
+            {
+              "id": "dffff0d09773",
+              "term": "secure attachment",
+              "definition": "pattern of behavior in which infants become distressed during the absence of their caregiver but feel secure and comforted upon the caregiver’s return"
+            },
+            {
+              "id": "03245dac2e85",
+              "term": "secure base",
+              "definition": "safe place the caregiver gives the infant from which to explore the world around them"
+            },
+            {
+              "id": "48acd1099406",
+              "term": "separation anxiety",
+              "definition": "distress that infants feel when their primary caregiver is absent"
+            },
+            {
+              "id": "3c57ea591d47",
+              "term": "social cognition",
+              "definition": "ability to understand another person’s thoughts, emotions, or intentions"
+            },
+            {
+              "id": "a87013824795",
+              "term": "social referencing",
+              "definition": "strategy of looking at others to see how they are responding during ambiguous and novel situations to inform one’s own reaction"
+            },
+            {
+              "id": "2578dc75a8a3",
+              "term": "social smile",
+              "definition": "involuntary smile that infants begin to display at approximately two months of age in response to seeing another smiling face"
+            },
+            {
+              "id": "416d13d755ec",
+              "term": "Strange Situation",
+              "definition": "experiment in which infants and primary caregivers are separated and reunited multiple times in a research lab to examine attachment style"
+            },
+            {
+              "id": "f8105abf1b58",
+              "term": "stranger anxiety",
+              "definition": "infant’s fear reaction when encountering a new person or someone they do not often see"
+            },
+            {
+              "id": "3548c2cfcc21",
+              "term": "transgenerational attachment",
+              "definition": "attachment patterns passed down through generations of one family"
+            },
+            {
+              "id": "0593383b7c11",
+              "term": "voluntary imitation",
+              "definition": "purposeful imitation of others’ gestures and facial expressions that infants begin to display at approximately eight months of age"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00037",
+          "title": "Social Contexts and Influences in Infants and Toddlers",
+          "objectives": [
+            "Identify the major contexts for social and emotional development in infancy and toddlerhood",
+            "Describe cultural and familial variations in the major contexts for social and emotional development"
+          ],
+          "summary": "There are many types of families, but what most strongly influences infant outcomes is the number of caregivers, which affects the level of financial and time strains.",
+          "concepts": [
+            {
+              "id": "f8bd19b0de15",
+              "term": "blended family",
+              "definition": "family that includes stepparents or stepsiblings"
+            },
+            {
+              "id": "c16124dbeafd",
+              "term": "center care",
+              "definition": "childcare provided in a commercial center that is regulated and licensed by the government"
+            },
+            {
+              "id": "81a5fb0e8fe5",
+              "term": "commuter family",
+              "definition": "family in which one or more family members split their time between households"
+            },
+            {
+              "id": "d34a569ab7aa",
+              "term": "family",
+              "definition": "two or more persons who are legally or genetically related, who act as a unit, and who share financial resources"
+            },
+            {
+              "id": "3fed768ba9bc",
+              "term": "family care",
+              "definition": "childcare provided by family members in the child’s home or the relative’s home"
+            },
+            {
+              "id": "3c715f9b6d71",
+              "term": "home daycare",
+              "definition": "childcare provided in another home by another family, either formally or informally"
+            },
+            {
+              "id": "2bf27b69a06c",
+              "term": "intergenerational family",
+              "definition": "family that includes aunts, uncles, cousins, or grandparents"
+            },
+            {
+              "id": "734f0f5826b1",
+              "term": "nanny services",
+              "definition": "childcare provided by a nonfamily member who cares for children at the child’s home"
+            },
+            {
+              "id": "3037e4815021",
+              "term": "nuclear family",
+              "definition": "family that includes two caregivers and their children"
+            },
+            {
+              "id": "b9bbd2b9d5e2",
+              "term": "single-parent family",
+              "definition": "family that includes one caregiver and their children"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "494d5868b2a0",
+      "title": "Physical and Cognitive Development in Early Childhood (Ages 3 to 6)",
+      "sections": [
+        {
+          "id": "m00008",
+          "title": "Physical Health and Growth in Early Childhood",
+          "objectives": [
+            "Identify growth trends and influences in physical growth and brain development in early childhood",
+            "Discuss nutritional needs and healthy eating habits in early childhood",
+            "Describe healthy sleep practices and patterns in early childhood",
+            "Identify risks to and protective measures against early childhood health and wellness"
+          ],
+          "summary": "After rapid growth during infancy, physical growth in early childhood slows and becomes relatively consistent. Average height and weight differences between girls and boys are only minor in early childhood. The brain continues to grow at a rapid pace, due to overproduction of synapses as well as stimulation and increased myelination.",
+          "concepts": [
+            {
+              "id": "7f10ef6f43ed",
+              "term": "food desert",
+              "definition": "geographic area where fresh food is not readily available"
+            },
+            {
+              "id": "d6f8e1576e37",
+              "term": "macronutrients",
+              "definition": "nutrient-rich carbohydrates, proteins, and fats needed for energy"
+            },
+            {
+              "id": "eb702be1c4db",
+              "term": "night terrors",
+              "definition": "intense fear or terror that occurs during deep sleep"
+            },
+            {
+              "id": "6b10ef76e329",
+              "term": "stunting",
+              "definition": "impaired growth in height, often due to malnutrition"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00009",
+          "title": "Motor Development and Physical Skills in Early Childhood",
+          "objectives": [
+            "Identify milestones in movement and activity during early childhood",
+            "Distinguish between gross and fine motor skills",
+            "Explain the connection between movement and healthy overall development",
+            "Identify variables that may affect development of motor behavior in early childhood"
+          ],
+          "summary": "Understanding milestones in motor development helps us understand typical growth and design appropriate interventions when problems arise.",
+          "concepts": [
+            {
+              "id": "f3a13c515add",
+              "term": "dyspraxia",
+              "definition": "developmental coordination disorder in which children have difficulty executing typical movements"
+            },
+            {
+              "id": "f496c2c5865a",
+              "term": "fine motor skill",
+              "definition": "precise movements of the hands and fingers"
+            },
+            {
+              "id": "c7d11a15bf3c",
+              "term": "gross motor skill",
+              "definition": "large body movements of the head, torso, arms, and legs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00010",
+          "title": "Cognition in Early Childhood",
+          "objectives": [
+            "Identify typical cognitive milestones of early childhood",
+            "Describe the major cognitive-developmental theories and perspectives relevant to early childhood",
+            "Compare the major cognitive-developmental theories and perspectives of early childhood"
+          ],
+          "summary": "The stage theory of cognitive development and the sociocultural theory of cognitive development share the view that children actively construct their understanding of the world through their experiences.",
+          "concepts": [
+            {
+              "id": "de1339712445",
+              "term": "animism",
+              "definition": "belief that objects are alive and possess consciousness"
+            },
+            {
+              "id": "78a1695d4208",
+              "term": "autobiographical memory",
+              "definition": "memories of our individual life experiences and events"
+            },
+            {
+              "id": "e441db00bcc1",
+              "term": "centration",
+              "definition": "tendency for preoperational children to focus on one characteristic of an object or situation at a time"
+            },
+            {
+              "id": "f4873b35ecfe",
+              "term": "conservation",
+              "definition": "cognitive ability to understand that changing the appearance of a substance does not alter its mass, number, or volume"
+            },
+            {
+              "id": "07d18d2a91d5",
+              "term": "egocentrism",
+              "definition": "preoperational children’s tendency to have limited logical reasoning abilities because they perceive things from only their own point of view, according to Piaget’s stage theory of cognitive development"
+            },
+            {
+              "id": "a950e3dd7708",
+              "term": "false belief",
+              "definition": "children’s belief that other people have the same knowledge they themselves possess"
+            },
+            {
+              "id": "9bf5a24e4aa7",
+              "term": "operation",
+              "definition": "logical and reversible mental action"
+            },
+            {
+              "id": "f51dc1b2ff68",
+              "term": "preoperational stage",
+              "definition": "stage in which children begin to represent their thoughts and ideas using symbols such as words and images; the second stage in Piaget’s stage theory of cognitive development"
+            },
+            {
+              "id": "4dba5aba09f0",
+              "term": "scaffolding",
+              "definition": "process of providing temporary learning support when tasks are just outside a person’s range of ability"
+            },
+            {
+              "id": "657530a94ebb",
+              "term": "sociocultural theory of cognitive development",
+              "definition": "theory of development proposed by Vygotsky that emphasizes the role of social and cultural factors on individual cognitive development"
+            },
+            {
+              "id": "30c7bc39c89a",
+              "term": "symbolic representation",
+              "definition": "representation of thoughts and ideas using symbols, such as words and images"
+            },
+            {
+              "id": "4300fc7ee1bc",
+              "term": "theory of mind",
+              "definition": "awareness that our beliefs and perspectives are different from other people’s"
+            },
+            {
+              "id": "c2ecc74a70eb",
+              "term": "zone of proximal development (ZPD)",
+              "definition": "range of activities that cannot be completed alone but can be accomplished with the aid of a more skilled adult or peer"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00011",
+          "title": "Language in Early Childhood",
+          "objectives": [
+            "Identify the features of formal language",
+            "Explain how we use language to understand cognitive development",
+            "Summarize the way the environment influences language development in early childhood",
+            "Distinguish among populations with individual differences in language development"
+          ],
+          "summary": "Every language has unique characteristics that children must learn. These include phonemes, morphemes, semantics, syntax, grammar, and pragmatics.",
+          "concepts": [
+            {
+              "id": "3cb4884526a4",
+              "term": "code-switching",
+              "definition": "practice of alternating between two or more languages or language varieties within one conversation"
+            },
+            {
+              "id": "578756ca4aa1",
+              "term": "literacy",
+              "definition": "ability to read, write and understand information"
+            },
+            {
+              "id": "e6e6435479b3",
+              "term": "pragmatics",
+              "definition": "social cues learned in language"
+            },
+            {
+              "id": "904b1fdcdeee",
+              "term": "semantics",
+              "definition": "a feature of language concerned with meaning and logic"
+            },
+            {
+              "id": "93b8edb0066d",
+              "term": "syntax",
+              "definition": "rules used in language to construct full sentences"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00012",
+          "title": "Play in Early Childhood",
+          "objectives": [
+            "Identify types of play",
+            "Describe the developmental progression of play",
+            "Explain the importance of play as a context for development in early childhood"
+          ],
+          "summary": "Play is essential for children’s cognitive, physical, and psychosocial development and complements peer learning.",
+          "concepts": [
+            {
+              "id": "a9b6af0f576b",
+              "term": "associative play",
+              "definition": "children begin focusing on and engaging with another person while playing, such as by assisting one another"
+            },
+            {
+              "id": "aabae222309a",
+              "term": "cooperative play",
+              "definition": "children fully engage in both a play partner and the activity"
+            },
+            {
+              "id": "59c21dc5fd99",
+              "term": "onlooker play",
+              "definition": "children observe others at play but do not become physically involved"
+            },
+            {
+              "id": "bf9da0bd6213",
+              "term": "parallel play",
+              "definition": "children engage in similar play in close proximity but still play separately"
+            },
+            {
+              "id": "7f97cd2b3da5",
+              "term": "solitary play",
+              "definition": "(also, independent play) children play alone focusing on their own activity"
+            },
+            {
+              "id": "a26640e8475f",
+              "term": "unoccupied play",
+              "definition": "children observe their environment and perform random movements"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "04ae031526e1",
+      "title": "Social and Emotional Development in Early Childhood (Ages 3 to 6)",
+      "sections": [
+        {
+          "id": "m00002",
+          "title": "Social and Emotional Development in Early Childhood",
+          "objectives": [
+            "Explain Erikson’s third stage of psychosocial development: initiative versus guilt",
+            "Identify achievements in development of the self and self-knowledge",
+            "Identify developmental achievements in emotional regulation",
+            "Describe the changing social environments of early childhood and key achievements in social development"
+          ],
+          "summary": "Early childhood is a time to explore taking the initiative in social interactions and taking on responsibility in new challenges. Children who learn to reach out and initiate social contact tend to be more confident, whereas children who hesitate to take responsibility and/or become anxious making connections tend to feel more guilt.",
+          "concepts": [
+            {
+              "id": "49a3708210b9",
+              "term": "autism spectrum disorder",
+              "definition": "neurodevelopmental disorder characterized by difficulties in social communication and interaction as well as “restricted, repetitive patterns of behavior”"
+            },
+            {
+              "id": "1ebc5204d22c",
+              "term": "Big Five Factors",
+              "definition": "trait theory of personality that describes differences along the five spectrums of extraversion, agreeableness, conscientiousness, neuroticism, and openness"
+            },
+            {
+              "id": "b43d6c9b6273",
+              "term": "emotion coaching",
+              "definition": "parenting strategies and techniques that promote emotion development, including emotional intelligence and emotion regulation"
+            },
+            {
+              "id": "33a9d4931017",
+              "term": "emotional intelligence",
+              "definition": "self-regulatory and interpersonal skills that allow us to understand the emotional states and needs of ourselves and others"
+            },
+            {
+              "id": "fc9d5eae8962",
+              "term": "impulse control",
+              "definition": "ability to consider long-term goals rather than short-term pleasures"
+            },
+            {
+              "id": "e017e8c5ff98",
+              "term": "initiative versus guilt",
+              "definition": "third stage of Erikson’s psychosocial development theory in which children learn to reach out and approach others and take responsibility in novel situations, or to fail to take responsibility and avoid social interactions"
+            },
+            {
+              "id": "2059bc5318a9",
+              "term": "metacognition",
+              "definition": "ability to think about your own thinking, or to contemplate your memories, emotions, or motivations"
+            },
+            {
+              "id": "c098e5056cb4",
+              "term": "neurodiversity",
+              "definition": "any psychological, emotional, cognitive, or sensory experience that is different from the majority"
+            },
+            {
+              "id": "f046cfb2d078",
+              "term": "personality",
+              "definition": "stable and enduring construct that describes our unique behavioral, emotional, and cognitive ways of being across contexts"
+            },
+            {
+              "id": "a735c1a90b51",
+              "term": "self-concept",
+              "definition": "ideas we have about ourselves, and the words, pictures, and feelings we use to describe ourselves"
+            },
+            {
+              "id": "ed509df150de",
+              "term": "self-esteem",
+              "definition": "evaluation of our self, determined either through social acceptance or social comparisons"
+            },
+            {
+              "id": "41b9b2d380d2",
+              "term": "self-regulation",
+              "definition": "ability to calm and de-escalate our heightened emotions and to express situationally appropriate emotions"
+            },
+            {
+              "id": "c163def9bdb6",
+              "term": "social comparisons",
+              "definition": "evaluations of self and others in order to rank-order or judge"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00003",
+          "title": "Identity in Context: Gender Development and Racial Identity in Early Childhood",
+          "objectives": [
+            "Explain early influences on gender identity and role development",
+            "Describe racial awareness and understanding in early childhood",
+            "Explain early influences on racial and ethnic identity development"
+          ],
+          "summary": "According to gender schema theory, children understand their gender identity, its stability, and its constancy by early childhood.",
+          "concepts": [
+            {
+              "id": "3c22637fc7bc",
+              "term": "ethnic-racial identity development",
+              "definition": "set of theories in which children understand their ethnicity through stages of labeling, knowledge, and constancy"
+            },
+            {
+              "id": "2e89c6ead003",
+              "term": "gender constancy",
+              "definition": "third milestone in gender schema theory in which children understand that gender is stable and does not change based on clothes, hairstyle, or temporary experimentation with gender roles"
+            },
+            {
+              "id": "373faa607985",
+              "term": "gender schema theory",
+              "definition": "theory in which children understand their gender through stages of labeling, stability, and consistency"
+            },
+            {
+              "id": "9fc1b8c67298",
+              "term": "gender stability",
+              "definition": "second milestone in gender schema theory in which children understand that boys grow up to be men and girls grow up to be women"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00004",
+          "title": "Families as Context in Early Childhood",
+          "objectives": [
+            "Describe different parenting styles",
+            "Discuss the key research on rewards and punishments for children",
+            "Explain how siblings influence development in early childhood",
+            "Describe the psychological impact on children of divorce"
+          ],
+          "summary": "Parenting styles vary in the amount of warmth, structure, and support for autonomy they provide. Parenting styles vary by culture.",
+          "concepts": [
+            {
+              "id": "baec60c6e820",
+              "term": "authoritarian parenting",
+              "definition": "strict parenting style that focuses on obedience, authority, and following rules"
+            },
+            {
+              "id": "ed677909ee11",
+              "term": "authoritative parenting",
+              "definition": "democratic parenting style that focuses on communication, empathy, warmth, and responsibility along with moderate to high levels of structure"
+            },
+            {
+              "id": "65d02c1427b9",
+              "term": "parenting style",
+              "definition": "way in which a caregiver provides structure, feedback, and emotional support for a child"
+            },
+            {
+              "id": "6201d8532952",
+              "term": "permissive parenting",
+              "definition": "generous and warm parenting style that focuses on keeping a child content and joyful but does not provide a lot of structure or rules"
+            },
+            {
+              "id": "1b2d878bd225",
+              "term": "uninvolved parenting",
+              "definition": "distant parenting style in which children are given little structure, attention, or warmth"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00005",
+          "title": "Social Contexts: Peers, Play, and Friendship in Early Childhood",
+          "objectives": [
+            "Describe the nature of friendships in early childhood",
+            "Explain the role of play in social and emotional development",
+            "Identify types of aggression exhibited in early childhood",
+            "Identify the motivation for social withdrawal in early childhood",
+            "Identify prosocial behavior exhibited in early childhood"
+          ],
+          "summary": "Peers are same-age acquaintances, and friends are peers with whom children form a mutual liking and emotional attachment. Friendship quality matures over time and benefits development in many ways.",
+          "concepts": [
+            {
+              "id": "3ad1f35405dc",
+              "term": "free play",
+              "definition": "unstructured time in which children can choose their own activities"
+            },
+            {
+              "id": "45a6b461121a",
+              "term": "prosocial behavior",
+              "definition": "socially competent behaviors such as sharing, helping, and cooperating"
+            },
+            {
+              "id": "694d469d39d4",
+              "term": "proximity",
+              "definition": "circumstances that include children living, attending school or extracurricular activities close together"
+            },
+            {
+              "id": "8cc0e56b1636",
+              "term": "similarity",
+              "definition": "shared characteristics or interests such as matching hobbies, interests, appearances, or emotional temperaments"
+            },
+            {
+              "id": "de8a481b215a",
+              "term": "structured play",
+              "definition": "play in which children follow an adult-led activity or game"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00006",
+          "title": "Media Exposure and Literacy in Early Childhood",
+          "objectives": [
+            "Describe the media diets of children in early childhood",
+            "Compare the positive and negative effects of media exposure in early childhood"
+          ],
+          "summary": "Children consume a great deal of media content in many diversified forms.",
+          "concepts": [
+            {
+              "id": "5cf2cb417eb7",
+              "term": "media diet",
+              "definition": "range, type, and amount of information people consume through mass media outlets"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "d6377125b960",
+      "title": "Physical and Cognitive Development in Middle Childhood (Ages 7 to 12)",
+      "sections": [
+        {
+          "id": "m00039",
+          "title": "Physical Development and Health in Middle Childhood",
+          "objectives": [
+            "Identify growth trends and milestones in middle childhood",
+            "Describe advances in gross and fine motor development in middle childhood",
+            "Describe nutritional, sleep, and other health needs in middle childhood"
+          ],
+          "summary": "During middle childhood, growth rates slow down compared to earlier childhood, but children still increase in height and weight.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00040",
+          "title": "Cognition in Middle Childhood",
+          "objectives": [
+            "Identify the cognitive milestones of middle childhood",
+            "Evaluate the impact of Piaget’s concrete operational stage on middle childhood",
+            "Describe the information-processing perspective on middle childhood"
+          ],
+          "summary": "Children reach a variety of cognitive milestones during middle childhood—such as problem solving, thinking logically and flexible, and language use—at different rates. Culture, family, and peers are important influences.",
+          "concepts": [
+            {
+              "id": "3d789778f75e",
+              "term": "concrete operational thinking",
+              "definition": "third stage of Piaget’s theory on cognitive development during which children begin to understand basic cognitive principles and concepts such as cause and effect, relationships, size, and distance"
+            },
+            {
+              "id": "2059bc5318a9",
+              "term": "metacognition",
+              "definition": "knowledge about how we think and learn and how we use that awareness to become better thinkers and learners"
+            },
+            {
+              "id": "c0dd0da805b1",
+              "term": "metamemory",
+              "definition": "understanding of how memory works"
+            },
+            {
+              "id": "9ab242b9d60d",
+              "term": "seriation",
+              "definition": "ability to put objects in order, such as by size or color"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00041",
+          "title": "Intelligence in Middle Childhood",
+          "objectives": [
+            "Understand genetic and environmental influences on intelligence",
+            "Describe different theories of intelligence",
+            "Analyze various types of intelligence tests",
+            "Describe intellectual disabilities and intellectual giftedness"
+          ],
+          "summary": "Intelligence is generally defined as the ability of an individual to adapt to the world around them.",
+          "concepts": [
+            {
+              "id": "ef8bf06684ad",
+              "term": "crystallized intelligence",
+              "definition": "existing knowledge that individuals have developed during their life through education and experience"
+            },
+            {
+              "id": "81a9a80d870f",
+              "term": "fluid intelligence",
+              "definition": "ability to use logic and to solve problems in new ways"
+            },
+            {
+              "id": "b9d1b3688082",
+              "term": "Flynn effect",
+              "definition": "effect that describes the significant increases of scores on intelligence tests over time"
+            },
+            {
+              "id": "3b728bc07174",
+              "term": "general intelligence factor (g)",
+              "definition": "general cognitive factor that underlies multiple cognitive skills"
+            },
+            {
+              "id": "745b547217a1",
+              "term": "giftedness",
+              "definition": "variation in intelligence marked by cognitive flexibility, cognitive performance, specific ability areas, and an IQ above 130, may be referred to by other terms"
+            },
+            {
+              "id": "5e4b1da51206",
+              "term": "intellectual disability",
+              "definition": "disability that consists of limits in intellectual functioning, often indicated by an IQ score less than 70 and challenges in adaptive functioning"
+            },
+            {
+              "id": "9f80a5e14017",
+              "term": "intelligence",
+              "definition": "description of an individual’s ability to adapt to the world around them"
+            },
+            {
+              "id": "ef94b70535c3",
+              "term": "intelligence quotient (IQ)",
+              "definition": "score used to quantify human intelligence"
+            },
+            {
+              "id": "95855d61253b",
+              "term": "mental age",
+              "definition": "age at which a person is performing based on an intelligence test"
+            },
+            {
+              "id": "475a9f712fe3",
+              "term": "triarchic theory of intelligence",
+              "definition": "theory of intelligence that proposes that there are three types of intelligence: analytical, creative and practical"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00042",
+          "title": "Contexts: School and Learning Diversity in Middle Childhood",
+          "objectives": [
+            "Discuss the functions of schooling for child development",
+            "Describe formal and informal school environments that support cognitive development",
+            "Discuss diversity in learning needs, diagnoses, and resources"
+          ],
+          "summary": "Education takes place in both formal (schooling) and informal (home, extracurricular activities) settings. Formal education can include teacher-centered classrooms and student-centered classrooms.",
+          "concepts": [
+            {
+              "id": "f129ff0a4726",
+              "term": "attention-deficit/hyperactivity disorder (ADHD)",
+              "definition": "neurodevelopmental disorder that includes symptoms of inattention, hyperactivity, impulsivity and deficits in executive functions"
+            },
+            {
+              "id": "576e7e2e4a45",
+              "term": "constructivism",
+              "definition": "idea that students play an active role in acquiring knowledge by constructing it through experience, rather than just passively receiving information"
+            },
+            {
+              "id": "a7291acc56d0",
+              "term": "dyscalculia",
+              "definition": "learning disability that involves difficulties in math"
+            },
+            {
+              "id": "24ab67e21239",
+              "term": "dysgraphia",
+              "definition": "learning disability that involves difficulties in writing"
+            },
+            {
+              "id": "e21d4f0c19fa",
+              "term": "dyslexia",
+              "definition": "learning disability that involves difficulties in reading"
+            },
+            {
+              "id": "e11f1077cb0d",
+              "term": "exceptional learner",
+              "definition": "child who has one or more of a variety of special learning needs"
+            },
+            {
+              "id": "34702d953150",
+              "term": "individualized education program (IEP)",
+              "definition": "written plan that spells out the specific educational goals and services that have been individualized for a student with a disability"
+            },
+            {
+              "id": "9940660ef587",
+              "term": "learning disability",
+              "definition": "condition that impacts learning in a specific academic area"
+            },
+            {
+              "id": "9f3fdbe67b65",
+              "term": "least-restrictive environment",
+              "definition": "principle that states that all children with a disability should receive general education in an environment that is as similar as possible to the one for children without disabilities"
+            },
+            {
+              "id": "d7cedbf00a3d",
+              "term": "self-efficacy",
+              "definition": "individual’s confidence in their ability to successfully solve a problem or complete a task"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00043",
+          "title": "Language in Middle Childhood",
+          "objectives": [
+            "Identify milestones in language development in middle childhood",
+            "Discuss the benefits and challenges facing multilingual speakers and learners"
+          ],
+          "summary": "During middle childhood, children have dramatic increases in vocabulary, knowledge of grammatical rules, and metalinguistic awareness.",
+          "concepts": [
+            {
+              "id": "7d8172795970",
+              "term": "balanced literacy approach",
+              "definition": "approach to teaching reading that combines elements of the phonics-based and whole language approaches"
+            },
+            {
+              "id": "69987478caf9",
+              "term": "metalinguistic awareness",
+              "definition": "awareness of the qualities of language, allowing individuals to think about and evaluate language"
+            },
+            {
+              "id": "46dc0a237e29",
+              "term": "phonics approach",
+              "definition": "approach to teaching language that teaches children to translate letters into sounds and to combine individual sounds to form words"
+            },
+            {
+              "id": "8d77ebc690e1",
+              "term": "whole-language approach",
+              "definition": "approach to teaching reading that uses natural context such as books rather than focusing on the sounds that make up words"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "7b809143e2cb",
+      "title": "Social and Emotional Development in Middle Childhood (Ages 7 to 12)",
+      "sections": [
+        {
+          "id": "m00045",
+          "title": "Identity, Self-Concept, and Self-Esteem in Middle Childhood",
+          "objectives": [
+            "Describe the features of Erikson’s industry versus inferiority challenge",
+            "Discuss self-efficacy and self-esteem as they relate to personality development",
+            "Describe gender identity and role development in middle childhood",
+            "Describe racial and ethnic identity development in middle childhood"
+          ],
+          "summary": "The psychosocial theory of development contends that the main dilemma children face in middle childhood is Erikson’s industry versus inferiority, in which industry is the desirable outcome and is fostered by positive school and family experiences.",
+          "concepts": [
+            {
+              "id": "668067f1a5b4",
+              "term": "industry versus inferiority",
+              "definition": "Erikson’s fourth psychosocial stage of development, describing the way children construct their sense of success and accomplishment in work tasks, such as school"
+            },
+            {
+              "id": "30c8a3c99fbd",
+              "term": "social competence",
+              "definition": "skill used to understand and respond to the differing expectations of various contexts and audiences"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00046",
+          "title": "Emotional Development and Socioemotional Learning in Middle Childhood",
+          "objectives": [
+            "Discuss the developing social skills of children in middle childhood",
+            "Describe developmental achievements in emotional regulation",
+            "Describe developmental achievements in social cognition and moral reasoning"
+          ],
+          "summary": "Skills that allow children to develop emotional intelligence and emotion regulation during middle childhood include emotional awareness and coping strategies, which can increase resilience and positive coping in children.",
+          "concepts": [
+            {
+              "id": "6b4d1e78f8e4",
+              "term": "altruism",
+              "definition": "type of prosocial behavior involving acts of kindness even when at a cost"
+            },
+            {
+              "id": "b928d5656601",
+              "term": "coping strategy",
+              "definition": "technique for overcoming stress"
+            },
+            {
+              "id": "220854229060",
+              "term": "emotional display rule",
+              "definition": "culturally and context-specific defined social rule for outwardly displaying emotion"
+            },
+            {
+              "id": "1bb41bab9678",
+              "term": "empathy",
+              "definition": "complex emotional state requiring an understanding of the perspective and emotional states of others as well as caring about others and mirroring their emotions"
+            },
+            {
+              "id": "b8cbc700577c",
+              "term": "resilience",
+              "definition": "ability to successfully adapt and respond to stressful events"
+            },
+            {
+              "id": "dcd8670ae2da",
+              "term": "sympathy",
+              "definition": "awareness of how the other might be feeling, in addition to a motivation to do something for the other person"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00047",
+          "title": "Social Contexts: Peers, Family, and Media in Middle Childhood",
+          "objectives": [
+            "Describe the nature of friendships and peer status in middle childhood",
+            "Discuss the influence of family during middle childhood",
+            "Describe features of aggression and bullying in middle childhood",
+            "Analyze the positive and negative aspects of media use in middle childhood"
+          ],
+          "summary": "Friendships in middle childhood continue to be based on proximity and similarity, but children’s choices of friends become more complex and multifaceted.",
+          "concepts": [
+            {
+              "id": "d788c018e49a",
+              "term": "average child",
+              "definition": "child who receives a smaller number of both positive and negative nominations"
+            },
+            {
+              "id": "1058f35457b7",
+              "term": "bullying",
+              "definition": "repetitive pattern of aggression in which a person with more power harms another with less"
+            },
+            {
+              "id": "f58d3edeaf88",
+              "term": "controversial child",
+              "definition": "child who receives a high number of positive and negative nominations"
+            },
+            {
+              "id": "3bbc556268b3",
+              "term": "peer-neglected child",
+              "definition": "child who receives a low number of both positive and negative nominations"
+            },
+            {
+              "id": "0d2b27dd23c7",
+              "term": "physical aggression",
+              "definition": "inflicting of intentional harm on others or property, or the intimidation of or threat of harm to people and property"
+            },
+            {
+              "id": "70f28dc42d75",
+              "term": "popular child",
+              "definition": "child who receives a high number of positive nominations, a low number of negative nominations, and is well liked in their classroom"
+            },
+            {
+              "id": "5556d377074f",
+              "term": "proactive aggression",
+              "definition": "aggression that is intentional and committed to harm others"
+            },
+            {
+              "id": "e6d4156b63db",
+              "term": "reactive aggression",
+              "definition": "unplanned aggression that happens in response to either a real or imagined provocation"
+            },
+            {
+              "id": "acad34b6ef0e",
+              "term": "rejected child",
+              "definition": "child who receives a low number of positive nominations and a high number of negative nominations and might be actively excluded"
+            },
+            {
+              "id": "6848d2fd6656",
+              "term": "relational aggression",
+              "definition": "behaviors that are intended to hurt social relationships such as intentional exclusion, spreading of rumors, betrayal of friendships, and manipulative control"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00048",
+          "title": "Context: School and Extracurricular Activities in Middle Childhood",
+          "objectives": [
+            "Identify features of the school climate that foster development",
+            "Describe types of teacher-student relationships",
+            "Discuss the goals of the positive youth development model"
+          ],
+          "summary": "School climate affects the way in which children learn and how happy and successful they are as students.",
+          "concepts": [
+            {
+              "id": "9b635f4460df",
+              "term": "classroom climate",
+              "definition": "emotional culture of the learning environment"
+            },
+            {
+              "id": "cae5fe2a202e",
+              "term": "positive youth development (PYD)",
+              "definition": "movement that aims to understand and promote predictors of well-being, thriving, and prosocial development in childhood and beyond"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00049",
+          "title": "Atypical Development and Interventions in Middle Childhood",
+          "objectives": [
+            "Identify and define the features of common behaviors that can be problematic for children’s socioemotional well-being",
+            "Identify the features of developmental disorders common in middle childhood",
+            "Discuss typical developmental pathways and interventions for promoting mental health, well-being, and resilience in childhood"
+          ],
+          "summary": "Children may begin to face increased risks of internalizing and externalizing behavior problems, particularly when they struggle with emotional regulation or environmental risks.",
+          "concepts": [
+            {
+              "id": "ab0231f72dd9",
+              "term": "anxiety",
+              "definition": "disorder characterized by excessive and persistent fear and anxious feelings, and by related disturbances in behavior"
+            },
+            {
+              "id": "74fd2e753c4e",
+              "term": "depression",
+              "definition": "mood disorder involving feelings of sadness that are disruptive and can make functioning difficult for individuals"
+            },
+            {
+              "id": "f2f799aaac2f",
+              "term": "externalizing behavior",
+              "definition": "behavior that is negative or harmful and external to a person, including aggressive behavior, rule breaking, and other negative behaviors that are more social or interpersonal"
+            },
+            {
+              "id": "788056bd5184",
+              "term": "internalizing behavior",
+              "definition": "behavior that is negative or harmful and internal to a person, including feeling withdrawn or lonely, anxious or depressed, and/or having related physical health issues"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "19ac66336301",
+      "title": "Physical and Cognitive Development in Adolescence (Ages 12 to 18)",
+      "sections": [
+        {
+          "id": "m00051",
+          "title": "Physical Growth and Development in Adolescence",
+          "objectives": [
+            "Identify the milestones of physical development in adolescence",
+            "Describe major aspects of brain development in adolescence",
+            "Explain the general health-care needs of adolescents"
+          ],
+          "summary": "Adolescence is a period of growth and development that involves increases in height, muscle mass, and fat tissue.",
+          "concepts": [
+            {
+              "id": "bba397637be8",
+              "term": "adolescence",
+              "definition": "transition period of physical, cognitive, social, and emotional growth and development of an individual from childhood to adulthood"
+            },
+            {
+              "id": "13a552b6ffc4",
+              "term": "amygdala",
+              "definition": "brain structure responsible for emotional processes"
+            },
+            {
+              "id": "eb304623fea5",
+              "term": "circadian rhythm",
+              "definition": "individual’s biologically based pattern of physiological events that occur on a daily cycle"
+            },
+            {
+              "id": "521e146ab8d7",
+              "term": "hippocampus",
+              "definition": "brain structure responsible for memory formation"
+            },
+            {
+              "id": "8ed020260a1d",
+              "term": "hypothalamus",
+              "definition": "brain structure responsible for hormonal production and control center"
+            },
+            {
+              "id": "36e59c7e8183",
+              "term": "invincibility fable",
+              "definition": "feature of the personal fable where adolescents believe that they cannot be harmed or defeated"
+            },
+            {
+              "id": "384e3729c632",
+              "term": "limbic system",
+              "definition": "set of brain structures that develop over the course of adolescence in terms of their primary functionality as well as their connections and coordination with other areas of the brain"
+            },
+            {
+              "id": "f43595f3557c",
+              "term": "thalamus",
+              "definition": "brain structure responsible for sensory integration and relay"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00053",
+          "title": "Cognition in Adolescence",
+          "objectives": [
+            "Describe the formal operational stage of cognitive development in adolescence",
+            "Describe the information processing perspective on cognitive development in adolescence",
+            "Explain influences that promote or inhibit cognitive development in adolescence"
+          ],
+          "summary": "Adolescent cognition as explained by Piaget’s cognitive development theory suggests that adolescents undergo significant cognitive changes, including the ability to think abstractly and engage in hypothetical reasoning.",
+          "concepts": [
+            {
+              "id": "02243376f5a6",
+              "term": "adolescent egocentrism",
+              "definition": "kind of self-centeredness whereby adolescents tend to view themselves as the central figure in a drama unfolding daily"
+            },
+            {
+              "id": "44da4d3107b8",
+              "term": "cognitive domains",
+              "definition": "in the information-processing perspective, the biological supports for various thinking abilities"
+            },
+            {
+              "id": "58330d355339",
+              "term": "deductive reasoning",
+              "definition": "process of testing out statements, or propositions, in a logical and orderly way based on a general premise"
+            },
+            {
+              "id": "f67497fa75c5",
+              "term": "formal operations",
+              "definition": "stage of cognitive development in which the adolescent has achieved formal adult thinking capabilities, including the ability to reason using formal logical systems and symbols"
+            },
+            {
+              "id": "842b6f17e81d",
+              "term": "hypothetical reasoning",
+              "definition": "ability to make predictions about what might occur given a set of circumstances"
+            },
+            {
+              "id": "3910dfb497d1",
+              "term": "imaginary audience",
+              "definition": "distinct sense that everyone is watching, thinking and interested in oneself; a consequence of adolescent egocentrism"
+            },
+            {
+              "id": "1456507b74c5",
+              "term": "perceptual speed",
+              "definition": "ability to automatically and efficiently process novel visual information and make quick decisions"
+            },
+            {
+              "id": "29697e58512b",
+              "term": "personal fable",
+              "definition": "belief that adolescents have about their uniqueness in emotions and immortality"
+            },
+            {
+              "id": "8757bcf702b1",
+              "term": "propositional logic",
+              "definition": "ability to make a logical conclusion based on the imagined outcome of a scenario rather than the observation of the actual scenario"
+            },
+            {
+              "id": "af3a68fe13dd",
+              "term": "relativistic thinking",
+              "definition": "ability to think in multiple dimensions and to realize that most statements of fact are relative to the position of the observer"
+            },
+            {
+              "id": "f0ebe34c4788",
+              "term": "scientific thinking",
+              "definition": "thinking that involves the systematic testing of possibilities"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00054",
+          "title": "Decision-Making and Risky Behaviors in Adolescence",
+          "objectives": [
+            "Describe the brain regions that govern adolescent risk perception and reward-seeking behaviors",
+            "Describe adolescents’ decision-making in comparison to adults’ decision-marking",
+            "Describe the prevalence and types of common risky behaviors in adolescence"
+          ],
+          "summary": "Teen risk perception and decision-making are influenced by factors such as brain development, social influences, and individual characteristics. Adolescents often underestimate risks and prioritize short-term gains due to the immaturity of their prefrontal cortex, which is responsible for impulse control and decision-making.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "d057aca5c355",
+      "title": "Social and Emotional Development in Adolescence (Ages 12 to 18)",
+      "sections": [
+        {
+          "id": "m00057",
+          "title": "Theories of Adolescent Socioemotional Development",
+          "objectives": [
+            "Discuss theories about the role of adolescence in the lifespan",
+            "Describe adolescence’s central challenge: the search for identity",
+            "Identify the developmental tasks and milestones of the adolescent period"
+          ],
+          "summary": "Adolescence is a time that many societies set aside in some way as children transition to adult status and roles. In some countries, teens delay transitional events such as leaving home, whereas in other nations, teens play crucial roles in supporting their families' basic needs and improving their economic situation.",
+          "concepts": [
+            {
+              "id": "689f6a627384",
+              "term": "identity",
+              "definition": "individual’s complete sense of who they are, including their traits, capabilities, interests, values, and social roles"
+            },
+            {
+              "id": "25f47451b9dc",
+              "term": "identity achievement",
+              "definition": "realization and commitment to a coherent understanding of oneself and our relationship with society after exploring various identities"
+            },
+            {
+              "id": "dc0454d309d0",
+              "term": "identity diffusion",
+              "definition": "identity status in which the individual has low commitment and does not actively seek an identity; most closely aligns with Erikson’s role confusion"
+            },
+            {
+              "id": "6232fde5be77",
+              "term": "identity foreclosure",
+              "definition": "identity status in which an individual has shown an early commitment to an identity without any prior exploration"
+            },
+            {
+              "id": "7144acc1c0cb",
+              "term": "identity moratorium",
+              "definition": "stage in which individuals are actively exploring various identities but not declaring an identity to be fully formed"
+            },
+            {
+              "id": "a2638cf421a5",
+              "term": "identity versus role confusion",
+              "definition": "fifth stage of Erikson’s psychosocial development, which involves forming a stable and whole identity by first exploring various roles and identities"
+            },
+            {
+              "id": "62bf4cc85f19",
+              "term": "possible selves",
+              "definition": "various identities toward which adolescents may work in the future"
+            },
+            {
+              "id": "b9accf55619c",
+              "term": "rite of passage",
+              "definition": "socially or culturally explicit markers to recognize the transitioning adolescent’s progress and achievement of adult status in one or more dimensions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00058",
+          "title": "Emotional and Self-Development in Adolescence",
+          "objectives": [
+            "Describe the course of emotional development during adolescence",
+            "Discuss the development of self-regulation and emotional intelligence in adolescence",
+            "Describe the development of self-concept and self-esteem in adolescence",
+            "Explain the relevance of body image in adolescence"
+          ],
+          "summary": "Adolescence is a crucial time for developing emotional intelligence (EI), an ability that includes self-awareness, self-regulation, motivation, empathy, and social skills. High EI in adolescents correlates with better academic performance, life satisfaction, and coping skills.",
+          "concepts": [
+            {
+              "id": "b6c2307f5b70",
+              "term": "body image",
+              "definition": "our mental image or representation of our body"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00060",
+          "title": "Social Contexts in Adolescence",
+          "objectives": [
+            "Describe the role of peers in social development",
+            "Describe the role of romantic relationships and dating in adolescence",
+            "Discuss the influence of various media on adolescent development",
+            "Describe the context of education and trends in academic achievement across adolescence"
+          ],
+          "summary": "Peers, cliques, and crowds play a crucial role in teen social development by providing a sense of belonging and identity. They help adolescents navigate social hierarchies, form personal values, and build interpersonal relationships.",
+          "concepts": [
+            {
+              "id": "6d4117f545e8",
+              "term": "clique",
+              "definition": "close group of three to a dozen or so friends"
+            },
+            {
+              "id": "5b4535bdd79f",
+              "term": "crowd",
+              "definition": "large social grouping of many dozens or more members in the social milieu of adolescents"
+            },
+            {
+              "id": "4b529ac375b4",
+              "term": "friendship",
+              "definition": "intimate, emotionally close relationship between two individuals"
+            },
+            {
+              "id": "6848d2fd6656",
+              "term": "relational aggression",
+              "definition": "practice of including or excluding others or otherwise threatening a sense of belonging such as by spreading gossip"
+            },
+            {
+              "id": "d8f406be95bb",
+              "term": "romantic relationship",
+              "definition": "bond psychologically distinct from mere liking and including components of affection, intimacy, exclusivity, and interdependence"
+            },
+            {
+              "id": "a965832aa23e",
+              "term": "stereotype threat",
+              "definition": "phenomenon where individuals experience anxiety or fear of confirming negative stereotypes about their social group, which can impair their performance in academic or other achievement-related tasks"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00061",
+          "title": "Family and Community Contexts in Adolescence",
+          "objectives": [
+            "Describe the impact of various parenting styles on development during adolescence",
+            "Identify sources of parent-adolescent conflict",
+            "Discuss assets and activities related to positive youth development"
+          ],
+          "summary": "Effective conflict management in teen-parent relationships often hinges on the parenting style. Understanding and adapting parenting practices—such as authoritative or authoritarian—to balance parental guidance and teen independence can significantly enhance the quality of teen-parent relationships during adolescence.",
+          "concepts": [
+            {
+              "id": "24345569fdda",
+              "term": "de-idealization",
+              "definition": "tendency of adolescents to see a mismatch between the values their parents proclaim, the rules they put forward, and the way imperfect parents lead their own imperfect lives"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "43b0ed57a675",
+      "title": "Physical and Cognitive Development in Early Adulthood (Ages 18 to 29)",
+      "sections": [
+        {
+          "id": "m00063",
+          "title": "Becoming an Adult",
+          "objectives": [
+            "Explain the major developmental tasks and expected outcomes of young adulthood",
+            "Describe environmental factors that impact reaching physical and cognitive milestones in young adulthood"
+          ],
+          "summary": "Arnett’s theory of emerging adulthood proposes that the time period from ages 18–25 is a time of identity exploration, instability, self-focus, feeling in-between, and being in an age of possibilities. People in this age group are taking on roles and responsibilities of adult life, but gradually, and may not have long-term commitments to careers or relationships.",
+          "concepts": [
+            {
+              "id": "4fb3e3f6f8e4",
+              "term": "emerging adulthood",
+              "definition": "beginning stages of adulthood characterized by the achievement of new legal statuses as well as intense exploration of career options, beliefs, and relationships"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00064",
+          "title": "Physical Health and Growth in Early Adulthood",
+          "objectives": [
+            "Identify major features in physical health and change across early adulthood",
+            "Describe the markers of physical maturity that appear and are completed during early adulthood",
+            "Identify lifestyle choices that promote healthy outcomes for early adulthood and beyond"
+          ],
+          "summary": "Various body organs, such as the muscles, endocrine system, and bone mature or reach their peak during emerging adulthood. Some declines in some of these systems start in our mid-20s, although others will remain steady until middle age.",
+          "concepts": [
+            {
+              "id": "b707f2fd6e1e",
+              "term": "epiphyses",
+              "definition": "ends of long bones like the ones in arms and legs"
+            },
+            {
+              "id": "4e89ab077f9d",
+              "term": "future orientation",
+              "definition": "ability to think about and plan for what lies ahead, including predicting the consequences of one’s actions"
+            },
+            {
+              "id": "a3cca0ced5ec",
+              "term": "obesity",
+              "definition": "when an individual’s BMI is over 30; correlated with many health issues including high blood pressure, diabetes, and heart disease"
+            },
+            {
+              "id": "fe6cca505688",
+              "term": "obesity paradox",
+              "definition": "observation that people with a high BMI who develop heart disease sometimes live longer and are in better health than people with a lower BMI who develop heart disease"
+            },
+            {
+              "id": "f5cbb87a6ec2",
+              "term": "presbyopia",
+              "definition": "difficulty seeing things close up due to changes in the lens of the eye"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00066",
+          "title": "Cognitive Development in Early Adulthood",
+          "objectives": [
+            "Identify the cognitive capabilities that develop during early adulthood",
+            "Describe the developmental changes in social cognition associated with early adulthood",
+            "Describe the contextual and cultural factors that influence the development of early adult cognitive capabilities"
+          ],
+          "summary": "Our cognitive abilities continue to develop during adulthood in ways that allow us to solve more complex problems. Cognitive skills such as crystalized intelligence, heuristics, post-formal thought, and reflective thought allow us to use information gained from past experience, sometimes to simplify information to process it more quickly (heuristics) or to combine it with logical thought (post-formal thought) or evidence (reflective thought). Dialectical thinking occurs when we combine two opposing points of view. Divergent thought enables us to create new solutions to an issue.",
+          "concepts": [
+            {
+              "id": "b6258cbabba6",
+              "term": "affect heuristic",
+              "definition": "mental shortcut that causes us to use emotions more than other factors when making a decision"
+            },
+            {
+              "id": "2c7a86e1516e",
+              "term": "affective empathy",
+              "definition": "being able to vicariously experience someone’s emotions"
+            },
+            {
+              "id": "0fd752b782e6",
+              "term": "affective theory of mind",
+              "definition": "ability to draw conclusions about another person’s feelings"
+            },
+            {
+              "id": "3cef83d7120e",
+              "term": "availability heuristic",
+              "definition": "mental shortcut that helps us think of memorable information quickly and use it to make decisions"
+            },
+            {
+              "id": "f982b938424c",
+              "term": "cognitive empathy",
+              "definition": "being able to adopt someone’s point of view"
+            },
+            {
+              "id": "488d59f15d96",
+              "term": "cognitive theory of mind",
+              "definition": "ability to draw conclusions about another person’s intentions and beliefs"
+            },
+            {
+              "id": "3f606a84de04",
+              "term": "communal norm",
+              "definition": "helping others with no expectation of reciprocity"
+            },
+            {
+              "id": "5455437287d5",
+              "term": "convergent thought",
+              "definition": "using a known solution to deal with a problem"
+            },
+            {
+              "id": "80b113e626e3",
+              "term": "dialectical thinking",
+              "definition": "ability to remain practical, flexible, and open to the multiple factors and solutions"
+            },
+            {
+              "id": "818758fcb2b2",
+              "term": "divergent thought",
+              "definition": "creating new solutions to deal with a problem; related to creativity"
+            },
+            {
+              "id": "d32270df8146",
+              "term": "exchange norms",
+              "definition": "either repaying a debt or anticipating future benefit when deciding whether to help another"
+            },
+            {
+              "id": "d6cec992584d",
+              "term": "familiarity heuristic",
+              "definition": "mental shortcut that makes us feel more comfortable with things or people we have experience with than with those we have yet to experience or meet"
+            },
+            {
+              "id": "bcbb0eeac8d6",
+              "term": "heuristic",
+              "definition": "mental shortcut used to process information more quickly"
+            },
+            {
+              "id": "b2a78aa14ee0",
+              "term": "post-formal thought",
+              "definition": "stage beyond formal operations that is more flexible, complex, and capable of recognizing more than one objectively correct answer to problem"
+            },
+            {
+              "id": "5fad11513114",
+              "term": "reflective thought",
+              "definition": "logical thought processes involving continuous, active evaluation of information and beliefs using evidence and past experiences"
+            },
+            {
+              "id": "b6867396d38a",
+              "term": "relativism",
+              "definition": "idea that cultural standards, values, and ethics are a product of the time and cultural context within which they developed, and what is proper, relevant, or true for one individual may not be for another"
+            },
+            {
+              "id": "5186679cad5c",
+              "term": "scarcity heuristic",
+              "definition": "mental shortcut that causes us to believe that the rarer or less available something is, the more valuable it is"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00067",
+          "title": "Contexts: Higher Education and Work Achievement in Early Adulthood",
+          "objectives": [
+            "Describe the challenges and opportunities facing young adults in preparing for work and career",
+            "Describe formal and informal educational opportunities in early adulthood",
+            "Explain the considerations surrounding workforce entry for the developing young adult"
+          ],
+          "summary": "Deciding on a career path involves many factors, including cultural, economic, and educational resources.",
+          "concepts": [
+            {
+              "id": "5641f2ef30ea",
+              "term": "apprenticeship",
+              "definition": "paid position involving a combination of on-the-job training, mentoring, and classroom learning"
+            },
+            {
+              "id": "6879ff8983d2",
+              "term": "civil service job",
+              "definition": "government job that doesn’t involve political appointments or legal work; examples include urban planners, budget analysts, sanitation workers, and firefighters"
+            },
+            {
+              "id": "5a68375b2579",
+              "term": "experiential learning",
+              "definition": "education that involves “learning by doing” and reflecting on the learning experience"
+            },
+            {
+              "id": "3f9dbffd499d",
+              "term": "informal education",
+              "definition": "education that occurs without a set curriculum"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "ba9244d50b82",
+      "title": "Social and Emotional Development in Early Adulthood (Ages 18 to 29)",
+      "sections": [
+        {
+          "id": "m00069",
+          "title": "The Development of Self in Early Adulthood",
+          "objectives": [
+            "Identify common developmental tasks of emerging and early adulthood",
+            "Explain the role of cultural change in the development of self during emerging and early adulthood",
+            "Describe how personality may evolve and solidify across emerging and early adulthood"
+          ],
+          "summary": "Achievement of developmental tasks is affected by both individual priorities and cultural context.",
+          "concepts": [
+            {
+              "id": "12eb8a8ca56e",
+              "term": "intimacy vs. isolation",
+              "definition": "according to Erikson’s theory of psychosocial development, the early adulthood challenge to establish close and trusting relationships with others"
+            },
+            {
+              "id": "dda6282af024",
+              "term": "maturity principle of personality development",
+              "definition": "increase or decrease of certain traits with age to effectively adapt to the demands of development"
+            },
+            {
+              "id": "de8bb812022e",
+              "term": "mean-level change",
+              "definition": "extent to which the level of a personality trait can fluctuate historically and over the lifespan"
+            },
+            {
+              "id": "18290d91b3b9",
+              "term": "rank-order stability",
+              "definition": "tendency for an individual’s levels of personality traits compared to others to remain stable over time"
+            },
+            {
+              "id": "06c604b332b3",
+              "term": "self",
+              "definition": "totality of all your personal characteristics, including the way you see yourself, represent yourself, and relate to others"
+            },
+            {
+              "id": "175dac29ada9",
+              "term": "social clock",
+              "definition": "cultural expectations about normative behavior and achievements that are associated with age"
+            },
+            {
+              "id": "b85d88dc87a8",
+              "term": "social investment theory of personality development",
+              "definition": "idea that commitment to certain life roles predicts corresponding changes in personality traits to support the demands of these roles"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00070",
+          "title": "Identity Development in Context in Early Adulthood",
+          "objectives": [
+            "Apply Marcia’s framework to identity development in early adulthood",
+            "Explain the concept of intersectionality as it relates to identity development"
+          ],
+          "summary": "Early adulthood prompts reflection about the way identity domains align with each other and the person’s changing contexts and priorities.",
+          "concepts": [
+            {
+              "id": "89acd937c71b",
+              "term": "intersectionality",
+              "definition": "framework to understand how people experience multiple aspects of their identity simultaneously"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00071",
+          "title": "Relationships with Friends and Family in Early Adulthood",
+          "objectives": [
+            "Explain the role of social contexts for the developing individual in early adulthood",
+            "Describe the role of friendships across early adulthood",
+            "Discuss the major changes in family relations across early adulthood"
+          ],
+          "summary": "According to self-determination theory, well-being is maximized when needs for autonomy, competence, and relatedness are met.",
+          "concepts": [
+            {
+              "id": "7a642e77875f",
+              "term": "autonomous interdependence",
+              "definition": "according to Selman, adult stage of friendship in which friends appreciate and respect each other’s individuality and identity while also relying on each other for the support"
+            },
+            {
+              "id": "124760f64b53",
+              "term": "intergenerational solidarity",
+              "definition": "closeness among family generations promoted by frequent interaction, expressions of affection, alignment of values and beliefs, provision of help, proximity to each other, and shared norms and traditions"
+            },
+            {
+              "id": "cc2bbd7f12ee",
+              "term": "self-determination theory",
+              "definition": "theory that proposes that success and well-being are maximized when we are able to balance our needs for autonomy, competence, and relatedness"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00072",
+          "title": "Contexts: School and Work Settings in Early Adulthood",
+          "objectives": [
+            "Describe the education and work decisions facing young adults after high school and the contexts that influence them",
+            "Discuss the ways college pathways vary for young adults",
+            "Describe work and career exploration during young adulthood",
+            "Describe the early adult experience of finding work-life balance"
+          ],
+          "summary": "Young adults follow a variety of pathways after high school, including starting a family, undertaking vocational training, accepting full-time employment, enlisting in military service, and signing on for volunteer work or political activism. The choice of pathway is influenced by family and community background, socioeconomic status, gender, and race.",
+          "concepts": [
+            {
+              "id": "c32662785b59",
+              "term": "trajectory",
+              "definition": "predicted pathway of development, usually determined by the interaction of behaviors within context"
+            },
+            {
+              "id": "03bd30e6ea95",
+              "term": "work-life balance",
+              "definition": "arrangement that allows a person to spend the desired amount of time on activities that are important to them such as work, leisure, education, and caregiving"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00073",
+          "title": "Finding Love, Intimacy, and Romance in Early Adulthood",
+          "objectives": [
+            "Explain the relationship between the development of identity and intimacy",
+            "Describe the characteristics of intimate relationships in early adulthood",
+            "Describe the search for, establishment of, and maintenance of romantic relationships",
+            "List the considerations young adults face in starting a family"
+          ],
+          "summary": "Identity development in adolescence and emerging adulthood predicts subsequent intimacy and romantic partnership quality in early adulthood. High-quality intimate relationships are characterized by frankness and spontaneity, sensitivity and knowing, exclusivity, giving and helping, imposing and taking, common activity, trust and loyalty, and secure attachment.",
+          "concepts": [
+            {
+              "id": "7a917cb3b907",
+              "term": "homogamy",
+              "definition": "preference for forming romantic relationships with those who are similar to us"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b111771d4b82",
+      "title": "Physical and Cognitive Development in Middle Adulthood (Ages 30 to 59)",
+      "sections": [
+        {
+          "id": "m00075",
+          "title": "Physical Development in Middle Adulthood",
+          "objectives": [
+            "Describe the difference between primary and secondary aging",
+            "Identify changes in perception, memory, and information processing during middle adulthood",
+            "Identify key changes in sensory abilities across middle adulthood",
+            "Describe physical changes to the body across middle adulthood"
+          ],
+          "summary": "In middle adulthood, the brain processes information differently. Processing speed slows because of increased distractibility and cortical activation during cognitive tasks, while the positivity effect causes greater cognitive attention to positive stimuli.",
+          "concepts": [
+            {
+              "id": "3f2b01597ce0",
+              "term": "metabolism",
+              "definition": "chemical process by which bodies convert food to energy"
+            },
+            {
+              "id": "d2937a38f57d",
+              "term": "osteoporosis",
+              "definition": "age-related loss of bone mass"
+            },
+            {
+              "id": "82fc0b9a4887",
+              "term": "presbycusis",
+              "definition": "age-related hearing loss"
+            },
+            {
+              "id": "f5cbb87a6ec2",
+              "term": "presbyopia",
+              "definition": "age-related loss of visual acuity"
+            },
+            {
+              "id": "ed7236929da9",
+              "term": "primary aging",
+              "definition": "aging that results from inevitable and genetically influenced biological changes"
+            },
+            {
+              "id": "b838215c0e45",
+              "term": "proprioception",
+              "definition": "body’s sense of location and movement in space"
+            },
+            {
+              "id": "99da510c335d",
+              "term": "sarcopenia",
+              "definition": "age-related loss of muscle mass"
+            },
+            {
+              "id": "d77e20fc6387",
+              "term": "secondary aging",
+              "definition": "aging that results from behavioral or environmental factors"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00077",
+          "title": "Cognition in Middle Adulthood",
+          "objectives": [
+            "Define postformal thinking",
+            "Describe the characteristics of memory and problem-solving in middle adulthood",
+            "Identify changes in intelligence across middle adulthood",
+            "Explain how creativity is expressed in middle adulthood"
+          ],
+          "summary": "In middle adulthood, cognition undergoes subtle changes to memory, problem-solving ability, and processing speed. While some aspects of cognition decline (such as the efficiency of working memory and processing/perceptual speed), others remain stable or increase (such as practical problem-solving).",
+          "concepts": [
+            {
+              "id": "b9d1b3688082",
+              "term": "Flynn effect",
+              "definition": "phenomenon that younger generations perform better on intelligence tests than previous generations"
+            },
+            {
+              "id": "061c46c46f9c",
+              "term": "postformal thought",
+              "definition": "intuitive thinking that combines the logic of formal operations with relativism"
+            },
+            {
+              "id": "b6867396d38a",
+              "term": "relativism",
+              "definition": "recognizing that some problems or dilemmas may have more than one viable solution, depending on a person’s perspective and priorities"
+            },
+            {
+              "id": "7c68b70cea55",
+              "term": "wisdom",
+              "definition": "expert knowledge concerning the fundamental pragmatics of life"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00078",
+          "title": "Maintaining Health and Well-Being in Middle Adulthood",
+          "objectives": [
+            "Identify major health concerns of middle adulthood",
+            "Describe behaviors and lifestyle choices that promote well-being",
+            "Identify the psychologically relevant features of work, career, and work-life balance"
+          ],
+          "summary": "Middle adulthood brings a rise in health concerns for many. Chronic diseases, such as cancer and heart disease, replace unintentional injury as the leading causes of death.",
+          "concepts": [
+            {
+              "id": "b3f1d7e8b6f1",
+              "term": "allostatic load",
+              "definition": "cumulative health toll of stressors, including the body’s biological response and secondary health impacts of stress-related changes to behaviors"
+            },
+            {
+              "id": "a4f4e73f0dba",
+              "term": "burnout",
+              "definition": "state in which chronic stress has led to lack of energy and disillusionment"
+            },
+            {
+              "id": "e0322d2cf8fd",
+              "term": "gut-brain axis",
+              "definition": "bidirectional connections between the nerves of the digestive system and the central nervous system"
+            },
+            {
+              "id": "b8cbc700577c",
+              "term": "resilience",
+              "definition": "person’s ability to successfully adapt to difficult life experiences by making mental, emotional, and behavioral adjustments to cope"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4357c512a586",
+      "title": "Social and Emotional Development in Middle Adulthood (Ages 30 to 59)",
+      "sections": [
+        {
+          "id": "m00081",
+          "title": "Development of Self, Personality, and Identity in Middle Adulthood",
+          "objectives": [
+            "Describe theories regarding the development of self during middle adulthood",
+            "List opportunities and obstacles to achieving generativity across middle adulthood",
+            "Explain stability and development of personality during middle adulthood",
+            "Describe ways in which identity develops across middle adulthood"
+          ],
+          "summary": "According to many theories regarding the development of self, the primary challenge of middle adulthood is to prioritize the mentoring and care of others (generativity).",
+          "concepts": [
+            {
+              "id": "2c2868630a6f",
+              "term": "defense mechanism",
+              "definition": "psychological strategy to manage anxiety and stress triggered by developmental challenges"
+            },
+            {
+              "id": "07432c325bed",
+              "term": "generativity",
+              "definition": "according to Erikson’s theory of psychosocial development, the middle adulthood challenge to find satisfaction through mentoring or care of others"
+            },
+            {
+              "id": "3814fdcdae51",
+              "term": "role enhancement",
+              "definition": "when people experience role expansion as rewarding"
+            },
+            {
+              "id": "074fe5313489",
+              "term": "role expansion",
+              "definition": "increase in the scope of behaviors, positions, and responsibilities expected of a person"
+            },
+            {
+              "id": "dbc3db816ee2",
+              "term": "stagnation",
+              "definition": "according to Erikson’s theory of psychosocial development, the unwillingness or refusal of generativity in middle adulthood"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00082",
+          "title": "Contexts: Love and Romance in Middle Adulthood",
+          "objectives": [
+            "Explain how attachment applies to development in middle adulthood",
+            "Distinguish among various types of love",
+            "Describe how marriage and divorce are changing in our society",
+            "Discuss factors that influence dating, marital satisfaction, and divorce in middle adulthood"
+          ],
+          "summary": "Attachment style can be applied to understand close relationships throughout life. Secure attachments in adulthood are associated with greater well-being, while insecure attachments are associated with greater psychological and physical distress.",
+          "concepts": [
+            {
+              "id": "700f182ce4cd",
+              "term": "egalitarian marriage",
+              "definition": "marriage in which responsibilities are shared equally between partners, and roles are not prescribed according to traditional gender role stereotypes"
+            },
+            {
+              "id": "af1e6de8f0c0",
+              "term": "gray divorce",
+              "definition": "divorces among couples after age fifty years"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00083",
+          "title": "Households and Parenting in Middle Adulthood",
+          "objectives": [
+            "Compare dynamics of different household structures",
+            "Identify challenges facing parents during middle adulthood",
+            "Describe influences on the family system"
+          ],
+          "summary": "While family households are the most common type, household types are becoming more varied over time, each with unique features, benefits, and challenges.",
+          "concepts": [
+            {
+              "id": "17c58b7fffa0",
+              "term": "compensatory model",
+              "definition": "perspective that predicts that individuals will seek out and use positive interactions within one relationship or role to counterbalance the negative effects or missing benefits from another relationship or role"
+            },
+            {
+              "id": "9c5edabfebdb",
+              "term": "family of choice",
+              "definition": "individuals who are not necessarily related by marriage or biology but have formed a committed kin-like network to play significant roles in each other’s lives"
+            },
+            {
+              "id": "16152a2ff078",
+              "term": "family systems theory",
+              "definition": "perspective that family dynamics are best understood as part of a complex and developing family unit, rather than as singular individuals or dyadic relationships"
+            },
+            {
+              "id": "cc1c0b8fdb33",
+              "term": "spillover model",
+              "definition": "perspective that predicts the emotions generated by interactions within one relationship or environment can spread into other interactions or environments, creating a positive correlation among a person’s mood and behaviors across separate relationships or roles"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00084",
+          "title": "Transitions in Caregiving Roles in Middle Adulthood",
+          "objectives": [
+            "Describe the opportunities and challenges of the sandwich generation period",
+            "Describe the opportunities and challenges of launching children as young adults",
+            "Describe the opportunities and challenges of becoming a grandparent"
+          ],
+          "summary": "In middle adulthood, parents may find themselves contributing to the care of their children and their aging parents, giving rise to the term “sandwich generation.” These responsibilities can create a type of role strain called caregiver burden.",
+          "concepts": [
+            {
+              "id": "84ac4dfc1da3",
+              "term": "boomerang child",
+              "definition": "young adult child who returns to live with their parents after a period of living independently"
+            },
+            {
+              "id": "1297c5d52065",
+              "term": "caregiver burden",
+              "definition": "potential negative psychological, social, and financial impacts of providing unpaid care for family members"
+            },
+            {
+              "id": "95c28c2dbce3",
+              "term": "empty nest",
+              "definition": "household of parents whose adult children have left the parental home to live independently"
+            },
+            {
+              "id": "f3beda8af56d",
+              "term": "launching",
+              "definition": "process during which children transition from dependence on their parents into independent young adults"
+            },
+            {
+              "id": "d627411bfcd8",
+              "term": "role strain",
+              "definition": "when the increased responsibilities associated with occupying multiple roles result in a decline in subjective well-being"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00085",
+          "title": "A Successful Middle Adulthood",
+          "objectives": [
+            "Identify factors in middle adulthood that lead to life satisfaction",
+            "Describe relationships between happiness, life satisfaction, and culture",
+            "Provide examples of successful middle adulthood"
+          ],
+          "summary": "Happiness in adulthood can be based on both short-term factors, such as enjoyable activities, and longer-term factors, such as financial stability or social support.",
+          "concepts": [
+            {
+              "id": "fe6f735236aa",
+              "term": "eudaimonic happiness",
+              "definition": "happiness derived from a perceived sense of purpose or meaning in life"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "29c565abc9b1",
+      "title": "Physical and Cognitive Development in Late Adulthood (Age 60 and Beyond)",
+      "sections": [
+        {
+          "id": "m00087",
+          "title": "Physical Aging in Late Adulthood",
+          "objectives": [
+            "Understand reasons behind variation in life expectancy",
+            "Explain the major theories about the physical aging process",
+            "Describe the physical changes that occur in late adulthood",
+            "Identify key changes in the brain during late adulthood"
+          ],
+          "summary": "Possible causes to explain why people physically age focus on the effects of stress hormones, telomeres, free radicals, bodily wear and tear, and genetic variability.",
+          "concepts": [
+            {
+              "id": "d24f04d9cdc8",
+              "term": "age-related macular degeneration",
+              "definition": "blurring and potential loss of vision in the center of the field of vision as a result of damage to the central part of the retina (macula)"
+            },
+            {
+              "id": "7c99aab205a3",
+              "term": "cataract",
+              "definition": "cloudy area on the typically clear lens of the eye caused by a buildup of protein"
+            },
+            {
+              "id": "acde61384c20",
+              "term": "cellular clock theory",
+              "definition": "theory that cells can divide to reproduce themselves only a limited number of times, and as they reach this number, the body is no longer able to replace old or damaged cells with new ones"
+            },
+            {
+              "id": "0e18df46eeb0",
+              "term": "dry eye syndrome",
+              "definition": "eye condition that occurs when eyes don’t produce enough tears"
+            },
+            {
+              "id": "1416aaf97ab2",
+              "term": "free radical theory",
+              "definition": "theory that free radicals, unstable oxygen molecules that are a by-product of food metabolization, damage tissues or cells, and this damage accumulates as people get older"
+            },
+            {
+              "id": "ecc6ac6b94c0",
+              "term": "glaucoma",
+              "definition": "vision impairment caused by increased pressure inside the eye and resulting damage to the optic nerve"
+            },
+            {
+              "id": "4b3166a48454",
+              "term": "hormonal stress theory of aging (also, neuroendocrine theory)",
+              "definition": "theory that as we age, stress hormones stay elevated longer after a stressful response, potentially contributing to aging-associated health problems like hypertension and diabetes"
+            },
+            {
+              "id": "d944dd4d6a3c",
+              "term": "macula",
+              "definition": "central part of the retina in the eye"
+            },
+            {
+              "id": "d2937a38f57d",
+              "term": "osteoporosis",
+              "definition": "condition characterized by extensive loss of bone mass and weakening of the bones in later life"
+            },
+            {
+              "id": "82fc0b9a4887",
+              "term": "presbycusis",
+              "definition": "age-related hearing decline that starts with the inability to hear high-pitch frequencies"
+            },
+            {
+              "id": "f5cbb87a6ec2",
+              "term": "presbyopia",
+              "definition": "age-related decline in vision due to stiffening of the lens that results in more difficulty seeing things that are close"
+            },
+            {
+              "id": "ed7236929da9",
+              "term": "primary aging",
+              "definition": "natural healthy aging process that has not been accelerated or worsened as a result of disease"
+            },
+            {
+              "id": "99da510c335d",
+              "term": "sarcopenia",
+              "definition": "loss of muscle mass that occurs in later life"
+            },
+            {
+              "id": "d77e20fc6387",
+              "term": "secondary aging",
+              "definition": "aging that has been accelerated and worsened by disease processes, lifestyle choices, or environmental factors"
+            },
+            {
+              "id": "9dd32d4b577c",
+              "term": "telomere",
+              "definition": "protective strand of DNA on the tip of each chromosome that becomes shorter each time a cell divides until the cell is no longer able to divide any more"
+            },
+            {
+              "id": "5149719a54e7",
+              "term": "terminal decline",
+              "definition": "accelerated and nonnormative declines in cognitive ability that can occur one to five years before death"
+            },
+            {
+              "id": "bec5cfa9646e",
+              "term": "tertiary aging",
+              "definition": "more rapid and general declines that may occur in the months and years prior to death"
+            },
+            {
+              "id": "e5a559c8ce04",
+              "term": "vertigo",
+              "definition": "condition that causes dizziness or the sensation of moving when still"
+            },
+            {
+              "id": "df05a3c79caa",
+              "term": "wear and tear theory",
+              "definition": "theory that the use of our bodies results in unrepaired damage that accumulates over time, resulting in aging"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00088",
+          "title": "Health Risks in Late Adulthood",
+          "objectives": [
+            "Identify the major physical health concerns of late adulthood",
+            "Identify the major mental health concerns of late adulthood",
+            "Describe research and issues related to health-care expenses"
+          ],
+          "summary": "The likelihood of dealing with one or more chronic health problems increases with age.",
+          "concepts": [
+            {
+              "id": "8ea5e25f826a",
+              "term": "acute condition",
+              "definition": "health condition that tends to occur quickly and lasts only a brief period of time"
+            },
+            {
+              "id": "efa326534c61",
+              "term": "chronic condition",
+              "definition": "health condition that may develop slowly over time and last for a long duration"
+            },
+            {
+              "id": "e6bda6b58923",
+              "term": "geropsychology",
+              "definition": "subfield of psychology that focuses on enhancing the mental health of older adults"
+            },
+            {
+              "id": "874b06ce8af0",
+              "term": "Medicaid",
+              "definition": "U.S. federal program that pays for some health-care costs of individuals with low income"
+            },
+            {
+              "id": "4893b6fa1a5d",
+              "term": "Medicare",
+              "definition": "U.S. federal program that pays for some health-care costs of older adults"
+            },
+            {
+              "id": "bb3210cef950",
+              "term": "universal health care",
+              "definition": "system that makes health-care services accessible to all citizens with little or no out-of-pocket costs, because the government subsidizes the cost through taxes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00089",
+          "title": "Cognition and Memory in Late Adulthood",
+          "objectives": [
+            "Describe the features of cognition in late adulthood",
+            "Describe how expertise and wisdom may contribute to everyday problem-solving"
+          ],
+          "summary": "Several cognitive abilities, such as processing speed, fluid intelligence, short-term and working memory, and episodic memory, decline in late adulthood.",
+          "concepts": [
+            {
+              "id": "78a1695d4208",
+              "term": "autobiographical memory",
+              "definition": "memories related to personal life and history, with both episodic and semantic components"
+            },
+            {
+              "id": "ef7059f628ee",
+              "term": "positivity effect",
+              "definition": "tendency to remember things from our past more positively as we get older"
+            },
+            {
+              "id": "7c68b70cea55",
+              "term": "wisdom",
+              "definition": "ability to use intellect and past experiences to make good decisions about the future"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00090",
+          "title": "Brain Disorders in Late Adulthood",
+          "objectives": [
+            "Identify the types and characteristics of dementia",
+            "Describe characteristics, detection, and treatment of Alzheimer’s disease"
+          ],
+          "summary": "Dementia is a general term to describe a wide variety of conditions that all include damage to the brain.",
+          "concepts": [
+            {
+              "id": "024288bd4b50",
+              "term": "Alzheimer’s disease",
+              "definition": "most common form of dementia; progressive, fatal, and characterized by the presence of amyloid plaques and neurofibrillary tangles in the brain and affecting memory before limiting other cognitive abilities and eventually motor skills"
+            },
+            {
+              "id": "318c9930225e",
+              "term": "dementia",
+              "definition": "wide variety of conditions characterized by damage to the brain, including cell death that interferes with daily functioning and ability to live independently"
+            },
+            {
+              "id": "6e971a22a68d",
+              "term": "hemorrhagic stroke",
+              "definition": "event in which a blood vessel in the brain ruptures, resulting in bleeding that deprives an area of the brain of sufficient blood flow and oxygen that can be fatal"
+            },
+            {
+              "id": "16b7574817eb",
+              "term": "hypoxia",
+              "definition": "condition in which lack of oxygen in body tissue causes damage"
+            },
+            {
+              "id": "2637b6a64679",
+              "term": "ischemic stroke",
+              "definition": "event in which a blood clot prevents an area of the brain from receiving enough blood or oxygen"
+            },
+            {
+              "id": "06c7135d2410",
+              "term": "mild cognitive impairment (MCI)",
+              "definition": "cognitive decline that is more severe than normative but below the threshold for a dementia-related diagnosis"
+            },
+            {
+              "id": "7f52dde02dce",
+              "term": "sundowning",
+              "definition": "tendency for dementia symptoms to worsen in the evening"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00091",
+          "title": "Successful Physical and Cognitive Aging in Late Adulthood",
+          "objectives": [
+            "Describe the concept of successful aging",
+            "List behaviors and lifestyle choices that promote successful physical and cognitive aging",
+            "Explain how normative aging and dementia relate to successful cognitive aging"
+          ],
+          "summary": "Successful aging relies on maintaining health, physical functioning, cognitive functioning, social involvement, increased longevity, and enjoyment of life.",
+          "concepts": [
+            {
+              "id": "72e099e5c6af",
+              "term": "cognitive reserve",
+              "definition": "characteristics that are protective against dementia by delaying onset and reducing symptoms"
+            },
+            {
+              "id": "2492ad6a0fb0",
+              "term": "compression of morbidity",
+              "definition": "idea that a healthy lifestyle can extend life expectancy while also decreasing the time we spend in poor health or a highly dependent state"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "1d7dcf52f635",
+      "title": "Social and Emotional Development in Late Adulthood (Age 60 and Beyond)",
+      "sections": [
+        {
+          "id": "m00093",
+          "title": "The Meaning of Aging in Late Adulthood",
+          "objectives": [
+            "Describe the social and cultural aspects of aging",
+            "Discuss aging stereotypes",
+            "Explain Erikson’s integrity versus despair challenge",
+            "Describe self and socioemotional development in late adulthood"
+          ],
+          "summary": "Cultural perspectives on aging are often a combination of positive and negative views. These views may be affected by several factors, including cultural values and perceived competition for limited resources.",
+          "concepts": [
+            {
+              "id": "192a6db17489",
+              "term": "ageism",
+              "definition": "discrimination against or different treatment of someone solely due to their age"
+            },
+            {
+              "id": "bc64ac1cf883",
+              "term": "integrity versus despair",
+              "definition": "[definition needed]"
+            },
+            {
+              "id": "5c2eaf9a62e5",
+              "term": "life review",
+              "definition": "someone’s reflection on the life they have lived, their behaviors, accomplishments, relationships, and decisions"
+            },
+            {
+              "id": "d51b4daefd3e",
+              "term": "negative affect",
+              "definition": "extent to which someone experiences negative emotions such as anger or sorrow"
+            },
+            {
+              "id": "5b71f56d4acc",
+              "term": "positive affect",
+              "definition": "extent to which someone experiences positive emotions such as joy"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00094",
+          "title": "Contexts: Family, Friendships, Romantic Relationships, and Social Communities in Late Adulthood",
+          "objectives": [
+            "Describe evolving family and friend relationships in late adulthood and theories that explain them",
+            "Describe romantic relationships in late adulthood",
+            "Identify types and sources of social support in late adulthood"
+          ],
+          "summary": "Social networks tend to get smaller as people age, largely due to an increased focus on close emotional relationships, such as with family.",
+          "concepts": [
+            {
+              "id": "a4c28cd257c7",
+              "term": "activity theory",
+              "definition": "theory that suggests being more active and socially engaged is beneficial for older adults"
+            },
+            {
+              "id": "022c65f4669d",
+              "term": "disengagement theory",
+              "definition": "theory that describes shrinking social networks as evidence that separating yourself from your social ties is a normal part of aging"
+            },
+            {
+              "id": "a9c3f9f7fd90",
+              "term": "kinkeeper",
+              "definition": "family member who takes on the responsibility of organizing family events, maintaining family traditions, and helping family members stay in touch"
+            },
+            {
+              "id": "c90a888b2543",
+              "term": "social convoy",
+              "definition": "analogy for the way in which social networks change over time as some new members join and others fall away"
+            },
+            {
+              "id": "d95ddce2f421",
+              "term": "social network",
+              "definition": "complex variety of people with whom individuals are socially engaged"
+            },
+            {
+              "id": "12b3ec557002",
+              "term": "social support",
+              "definition": "practical or emotional support provided by people with whom we interact socially"
+            },
+            {
+              "id": "aac4e7abb255",
+              "term": "socioemotional selectivity theory",
+              "definition": "theory suggesting that increased focus on emotional goals makes older adults more selective in their social partners, leading to a smaller social network that is more emotionally satisfying"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00095",
+          "title": "Retirement in Late Adulthood",
+          "objectives": [
+            "Identify the important factors in the decision to retire",
+            "Describe the various styles of or approaches to retirement",
+            "Explain common barriers to retirement"
+          ],
+          "summary": "Choosing when to retire, doing financial planning, and setting postretirement goals and activities are all necessary preretirement tasks.",
+          "concepts": [
+            {
+              "id": "8ff3f38144ad",
+              "term": "401(k) plan",
+              "definition": "common retirement plan in the United States, in which employers match employees’ contributions but individuals are responsible for investing their own retirement account"
+            },
+            {
+              "id": "c534494ed50c",
+              "term": "bridge employment",
+              "definition": "paid work after retirement, either in a similar job as before or in a new profession"
+            },
+            {
+              "id": "c9de998e2f9a",
+              "term": "pension plan",
+              "definition": "traditional retirement plan in the United States, in which employers provide a lifelong financial benefit to retired employees"
+            },
+            {
+              "id": "c1ba5cefcf1e",
+              "term": "phased retirement",
+              "definition": "process of decreasing hours and responsibilities at work to retire gradually over a period of time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00096",
+          "title": "Living Environments and Aging in Late Adulthood",
+          "objectives": [
+            "Describe various housing environments for older adults",
+            "Identify the benefits and concerns associated with each type of environment"
+          ],
+          "summary": "While most older adults maintain their independence, many need housing arrangements that include access to help and other resources.",
+          "concepts": [
+            {
+              "id": "ff0c6c6856a3",
+              "term": "activity of daily living (ADL)",
+              "definition": "action required to care for yourself, such as feeding yourself, bathing, dressing, using the toilet, and moving around your environment"
+            },
+            {
+              "id": "c9750535d850",
+              "term": "adult daycare",
+              "definition": "facility that provides supervision and activities for older adults who are not capable of safely staying at home unsupervised"
+            },
+            {
+              "id": "116a3285f79e",
+              "term": "aging in place",
+              "definition": "effort to live safely and comfortably at home while maintaining as much independence as possible"
+            },
+            {
+              "id": "9dd25a963101",
+              "term": "assisted living",
+              "definition": "institutional housing for individuals who have physical and/or cognitive limitations that prevent them from living independently or at home"
+            },
+            {
+              "id": "32857aa2e65d",
+              "term": "caregiver",
+              "definition": "individual who looks after and assists those with health problems and functional needs such as ADLs and IADLs"
+            },
+            {
+              "id": "be942b5f1656",
+              "term": "congregate housing",
+              "definition": "residential community or facility that offers older adults more access to resources, including common areas, that typical independent living communities may not provide"
+            },
+            {
+              "id": "99fadb4ef83a",
+              "term": "continuing care community",
+              "definition": "housing facility that provides a wide range of types of care for older adults, often ranging from independent living to nursing home care"
+            },
+            {
+              "id": "2fcfd0c25ecc",
+              "term": "home health aide",
+              "definition": "individual who travels to older adults’ homes and provides assistance with health care, ADLs, IADLs, and other tasks needed to help the individual live at home"
+            },
+            {
+              "id": "5f50c489b6aa",
+              "term": "instrumental activity of daily living (IADL)",
+              "definition": "task essential to functioning independently, such as using the phone, shopping, preparing meals, performing home maintenance and housekeeping, doing laundry, using transportation, managing medications, and dealing with finances"
+            },
+            {
+              "id": "16be3247a317",
+              "term": "nursing home",
+              "definition": "institutional housing similar to assisted living but for residents who need medical care and supervision, including skilled nursing care"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00097",
+          "title": "Successful Social and Emotional Aging in Late Adulthood",
+          "objectives": [
+            "Identify behaviors and traits associated with successful emotional aging",
+            "Identify behaviors and traits associated with successful social aging",
+            "Describe the selection, optimization, and compensation theory"
+          ],
+          "summary": "Emotional changes in later adulthood typically demonstrate successful aging as individuals come to experience more positive emotions and fewer negative ones.",
+          "concepts": [
+            {
+              "id": "0b355824b6ae",
+              "term": "locus of control",
+              "definition": "extent to which we believe we have personal control over our own life and life outcomes"
+            },
+            {
+              "id": "bc5e7c0d051f",
+              "term": "selection, optimization, and compensation (SOC) theory",
+              "definition": "theory suggesting that older adults become more selective in the activities they pursue, engage in activities to enhance their performance, and change their strategy to adjust for declines"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

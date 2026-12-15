@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 386" width="1240" height="386" role="img" aria-label="Prerequisites of the violin concept. Musical instrument, stringed instrument, bowed stringed instrument, violin. Sound is a cross-field exercise.">
+<rect width="1240" height="386" rx="22" fill="#f3f4ea"/>
+<g font-family="Arial, sans-serif" fill="#173f3a">
+<text x="48" y="57" font-size="17" font-weight="700" letter-spacing="2">A PATH THROUGH THE GRAPH</text>
+<text x="48" y="109" font-size="38" font-family="Georgia, serif">What makes a violin a violin?</text>
+<path d="M100 222H896" stroke="#307e71" stroke-width="3"/>
+<g transform="translate(100,222)"><circle r="25" fill="#daf0df" stroke="#277467" stroke-width="2"/>
+ <text y="7" font-size="21" text-anchor="middle" fill="#1a6056">0</text>
+ <text x="-50" y="65" text-anchor="start" font-size="21" font-weight="600">musical instrument</text>
+ <path d="M134 -6L144 0L134 6" stroke="#277467" stroke-width="3" fill="none"/></g><g transform="translate(338,222)"><circle r="25" fill="#daf0df" stroke="#277467" stroke-width="2"/>
+ <text y="7" font-size="21" text-anchor="middle" fill="#1a6056">1</text>
+ <text x="0" y="-52" text-anchor="middle" font-size="21" font-weight="600">stringed instrument</text>
+ <path d="M134 -6L144 0L134 6" stroke="#277467" stroke-width="3" fill="none"/></g><g transform="translate(586,222)"><circle r="25" fill="#daf0df" stroke="#277467" stroke-width="2"/>
+ <text y="7" font-size="21" text-anchor="middle" fill="#1a6056">2</text>
+ <text x="0" y="65" text-anchor="middle" font-size="21" font-weight="600">bowed stringed instrument</text>
+ <path d="M134 -6L144 0L134 6" stroke="#277467" stroke-width="3" fill="none"/></g><g transform="translate(838,222)"><circle r="25" fill="#1a6056" stroke="#277467" stroke-width="2"/>
+ <text y="7" font-size="21" text-anchor="middle" fill="white">3</text>
+ <text x="0" y="-52" text-anchor="middle" font-size="21" font-weight="600">violin</text>
+ </g>
+<path d="M865 222 Q965 222 1027 150" fill="none" stroke="#be693e" stroke-dasharray="6 6" stroke-width="3"/>
+<circle cx="1044" cy="136" r="17" fill="#edaf7d" stroke="#be693e" stroke-width="2"/>
+<text x="1044" y="91" text-anchor="middle" fill="#904b2d" font-size="22" font-weight="700">sound</text>
+<text x="1044" y="186" font-size="16" fill="#904b2d">Physics</text>
+<path d="M48 343H92" stroke="#277467" stroke-width="3"/><text x="110" y="349" font-size="17">Prerequisite · the number gives its depth</text>
+<path d="M524 343H568" stroke="#be693e" stroke-dasharray="5 5" stroke-width="3"/><text x="586" y="349" font-size="17">Cross-field exercise · no change to depth</text></g></svg>

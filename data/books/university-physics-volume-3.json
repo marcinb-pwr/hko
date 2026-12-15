@@ -1,0 +1,2490 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-university-physics-bundle",
+  "commit": "9364cbc32511afea3d4695e70a88687ffc1a3696",
+  "date": "2024-12-02",
+  "slug": "university-physics-volume-3",
+  "domain": "physics",
+  "title": "University Physics Volume 3",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m62204",
+  "chapters": [
+    {
+      "id": "dcac661375e0",
+      "title": "The Nature of Light",
+      "sections": [
+        {
+          "id": "m58505",
+          "title": "The Propagation of Light",
+          "objectives": [
+            "Determine the index of refraction, given the speed of light in a medium",
+            "List the ways in which light travels from a source to another location"
+          ],
+          "excerpt": "The speed of light in a vacuum c is one of the fundamental constants of physics. As you will see when you reach Relativity, it is a central concept in Einstein’s theory of relativity. As the accuracy of the measurements of the speed of light improved, it was found that different observers, even those moving at large velocities with respect to each other, measure the same value for the speed of light. However, the speed of light does vary in a precise manner with the material it traverses. These facts have far-reaching implications, as we will see in later chapters.",
+          "concepts": [
+            {
+              "id": "71dd4f52e61b",
+              "term": "geometric optics",
+              "definition": "part of optics dealing with the ray aspect of light"
+            },
+            {
+              "id": "725b51431f2c",
+              "term": "index of refraction",
+              "definition": "for a material, the ratio of the speed of light in a vacuum to that in a material"
+            },
+            {
+              "id": "c04bc270f965",
+              "term": "ray",
+              "definition": "straight line that originates at some point"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58509",
+          "title": "The Law of Reflection",
+          "objectives": [
+            "Explain the reflection of light from polished and rough surfaces",
+            "Describe the principle and applications of corner reflectors"
+          ],
+          "excerpt": "Whenever we look into a mirror, or squint at sunlight glinting from a lake, we are seeing a reflection. When you look at a piece of white paper, you are seeing light scattered from it. Large telescopes use reflection to form an image of stars and other astronomical objects.",
+          "concepts": [
+            {
+              "id": "a0df59c811e2",
+              "term": "corner reflector",
+              "definition": "object consisting of two (or three) mutually perpendicular reflecting surfaces, so that the light that enters is reflected back exactly parallel to the direction from which it came"
+            },
+            {
+              "id": "bf7bc0f95304",
+              "term": "law of reflection",
+              "definition": "angle of reflection equals the angle of incidence"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58510",
+          "title": "Refraction",
+          "objectives": [
+            "Describe how rays change direction upon entering a medium",
+            "Apply the law of refraction in problem solving"
+          ],
+          "excerpt": "Snell’s experiments showed that the law of refraction is obeyed and that a characteristic index of refraction n could be assigned to a given medium and its value measured. Snell was not aware that the speed of light varied in different media, a key fact used when we derive the law of refraction theoretically using Huygens’s principle in Huygens’s Principle.",
+          "concepts": [
+            {
+              "id": "4956942291da",
+              "term": "law of refraction",
+              "definition": "when a light ray crosses from one medium to another, it changes direction by an amount that depends on the index of refraction of each medium and the sines of the angle of incidence and angle of refraction"
+            },
+            {
+              "id": "3e0aa7edd444",
+              "term": "refraction",
+              "definition": "changing of a light ray’s direction when it passes through variations in matter"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58511",
+          "title": "Total Internal Reflection",
+          "objectives": [
+            "Explain the phenomenon of total internal reflection",
+            "Describe the workings and uses of optical fibers",
+            "Analyze the reason for the sparkle of diamonds"
+          ],
+          "excerpt": "In the photo that opens this chapter, the image of a swimmer underwater is captured by a camera that is also underwater. The swimmer in the upper half of the photograph, apparently facing upward, is, in fact, a reflected image of the swimmer below. The circular ripple near the photograph’s center is actually on the water surface. The undisturbed water surrounding it makes a good reflecting surface when viewed from below, thanks to total internal reflection. However, at the very top edge of this photograph, rays from below strike the surface with incident angles less than the critical angle, allowing the camera to capture a view of activities on the pool deck above water.",
+          "concepts": [
+            {
+              "id": "4b85c5bb5db0",
+              "term": "fiber optics",
+              "definition": "field of study of the transmission of light down fibers of plastic or glass, applying the principle of total internal reflection"
+            },
+            {
+              "id": "1c6f4ec67f93",
+              "term": "total internal reflection",
+              "definition": "phenomenon at the boundary between two media such that all the light is reflected and no refraction occurs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58512",
+          "title": "Dispersion",
+          "objectives": [
+            "Explain the cause of dispersion in a prism",
+            "Describe the effects of dispersion in producing rainbows",
+            "Summarize the advantages and disadvantages of dispersion"
+          ],
+          "excerpt": "Any type of wave can exhibit dispersion. For example, sound waves, all types of electromagnetic waves, and water waves can be dispersed according to wavelength. Dispersion may require special circumstances and can result in spectacular displays such as in the production of a rainbow. This is also true for sound, since all frequencies ordinarily travel at the same speed. If you listen to sound through a long tube, such as a vacuum cleaner hose, you can easily hear it dispersed by interaction with the tube. Dispersion, in fact, can reveal a great deal about what the wave has encountered that disperses its wavelengths. The dispersion of electromagnetic radiation from outer space, for example, has revealed much about what exists between the stars—the so-called interstellar medium.",
+          "concepts": [
+            {
+              "id": "9639b250b40b",
+              "term": "dispersion",
+              "definition": "spreading of light into its spectrum of wavelengths"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58523",
+          "title": "Huygens’s Principle",
+          "objectives": [
+            "Describe Huygens’s principle",
+            "Use Huygens’s principle to explain the law of reflection",
+            "Use Huygens’s principle to explain the law of refraction",
+            "Use Huygens’s principle to explain diffraction"
+          ],
+          "excerpt": "So far in this chapter, we have been discussing optical phenomena using the ray model of light. However, some phenomena require analysis and explanations based on the wave characteristics of light. This is particularly true when the wavelength is not negligible compared to the dimensions of an optical device, such as a slit in the case of diffraction. Huygens’s principle is an indispensable tool for this analysis.",
+          "concepts": [
+            {
+              "id": "24dec8883ff0",
+              "term": "Huygens’s principle",
+              "definition": "every point on a wave front is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wave front is a plane tangent to all of the wavelets"
+            },
+            {
+              "id": "642cca831502",
+              "term": "wave optics",
+              "definition": "part of optics dealing with the wave aspect of light"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58525",
+          "title": "Polarization",
+          "objectives": [
+            "Explain the change in intensity as polarized light passes through a polarizing filter",
+            "Calculate the effect of polarization by reflection and Brewster’s angle",
+            "Describe the effect of polarization by scattering",
+            "Explain the use of polarizing materials in devices such as LCDs"
+          ],
+          "excerpt": "By now, you can probably guess that polarizing sunglasses cut the glare in reflected light, because that light is polarized. You can check this for yourself by holding polarizing sunglasses in front of you and rotating them while looking at light reflected from water or glass. As you rotate the sunglasses, you will notice the light gets bright and dim, but not completely black. This implies the reflected light is partially polarized and cannot be completely blocked by a polarizing filter.",
+          "concepts": [
+            {
+              "id": "fd2f29a3f25b",
+              "term": "birefringent",
+              "definition": "refers to crystals that split an unpolarized beam of light into two beams"
+            },
+            {
+              "id": "862319592bfd",
+              "term": "Brewster’s angle",
+              "definition": "angle of incidence at which the reflected light is completely polarized"
+            },
+            {
+              "id": "b56121ac22df",
+              "term": "direction of polarization",
+              "definition": "direction parallel to the electric field for EM waves"
+            },
+            {
+              "id": "f29fa3adc959",
+              "term": "horizontally polarized",
+              "definition": "oscillations are in a horizontal plane"
+            },
+            {
+              "id": "87fdafee4d09",
+              "term": "optically active",
+              "definition": "substances that rotate the plane of polarization of light passing through them"
+            },
+            {
+              "id": "8d671a110013",
+              "term": "polarization",
+              "definition": "attribute that wave oscillations have a definite direction relative to the direction of propagation of the wave"
+            },
+            {
+              "id": "442c78970baa",
+              "term": "polarized",
+              "definition": "refers to waves having the electric and magnetic field oscillations in a definite direction"
+            },
+            {
+              "id": "1d05e9a60672",
+              "term": "unpolarized",
+              "definition": "refers to waves that are randomly polarized"
+            },
+            {
+              "id": "6af10795ff8d",
+              "term": "vertically polarized",
+              "definition": "oscillations are in a vertical plane"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b51d3fe7973a",
+      "title": "Geometric Optics and Image Formation",
+      "sections": [
+        {
+          "id": "m58527",
+          "title": "Images Formed by Plane Mirrors",
+          "objectives": [
+            "Describe how an image is formed by a plane mirror.",
+            "Distinguish between real and virtual images.",
+            "Find the location and characterize the orientation of an image created by a plane mirror."
+          ],
+          "excerpt": "You only have to look as far as the nearest bathroom to find an example of an image formed by a mirror. Images in a plane mirror are the same size as the object, are located behind the mirror, and are oriented in the same direction as the object (i.e., “upright”).",
+          "concepts": [
+            {
+              "id": "826389535150",
+              "term": "plane mirror",
+              "definition": "plane (flat) reflecting surface"
+            },
+            {
+              "id": "ae5387032a50",
+              "term": "image distance",
+              "definition": "distance of the image from the central axis of the optical element that produces the image"
+            },
+            {
+              "id": "656774e1796f",
+              "term": "object distance",
+              "definition": "distance of the object from the central axis of the optical element that produces its image"
+            },
+            {
+              "id": "f545ec6e4cc6",
+              "term": "real image",
+              "definition": "image that can be projected onto a screen because the rays physically go through the image"
+            },
+            {
+              "id": "565441966c54",
+              "term": "virtual image",
+              "definition": "image that cannot be projected on a screen because the rays do not physically go through the image, they only appear to originate from the image"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58528",
+          "title": "Spherical Mirrors",
+          "objectives": [
+            "Describe image formation by spherical mirrors.",
+            "Use ray diagrams and the mirror equation to calculate the properties of an image in a spherical mirror."
+          ],
+          "excerpt": "The image in a plane mirror has the same size as the object, is upright, and is the same distance behind the mirror as the object is in front of the mirror. A curved mirror, on the other hand, can form images that may be larger or smaller than the object and may form either in front of the mirror or behind it. In general, any curved surface will form an image, although some images may be so distorted as to be unrecognizable (think of fun house mirrors).",
+          "concepts": [
+            {
+              "id": "b5619163b4e3",
+              "term": "aberration",
+              "definition": "distortion in an image caused by departures from the small-angle approximation"
+            },
+            {
+              "id": "b477cc5dc15d",
+              "term": "coma",
+              "definition": "similar to spherical aberration, but arises when the incoming rays are not parallel to the optical axis"
+            },
+            {
+              "id": "a670b0c139ba",
+              "term": "concave mirror",
+              "definition": "spherical mirror with its reflecting surface on the inner side of the sphere; the mirror forms a “cave”"
+            },
+            {
+              "id": "15c014eb7490",
+              "term": "convex mirror",
+              "definition": "spherical mirror with its reflecting surface on the outer side of the sphere"
+            },
+            {
+              "id": "110efb512052",
+              "term": "curved mirror",
+              "definition": "mirror formed by a curved surface, such as spherical, elliptical, or parabolic"
+            },
+            {
+              "id": "ca5636b3c919",
+              "term": "focal length",
+              "definition": "distance along the optical axis from the focal point to the optical element that focuses the light rays"
+            },
+            {
+              "id": "d4d6e838c48e",
+              "term": "focal point",
+              "definition": "for a converging lens or mirror, the point at which converging light rays cross; for a diverging lens or mirror, the point from which diverging light rays appear to originate"
+            },
+            {
+              "id": "fbbaaf707c2d",
+              "term": "linear magnification",
+              "definition": "ratio of image height to object height"
+            },
+            {
+              "id": "a0696cb7b5cc",
+              "term": "magnification",
+              "definition": "ratio of image size to object size"
+            },
+            {
+              "id": "70f95e413f58",
+              "term": "optical axis",
+              "definition": "axis about which the mirror is rotationally symmetric; you can rotate the mirror about this axis without changing anything"
+            },
+            {
+              "id": "5997473bef6d",
+              "term": "small-angle approximation",
+              "definition": "approximation that is valid when the size of a spherical mirror is significantly smaller than the mirror’s radius; in this approximation, spherical aberration is negligible and the mirror has a well-defined focal point"
+            },
+            {
+              "id": "a5fd35ebc242",
+              "term": "spherical aberration",
+              "definition": "distortion in the image formed by a spherical mirror when rays are not all focused at the same point"
+            },
+            {
+              "id": "e1b683e26a3a",
+              "term": "vertex",
+              "definition": "point where the mirror’s surface intersects with the optical axis"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58529",
+          "title": "Images Formed by Refraction",
+          "objectives": [
+            "Describe image formation by a single refracting surface",
+            "Determine the location of an image and calculate its properties by using a ray diagram",
+            "Determine the location of an image and calculate its properties by using the equation for a single refracting surface"
+          ],
+          "excerpt": "When rays of light propagate from one medium to another, these rays undergo refraction, which is when light waves are bent at the interface between two media. The refracting surface can form an image in a similar fashion to a reflecting surface, except that the law of refraction (Snell’s law) is at the heart of the process instead of the law of reflection.",
+          "concepts": [
+            {
+              "id": "f73efe0e2c96",
+              "term": "apparent depth",
+              "definition": "depth at which an object is perceived to be located with respect to an interface between two media"
+            },
+            {
+              "id": "5c0f63d0eb53",
+              "term": "first focus or object focus",
+              "definition": "object located at this point will result in an image created at infinity on the opposite side of a spherical interface between two media"
+            },
+            {
+              "id": "2f0cd34bd640",
+              "term": "second focus or image focus",
+              "definition": "for a converging interface, the point where a bundle of parallel rays refracting at a spherical interface; for a diverging interface, the point at which the backward continuation of the refracted rays will converge between two media will focus"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58530",
+          "title": "Thin Lenses",
+          "objectives": [
+            "Use ray diagrams to locate and describe the image formed by a lens",
+            "Employ the thin-lens equation to describe and locate the image formed by a lens"
+          ],
+          "excerpt": "Lenses are found in a huge array of optical instruments, ranging from a simple magnifying glass to a camera’s zoom lens to the eye itself. In this section, we use the Snell’s law to explore the properties of lenses and how they form images.",
+          "concepts": [
+            {
+              "id": "06f575a0bb10",
+              "term": "converging (or convex) lens",
+              "definition": "lens in which light rays that enter it parallel converge into a single point on the opposite side"
+            },
+            {
+              "id": "1213b9d7a938",
+              "term": "diverging (or concave) lens",
+              "definition": "lens that causes light rays to bend away from its optical axis"
+            },
+            {
+              "id": "58edd00a5dd2",
+              "term": "focal plane",
+              "definition": "plane that contains the focal point and is perpendicular to the optical axis"
+            },
+            {
+              "id": "8df0825850f4",
+              "term": "ray tracing",
+              "definition": "technique that uses geometric constructions to find and characterize the image formed by an optical system"
+            },
+            {
+              "id": "d49a8183c7d2",
+              "term": "thin-lens approximation",
+              "definition": "assumption that the lens is very thin compared to the first image distance"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58531",
+          "title": "The Eye",
+          "objectives": [
+            "Understand the basic physics of how images are formed by the human eye",
+            "Recognize several conditions of impaired vision as well as the optics principles for treating these conditions"
+          ],
+          "excerpt": "The human eye is perhaps the most interesting and important of all optical instruments. Our eyes perform a vast number of functions: They allow us to sense direction, movement, colors, and distance. In this section, we explore the geometric optics of the eye.",
+          "concepts": [
+            {
+              "id": "a05744e1bf9b",
+              "term": "accommodation",
+              "definition": "use of the ciliary muscles to adjust the shape of the eye lens for focusing on near or far objects"
+            },
+            {
+              "id": "8cadb0a86a6e",
+              "term": "far point",
+              "definition": "furthest point an eye can see in focus"
+            },
+            {
+              "id": "2aec4fdf87d4",
+              "term": "farsightedness (or hyperopia)",
+              "definition": "visual defect in which near objects appear blurred because their images are focused behind the retina rather than on the retina; a farsighted person can see far objects clearly but near objects appear blurred"
+            },
+            {
+              "id": "be92f40bc812",
+              "term": "near point",
+              "definition": "closest point an eye can see in focus"
+            },
+            {
+              "id": "2684af3b81de",
+              "term": "nearsightedness (or myopia)",
+              "definition": "visual defect in which far objects appear blurred because their images are focused in front of the retina rather than on the retina; a nearsighted person can see near objects clearly but far objects appear blurred"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58532",
+          "title": "The Camera",
+          "objectives": [
+            "Describe the optics of a camera",
+            "Characterize the image created by a camera"
+          ],
+          "excerpt": "Cameras are very common in our everyday life. Between 1825 and 1827, French inventor Nicéphore Niépce successfully photographed an image created by a primitive camera. Since then, enormous progress has been achieved in the design of cameras and camera-based detectors.",
+          "concepts": [
+            {
+              "id": "a6b6df2f16f0",
+              "term": "charge-coupled device (CCD)",
+              "definition": "semiconductor chip that converts a light image into tiny pixels that can be converted into electronic signals of color and intensity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58533",
+          "title": "The Simple Magnifier",
+          "objectives": [
+            "Understand the optics of a simple magnifier",
+            "Characterize the image created by a simple magnifier"
+          ],
+          "excerpt": "The resulting magnification is simply the ratio of the near-point distance to the focal length of the magnifying lens, so a lens with a shorter focal length gives a stronger magnification. Although this magnification is smaller by 1 than the magnification obtained with the image at the near point, it provides for the most comfortable viewing conditions, because the eye is relaxed when viewing a distant object.",
+          "concepts": [
+            {
+              "id": "ca39184a0992",
+              "term": "angular magnification",
+              "definition": "ratio of the angle subtended by an object observed with a magnifier to that observed by the naked eye"
+            },
+            {
+              "id": "986a99890485",
+              "term": "simple magnifier (or magnifying glass)",
+              "definition": "converging lens that produces a virtual image of an object that is within the focal length of the lens"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58534",
+          "title": "Microscopes and Telescopes",
+          "objectives": [
+            "Explain the physics behind the operation of microscopes and telescopes",
+            "Describe the image created by these instruments and calculate their magnifications"
+          ],
+          "excerpt": "Microscopes and telescopes are major instruments that have contributed hugely to our current understanding of the micro- and macroscopic worlds. The invention of these devices led to numerous discoveries in disciplines such as physics, astronomy, and biology, to name a few. In this section, we explain the basic physics that make these instruments work.",
+          "concepts": [
+            {
+              "id": "c989f0f5a30f",
+              "term": "Cassegrain design",
+              "definition": "arrangement of an objective and eyepiece such that the light-gathering concave mirror has a hole in the middle, and light then is incident on an eyepiece lens"
+            },
+            {
+              "id": "695a0e2fa73b",
+              "term": "compound microscope",
+              "definition": "microscope constructed from two convex lenses, the first serving as the eyepiece and the second serving as the objective lens"
+            },
+            {
+              "id": "8458c50e689d",
+              "term": "eyepiece",
+              "definition": "lens or combination of lenses in an optical instrument nearest to the eye of the observer"
+            },
+            {
+              "id": "5668acf93f55",
+              "term": "Newtonian design",
+              "definition": "arrangement of an objective and eyepiece such that the focused light from the concave mirror was reflected to one side of the tube into an eyepiece"
+            },
+            {
+              "id": "d454bec656d3",
+              "term": "objective",
+              "definition": "lens nearest to the object being examined."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "5029a61c4641",
+      "title": "Interference",
+      "sections": [
+        {
+          "id": "m58537",
+          "title": "Young's Double-Slit Interference",
+          "objectives": [
+            "Explain the phenomenon of interference",
+            "Define constructive and destructive interference for a double slit"
+          ],
+          "excerpt": "The Dutch physicist Christiaan Huygens (1629–1695) thought that light was a wave, but Isaac Newton did not. Newton thought that there were other explanations for color, and for the interference and diffraction effects that were observable at the time. Owing to Newton’s tremendous reputation, his view generally prevailed; the fact that Huygens’s principle worked was not considered direct evidence proving that light is a wave. The acceptance of the wave character of light came many years later in 1801, when the English physicist and physician Thomas Young (1773–1829) demonstrated optical interference with his now-classic double-slit experiment.",
+          "concepts": [
+            {
+              "id": "5f69e14e9749",
+              "term": "coherent waves",
+              "definition": "waves are in phase or have a definite phase relationship"
+            },
+            {
+              "id": "d1a1c72613a7",
+              "term": "incoherent",
+              "definition": "waves have random phase relationships"
+            },
+            {
+              "id": "e21d98e1afd1",
+              "term": "monochromatic",
+              "definition": "light composed of one wavelength only"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58538",
+          "title": "Mathematics of Interference",
+          "objectives": [
+            "Determine the angles for bright and dark fringes for double slit interference",
+            "Calculate the positions of bright fringes on a screen"
+          ],
+          "concepts": [
+            {
+              "id": "597c35c4899c",
+              "term": "fringes",
+              "definition": "bright and dark patterns of interference"
+            },
+            {
+              "id": "3eeb7e96e59c",
+              "term": "order",
+              "definition": "integer m used in the equations for constructive and destructive interference for a double slit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58539",
+          "title": "Multiple-Slit Interference",
+          "objectives": [
+            "Describe the locations and intensities of secondary maxima for multiple-slit interference"
+          ],
+          "concepts": [
+            {
+              "id": "4732d6353db1",
+              "term": "principal maximum",
+              "definition": "brightest interference fringes seen with multiple slits"
+            },
+            {
+              "id": "86244f287835",
+              "term": "secondary maximum",
+              "definition": "bright interference fringes of intensity lower than the principal maxima"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58540",
+          "title": "Interference in Thin Films",
+          "objectives": [
+            "Describe the phase changes that occur upon reflection",
+            "Describe fringes established by reflected rays of a common source",
+            "Explain the appearance of colors in thin films"
+          ],
+          "excerpt": "The bright colors seen in an oil slick floating on water or in a sunlit soap bubble are caused by interference. The brightest colors are those that interfere constructively. This interference is between light reflected from different surfaces of a thin film; thus, the effect is known as thin-film interference. Its effects and applications are everywhere: in incredibly precise optical devices, anti-forgery measures, and in cameras and projectors. As described below, Katharine Burr Blodgett's pioneering invention of nonreflective glass, which utilized the principles of thin-film interference, led to a revolution in movie making.",
+          "concepts": [
+            {
+              "id": "3e364fc998b4",
+              "term": "Newton’s rings",
+              "definition": "circular interference pattern created by interference between the light reflected off two surfaces as a result of a slight gap between them"
+            },
+            {
+              "id": "bb2b2c4ab718",
+              "term": "thin-film interference",
+              "definition": "interference between light reflected from different surfaces of a thin film"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58541",
+          "title": "The Michelson Interferometer",
+          "objectives": [
+            "Explain changes in fringes observed with a Michelson interferometer caused by mirror movements",
+            "Explain changes in fringes observed with a Michelson interferometer caused by changes in medium"
+          ],
+          "concepts": [
+            {
+              "id": "8032d8caeec6",
+              "term": "interferometer",
+              "definition": "instrument that uses interference of waves to make measurements"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "78dfbc990740",
+      "title": "Diffraction",
+      "sections": [
+        {
+          "id": "m58543",
+          "title": "Single-Slit Diffraction",
+          "objectives": [
+            "Explain the phenomenon of diffraction and the conditions under which it is observed",
+            "Describe diffraction through a single slit"
+          ],
+          "excerpt": "The diffraction of sound waves is apparent to us because wavelengths in the audible region are approximately the same size as the objects they encounter, a condition that must be satisfied if diffraction effects are to be observed easily. Since the wavelengths of visible light range from approximately 390 to 770 nm, most objects do not diffract light significantly. However, situations do occur in which apertures are small enough that the diffraction of light is observable. For example, if you place your middle and index fingers close together and look through the opening at a light bulb, you can see a rather clear diffraction pattern, consisting of light and dark lines running parallel to your fingers.",
+          "concepts": [
+            {
+              "id": "bec4efa95a66",
+              "term": "destructive interference for a single slit",
+              "definition": "occurs when the width of the slit is comparable to the wavelength of light illuminating it"
+            },
+            {
+              "id": "b767a98a02bc",
+              "term": "diffraction",
+              "definition": "bending of a wave around the edges of an opening or an obstacle"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58623",
+          "title": "Double-Slit Diffraction",
+          "objectives": [
+            "Describe the combined effect of interference and diffraction with two slits, each with finite width",
+            "Determine the relative intensities of interference fringes within a diffraction pattern",
+            "Identify missing orders, if any"
+          ],
+          "concepts": [
+            {
+              "id": "aa856ca5835d",
+              "term": "missing order",
+              "definition": "interference maximum that is not seen because it coincides with a diffraction minimum"
+            },
+            {
+              "id": "3f276bdfdb6f",
+              "term": "two-slit diffraction pattern",
+              "definition": "diffraction pattern of two slits of width D that are separated by a distance d is the interference pattern of two point sources separated by d multiplied by the diffraction pattern of a slit of width D"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m62592",
+          "title": "Diffraction Gratings",
+          "objectives": [
+            "Discuss the pattern obtained from diffraction gratings",
+            "Explain diffraction grating effects"
+          ],
+          "excerpt": "Analyzing the interference of light passing through two slits lays out the theoretical framework of interference and gives us a historical insight into Thomas Young’s experiments. However, most modern-day applications of slit interference use not just two slits but many, approaching infinity for practical purposes. The key optical element is called a diffraction grating, an important tool in optical analysis.",
+          "concepts": [
+            {
+              "id": "30c12b1c0c2b",
+              "term": "diffraction grating",
+              "definition": "large number of evenly spaced parallel slits"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58548",
+          "title": "Circular Apertures and Resolution",
+          "objectives": [
+            "Describe the diffraction limit on resolution",
+            "Describe the diffraction limit on beam propagation"
+          ],
+          "excerpt": "Light diffracts as it moves through space, bending around obstacles, interfering constructively and destructively. This can be used as a spectroscopic tool—a diffraction grating disperses light according to wavelength, for example, and is used to produce spectra—but diffraction also limits the detail we can obtain in images.",
+          "concepts": [
+            {
+              "id": "17a18bc7f095",
+              "term": "diffraction limit",
+              "definition": "fundamental limit to resolution due to diffraction"
+            },
+            {
+              "id": "f752fd75076e",
+              "term": "Rayleigh criterion",
+              "definition": "two images are just-resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other"
+            },
+            {
+              "id": "f7fbd5853d11",
+              "term": "resolution",
+              "definition": "ability, or limit thereof, to distinguish small details in images"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58664",
+          "title": "X-Ray Diffraction",
+          "objectives": [
+            "Describe interference and diffraction effects exhibited by X-rays in interaction with atomic-scale structures"
+          ],
+          "excerpt": "Historically, the scattering of X-rays from crystals was used to prove that X-rays are energetic electromagnetic (EM) waves. This was suspected from the time of the discovery of X-rays in 1895, but it was not until 1912 that the German Max von Laue (1879–1960) convinced two of his colleagues to scatter X-rays from crystals. If a diffraction pattern is obtained, he reasoned, then the X-rays must be waves, and their wavelength could be determined. (The spacing of atoms in various crystals was reasonably well known at the time, based on good values for Avogadro’s number.) The experiments were convincing, and the 1914 Nobel Prize in Physics was given to von Laue for his suggestion leading to the proof that X-rays are EM waves. In 1915, the unique father-and-son team of Sir William Henry Bragg and his son Sir William Lawrence Bragg were awarded a joint Nobel Prize for inventing the X-ray spectrometer and the then-new science of X-ray analysis.",
+          "concepts": [
+            {
+              "id": "b954547a74eb",
+              "term": "Bragg planes",
+              "definition": "families of planes within crystals that can give rise to X-ray diffraction"
+            },
+            {
+              "id": "8adfd2467a05",
+              "term": "X-ray diffraction",
+              "definition": "technique that provides the detailed information about crystallographic structure of natural and manufactured materials"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58552",
+          "title": "Holography",
+          "objectives": [
+            "Describe how a three-dimensional image is recorded as a hologram",
+            "Describe how a three-dimensional image is formed from a hologram"
+          ],
+          "excerpt": "Invented in the late 1940s by Dennis Gabor (1900–1979), who won the 1971 Nobel Prize in Physics for his work, holography became far more practical with the development of the laser. Since lasers produce coherent single-wavelength light, their interference patterns are more pronounced. The precision is so great that it is even possible to record numerous holograms on a single piece of film by just changing the angle of the film for each successive image. This is how the holograms that move as you walk by them are produced—a kind of lens-less movie.",
+          "concepts": [
+            {
+              "id": "3a1ba1467258",
+              "term": "hologram",
+              "definition": "three-dimensional image recorded on film by lasers; the word hologram means entire picture (from the Greek word holo, as in holistic)"
+            },
+            {
+              "id": "d47b58a99080",
+              "term": "holography",
+              "definition": "process of producing holograms with the use of lasers"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "68339b13b241",
+      "title": "Relativity",
+      "sections": [
+        {
+          "id": "m58556",
+          "title": "Invariance of Physical Laws",
+          "objectives": [
+            "Describe the theoretical and experimental issues that Einstein’s theory of special relativity addressed.",
+            "State the two postulates of the special theory of relativity."
+          ],
+          "excerpt": "All velocities are measured relative to some frame of reference. For example, a car’s motion is measured relative to its starting position on the road it travels on; a projectile’s motion is measured relative to the surface from which it is launched; and a planet’s orbital motion is measured relative to the star it orbits. The frames of reference in which mechanics takes the simplest form are those that are not accelerating. Newton’s first law, the law of inertia, holds exactly in such a frame.",
+          "concepts": [
+            {
+              "id": "a23f800a7a2c",
+              "term": "first postulate of special relativity",
+              "definition": "laws of physics are the same in all inertial frames of reference"
+            },
+            {
+              "id": "a1f8bfd359bc",
+              "term": "Galilean relativity",
+              "definition": "if an observer measures a velocity in one frame of reference, and that frame of reference is moving with a velocity past a second reference frame, an observer in the second frame measures the original velocity as the vector sum of these velocities"
+            },
+            {
+              "id": "48707cac9c08",
+              "term": "inertial frame of reference",
+              "definition": "reference frame in which a body at rest remains at rest and a body in motion moves at a constant speed in a straight line unless acted on by an outside force"
+            },
+            {
+              "id": "5dc3cb5d4fc0",
+              "term": "Michelson-Morley experiment",
+              "definition": "investigation performed in 1887 that showed that the speed of light in a vacuum is the same in all frames of reference from which it is viewed"
+            },
+            {
+              "id": "2916693c277c",
+              "term": "rest frame",
+              "definition": "frame of reference in which the observer is at rest"
+            },
+            {
+              "id": "910a0d9d63bc",
+              "term": "second postulate of special relativity",
+              "definition": "light travels in a vacuum with the same speed c in any direction in all inertial frames"
+            },
+            {
+              "id": "beeb646e8ce7",
+              "term": "special theory of relativity",
+              "definition": "theory that Albert Einstein proposed in 1905 that assumes all the laws of physics have the same form in every inertial frame of reference, and that the speed of light is the same within all inertial frames"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58656",
+          "title": "Relativity of Simultaneity",
+          "objectives": [
+            "Show from Einstein's postulates that two events measured as simultaneous in one inertial frame are not necessarily simultaneous in all inertial frames.",
+            "Describe how simultaneity is a relative concept for observers in different inertial frames in relative motion."
+          ],
+          "excerpt": "Consider how we measure elapsed time. If we use a stopwatch, for example, how do we know when to start and stop the watch? One method is to use the arrival of light from the event. For example, if you’re in a moving car and observe the light arriving from a traffic signal change from green to red, you know it’s time to step on the brake pedal. The timing is more accurate if some sort of electronic detection is used, avoiding human reaction times and other complications.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58563",
+          "title": "Time Dilation",
+          "objectives": [
+            "Explain how time intervals can be measured differently in different reference frames.",
+            "Describe how to distinguish a proper time interval from a dilated time interval.",
+            "Describe the significance of the muon experiment.",
+            "Explain why the twin paradox is not a contradiction.",
+            "Calculate time dilation given the speed of an object in a given frame."
+          ],
+          "excerpt": "and v and c are the speeds of the moving observer and light, respectively.",
+          "concepts": [
+            {
+              "id": "764df5722ab7",
+              "term": "time dilation",
+              "definition": "lengthening of the time interval between two events when seen in a moving inertial frame rather than the rest frame of the events (in which the events occur at the same location)"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58565",
+          "title": "Length Contraction",
+          "objectives": [
+            "Explain how simultaneity and length contraction are related.",
+            "Describe the relation between length contraction and time dilation and use it to derive the length-contraction equation."
+          ],
+          "excerpt": "Two observers passing each other always see the same value of their relative speed. Even though time dilation implies that the train passenger and the observer standing alongside the tracks measure different times for the train to pass, they still agree that relative speed, which is distance divided by elapsed time, is the same. If an observer on the ground and one on the train measure a different time for the length of the train to pass the ground observer, agreeing on their relative speed means they must also see different distances traveled.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58568",
+          "title": "The Lorentz Transformation",
+          "objectives": [
+            "Describe the Galilean transformation of classical mechanics, relating the position, time, velocities, and accelerations measured in different inertial frames",
+            "Derive the corresponding Lorentz transformation equations, which, in contrast to the Galilean transformation, are consistent with special relativity",
+            "Explain the Lorentz transformation and many of the features of relativity in terms of four-dimensional space-time"
+          ],
+          "excerpt": "We have used the postulates of relativity to examine, in particular examples, how observers in different frames of reference measure different values for lengths and the time intervals. We can gain further insight into how the postulates of relativity change the Newtonian view of time and space by examining the transformation equations that give the space and time coordinates of events in one inertial reference frame in terms of those in another. We first examine how position and time coordinates transform between inertial frames according to the view in Newtonian physics. Then we examine how this has to be changed to agree with the postulates of relativity. Finally, we examine the resulting Lorentz transformation equations and some of their consequences in terms of four-dimensional space-time diagrams, to support the view that the consequences of special relativity result from the properties of time and space itself, rather than electromagnetism.",
+          "concepts": [
+            {
+              "id": "b8e1f80bd70a",
+              "term": "event",
+              "definition": "occurrence in space and time specified by its position and time coordinates (x, y, z, t) measured relative to a frame of reference"
+            },
+            {
+              "id": "d818254024dc",
+              "term": "Galilean transformation",
+              "definition": "relation between position and time coordinates of the same events as seen in different reference frames, according to classical mechanics"
+            },
+            {
+              "id": "63058830d6ac",
+              "term": "Lorentz transformation",
+              "definition": "relation between position and time coordinates of the same events as seen in different reference frames, according to the special theory of relativity"
+            },
+            {
+              "id": "a91e99dee5da",
+              "term": "world line",
+              "definition": "path through space-time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58569",
+          "title": "Relativistic Velocity Transformation",
+          "objectives": [
+            "Derive the equations consistent with special relativity for transforming velocities in one inertial frame of reference into another.",
+            "Apply the velocity transformation equations to objects moving at relativistic speeds.",
+            "Examine how the combined velocities predicted by the relativistic transformation equations compare with those expected classically."
+          ],
+          "excerpt": "Remaining in place in a kayak in a fast-moving river takes effort. The river current pulls the kayak along. Trying to paddle against the flow can move the kayak upstream relative to the water, but that only accounts for part of its velocity relative to the shore. The kayak’s motion is an example of how velocities in Newtonian mechanics combine by vector addition. The kayak’s velocity is the vector sum of its velocity relative to the water and the water’s velocity relative to the riverbank. However, the relativistic addition of velocities is quite different.",
+          "concepts": [
+            {
+              "id": "2a27cf199175",
+              "term": "relativistic velocity addition",
+              "definition": "method of adding velocities of an object moving at a relativistic speeds"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58570",
+          "title": "Doppler Effect for Light",
+          "objectives": [
+            "Explain the origin of the shift in frequency and wavelength of the observed wavelength when observer and source moved toward or away from each other",
+            "Derive an expression for the relativistic Doppler shift",
+            "Apply the Doppler shift equations to real-world examples"
+          ],
+          "excerpt": "As discussed in the chapter on sound, if a source of sound and a listener are moving farther apart, the listener encounters fewer cycles of a wave in each second, and therefore lower frequency, than if their separation remains constant. For the same reason, the listener detects a higher frequency if the source and listener are getting closer. The resulting Doppler shift in detected frequency occurs for any form of wave. For sound waves, however, the equations for the Doppler shift differ markedly depending on whether it is the source, the observer, or the air, which is moving. Light requires no medium, and the Doppler shift for light traveling in vacuum depends only on the relative speed of the observer and source.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58571",
+          "title": "Relativistic Momentum",
+          "objectives": [
+            "Define relativistic momentum in terms of mass and velocity",
+            "Show how relativistic momentum relates to classical momentum"
+          ],
+          "excerpt": "Relativistic momentum is defined in such a way that conservation of momentum holds in all inertial frames. Whenever the net external force on a system is zero, relativistic momentum is conserved, just as is the case for classical momentum. This has been verified in numerous experiments.",
+          "concepts": [
+            {
+              "id": "436ed0af4b75",
+              "term": "rest mass",
+              "definition": "mass of an object as measured by an observer at rest relative to the object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58572",
+          "title": "Relativistic Energy",
+          "objectives": [
+            "Explain how the work-energy theorem leads to an expression for the relativistic kinetic energy of an object",
+            "Show how the relativistic energy relates to the classical kinetic energy, and sets a limit on the speed of any object with mass",
+            "Describe how the total energy of a particle is related to its mass and velocity",
+            "Explain how relativity relates to energy-mass equivalence, and some of the practical implications of energy-mass equivalence"
+          ],
+          "excerpt": "Conservation of energy is one of the most important laws in physics. Not only does energy have many important forms, but each form can be converted to any other. We know that classically, the total amount of energy in a system remains constant. Relativistically, energy is still conserved, but energy-mass equivalence must now be taken into account, for example, in the reactions that occur within a nuclear reactor. Relativistic energy is intentionally defined so that it is conserved in all inertial frames, just as is the case for relativistic momentum. As a consequence, several fundamental quantities are related in ways not known in classical physics. All of these relationships have been verified by experimental results and have fundamental consequences. The altered definition of energy contains some of the most fundamental and spectacular new insights into nature in recent history.",
+          "concepts": [
+            {
+              "id": "e2283fc080c7",
+              "term": "relativistic kinetic energy",
+              "definition": "kinetic energy of an object moving at relativistic speeds"
+            },
+            {
+              "id": "5fd1604e8982",
+              "term": "speed of light",
+              "definition": "ultimate speed limit for any particle having mass"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "7066d0c9dfd0",
+      "title": "Photons and Matter Waves",
+      "sections": [
+        {
+          "id": "m58761",
+          "title": "Blackbody Radiation",
+          "objectives": [
+            "Apply Wien’s and Stefan’s laws to analyze radiation emitted by a blackbody",
+            "Explain Planck’s hypothesis of energy quanta"
+          ],
+          "excerpt": "All bodies emit electromagnetic radiation over a range of wavelengths. In an earlier chapter, we learned that a cooler body radiates less energy than a warmer body. We also know by observation that when a body is heated and its temperature rises, the perceived wavelength of its emitted radiation changes from infrared to red, and then from red to orange, and so forth. As its temperature rises, the body glows with the colors corresponding to ever-smaller wavelengths of the electromagnetic spectrum. This is the underlying principle of the incandescent light bulb: A hot metal filament glows red, and when heating continues, its glow eventually covers the entire visible portion of the electromagnetic spectrum. The temperature (T) of the object that emits radiation, or the emitter, determines the wavelength at which the radiated energy is at its maximum. For example, the Sun, whose surface temperature is in the range between 5000 K and 6000 K, radiates most strongly in a range of wavelengths about 560 nm in the visible part of the electromagnetic spectrum. Your body, when at its normal temperature of about 300 K, radiates most strongly in the infrared part of the spectrum.",
+          "concepts": [
+            {
+              "id": "b49abffe7625",
+              "term": "absorber",
+              "definition": "any object that absorbs radiation"
+            },
+            {
+              "id": "5cfaf88089c9",
+              "term": "blackbody",
+              "definition": "perfect absorber/emitter"
+            },
+            {
+              "id": "e543aff5548b",
+              "term": "blackbody radiation",
+              "definition": "radiation emitted by a blackbody"
+            },
+            {
+              "id": "886f7a392562",
+              "term": "emitter",
+              "definition": "any object that emits radiation"
+            },
+            {
+              "id": "4540083e4f17",
+              "term": "Planck’s hypothesis of energy quanta",
+              "definition": "energy exchanges between the radiation and the walls take place only in the form of discrete energy quanta"
+            },
+            {
+              "id": "38285a7af9bf",
+              "term": "power intensity",
+              "definition": "energy that passes through a unit surface per unit time"
+            },
+            {
+              "id": "029e18d3a5d0",
+              "term": "quantized energies",
+              "definition": "discrete energies; not continuous"
+            },
+            {
+              "id": "3a8ff9530ad2",
+              "term": "quantum state of a Planck’s oscillator",
+              "definition": "any mode of vibration of Planck’s oscillator, enumerated by quantum number"
+            },
+            {
+              "id": "74fca964fe9f",
+              "term": "Stefan–Boltzmann constant",
+              "definition": "physical constant in Stefan’s law"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58762",
+          "title": "Photoelectric Effect",
+          "objectives": [
+            "Describe physical characteristics of the photoelectric effect",
+            "Explain why the photoelectric effect cannot be explained by classical physics",
+            "Describe how Einstein’s idea of a particle of radiation explains the photoelectric effect"
+          ],
+          "excerpt": "When a metal surface is exposed to a monochromatic electromagnetic wave of sufficiently short wavelength (or equivalently, above a threshold frequency), the incident radiation is absorbed and the exposed surface emits electrons. This phenomenon is known as the photoelectric effect. Electrons that are emitted in this process are called photoelectrons.",
+          "concepts": [
+            {
+              "id": "01f84322acb9",
+              "term": "cut-off frequency",
+              "definition": "frequency of incident light below which the photoelectric effect does not occur"
+            },
+            {
+              "id": "2b1a11d89ca6",
+              "term": "cut-off wavelength",
+              "definition": "wavelength of incident light that corresponds to cut-off frequency"
+            },
+            {
+              "id": "70a94bce1a7e",
+              "term": "energy of a photon",
+              "definition": "quantum of radiant energy, depends only on a photon’s frequency"
+            },
+            {
+              "id": "86d70fe5a5be",
+              "term": "photocurrent",
+              "definition": "in a circuit, current that flows when a photoelectrode is illuminated"
+            },
+            {
+              "id": "e2da6fd34fd1",
+              "term": "photoelectric effect",
+              "definition": "emission of electrons from a metal surface exposed to electromagnetic radiation of the proper frequency"
+            },
+            {
+              "id": "e1552af9fdb6",
+              "term": "photoelectrode",
+              "definition": "in a circuit, an electrode that emits photoelectrons"
+            },
+            {
+              "id": "aac26ff9f97b",
+              "term": "photoelectron",
+              "definition": "electron emitted from a metal surface in the presence of incident radiation"
+            },
+            {
+              "id": "db44daf2e965",
+              "term": "photon",
+              "definition": "particle of light"
+            },
+            {
+              "id": "a0df70b91e6e",
+              "term": "quantum phenomenon",
+              "definition": "in interaction with matter, photon transfers either all its energy or nothing"
+            },
+            {
+              "id": "1b3d223481ac",
+              "term": "stopping potential",
+              "definition": "in a circuit, potential difference that stops photocurrent"
+            },
+            {
+              "id": "8576ede23674",
+              "term": "work function",
+              "definition": "energy needed to detach photoelectron from the metal surface"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58763",
+          "title": "The Compton Effect",
+          "objectives": [
+            "Describe Compton’s experiment",
+            "Explain the Compton wavelength shift",
+            "Describe how experiments with X-rays confirm the particle nature of radiation"
+          ],
+          "excerpt": "The Compton effect is the term used for an unusual result observed when X-rays are scattered on some materials. By classical theory, when an electromagnetic wave is scattered off atoms, the wavelength of the scattered radiation is expected to be the same as the wavelength of the incident radiation. Contrary to this prediction of classical physics, observations show that when X-rays are scattered off some materials, such as graphite, the scattered X-rays have different wavelengths from the wavelength of the incident X-rays. This classically unexplainable phenomenon was studied experimentally by Arthur H. Compton and his collaborators, and Compton gave its explanation in 1923.",
+          "concepts": [
+            {
+              "id": "3058dfc6e733",
+              "term": "Compton effect",
+              "definition": "the change in wavelength when an X-ray is scattered by its interaction with some materials"
+            },
+            {
+              "id": "de5c3f409909",
+              "term": "Compton shift",
+              "definition": "difference between the wavelengths of the incident X-ray and the scattered X-ray"
+            },
+            {
+              "id": "c872808bdc64",
+              "term": "inelastic scattering",
+              "definition": "scattering effect where kinetic energy is not conserved but the total energy is conserved"
+            },
+            {
+              "id": "0d40396935de",
+              "term": "scattering angle",
+              "definition": "angle between the direction of the scattered beam and the direction of the incident beam"
+            },
+            {
+              "id": "bed9339ea342",
+              "term": "wave number",
+              "definition": "magnitude of the propagation vector"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58764",
+          "title": "Bohr’s Model of the Hydrogen Atom",
+          "objectives": [
+            "Explain the difference between the absorption spectrum and the emission spectrum of radiation emitted by atoms",
+            "Describe the Rutherford gold foil experiment and the discovery of the atomic nucleus",
+            "Explain the atomic structure of hydrogen",
+            "Describe the postulates of the early quantum theory for the hydrogen atom",
+            "Summarize how Bohr’s quantum model of the hydrogen atom explains the radiation spectrum of atomic hydrogen"
+          ],
+          "excerpt": "Historically, Bohr’s model of the hydrogen atom is the very first model of atomic structure that correctly explained the radiation spectra of atomic hydrogen. The model has a special place in the history of physics because it introduced an early quantum theory, which brought about new developments in scientific thought and later culminated in the development of quantum mechanics. To understand the specifics of Bohr’s model, we must first review the nineteenth-century discoveries that prompted its formulation.",
+          "concepts": [
+            {
+              "id": "72cc09371a38",
+              "term": "absorption spectrum",
+              "definition": "wavelengths of absorbed radiation by atoms and molecules"
+            },
+            {
+              "id": "934fa37746c4",
+              "term": "Balmer formula",
+              "definition": "describes the emission spectrum of a hydrogen atom in the visible-light range"
+            },
+            {
+              "id": "2a6df6696bfc",
+              "term": "β-ray",
+              "definition": "beam of electrons"
+            },
+            {
+              "id": "cfc4b1048af5",
+              "term": "Bohr radius of hydrogen",
+              "definition": "radius of the first Bohr’s orbit"
+            },
+            {
+              "id": "64510922af9b",
+              "term": "Bohr’s model of the hydrogen atom",
+              "definition": "first quantum model to explain emission spectra of hydrogen"
+            },
+            {
+              "id": "15a1234939a5",
+              "term": "emission spectrum",
+              "definition": "wavelengths of emitted radiation by atoms and molecules"
+            },
+            {
+              "id": "b224d50917e8",
+              "term": "energy spectrum of hydrogen",
+              "definition": "set of allowed discrete energies of an electron in a hydrogen atom"
+            },
+            {
+              "id": "992be481edd2",
+              "term": "excited energy states of the H atom",
+              "definition": "energy state other than the ground state"
+            },
+            {
+              "id": "2d5ce661292a",
+              "term": "Fraunhofer lines",
+              "definition": "dark absorption lines in the continuum solar emission spectrum"
+            },
+            {
+              "id": "56803ad9a028",
+              "term": "γ-ray",
+              "definition": "beam of highly energetic photons"
+            },
+            {
+              "id": "013b9f7c8c56",
+              "term": "ground state energy of the hydrogen atom",
+              "definition": "energy of an electron in the first Bohr orbit of the hydrogen atom"
+            },
+            {
+              "id": "26109bce6ece",
+              "term": "ionization energy",
+              "definition": "energy needed to remove an electron from an atom"
+            },
+            {
+              "id": "c1ca16c7aa34",
+              "term": "ionization limit of the hydrogen atom",
+              "definition": "ionization energy needed to remove an electron from the first Bohr orbit"
+            },
+            {
+              "id": "f6fc2e2687a9",
+              "term": "Lyman series",
+              "definition": "spectral lines corresponding to electron transitions to/from the ground state"
+            },
+            {
+              "id": "a89904445a67",
+              "term": "nuclear model of the atom",
+              "definition": "heavy positively charged nucleus at the center is surrounded by electrons, proposed by Rutherford"
+            },
+            {
+              "id": "1d7b89798d5b",
+              "term": "postulates of Bohr’s model",
+              "definition": "three assumptions that set a frame for Bohr’s model"
+            },
+            {
+              "id": "b9a6e147443e",
+              "term": "quantum number",
+              "definition": "index that enumerates energy levels"
+            },
+            {
+              "id": "b6bdc1dbac3d",
+              "term": "Rutherford’s gold foil experiment",
+              "definition": "first experiment to demonstrate the existence of the atomic nucleus"
+            },
+            {
+              "id": "f746e82c2c6c",
+              "term": "Rydberg constant for hydrogen",
+              "definition": "physical constant in the Balmer formula"
+            },
+            {
+              "id": "4e75b44366da",
+              "term": "Rydberg formula",
+              "definition": "experimentally found positions of spectral lines of hydrogen atom"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58765",
+          "title": "De Broglie’s Matter Waves",
+          "objectives": [
+            "Describe de Broglie’s hypothesis of matter waves",
+            "Explain how the de Broglie’s hypothesis gives the rationale for the quantization of angular momentum in Bohr’s quantum theory of the hydrogen atom",
+            "Describe the Davisson–Germer experiment",
+            "Interpret de Broglie’s idea of matter waves and how they account for electron diffraction phenomena"
+          ],
+          "excerpt": "Compton’s formula established that an electromagnetic wave can behave like a particle of light when interacting with matter. In 1924, Louis de Broglie proposed a new speculative hypothesis that electrons and other particles of matter can behave like waves. Today, this idea is known as de Broglie’s hypothesis of matter waves. In 1926, De Broglie’s hypothesis, together with Bohr’s early quantum theory, led to the development of a new theory of wave quantum mechanics to describe the physics of atoms and subatomic particles. Quantum mechanics has paved the way for new engineering inventions and technologies, such as the laser and magnetic resonance imaging (MRI). These new technologies drive discoveries in other sciences such as biology and chemistry.",
+          "concepts": [
+            {
+              "id": "b1e1b48e22c7",
+              "term": "Davisson–Germer experiment",
+              "definition": "historically first electron-diffraction experiment that revealed electron waves"
+            },
+            {
+              "id": "e45775c1a083",
+              "term": "de Broglie’s hypothesis of matter waves",
+              "definition": "particles of matter can behave like waves"
+            },
+            {
+              "id": "7ea54f4d3e6d",
+              "term": "de Broglie wave",
+              "definition": "matter wave associated with any object that has mass and momentum"
+            },
+            {
+              "id": "9ac1b452e692",
+              "term": "group velocity",
+              "definition": "velocity of a wave, energy travels with the group velocity"
+            },
+            {
+              "id": "c31eaea17967",
+              "term": "wave quantum mechanics",
+              "definition": "theory that explains the physics of atoms and subatomic particles"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58766",
+          "title": "Wave-Particle Duality",
+          "objectives": [
+            "Identify phenomena in which electromagnetic waves behave like a beam of photons and particles behave like waves",
+            "Describe the physics principles behind electron microscopy",
+            "Summarize the evolution of scientific thought that led to the development of quantum mechanics"
+          ],
+          "excerpt": "A similar dichotomy existed in the interpretation of electricity. From Benjamin Franklin’s observations of electricity in 1751 until J.J. Thomson’s discovery of the electron in 1897, electric current was seen as a flow in a continuous electric medium. Within this theory of electric fluid, the present theory of electric circuits was developed, and electromagnetism and electromagnetic induction were discovered. Thomson’s experiment showed that the unit of negative electric charge (an electron) can travel in a vacuum without any medium to carry the charge around, as in electric circuits. This discovery changed the way in which electricity is understood today and gave the electron its particle status. In Bohr’s early quantum theory of the hydrogen atom, both the electron and the proton are particles of matter. Likewise, in the Compton scattering of X-rays on electrons, the electron is a particle. On the other hand, in electron-scattering experiments on crystalline structures, the electron behaves as a wave.",
+          "concepts": [
+            {
+              "id": "d74c315de059",
+              "term": "double-slit interference experiment",
+              "definition": "Young’s double-slit experiment, which shows the interference of waves"
+            },
+            {
+              "id": "15715fb1b582",
+              "term": "electron microscopy",
+              "definition": "microscopy that uses electron waves to “see” fine details of nano-size objects"
+            },
+            {
+              "id": "a1e14f4a6553",
+              "term": "Heisenberg uncertainty principle",
+              "definition": "sets the limits on precision in simultaneous measurements of momentum and position of a particle"
+            },
+            {
+              "id": "8ca2bf07df7a",
+              "term": "wave-particle duality",
+              "definition": "particles can behave as waves and radiation can behave as particles"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "54b293be5b15",
+      "title": "Quantum Mechanics",
+      "sections": [
+        {
+          "id": "m58576",
+          "title": "Wave Functions",
+          "objectives": [
+            "Describe the statistical interpretation of the wave function",
+            "Use the wave function to determine probabilities",
+            "Calculate expectation values of position, momentum, and kinetic energy"
+          ],
+          "excerpt": "For a particle in two dimensions, the integration is over an area and requires a double integral; for a particle in three dimensions, the integration is over a volume and requires a triple integral. For now, we stick to the simple one-dimensional case.",
+          "concepts": [
+            {
+              "id": "05434e94dc1f",
+              "term": "anti-symmetric function",
+              "definition": "odd function"
+            },
+            {
+              "id": "d9d050f62df1",
+              "term": "Born interpretation",
+              "definition": "states that the square of a wave function is the probability density"
+            },
+            {
+              "id": "d68b370c2515",
+              "term": "complex function",
+              "definition": "function containing both real and imaginary parts"
+            },
+            {
+              "id": "b39ce0c89ccb",
+              "term": "Copenhagen interpretation",
+              "definition": "states that when an observer is not looking or when a measurement is not being made, the particle has many values of measurable quantities, such as position"
+            },
+            {
+              "id": "f0cdf1787aaf",
+              "term": "correspondence principle",
+              "definition": "in the limit of large energies, the predictions of quantum mechanics agree with the predictions of classical mechanics"
+            },
+            {
+              "id": "d8b1281b2168",
+              "term": "expectation value",
+              "definition": "average value of the physical quantity assuming a large number of particles with the same wave function"
+            },
+            {
+              "id": "ef5171f5e44f",
+              "term": "even function",
+              "definition": "in one dimension, a function symmetric with the origin of the coordinate system"
+            },
+            {
+              "id": "e89a935c447d",
+              "term": "momentum operator",
+              "definition": "operator that corresponds to the momentum of a particle"
+            },
+            {
+              "id": "c1178302f413",
+              "term": "normalization condition",
+              "definition": "requires that the probability density integrated over the entire physical space results in the number one"
+            },
+            {
+              "id": "e36f62f882a4",
+              "term": "odd function",
+              "definition": "in one dimension, a function antisymmetric with the origin of the coordinate system"
+            },
+            {
+              "id": "10d06ccaa945",
+              "term": "position operator",
+              "definition": "operator that corresponds to the position of a particle"
+            },
+            {
+              "id": "24e0f67df5ac",
+              "term": "probability density",
+              "definition": "square of the particle’s wave function"
+            },
+            {
+              "id": "f1a52820ab2f",
+              "term": "state reduction",
+              "definition": "hypothetical process in which an observed or detected particle “jumps into” a definite state, often described in terms of the collapse of the particle’s wave function"
+            },
+            {
+              "id": "2c637a16a692",
+              "term": "wave function",
+              "definition": "function that represents the quantum state of a particle (quantum system)"
+            },
+            {
+              "id": "ebf1c7d12ddb",
+              "term": "wave function collapse",
+              "definition": "equivalent to state reduction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58578",
+          "title": "The Heisenberg Uncertainty Principle",
+          "objectives": [
+            "Describe the physical meaning of the position-momentum uncertainty relation",
+            "Explain the origins of the uncertainty principle in quantum theory",
+            "Describe the physical meaning of the energy-time uncertainty relation"
+          ],
+          "excerpt": "Heisenberg’s uncertainty principle is a key principle in quantum mechanics. Very roughly, it states that if we know everything about where a particle is located (the uncertainty of position is small), we know nothing about its momentum (the uncertainty of momentum is large), and vice versa. Versions of the uncertainty principle also exist for other quantities as well, such as energy and time. We discuss the momentum-position and energy-time uncertainty principles separately.",
+          "concepts": [
+            {
+              "id": "0c6a1132e043",
+              "term": "Heisenberg’s uncertainty principle",
+              "definition": "places limits on what can be known from a simultaneous measurements of position and momentum; states that if the uncertainty on position is small then the uncertainty on momentum is large, and vice versa"
+            },
+            {
+              "id": "1e50cbda82aa",
+              "term": "wave packet",
+              "definition": "superposition of many plane matter waves that can be used to represent a localized particle"
+            },
+            {
+              "id": "662ba46aa966",
+              "term": "energy-time uncertainty principle",
+              "definition": "energy-time relation for uncertainties in the simultaneous measurements of the energy of a quantum state and of its lifetime"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58579",
+          "title": "The Schrӧdinger Equation",
+          "objectives": [
+            "Describe the role Schrӧdinger’s equation plays in quantum mechanics",
+            "Explain the difference between time-dependent and -independent Schrӧdinger’s equations",
+            "Interpret the solutions of Schrӧdinger’s equation"
+          ],
+          "excerpt": "where p is the momentum, m is the mass, and U is the potential energy of the particle. The wave equation that goes with it turns out to be a key equation in quantum mechanics, called Schrӧdinger’s time-dependent equation.",
+          "concepts": [
+            {
+              "id": "f5613ab8c4fe",
+              "term": "Schrӧdinger’s time-dependent equation",
+              "definition": "equation in space and time that allows us to determine wave functions of a quantum particle"
+            },
+            {
+              "id": "c8bff983cb07",
+              "term": "Schrӧdinger’s time-independent equation",
+              "definition": "equation in space that allows us to determine wave functions of a quantum particle; this wave function must be multiplied by a time-modulation factor to obtain the time-dependent wave function"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58580",
+          "title": "The Quantum Particle in a Box",
+          "objectives": [
+            "Describe how to set up a boundary-value problem for the stationary Schrӧdinger equation",
+            "Explain why the energy of a quantum particle in a box is quantized",
+            "Describe the physical meaning of stationary solutions to Schrӧdinger’s equation and the connection of these solutions with time-dependent quantum states",
+            "Explain the physical meaning of Bohr’s correspondence principle"
+          ],
+          "excerpt": "Strange! A particle bound to a one-dimensional box can only have certain discrete (quantized) values of energy. Further, the particle cannot have a zero kinetic energy—it is impossible for a particle bound to a box to be “at rest.”",
+          "concepts": [
+            {
+              "id": "2b6106772d92",
+              "term": "energy levels",
+              "definition": "states of definite energy, often represented by horizontal lines in an energy “ladder” diagram"
+            },
+            {
+              "id": "9911f18d79a4",
+              "term": "energy quantum number",
+              "definition": "index that labels the allowed energy states"
+            },
+            {
+              "id": "6403e65d2d7b",
+              "term": "ground state energy",
+              "definition": "lowest energy state in the energy spectrum"
+            },
+            {
+              "id": "fade9ce1b59a",
+              "term": "infinite square well",
+              "definition": "potential function that is zero in a fixed range and infinitely beyond this range"
+            },
+            {
+              "id": "34e38a4b2e58",
+              "term": "principal quantum number",
+              "definition": "energy quantum number"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58581",
+          "title": "The Quantum Harmonic Oscillator",
+          "objectives": [
+            "Describe the model of the quantum harmonic oscillator",
+            "Identify differences between the classical and quantum models of the harmonic oscillator",
+            "Explain physical situations where the classical and the quantum models coincide"
+          ],
+          "excerpt": "Oscillations are found throughout nature, in such things as electromagnetic waves, vibrating molecules, and the gentle back-and-forth sway of a tree branch. In previous chapters, we used Newtonian mechanics to study macroscopic oscillations, such as a block on a spring and a simple pendulum. In this chapter, we begin to study oscillating systems using quantum mechanics. We begin with a review of the classic harmonic oscillator.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58582",
+          "title": "The Quantum Tunneling of Particles through Potential Barriers",
+          "objectives": [
+            "Describe how a quantum particle may tunnel across a potential barrier",
+            "Identify important physical parameters that affect the tunneling probability",
+            "Identify the physical phenomena where quantum tunneling is observed",
+            "Explain how quantum tunneling is utilized in modern technologies"
+          ],
+          "excerpt": "Quantum tunneling is a phenomenon in which particles penetrate a potential energy barrier with a height greater than the total energy of the particles. The phenomenon is interesting and important because it violates the principles of classical mechanics. Quantum tunneling is important in models of the Sun and has a wide range of applications, such as the scanning tunneling microscope and the tunnel diode.",
+          "concepts": [
+            {
+              "id": "b5692611598e",
+              "term": "field emission",
+              "definition": "electron emission from conductor surfaces when a strong external electric field is applied in normal direction to conductor’s surface"
+            },
+            {
+              "id": "04baa4ff79c4",
+              "term": "nanotechnology",
+              "definition": "technology that is based on manipulation of nanostructures such as molecules or individual atoms to produce nano-devices such as integrated circuits"
+            },
+            {
+              "id": "17706feb2005",
+              "term": "potential barrier",
+              "definition": "potential function that rises and falls with increasing values of position"
+            },
+            {
+              "id": "e5c18a78f73f",
+              "term": "quantum dot",
+              "definition": "small region of a semiconductor nanocrystal embedded in another semiconductor nanocrystal, acting as a potential well for electrons"
+            },
+            {
+              "id": "694c1fb7673b",
+              "term": "quantum tunneling",
+              "definition": "phenomenon where particles penetrate through a potential energy barrier with a height greater than the total energy of the particles"
+            },
+            {
+              "id": "bbf49c30a412",
+              "term": "resonant tunneling",
+              "definition": "tunneling of electrons through a finite-height potential well that occurs only when electron energies match an energy level in the well, occurs in quantum dots"
+            },
+            {
+              "id": "f4cffdf50e56",
+              "term": "resonant-tunneling diode",
+              "definition": "quantum dot with an applied voltage bias across it"
+            },
+            {
+              "id": "4ed03ce33cce",
+              "term": "scanning tunneling microscope (STM)",
+              "definition": "device that utilizes quantum-tunneling phenomenon at metallic surfaces to obtain images of nanoscale structures"
+            },
+            {
+              "id": "d36066927c92",
+              "term": "transmission probability",
+              "definition": "also called tunneling probability, the probability that a particle will tunnel through a potential barrier"
+            },
+            {
+              "id": "7a7d9fc60f0e",
+              "term": "tunnel diode",
+              "definition": "electron tunneling-junction between two different semiconductors"
+            },
+            {
+              "id": "cd764a75bb7e",
+              "term": "tunneling probability",
+              "definition": "also called transmission probability, the probability that a particle will tunnel through a potential barrier"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "db9ac2aa21d3",
+      "title": "Atomic Structure",
+      "sections": [
+        {
+          "id": "m58584",
+          "title": "The Hydrogen Atom",
+          "objectives": [
+            "Describe the hydrogen atom in terms of wave function, probability density, total energy, and orbital angular momentum",
+            "Distinguish between the Bohr and Schrödinger models of the atom",
+            "Use quantum numbers to calculate important information about the hydrogen atom"
+          ],
+          "excerpt": "With the assumption of a fixed proton, we focus on the motion of the electron.",
+          "concepts": [
+            {
+              "id": "e677ed0e2977",
+              "term": "angular momentum orbital quantum number (l)",
+              "definition": "quantum number associated with the orbital angular momentum of an electron in a hydrogen atom"
+            },
+            {
+              "id": "b74251cc07a7",
+              "term": "angular momentum projection quantum number (m)",
+              "definition": "quantum number associated with the z-component of the orbital angular momentum of an electron in a hydrogen atom"
+            },
+            {
+              "id": "118da1343448",
+              "term": "atomic orbital",
+              "definition": "region in space that encloses a certain percentage (usually 90%) of the electron probability"
+            },
+            {
+              "id": "71a0cdb5333c",
+              "term": "principal quantum number (n)",
+              "definition": "quantum number associated with the total energy of an electron in a hydrogen atom"
+            },
+            {
+              "id": "9d5a4ed84535",
+              "term": "radial probability density function",
+              "definition": "function use to determine the probability of a electron to be found in a spatial interval in r"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58585",
+          "title": "Orbital Magnetic Dipole Moment of the Electron",
+          "objectives": [
+            "Explain why the hydrogen atom has magnetic properties",
+            "Explain why the energy levels of a hydrogen atom associated with orbital angular momentum are split by an external magnetic field",
+            "Use quantum numbers to calculate the magnitude and direction of the orbital magnetic dipole moment of a hydrogen atom"
+          ],
+          "excerpt": "As we will see in the next section, the total magnetic dipole moment of the hydrogen atom is due to both the orbital motion of the electron and its intrinsic spin. For now, we ignore the effect of electron spin.",
+          "concepts": [
+            {
+              "id": "51e92c27f1e0",
+              "term": "magnetic orbital quantum number",
+              "definition": "another term for the angular momentum projection quantum number"
+            },
+            {
+              "id": "e46d957f0aef",
+              "term": "magnetogram",
+              "definition": "pictoral representation, or map, of the magnetic activity at the Sun’s surface"
+            },
+            {
+              "id": "19756c766fc1",
+              "term": "orbital magnetic dipole moment",
+              "definition": "measure of the strength of the magnetic field produced by the orbital angular momentum of the electron"
+            },
+            {
+              "id": "849865788451",
+              "term": "Zeeman effect",
+              "definition": "splitting of energy levels by an external magnetic field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58586",
+          "title": "Electron Spin",
+          "objectives": [
+            "Express the state of an electron in a hydrogen atom in terms of five quantum numbers",
+            "Use quantum numbers to calculate the magnitude and direction of the spin and magnetic moment of an electron",
+            "Explain the fine and hyperfine structure of the hydrogen spectrum in terms of magnetic interactions inside the hydrogen atom"
+          ],
+          "excerpt": "According to classical predictions, the angular momentum (and, therefore, the magnetic moment) of the Ag atom can point in any direction, so one expects, instead, a continuous smudge on the screen. The resulting two bands of the Stern-Gerlach experiment provide startling support for the ideas of quantum mechanics.",
+          "concepts": [
+            {
+              "id": "ccb26e1ddc56",
+              "term": "fine structure",
+              "definition": "detailed structure of atomic spectra produced by spin-orbit coupling"
+            },
+            {
+              "id": "d6ce48a94bbd",
+              "term": "hyperfine structure",
+              "definition": "detailed structure of atomic spectra produced by spin-orbit coupling"
+            },
+            {
+              "id": "b695ec2a38c9",
+              "term": "spin-flip transitions",
+              "definition": "atomic transitions between states of an electron-proton system in which the magnetic moments are aligned and not aligned"
+            },
+            {
+              "id": "b0ab5b0fb710",
+              "term": "spin-orbit coupling",
+              "definition": "interaction between the electron magnetic moment and the magnetic field produced by the orbital angular momentum of the electron"
+            },
+            {
+              "id": "935823a9d073",
+              "term": "spin quantum number (s)",
+              "definition": "quantum number associated with the spin angular momentum of an electron"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58587",
+          "title": "The Exclusion Principle and the Periodic Table",
+          "objectives": [
+            "Explain the importance of Pauli’s exclusion principle to an understanding of atomic structure and molecular bonding",
+            "Explain the structure of the periodic table in terms of the total energy, orbital angular momentum, and spin of individual electrons in an atom",
+            "Describe the electron configuration of atoms in the periodic table"
+          ],
+          "excerpt": "1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s,...",
+          "concepts": [
+            {
+              "id": "668f3e7c1000",
+              "term": "chemical group",
+              "definition": "group of elements in the same column of the periodic table that possess similar chemical properties"
+            },
+            {
+              "id": "64149f4e584c",
+              "term": "covalent bond",
+              "definition": "chemical bond formed by the sharing of electrons between two atoms"
+            },
+            {
+              "id": "a2b03eba8d12",
+              "term": "ionic bond",
+              "definition": "chemical bond formed by the electric attraction between two oppositely charged ions"
+            },
+            {
+              "id": "2f632195053a",
+              "term": "transition metal",
+              "definition": "element that is located in the gap between the first two columns and the last six columns of the table of elements that contains electrons that fill the d subshell"
+            },
+            {
+              "id": "edb393c4e72b",
+              "term": "valence electron",
+              "definition": "electron in the outer shell of an atom that participates in chemical bonding"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58590",
+          "title": "Atomic Spectra and X-rays",
+          "objectives": [
+            "Describe the absorption and emission of radiation in terms of atomic energy levels and energy differences",
+            "Use quantum numbers to estimate the energy, frequency, and wavelength of photons produced by atomic transitions in multi-electron atoms",
+            "Explain radiation concepts in the context of atomic fluorescence and X-rays"
+          ],
+          "excerpt": "The study of atomic spectra provides most of our knowledge about atoms. In modern science, atomic spectra are used to identify species of atoms in a range of objects, from distant galaxies to blood samples at a crime scene.",
+          "concepts": [
+            {
+              "id": "3daad311961a",
+              "term": "braking radiation",
+              "definition": "radiation produced by targeting metal with a high-energy electron beam (or radiation produced by the acceleration of any charged particle in a material)"
+            },
+            {
+              "id": "8e65ce087e57",
+              "term": "fluorescence",
+              "definition": "radiation produced by the excitation and subsequent, gradual de-excitation of an electron in an atom"
+            },
+            {
+              "id": "c6980dbbe31d",
+              "term": "Moseley’s law",
+              "definition": "relationship between the atomic number and X-ray photon frequency for X-ray production"
+            },
+            {
+              "id": "6f0d8a3c1e55",
+              "term": "Moseley plot",
+              "definition": "plot of the atomic number versus the square root of X-ray frequency"
+            },
+            {
+              "id": "35ee460dbfbb",
+              "term": "selection rules",
+              "definition": "rules that determine whether atomic transitions are allowed or forbidden (rare)"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m62593",
+          "title": "Lasers",
+          "objectives": [
+            "Describe the physical processes necessary to produce laser light",
+            "Explain the difference between coherent and incoherent light",
+            "Describe the application of lasers to a CD and Blu-Ray player"
+          ],
+          "excerpt": "A laser is device that emits coherent and monochromatic light. The light is coherent if photons that compose the light are in-phase, and monochromatic if the photons have a single frequency (color). Lasers have three fundamental components: a substance known as the gain medium, a source of power, and a mechanism to create optical feedback (in many lasers, reflection). When a gain medium such as a gas in the laser absorbs radiation, electrons are elevated to different energy levels. Most electrons return immediately to the ground state, but others linger in what is called a metastable state. It is possible to place a majority of these atoms in a metastable state, a condition called a population inversion.",
+          "concepts": [
+            {
+              "id": "9aeb29500b56",
+              "term": "coherent light",
+              "definition": "light that consists of photons of the same frequency and phase"
+            },
+            {
+              "id": "94d8fe2cffbe",
+              "term": "laser",
+              "definition": "coherent light produced by a cascade of electron de-excitations"
+            },
+            {
+              "id": "8ba3f009f166",
+              "term": "metastable state",
+              "definition": "state in which an electron “lingers” in an excited state"
+            },
+            {
+              "id": "e21d98e1afd1",
+              "term": "monochromatic",
+              "definition": "light that consists of photons with the same frequency"
+            },
+            {
+              "id": "bbe2087ca01d",
+              "term": "population inversion",
+              "definition": "condition in which a majority of atoms contain electrons in a metastable state"
+            },
+            {
+              "id": "b73ada5ae782",
+              "term": "stimulated emission",
+              "definition": "when a photon of energy triggers an electron in a metastable state to drop in energy emitting an additional photon"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "383b6165a0c6",
+      "title": "Condensed Matter Physics",
+      "sections": [
+        {
+          "id": "m58592",
+          "title": "Types of Molecular Bonds",
+          "objectives": [
+            "Distinguish between the different types of molecular bonds",
+            "Determine the dissociation energy of a molecule using the concepts ionization energy, electron affinity, and Coulomb force",
+            "Describe covalent bonding in terms of exchange symmetry",
+            "Explain the physical structure of a molecule in terms of the concept of hybridization"
+          ],
+          "excerpt": "As we study molecules and then solids, we will use many different scientific models. In some cases, we look at a molecule or crystal as a set of point nuclei with electrons whizzing around the outside in well-defined trajectories, as in the Bohr model. In other cases, we employ our full knowledge of quantum mechanics to study these systems using wave functions and the concept of electron spin. It is important to remember that we study modern physics with models, and that different models are useful for different purposes. We do not always use the most powerful model, when a less-powerful, easier-to-use model will do the job.",
+          "concepts": [
+            {
+              "id": "64149f4e584c",
+              "term": "covalent bond",
+              "definition": "bond formed by the sharing of one or more electrons between atoms"
+            },
+            {
+              "id": "a02668297c34",
+              "term": "dissociation energy",
+              "definition": "amount of energy needed to break apart a molecule into atoms; also, total energy per ion pair to separate the crystal into isolated ions"
+            },
+            {
+              "id": "cfaf8ddc3977",
+              "term": "electron affinity",
+              "definition": "energy associated with an accepted (bound) electron"
+            },
+            {
+              "id": "69745a2ed72c",
+              "term": "equilibrium separation distance",
+              "definition": "distance between atoms in a molecule"
+            },
+            {
+              "id": "bd20e1f5bac1",
+              "term": "exchange symmetry",
+              "definition": "how a total wave function changes under the exchange of two electrons"
+            },
+            {
+              "id": "572870e1ca0f",
+              "term": "hybridization",
+              "definition": "change in the energy structure of an atom in which energetically favorable mixed states participate in bonding"
+            },
+            {
+              "id": "a2b03eba8d12",
+              "term": "ionic bond",
+              "definition": "bond formed by the Coulomb attraction of a positive and negative ions"
+            },
+            {
+              "id": "4d90ef2e4b3e",
+              "term": "Madelung constant",
+              "definition": "constant that depends on the geometry of a crystal used to determine the total potential energy of an ion in a crystal"
+            },
+            {
+              "id": "0f2f80ead63e",
+              "term": "polyatomic molecule",
+              "definition": "molecule formed of more than one atom"
+            },
+            {
+              "id": "83c6bde6d9e7",
+              "term": "van der Waals bond",
+              "definition": "bond formed by the attraction of two electrically polarized molecules"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58593",
+          "title": "Molecular Spectra",
+          "objectives": [
+            "Use the concepts of vibrational and rotational energy to describe energy transitions in a diatomic molecule",
+            "Explain key features of a vibrational-rotational energy spectrum of a diatomic molecule",
+            "Estimate allowed energies of a rotating molecule",
+            "Determine the equilibrium separation distance between atoms in a diatomic molecule from the vibrational-rotational absorption spectrum"
+          ],
+          "concepts": [
+            {
+              "id": "e4fe98f4cbda",
+              "term": "electric dipole transition",
+              "definition": "transition between energy levels brought by the absorption or emission of radiation"
+            },
+            {
+              "id": "6bb773187f9c",
+              "term": "rotational energy level",
+              "definition": "energy level associated with the rotational energy of a molecule"
+            },
+            {
+              "id": "45f5dc0215c0",
+              "term": "selection rule",
+              "definition": "rule that limits the possible transitions from one quantum state to another"
+            },
+            {
+              "id": "0317ff61844a",
+              "term": "vibrational energy level",
+              "definition": "energy level associated with the vibrational energy of a molecule"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58594",
+          "title": "Bonding in Crystalline Solids",
+          "objectives": [
+            "Describe the packing structures of common solids",
+            "Explain the difference between bonding in a solid and in a molecule",
+            "Determine the equilibrium separation distance given crystal properties",
+            "Determine the dissociation energy of a salt given crystal properties"
+          ],
+          "excerpt": "Beginning in this section, we study crystalline solids, which consist of atoms arranged in an extended regular pattern called a lattice. Solids that do not or are unable to form crystals are classified as amorphous solids. Although amorphous solids (like glass) have a variety of interesting technological applications, the focus of this chapter will be on crystalline solids.",
+          "concepts": [
+            {
+              "id": "21ae6c285d1f",
+              "term": "body-centered cubic (BCC)",
+              "definition": "crystal structure in which an ion is surrounded by eight nearest neighbors located at the corners of a unit cell"
+            },
+            {
+              "id": "e8f5f441c100",
+              "term": "face-centered cubic (FCC)",
+              "definition": "crystal structure in which an ion is surrounded by six nearest neighbors located at the faces at the faces of a unit cell"
+            },
+            {
+              "id": "4cbe09597b76",
+              "term": "lattice",
+              "definition": "regular array or arrangement of atoms into a crystal structure"
+            },
+            {
+              "id": "25f372ce78b8",
+              "term": "repulsion constant",
+              "definition": "experimental parameter associated with a repulsive force between ions brought so close together that the exclusion principle is important"
+            },
+            {
+              "id": "363680d11dc8",
+              "term": "simple cubic",
+              "definition": "basic crystal structure in which each ion is located at the nodes of a three-dimensional grid"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58596",
+          "title": "Free Electron Model of Metals",
+          "objectives": [
+            "Describe the classical free electron model of metals in terms of the concept electron number density",
+            "Explain the quantum free-electron model of metals in terms of Pauli’s exclusion principle",
+            "Calculate the energy levels and energy-level spacing of a free electron in a metal"
+          ],
+          "excerpt": "Fermi energies for selected materials are listed in the following table.",
+          "concepts": [
+            {
+              "id": "6f078e799beb",
+              "term": "density of states",
+              "definition": "number of allowed quantum states per unit energy"
+            },
+            {
+              "id": "e460b9eb3350",
+              "term": "electron number density",
+              "definition": "number of electrons per unit volume"
+            },
+            {
+              "id": "c3f239999233",
+              "term": "Fermi factor",
+              "definition": "number that expresses the probability that a state of given energy will be filled"
+            },
+            {
+              "id": "26846fb9eae4",
+              "term": "Fermi temperature",
+              "definition": "effective temperature of electrons with energies equal to the Fermi energy"
+            },
+            {
+              "id": "1b910c0535ad",
+              "term": "free electron model",
+              "definition": "model of a metal that views electrons as a gas"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58599",
+          "title": "Band Theory of Solids",
+          "objectives": [
+            "Describe two main approaches to determining the energy levels of an electron in a crystal",
+            "Explain the presence of energy bands and gaps in the energy structure of a crystal",
+            "Explain why some materials are good conductors and others are good insulators",
+            "Differentiate between an insulator and a semiconductor"
+          ],
+          "excerpt": "A conductor differs from an insulator in how its electrons respond to an applied electric field. If a significant number of electrons are set into motion by the field, the material is a conductor. In terms of the band model, electrons in the partially filled conduction band gain kinetic energy from the electric field by filling higher energy states in the conduction band. By contrast, in an insulator, electrons belong to completely filled bands. When the field is applied, the electrons cannot make such transitions (acquire kinetic energy from the electric field) due to the exclusion principle. As a result, the material does not conduct electricity.",
+          "concepts": [
+            {
+              "id": "bcc72f4dc5ed",
+              "term": "conduction band",
+              "definition": "above the valence band, the next available band in the energy structure of a crystal"
+            },
+            {
+              "id": "76e31b77b816",
+              "term": "energy band",
+              "definition": "nearly continuous band of electronic energy levels in a solid"
+            },
+            {
+              "id": "48531d494d37",
+              "term": "energy gap",
+              "definition": "gap between energy bands in a solid"
+            },
+            {
+              "id": "8d89e481194f",
+              "term": "semiconductor",
+              "definition": "solid with a relatively small energy gap between the lowest completely filled band and the next available unfilled band"
+            },
+            {
+              "id": "023b4d5c7c9f",
+              "term": "valence band",
+              "definition": "highest energy band that is filled in the energy structure of a crystal"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58600",
+          "title": "Semiconductors and Doping",
+          "objectives": [
+            "Describe changes to the energy structure of a semiconductor due to doping",
+            "Distinguish between an n-type and p-type semiconductor",
+            "Describe the Hall effect and explain its significance",
+            "Calculate the charge, drift velocity, and charge carrier number density of a semiconductor using information from a Hall effect experiment"
+          ],
+          "excerpt": "In the preceding section, we considered only the contribution to the electric current due to electrons occupying states in the conduction band. However, moving an electron from the valence band to the conduction band leaves an unoccupied state or hole in the energy structure of the valence band, which a nearby electron can move into. As these holes are filled by other electrons, new holes are created. The electric current associated with this filling can be viewed as the collective motion of many negatively charged electrons or the motion of the positively charged electron holes.",
+          "concepts": [
+            {
+              "id": "85ee6acc66fb",
+              "term": "acceptor impurity",
+              "definition": "atom substituted for another in a semiconductor that results in a free electron"
+            },
+            {
+              "id": "63fa5cfd8b4d",
+              "term": "donor impurity",
+              "definition": "atom substituted for another in a semiconductor that results in a free electron hole"
+            },
+            {
+              "id": "6f445fa89046",
+              "term": "doping",
+              "definition": "alteration of a semiconductor by the substitution of one type of atom with another"
+            },
+            {
+              "id": "dd5a364ea93d",
+              "term": "drift velocity",
+              "definition": "average velocity of a randomly moving particle"
+            },
+            {
+              "id": "39ee45519707",
+              "term": "hole",
+              "definition": "unoccupied states in an energy band"
+            },
+            {
+              "id": "10cef69a5f86",
+              "term": "impurity atom",
+              "definition": "acceptor or donor impurity atom"
+            },
+            {
+              "id": "cf944a173fcd",
+              "term": "impurity band",
+              "definition": "new energy band create by semiconductor doping"
+            },
+            {
+              "id": "d928bf276fcc",
+              "term": "majority carrier",
+              "definition": "free electrons (or holes) contributed by impurity atoms"
+            },
+            {
+              "id": "8ff43927da67",
+              "term": "minority carrier",
+              "definition": "free electrons (or holes) produced by thermal excitations across the energy gap"
+            },
+            {
+              "id": "168276df1b22",
+              "term": "n-type semiconductor",
+              "definition": "doped semiconductor that conducts electrons"
+            },
+            {
+              "id": "0a8d7c702d7e",
+              "term": "p-type semiconductor",
+              "definition": "doped semiconductor that conducts holes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58601",
+          "title": "Semiconductor Devices",
+          "objectives": [
+            "Describe what occurs when n- and p-type materials are joined together using the concept of diffusion and drift current (zero applied voltage)",
+            "Explain the response of a p-n junction to a forward and reverse bias voltage",
+            "Describe the function of a transistor in an electric circuit",
+            "Use the concept of a p-n junction to explain its applications in audio amplifiers and computers"
+          ],
+          "excerpt": "Semiconductor technology has been a driver of the computing, information technology, mobile device, and related industries. The transistor — a device that can amplify or switch electrical signals — is the key component. In the late 1940s and early 1950s, a number of discoveries and inventions demonstrated the promise of this technology. Researchers William Shockley, John Bardeen, and Walter Brattain invented the first working transistor, and followed up with several other advances. Soon after, their colleague Mohammad M. Atalla developed a surface process that significantly improved transistor performance, and enabled researchers (and eventually manufacturers) to utilize silicon as the primary material. With Dawon Kahng, Atalla went on to invent a specific type of transistor, the MOSFET, which could be miniaturized and therefore incorporated into a high-density integrated circuit (abbreviated ic). Chih-Tang Sah and Frank Wanlass built on this work by developing a MOSFET circuit fabrication method that would become (and still is) the dominant way to manufacture microprocessors.",
+          "concepts": [
+            {
+              "id": "9c476d20babb",
+              "term": "amplifier",
+              "definition": "electrical device that amplifies an electric signal"
+            },
+            {
+              "id": "29fffdae755e",
+              "term": "base current",
+              "definition": "current drawn from the base n-type material in a transistor"
+            },
+            {
+              "id": "ec8c8e1fcd4b",
+              "term": "breakdown voltage",
+              "definition": "in a diode, the reverse bias voltage needed to cause an avalanche of current"
+            },
+            {
+              "id": "7a15ee9bfb9e",
+              "term": "collector current",
+              "definition": "current drawn from the collector p-type material"
+            },
+            {
+              "id": "b643571f2c46",
+              "term": "depletion layer",
+              "definition": "region near the p-n junction that produces an electric field"
+            },
+            {
+              "id": "09a2a4b60579",
+              "term": "forward bias configuration",
+              "definition": "diode configuration that results in high current"
+            },
+            {
+              "id": "75a5570b5d34",
+              "term": "junction transistor",
+              "definition": "electrical valve based on a p-n-p junction"
+            },
+            {
+              "id": "fe8361484389",
+              "term": "p-n junction",
+              "definition": "junction formed by joining p- and n-type semiconductors"
+            },
+            {
+              "id": "2c6d1a02fb55",
+              "term": "reverse bias configuration",
+              "definition": "diode configuration that results in low current"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58602",
+          "title": "Superconductivity",
+          "objectives": [
+            "Describe the main features of a superconductor",
+            "Describe the BCS theory of superconductivity",
+            "Determine the critical magnetic field for T = 0 K from magnetic field data",
+            "Calculate the maximum emf or current for a wire to remain superconducting"
+          ],
+          "excerpt": "Although our discussion of conductivity seems to imply that all materials must have electrical resistance, we know that this is not the case. When the temperature decreases below a critical value for many materials, their electrical resistivity drops to zero, and the materials become superconductors (see Superconductors).",
+          "concepts": [
+            {
+              "id": "e26254595ee5",
+              "term": "BCS theory",
+              "definition": "theory of superconductivity based on electron-lattice-electron interactions"
+            },
+            {
+              "id": "270f9cee84a9",
+              "term": "Cooper pair",
+              "definition": "coupled electron pair in a superconductor"
+            },
+            {
+              "id": "e6bc91e1b8fd",
+              "term": "critical magnetic field",
+              "definition": "maximum field required to produce superconductivity"
+            },
+            {
+              "id": "c853e9c82726",
+              "term": "critical temperature",
+              "definition": "maximum temperature to produce superconductivity"
+            },
+            {
+              "id": "aad733495795",
+              "term": "type I superconductor",
+              "definition": "superconducting element, such as aluminum or mercury"
+            },
+            {
+              "id": "0a65f11236f6",
+              "term": "type II superconductor",
+              "definition": "superconducting compound or alloy, such as a transition metal or an actinide series element"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "6ed85bb2529e",
+      "title": "Particle Physics and Cosmology",
+      "sections": [
+        {
+          "id": "m58768",
+          "title": "Introduction to Particle Physics",
+          "objectives": [
+            "Describe the four fundamental forces and what particles participate in them",
+            "Identify and describe fermions and bosons",
+            "Identify and describe the quark and lepton families",
+            "Distinguish between particles and antiparticles, and describe their interactions"
+          ],
+          "excerpt": "Elementary particle physics is the study of fundamental particles and their interactions in nature. Those who study elementary particle physics—the particle physicists—differ from other physicists in the scale of the systems that they study. A particle physicist is not content to study the microscopic world of cells, molecules, atoms, or even atomic nuclei. They are interested in physical processes that occur at scales even smaller than atomic nuclei. At the same time, they engage the most profound mysteries in nature: How did the universe begin? What explains the pattern of masses in the universe? Why is there more matter than antimatter in the universe? Why are energy and momentum conserved? How will the universe evolve?",
+          "concepts": [
+            {
+              "id": "5bb73dbc432f",
+              "term": "antiparticle",
+              "definition": "subatomic particle with the same mass and lifetime as its associated particle, but opposite electric charge"
+            },
+            {
+              "id": "2535ce0ccc92",
+              "term": "baryons",
+              "definition": "group of three quarks"
+            },
+            {
+              "id": "ab9baff86c4d",
+              "term": "boson",
+              "definition": "particle with integral spin that are symmetric on exchange"
+            },
+            {
+              "id": "58068b5cb33a",
+              "term": "electroweak force",
+              "definition": "unification of electromagnetic force and weak-nuclear force interactions"
+            },
+            {
+              "id": "bd20e1f5bac1",
+              "term": "exchange symmetry",
+              "definition": "property of a system of indistinguishable particles that requires the exchange of any two particles to be unobservable"
+            },
+            {
+              "id": "309d10386e65",
+              "term": "fermion",
+              "definition": "particle with half-integral spin that is antisymmetric on exchange"
+            },
+            {
+              "id": "3204838a3f38",
+              "term": "fundamental force",
+              "definition": "one of four forces that act between bodies of matter: the strong nuclear, electromagnetic, weak nuclear, and gravitational forces"
+            },
+            {
+              "id": "f7d0155b0c0f",
+              "term": "gluon",
+              "definition": "particle that that carry the strong nuclear force between quarks within an atomic nucleus"
+            },
+            {
+              "id": "3f7f825f67f2",
+              "term": "grand unified theory",
+              "definition": "theory of particle interactions that unifies the strong nuclear, electromagnetic, and weak nuclear forces"
+            },
+            {
+              "id": "f0d109366310",
+              "term": "hadron",
+              "definition": "a meson or baryon"
+            },
+            {
+              "id": "fa116fba7680",
+              "term": "lepton",
+              "definition": "a fermion that participates in the electroweak force"
+            },
+            {
+              "id": "93eb0e29b111",
+              "term": "mesons",
+              "definition": "a group of two quarks"
+            },
+            {
+              "id": "6e0f5e50cfaf",
+              "term": "quark",
+              "definition": "a fermion that participates in the electroweak and strong nuclear force"
+            },
+            {
+              "id": "0995103010d3",
+              "term": "positron",
+              "definition": "antielectron"
+            },
+            {
+              "id": "3fb06d49cb3c",
+              "term": "theory of everything",
+              "definition": "a theory of particle interactions that unifies all four fundamental forces"
+            },
+            {
+              "id": "9778ef90a1c1",
+              "term": "W and Z boson",
+              "definition": "particle with a relatively large mass that carries the weak nuclear force between leptons and quarks"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58770",
+          "title": "Particle Conservation Laws",
+          "objectives": [
+            "Distinguish three conservation laws: baryon number, lepton number, and strangeness",
+            "Use rules to determine the total baryon number, lepton number, and strangeness of particles before and after a reaction",
+            "Use baryon number, lepton number, and strangeness conservation to determine if particle reactions or decays occur"
+          ],
+          "excerpt": "In previous chapters, we encountered other conservation laws as well. For example, charge is conserved in all electrostatic phenomena. Charge lost in one place is gained in another because charge is carried by particles. No known physical processes violate charge conservation. In the next section, we describe three less-familiar conservation laws: baryon number, lepton number, and strangeness. These are by no means the only conservation laws in particle physics.",
+          "concepts": [
+            {
+              "id": "5eec450ca059",
+              "term": "strangeness",
+              "definition": "particle property associated with the presence of a strange quark"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58771",
+          "title": "Quarks",
+          "objectives": [
+            "Compare and contrast the six known quarks",
+            "Use quark composition of hadrons to determine the total charge of these particles",
+            "Explain the primary evidence for the existence of quarks"
+          ],
+          "excerpt": "In the 1960s, particle physicists began to realize that hadrons are not elementary particles but are made of particles called quarks. (The name ‘quark’ was coined by the physicist Murray Gell-Mann, from a phrase in the James Joyce novel Finnegans Wake.) Initially, it was believed there were only three types of quarks, called up (u), down (d), and strange (s). However, this number soon grew to six—interestingly, the same as the number of leptons—to include charmed (c), bottom (b), and top (t).",
+          "concepts": [
+            {
+              "id": "74284d9dcbcc",
+              "term": "color",
+              "definition": "property of particles and that plays the same role in strong nuclear interactions as electric charge does in electromagnetic interactions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58772",
+          "title": "Particle Accelerators and Detectors",
+          "objectives": [
+            "Compare and contrast different types of particle accelerators",
+            "Describe the purpose, components, and function of a typical colliding beam machine",
+            "Explain the role of each type of subdetector of a typical multipurpose particle detector",
+            "Use the curvature of a charge track to determine the momentum of a particle"
+          ],
+          "excerpt": "The goal of experimental particle physics is to accurately measure elementary particles. The primary method used to achieve this end is to produce these particles in high-energy collisions and then measure the products of using highly sensitive particle detectors. These experiments are used to test and revise scientific models of particle interactions. The purpose of this section is to describe particle accelerators and detectors. Modern machines are based on earlier ones, so it is helpful to present a brief history of accelerators and detectors.",
+          "concepts": [
+            {
+              "id": "40d4725bfb83",
+              "term": "particle accelerator",
+              "definition": "machine designed to accelerate charged particles; this acceleration is usually achieved with strong electric fields, magnetic fields, or both"
+            },
+            {
+              "id": "0610144722c9",
+              "term": "particle detector",
+              "definition": "detector designed to accurately measure the outcome of collisions created by a particle accelerator; particle detectors are hermetic and multipurpose"
+            },
+            {
+              "id": "8ffcead2c6f6",
+              "term": "synchrotron",
+              "definition": "circular accelerator that uses alternating voltage and increasing magnetic field strengths to accelerate particles to higher and higher energies"
+            },
+            {
+              "id": "a4feed41a289",
+              "term": "synchrotron radiation",
+              "definition": "high-energy radiation produced in a synchrotron accelerator by the circular motion of a charged beam"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58774",
+          "title": "The Standard Model",
+          "objectives": [
+            "Describe the Standard Model in terms of the four fundamental forces and exchange particles",
+            "Draw a Feynman diagram for a simple particle interaction",
+            "Use Heisenberg’s uncertainty principle to determine the range of forces described by the Standard Model",
+            "Explain the rationale behind grand unification theories"
+          ],
+          "excerpt": "The Standard Model of particle interactions contains two ideas: electroweak theory and quantum chromodynamics (QCD) (the force acting between color charges). Electroweak theory unifies the theory of quantum electrodynamics (QED), the modern equivalent of classical electromagnetism, and the theory of weak nuclear interactions. The Standard Model combines the theory of relativity and quantum mechanics.",
+          "concepts": [
+            {
+              "id": "29797b0f69a0",
+              "term": "Feynman diagram",
+              "definition": "space-time diagram that describes how particles move and interact"
+            },
+            {
+              "id": "38c8bf2d0568",
+              "term": "quantum chromodynamics (QCD)",
+              "definition": "theory that describes strong interactions between quarks"
+            },
+            {
+              "id": "dec234ea569c",
+              "term": "quantum electrodynamics (QED)",
+              "definition": "theory that describes the interaction of electrons with photons"
+            },
+            {
+              "id": "ca7fa7a66aaa",
+              "term": "Standard Model",
+              "definition": "model of particle interactions that contains the electroweak theory and quantum chromodynamics (QCD)"
+            },
+            {
+              "id": "47b7f0646c97",
+              "term": "virtual particle",
+              "definition": "particle that exists for too short of time to be observable"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58775",
+          "title": "The Big Bang",
+          "objectives": [
+            "Explain the expansion of the universe in terms of a Hubble graph and cosmological redshift",
+            "Describe the analogy between cosmological expansion and an expanding balloon",
+            "Use Hubble’s law to make predictions about the measured speed of distant galaxies"
+          ],
+          "excerpt": "We have been discussing elementary particles, which are some of the smallest things we can study. Now we are going to examine what we know about the universe, which is the biggest thing we can study. The link between these two topics is high energy: The study of particle interactions requires very high energies, and the highest energies we know about existed during the early evolution of the universe. Some physicists think that the unified force theories we described in the preceding section may actually have governed the behavior of the universe in its earliest moments.",
+          "concepts": [
+            {
+              "id": "6695b8fd6779",
+              "term": "Big Bang",
+              "definition": "rapid expansion of space that marked the beginning of the universe"
+            },
+            {
+              "id": "5396f2da4781",
+              "term": "cosmology",
+              "definition": "study of the origin, evolution, and ultimate fate of the universe"
+            },
+            {
+              "id": "44cd4ade300c",
+              "term": "Hubble’s constant",
+              "definition": "constant that relates speed and distance in Hubble’s law"
+            },
+            {
+              "id": "0abdd37bc670",
+              "term": "Hubble’s law",
+              "definition": "relationship between the speed and distance of stars and galaxies"
+            },
+            {
+              "id": "afb62513af77",
+              "term": "redshift",
+              "definition": "lengthening of the wavelength of light (or reddening) due to cosmological expansion"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58776",
+          "title": "Evolution of the Early Universe",
+          "objectives": [
+            "Describe the evolution of the early universe in terms of the four fundamental forces",
+            "Use the concept of gravitational lensing to explain astronomical phenomena",
+            "Provide evidence of the Big Bang in terms of cosmic background radiation",
+            "Distinguish between dark matter and dark energy"
+          ],
+          "excerpt": "In the previous section, we discussed the structure and dynamics of universe. In particular, the universe appears to be expanding and even accelerating. But what was the universe like at the beginning of time? In this section, we discuss what evidence scientists have been able to gather about the early universe and its evolution to present time.",
+          "concepts": [
+            {
+              "id": "f688029fbd05",
+              "term": "cosmic microwave background radiation (CMBR)",
+              "definition": "thermal radiation produced by the Big Bang event"
+            },
+            {
+              "id": "9bbe518306df",
+              "term": "dark energy",
+              "definition": "form of energy believed to be responsible for the observed acceleration of the universe"
+            },
+            {
+              "id": "26e040426b31",
+              "term": "dark matter",
+              "definition": "matter in the universe that does not interact with other particles but that can be inferred by deflection of distance star light"
+            },
+            {
+              "id": "fdf8b56124a0",
+              "term": "nucleosynthesis",
+              "definition": "creation of heavy elements, occurring during the Big Bang"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

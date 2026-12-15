@@ -123,6 +123,356 @@
       "id": "everyday",
       "label": "Home, travel and services",
       "parent": "practice"
+    },
+    {
+      "id": "observing",
+      "label": "Observational astronomy",
+      "parent": "space"
+    },
+    {
+      "id": "planetary",
+      "label": "Planetary science",
+      "parent": "space"
+    },
+    {
+      "id": "stars",
+      "label": "Stellar physics",
+      "parent": "space"
+    },
+    {
+      "id": "cosmology",
+      "label": "Galaxies and cosmology",
+      "parent": "space"
+    },
+    {
+      "id": "evolution",
+      "label": "Evolution and diversity",
+      "parent": "biology"
+    },
+    {
+      "id": "botany",
+      "label": "Plant science",
+      "parent": "biology"
+    },
+    {
+      "id": "animal",
+      "label": "Animal anatomy and physiology",
+      "parent": "biology"
+    },
+    {
+      "id": "ecology",
+      "label": "Ecology and conservation",
+      "parent": "biology"
+    },
+    {
+      "id": "chemical-structure",
+      "label": "Atomic structure and bonding",
+      "parent": "chemistry"
+    },
+    {
+      "id": "physical-chemistry",
+      "label": "Physical chemistry",
+      "parent": "chemistry"
+    },
+    {
+      "id": "solutions",
+      "label": "Solutions and equilibria",
+      "parent": "chemistry"
+    },
+    {
+      "id": "mechanics",
+      "label": "Mechanics",
+      "parent": "physics"
+    },
+    {
+      "id": "thermal",
+      "label": "Heat and thermodynamics",
+      "parent": "physics"
+    },
+    {
+      "id": "waves",
+      "label": "Waves and sound",
+      "parent": "physics"
+    },
+    {
+      "id": "optics",
+      "label": "Optics",
+      "parent": "physics"
+    },
+    {
+      "id": "electromagnetism",
+      "label": "Electricity and magnetism",
+      "parent": "physics"
+    },
+    {
+      "id": "modern-physics",
+      "label": "Modern physics",
+      "parent": "physics"
+    },
+    {
+      "id": "geometry",
+      "label": "Geometry",
+      "parent": "math"
+    },
+    {
+      "id": "functions",
+      "label": "Functions and equations",
+      "parent": "math"
+    },
+    {
+      "id": "discrete",
+      "label": "Discrete mathematics",
+      "parent": "math"
+    },
+    {
+      "id": "inference",
+      "label": "Statistical inference",
+      "parent": "statistics"
+    },
+    {
+      "id": "descriptive",
+      "label": "Descriptive statistics",
+      "parent": "statistics"
+    },
+    {
+      "id": "enterprise",
+      "label": "Entrepreneurship",
+      "parent": "business"
+    },
+    {
+      "id": "leadership",
+      "label": "Organization and leadership",
+      "parent": "business"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "parent": "business"
+    },
+    {
+      "id": "accounting",
+      "label": "Accounting and reporting",
+      "parent": "business"
+    },
+    {
+      "id": "corporate-finance",
+      "label": "Corporate finance",
+      "parent": "business"
+    },
+    {
+      "id": "business-ethics",
+      "label": "Business ethics",
+      "parent": "business"
+    },
+    {
+      "id": "microeconomics",
+      "label": "Microeconomics",
+      "parent": "economics"
+    },
+    {
+      "id": "macroeconomics",
+      "label": "Macroeconomics",
+      "parent": "economics"
+    },
+    {
+      "id": "trade",
+      "label": "International economics",
+      "parent": "economics"
+    },
+    {
+      "id": "finance",
+      "label": "Financial markets",
+      "parent": "economics"
+    },
+    {
+      "id": "government",
+      "label": "US government and institutions",
+      "parent": "law"
+    },
+    {
+      "id": "politics",
+      "label": "Political science",
+      "parent": "law"
+    },
+    {
+      "id": "intellectual-property",
+      "label": "Intellectual property",
+      "parent": "law"
+    },
+    {
+      "id": "anthropology",
+      "label": "Anthropology",
+      "parent": "community"
+    },
+    {
+      "id": "sociology",
+      "label": "Sociology",
+      "parent": "community"
+    },
+    {
+      "id": "development",
+      "label": "Developmental psychology",
+      "parent": "psychology"
+    },
+    {
+      "id": "cognition",
+      "label": "Cognition and learning",
+      "parent": "psychology"
+    },
+    {
+      "id": "social-psychology",
+      "label": "Social psychology",
+      "parent": "psychology"
+    },
+    {
+      "id": "mental-health",
+      "label": "Mental health",
+      "parent": "psychology"
+    },
+    {
+      "id": "ethics",
+      "label": "Ethics",
+      "parent": "philosophy"
+    },
+    {
+      "id": "epistemology",
+      "label": "Knowledge and reasoning",
+      "parent": "philosophy"
+    },
+    {
+      "id": "american-history",
+      "label": "US history",
+      "parent": "history"
+    },
+    {
+      "id": "ancient-history",
+      "label": "Early civilizations",
+      "parent": "history"
+    },
+    {
+      "id": "modern-history",
+      "label": "Modern world history",
+      "parent": "history"
+    },
+    {
+      "id": "world-history",
+      "label": "Global history",
+      "parent": "history"
+    },
+    {
+      "id": "programming",
+      "label": "Programming",
+      "parent": "software"
+    },
+    {
+      "id": "computer-hardware",
+      "label": "Computer hardware",
+      "parent": "software"
+    },
+    {
+      "id": "instruments",
+      "label": "Musical instruments",
+      "parent": "music"
+    },
+    {
+      "id": "music-theory",
+      "label": "Music theory",
+      "parent": "music"
+    },
+    {
+      "id": "genres",
+      "label": "Musical forms and genres",
+      "parent": "music"
+    },
+    {
+      "id": "geology",
+      "label": "Geology and landforms",
+      "parent": "earth"
+    },
+    {
+      "id": "meteorology",
+      "label": "Weather and atmosphere",
+      "parent": "earth"
+    },
+    {
+      "id": "hydrology",
+      "label": "Water and ice",
+      "parent": "earth"
+    },
+    {
+      "id": "food",
+      "label": "Food and cooking",
+      "parent": "agriculture"
+    },
+    {
+      "id": "farming",
+      "label": "Farming and forestry",
+      "parent": "agriculture"
+    },
+    {
+      "id": "textiles",
+      "label": "Textiles and needlework",
+      "parent": "craft"
+    },
+    {
+      "id": "architecture",
+      "label": "Buildings and construction",
+      "parent": "design"
+    },
+    {
+      "id": "energy-economics",
+      "label": "Energy markets and policy",
+      "parent": "energy-systems"
+    },
+    {
+      "id": "grid",
+      "label": "Electricity supply and demand",
+      "parent": "energy-systems"
+    },
+    {
+      "id": "renewables",
+      "label": "Renewable energy",
+      "parent": "energy-systems"
+    },
+    {
+      "id": "fossil-energy",
+      "label": "Fossil energy resources",
+      "parent": "energy-systems"
+    },
+    {
+      "id": "end-use",
+      "label": "Energy use in buildings",
+      "parent": "energy-systems"
+    },
+    {
+      "id": "electrical",
+      "label": "Electrical engineering",
+      "parent": "engineering"
+    },
+    {
+      "id": "machines",
+      "label": "Machines and mechanisms",
+      "parent": "engineering"
+    },
+    {
+      "id": "measurement",
+      "label": "Measurement and instrumentation",
+      "parent": "engineering"
+    },
+    {
+      "id": "dance",
+      "label": "Dance",
+      "parent": "visual"
+    },
+    {
+      "id": "art",
+      "label": "Visual arts",
+      "parent": "visual"
+    },
+    {
+      "id": "athletics",
+      "label": "Sports and exercise",
+      "parent": "sport"
     }
   ],
   "sources": [],

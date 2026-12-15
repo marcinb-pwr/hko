@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HKO reference dictionary v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "id",
+    "title",
+    "provider",
+    "license",
+    "licenseUrl",
+    "source",
+    "credit",
+    "entries"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "enum": [
+        "oewn",
+        "eia"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license": {
+      "enum": [
+        "US-Public-Domain",
+        "CC-BY-4.0"
+      ]
+    },
+    "licenseUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "credit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "term",
+        "definition",
+        "domain",
+        "aliases",
+        "broader"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(oewn-[0-9]{8}-n|eia-[a-f0-9]{12})$"
+        },
+        "term": {
+          "type": "string",
+          "minLength": 2
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 7
+        },
+        "domain": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,62}$"
+        },
+        "aliases": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "broader": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^oewn-[0-9]{8}-n$"
+          }
+        },
+        "locator": {
+          "type": "string",
+          "pattern": "^[A-Z]#[A-Za-z0-9_-]+$"
+        }
+      },
+      "if": {
+        "properties": {
+          "id": {
+            "pattern": "^eia-"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "locator"
+        ]
+      }
+    }
+  }
+}

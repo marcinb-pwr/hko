@@ -1,0 +1,2959 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-chemistry-bundle",
+  "commit": "9928441ef0badc3ff024c6a1fe2842c0048ea858",
+  "date": "2024-12-20",
+  "slug": "chemistry-2e",
+  "domain": "chemistry",
+  "title": "Chemistry 2e",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m68662",
+  "chapters": [
+    {
+      "id": "231dbf780bce",
+      "title": "Essential Ideas",
+      "sections": [
+        {
+          "id": "m68664",
+          "title": "Chemistry in Context",
+          "objectives": [
+            "Outline the historical development of chemistry",
+            "Provide examples of the importance of chemistry in everyday life",
+            "Describe the scientific method",
+            "Differentiate among hypotheses, theories, and laws",
+            "Provide examples illustrating macroscopic, microscopic, and symbolic domains"
+          ],
+          "summary": "Chemistry deals with the composition, structure, and properties of matter, and the ways by which various forms of matter may be interconverted. Thus, it occupies a central place in the study and practice of science and technology. Chemists use the scientific method to perform experiments, pose hypotheses, and formulate laws and develop theories, so that they can better understand the behavior of the natural world. To do so, they operate in the macroscopic, microscopic, and symbolic domains. Chemists measure, analyze, purify, and synthesize a wide variety of substances that are important to our lives.",
+          "concepts": [
+            {
+              "id": "de0152f95277",
+              "term": "chemistry",
+              "definition": "study of the composition, properties, and interactions of matter"
+            },
+            {
+              "id": "7beb7f4a5725",
+              "term": "hypothesis",
+              "definition": "tentative explanation of observations that acts as a guide for gathering and checking information"
+            },
+            {
+              "id": "8f1f74adf658",
+              "term": "law",
+              "definition": "statement that summarizes a vast number of experimental observations, and describes or predicts some aspect of the natural world"
+            },
+            {
+              "id": "dd99baa7cb9c",
+              "term": "macroscopic domain",
+              "definition": "realm of everyday things that are large enough to sense directly by human sight and touch"
+            },
+            {
+              "id": "89ee802406d6",
+              "term": "microscopic domain",
+              "definition": "realm of things that are much too small to be sensed directly"
+            },
+            {
+              "id": "4bfc1da6fc16",
+              "term": "scientific method",
+              "definition": "path of discovery that leads from question and observation to law or hypothesis to theory, combined with experimental verification of the hypothesis and any necessary modification of the theory"
+            },
+            {
+              "id": "e4130b2c6e57",
+              "term": "symbolic domain",
+              "definition": "specialized language used to represent components of the macroscopic and microscopic domains, such as chemical symbols, chemical formulas, chemical equations, graphs, drawings, and calculations"
+            },
+            {
+              "id": "f4397b4805e0",
+              "term": "theory",
+              "definition": "well-substantiated, comprehensive, testable explanation of a particular aspect of nature"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68667",
+          "title": "Phases and Classification of Matter",
+          "objectives": [
+            "Describe the basic properties of each physical state of matter: solid, liquid, and gas",
+            "Distinguish between mass and weight",
+            "Apply the law of conservation of matter",
+            "Classify matter as an element, compound, homogeneous mixture, or heterogeneous mixture with regard to its physical state and composition",
+            "Define and give examples of atoms and molecules"
+          ],
+          "summary": "Matter is anything that occupies space and has mass. The basic building block of matter is the atom, the smallest unit of an element that can enter into combinations with atoms of the same or other elements. In many substances, atoms are combined into molecules. On earth, matter commonly exists in three states: solids, of fixed shape and volume; liquids, of variable shape but fixed volume; and gases, of variable shape and volume. Under high-temperature conditions, matter also can exist as a plasma. Most matter is a mixture: It is composed of two or more types of matter that can be present in varying amounts and can be separated by physical means. Heterogeneous mixtures vary in composition from point to point; homogeneous mixtures have the same composition from point to point. Pure substances consist of only one type of matter. A pure substance can be an element, which consists of only one type of atom and cannot be broken down by a chemical change, or a compound, which consists of two or more types of atoms.",
+          "concepts": [
+            {
+              "id": "1bf521836de9",
+              "term": "atom",
+              "definition": "smallest particle of an element that can enter into a chemical combination"
+            },
+            {
+              "id": "ee0df97cece4",
+              "term": "compound",
+              "definition": "pure substance that can be decomposed into two or more elements"
+            },
+            {
+              "id": "445929267209",
+              "term": "element",
+              "definition": "substance that is composed of a single type of atom; a substance that cannot be decomposed by a chemical change"
+            },
+            {
+              "id": "2fe840e13244",
+              "term": "gas",
+              "definition": "state in which matter has neither definite volume nor shape"
+            },
+            {
+              "id": "ccaec9b1fee3",
+              "term": "heterogeneous mixture",
+              "definition": "combination of substances with a composition that varies from point to point"
+            },
+            {
+              "id": "097f9b96bbce",
+              "term": "homogeneous mixture",
+              "definition": "(also, solution) combination of substances with a composition that is uniform throughout"
+            },
+            {
+              "id": "42110162e063",
+              "term": "liquid",
+              "definition": "state of matter that has a definite volume but indefinite shape"
+            },
+            {
+              "id": "5b6d62cc40a8",
+              "term": "law of conservation of matter",
+              "definition": "when matter converts from one type to another or changes form, there is no detectable change in the total amount of matter present"
+            },
+            {
+              "id": "4084a32b9bba",
+              "term": "mass",
+              "definition": "fundamental property indicating amount of matter"
+            },
+            {
+              "id": "57523f642f63",
+              "term": "matter",
+              "definition": "anything that occupies space and has mass"
+            },
+            {
+              "id": "58c92ee653b5",
+              "term": "mixture",
+              "definition": "matter that can be separated into its components by physical means"
+            },
+            {
+              "id": "cd282cd375dc",
+              "term": "molecule",
+              "definition": "bonded collection of two or more atoms of the same or different elements"
+            },
+            {
+              "id": "0c4ac837abc0",
+              "term": "plasma",
+              "definition": "gaseous state of matter containing a large number of electrically charged atoms and/or molecules"
+            },
+            {
+              "id": "48a2da22afd3",
+              "term": "pure substance",
+              "definition": "homogeneous substance that has a constant composition"
+            },
+            {
+              "id": "4b3d4a0dd732",
+              "term": "solid",
+              "definition": "state of matter that is rigid, has a definite shape, and has a fairly constant volume"
+            },
+            {
+              "id": "0844df8fee9e",
+              "term": "weight",
+              "definition": "force that gravity exerts on an object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68670",
+          "title": "Physical and Chemical Properties",
+          "objectives": [
+            "Identify properties of and changes in matter as physical or chemical",
+            "Identify properties of matter as extensive or intensive"
+          ],
+          "summary": "All substances have distinct physical and chemical properties, and may undergo physical or chemical changes. Physical properties, such as hardness and boiling point, and physical changes, such as melting or freezing, do not involve a change in the composition of matter. Chemical properties, such flammability and acidity, and chemical changes, such as rusting, involve production of matter that differs from that present beforehand.",
+          "concepts": [
+            {
+              "id": "c90c2c432922",
+              "term": "chemical change",
+              "definition": "change producing a different kind of matter from the original kind of matter"
+            },
+            {
+              "id": "f5d79b4f3758",
+              "term": "chemical property",
+              "definition": "behavior that is related to the change of one kind of matter into another kind of matter"
+            },
+            {
+              "id": "f566d2b35fc9",
+              "term": "extensive property",
+              "definition": "property of a substance that depends on the amount of the substance"
+            },
+            {
+              "id": "61edfaa1dc45",
+              "term": "intensive property",
+              "definition": "property of a substance that is independent of the amount of the substance"
+            },
+            {
+              "id": "d272fc377502",
+              "term": "physical change",
+              "definition": "change in the state or properties of matter that does not involve a change in its chemical composition"
+            },
+            {
+              "id": "abd07b15fda1",
+              "term": "physical property",
+              "definition": "characteristic of matter that is not associated with any change in its chemical composition"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68674",
+          "title": "Measurements",
+          "objectives": [
+            "Explain the process of measurement",
+            "Identify the three basic parts of a quantity",
+            "Describe the properties and units of length, mass, volume, density, temperature, and time",
+            "Perform basic unit calculations and conversions in the metric and other unit systems"
+          ],
+          "excerpt": "Measurements provide much of the information that informs the hypotheses, theories, and laws describing the behavior of matter and energy in both the macroscopic and microscopic domains of chemistry. Every measurement provides three kinds of information: the size or magnitude of the measurement (a number); a standard of comparison for the measurement (a unit); and an indication of the uncertainty of the measurement. While the number and unit are explicitly represented when a quantity is written, the uncertainty is an aspect of the measurement result that is more implicitly represented and will be discussed later.",
+          "concepts": [
+            {
+              "id": "400b949d3863",
+              "term": "Celsius (°C)",
+              "definition": "unit of temperature; water freezes at 0 °C and boils at 100 °C on this scale"
+            },
+            {
+              "id": "06f8382071a4",
+              "term": "density",
+              "definition": "ratio of mass to volume for a substance or object"
+            },
+            {
+              "id": "140bc214656a",
+              "term": "kelvin (K)",
+              "definition": "SI unit of temperature; 273.15 K = 0 ºC"
+            },
+            {
+              "id": "62a87a8db375",
+              "term": "kilogram (kg)",
+              "definition": "standard SI unit of mass"
+            },
+            {
+              "id": "0f82aca66af9",
+              "term": "length",
+              "definition": "measure of one dimension of an object"
+            },
+            {
+              "id": "60b9f548da55",
+              "term": "meter (m)",
+              "definition": "standard metric and SI unit of length; 1 m = approximately 1.094 yards"
+            },
+            {
+              "id": "bd1319bf8c75",
+              "term": "second (s)",
+              "definition": "SI unit of time"
+            },
+            {
+              "id": "547984b413dd",
+              "term": "SI units (International System of Units)",
+              "definition": "standards fixed by international agreement in the International System of Units (Le Système International d’Unités)"
+            },
+            {
+              "id": "385cfdbc00ec",
+              "term": "unit",
+              "definition": "standard of comparison for measurements"
+            },
+            {
+              "id": "62d7a6b1211d",
+              "term": "volume",
+              "definition": "amount of space occupied by an object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68690",
+          "title": "Measurement Uncertainty, Accuracy, and Precision",
+          "objectives": [
+            "Define accuracy and precision",
+            "Distinguish exact and uncertain numbers",
+            "Correctly represent uncertainty in quantities using significant figures",
+            "Apply proper rounding rules to computed quantities"
+          ],
+          "summary": "Quantities can be defined or measured. Measured quantities have an associated uncertainty that is represented by the number of significant figures in the quantity’s number. The uncertainty of a calculated quantity depends on the uncertainties in the quantities used in the calculation and is reflected in how the value is rounded. Quantities are characterized with regard to accuracy (closeness to a true or accepted value) and precision (variation among replicate measurement results).",
+          "concepts": [
+            {
+              "id": "5879092f86c5",
+              "term": "accuracy",
+              "definition": "how closely a measurement aligns with a correct value"
+            },
+            {
+              "id": "e4576bf999ee",
+              "term": "exact number",
+              "definition": "number derived by counting or by definition"
+            },
+            {
+              "id": "68c2f9ee3147",
+              "term": "precision",
+              "definition": "how closely a measurement matches the same measurement when repeated"
+            },
+            {
+              "id": "19d6f9338c22",
+              "term": "rounding",
+              "definition": "procedure used to ensure that calculated results properly reflect the uncertainty in the measurements used in the calculation"
+            },
+            {
+              "id": "c9472cad920e",
+              "term": "significant figures",
+              "definition": "(also, significant digits) all of the measured digits in a determination, including the uncertain last digit"
+            },
+            {
+              "id": "9019f8058b99",
+              "term": "uncertainty",
+              "definition": "estimate of amount by which measurement differs from true value"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68683",
+          "title": "Mathematical Treatment of Measurement Results",
+          "objectives": [
+            "Explain the dimensional analysis (factor label) approach to mathematical calculations involving quantities",
+            "Use dimensional analysis to carry out unit conversions for a given property and computations involving two or more properties"
+          ],
+          "summary": "Measurements are made using a variety of units. It is often useful or necessary to convert a measured quantity from one unit into another. These conversions are accomplished using unit conversion factors, which are derived by simple applications of a mathematical approach called the factor-label method or dimensional analysis. This strategy is also employed to calculate sought quantities using measured quantities and appropriate mathematical relations.",
+          "concepts": [
+            {
+              "id": "509a20dc178e",
+              "term": "dimensional analysis",
+              "definition": "(also, factor-label method) versatile mathematical approach that can be applied to computations ranging from simple unit conversions to more complex, multi-step calculations involving several different quantities"
+            },
+            {
+              "id": "02041e85dd20",
+              "term": "Fahrenheit",
+              "definition": "unit of temperature; water freezes at 32 °F and boils at 212 °F on this scale"
+            },
+            {
+              "id": "b314ae60cb74",
+              "term": "temperature",
+              "definition": "intensive property representing the hotness or coldness of matter"
+            },
+            {
+              "id": "c2252969af3d",
+              "term": "unit conversion factor",
+              "definition": "ratio of equivalent quantities expressed with different units; used to convert from one unit to a different unit"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "16cb04685e36",
+      "title": "Atoms, Molecules, and Ions",
+      "sections": [
+        {
+          "id": "m68685",
+          "title": "Early Ideas in Atomic Theory",
+          "objectives": [
+            "State the postulates of Dalton’s atomic theory",
+            "Use postulates of Dalton’s atomic theory to explain the laws of definite and multiple proportions"
+          ],
+          "summary": "The ancient Greeks proposed that matter consists of extremely small particles called atoms. Dalton postulated that each element has a characteristic type of atom that differs in properties from atoms of all other elements, and that atoms of different elements can combine in fixed, small, whole-number ratios to form compounds. Samples of a particular compound all have the same elemental proportions by mass. When two elements form different compounds, a given mass of one element will combine with masses of the other element in a small, whole-number ratio. During any chemical change, atoms are neither created nor destroyed.",
+          "concepts": [
+            {
+              "id": "527c3246922c",
+              "term": "Dalton’s atomic theory",
+              "definition": "set of postulates that established the fundamental properties of atoms"
+            },
+            {
+              "id": "d50870299b8e",
+              "term": "law of constant composition",
+              "definition": "(also, law of definite proportions) all samples of a pure compound contain the same elements in the same proportions by mass"
+            },
+            {
+              "id": "046d78ada5b7",
+              "term": "law of definite proportions",
+              "definition": "(also, law of constant composition) all samples of a pure compound contain the same elements in the same proportions by mass"
+            },
+            {
+              "id": "b73ccd95abf3",
+              "term": "law of multiple proportions",
+              "definition": "when two elements react to form more than one compound, a fixed mass of one element will react with masses of the other element in a ratio of small whole numbers"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68687",
+          "title": "Evolution of Atomic Theory",
+          "objectives": [
+            "Outline milestones in the development of modern atomic theory",
+            "Summarize and interpret the results of the experiments of Thomson, Millikan, and Rutherford",
+            "Describe the three subatomic particles that compose atoms",
+            "Define isotopes and give examples for several elements"
+          ],
+          "summary": "Although no one has actually seen the inside of an atom, experiments have demonstrated much about atomic structure. Thomson’s cathode ray tube showed that atoms contain small, negatively charged particles called electrons. Millikan discovered that there is a fundamental electric charge—the charge of an electron. Rutherford’s gold foil experiment showed that atoms have a small, dense, positively charged nucleus; the positively charged particles within the nucleus are called protons. Chadwick discovered that the nucleus also contains neutral particles called neutrons. Soddy demonstrated that atoms of the same element can differ in mass; these are called isotopes.",
+          "concepts": [
+            {
+              "id": "5d84b4c40a48",
+              "term": "alpha particle (α particle)",
+              "definition": "positively charged particle consisting of two protons and two neutrons"
+            },
+            {
+              "id": "88b1deea6a18",
+              "term": "electron",
+              "definition": "negatively charged, subatomic particle of relatively low mass located outside the nucleus"
+            },
+            {
+              "id": "2a7bb844d51b",
+              "term": "isotopes",
+              "definition": "atoms that contain the same number of protons but different numbers of neutrons"
+            },
+            {
+              "id": "37e1d3b95593",
+              "term": "neutron",
+              "definition": "uncharged, subatomic particle located in the nucleus"
+            },
+            {
+              "id": "b933ef6f1f8c",
+              "term": "nucleus",
+              "definition": "massive, positively charged center of an atom made up of protons and neutrons"
+            },
+            {
+              "id": "469dfc0b18c7",
+              "term": "proton",
+              "definition": "positively charged, subatomic particle located in the nucleus"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68692",
+          "title": "Atomic Structure and Symbolism",
+          "objectives": [
+            "Write and interpret symbols that depict the atomic number, mass number, and charge of an atom or ion",
+            "Define the atomic mass unit and average atomic mass",
+            "Calculate average atomic mass and isotopic abundance"
+          ],
+          "summary": "Protons are relatively heavy particles with a charge of 1+ and a mass of 1.0073 amu. Neutrons are relatively heavy particles with no charge and a mass of 1.0087 amu. Electrons are light particles with a charge of 1− and a mass of 0.00055 amu. The number of protons in the nucleus is called the atomic number (Z) and is the property that defines an atom’s elemental identity. The sum of the numbers of protons and neutrons in the nucleus is called the mass number and, expressed in amu, is approximately equal to the mass of the atom. An atom is neutral when it contains equal numbers of electrons and protons.",
+          "concepts": [
+            {
+              "id": "bbd724f322fb",
+              "term": "anion",
+              "definition": "negatively charged atom or molecule (contains more electrons than protons)"
+            },
+            {
+              "id": "07d2f435cd94",
+              "term": "atomic mass",
+              "definition": "average mass of atoms of an element, expressed in amu"
+            },
+            {
+              "id": "ce3c0a6a6189",
+              "term": "atomic number (Z)",
+              "definition": "number of protons in the nucleus of an atom"
+            },
+            {
+              "id": "d3751312849c",
+              "term": "cation",
+              "definition": "positively charged atom or molecule (contains fewer electrons than protons)"
+            },
+            {
+              "id": "0e23fc3c4142",
+              "term": "chemical symbol",
+              "definition": "one-, two-, or three-letter abbreviation used to represent an element or its atoms"
+            },
+            {
+              "id": "89da221c7327",
+              "term": "Dalton (Da)",
+              "definition": "alternative unit equivalent to the atomic mass unit"
+            },
+            {
+              "id": "d6806158f753",
+              "term": "ion",
+              "definition": "electrically charged atom or molecule (contains unequal numbers of protons and electrons)"
+            },
+            {
+              "id": "fa651adedba3",
+              "term": "mass number (A)",
+              "definition": "sum of the numbers of neutrons and protons in the nucleus of an atom"
+            },
+            {
+              "id": "69fa176728e8",
+              "term": "unified atomic mass unit (u)",
+              "definition": "alternative unit equivalent to the atomic mass unit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68693",
+          "title": "Chemical Formulas",
+          "objectives": [
+            "Symbolize the composition of molecules using molecular formulas and empirical formulas",
+            "Represent the bonding arrangement of atoms within molecules using structural formulas"
+          ],
+          "summary": "A molecular formula uses chemical symbols and subscripts to indicate the exact numbers of different atoms in a molecule or compound. An empirical formula gives the simplest, whole-number ratio of atoms in a compound. A structural formula indicates the bonding arrangement of the atoms in the molecule. Ball-and-stick and space-filling models show the geometric arrangement of atoms in a molecule. Isomers are compounds with the same molecular formula but different arrangements of atoms.",
+          "concepts": [
+            {
+              "id": "076e423ff046",
+              "term": "empirical formula",
+              "definition": "formula showing the composition of a compound given as the simplest whole-number ratio of atoms"
+            },
+            {
+              "id": "a91a599e2d09",
+              "term": "isomers",
+              "definition": "compounds with the same chemical formula but different structures"
+            },
+            {
+              "id": "4bce3c1a1f3f",
+              "term": "molecular formula",
+              "definition": "formula indicating the composition of a molecule of a compound and giving the actual number of atoms of each element in a molecule of the compound."
+            },
+            {
+              "id": "6de8bf2d65d9",
+              "term": "spatial isomers",
+              "definition": "compounds in which the relative orientations of the atoms in space differ"
+            },
+            {
+              "id": "3cd7901d9b51",
+              "term": "structural formula",
+              "definition": "shows the atoms in a molecule and how they are connected"
+            },
+            {
+              "id": "4fd79936ad75",
+              "term": "structural isomer",
+              "definition": "one of two substances that have the same molecular formula but different physical and chemical properties because their atoms are bonded differently"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68695",
+          "title": "The Periodic Table",
+          "objectives": [
+            "State the periodic law and explain the organization of elements in the periodic table",
+            "Predict the general properties of elements based on their location within the periodic table",
+            "Identify metals, nonmetals, and metalloids by their properties and/or location on the periodic table"
+          ],
+          "summary": "The discovery of the periodic recurrence of similar properties among the elements led to the formulation of the periodic table, in which the elements are arranged in order of increasing atomic number in rows known as periods and columns known as groups. Elements in the same group of the periodic table have similar chemical properties. Elements can be classified as metals, metalloids, and nonmetals, or as a main-group elements, transition metals, and inner transition metals. Groups are numbered 1–18 from left to right. The elements in group 1 are known as the alkali metals; those in group 2 are the alkaline earth metals; those in 15 are the pnictogens; those in 16 are the chalcogens; those in 17 are the halogens; and those in 18 are the noble gases.",
+          "concepts": [
+            {
+              "id": "42e0d0b2b976",
+              "term": "actinide",
+              "definition": "inner transition metal in the bottom of the bottom two rows of the periodic table"
+            },
+            {
+              "id": "689b3d4846ac",
+              "term": "alkali metal",
+              "definition": "element in group 1"
+            },
+            {
+              "id": "b62436e0490a",
+              "term": "alkaline earth metal",
+              "definition": "element in group 2"
+            },
+            {
+              "id": "b0821f44545f",
+              "term": "chalcogen",
+              "definition": "element in group 16"
+            },
+            {
+              "id": "ad936fcbed63",
+              "term": "group",
+              "definition": "vertical column of the periodic table"
+            },
+            {
+              "id": "8d083161b2ec",
+              "term": "halogen",
+              "definition": "element in group 17"
+            },
+            {
+              "id": "164ad2e35d8a",
+              "term": "hydrate",
+              "definition": "compound containing one or more water molecules bound within its crystals"
+            },
+            {
+              "id": "353e6b74569c",
+              "term": "inert gas",
+              "definition": "(also, noble gas) element in group 18"
+            },
+            {
+              "id": "b1b7b6415569",
+              "term": "inner transition metal",
+              "definition": "(also, lanthanide or actinide) element in the bottom two rows; if in the first row, also called lanthanide, or if in the second row, also called actinide"
+            },
+            {
+              "id": "709594c2963a",
+              "term": "lanthanide",
+              "definition": "inner transition metal in the top of the bottom two rows of the periodic table"
+            },
+            {
+              "id": "eff668a574dc",
+              "term": "main-group element",
+              "definition": "(also, representative element) element in groups 1, 2, and 13–18"
+            },
+            {
+              "id": "03ecab669ba2",
+              "term": "metal",
+              "definition": "element that is shiny, malleable, good conductor of heat and electricity"
+            },
+            {
+              "id": "8e7e270a3456",
+              "term": "metalloid",
+              "definition": "element that conducts heat and electricity moderately well, and possesses some properties of metals and some properties of nonmetals"
+            },
+            {
+              "id": "6ab265aa6645",
+              "term": "noble gas",
+              "definition": "(also, inert gas) element in group 18"
+            },
+            {
+              "id": "d1bee8743cdb",
+              "term": "nonmetal",
+              "definition": "element that appears dull, poor conductor of heat and electricity"
+            },
+            {
+              "id": "514cb13f6034",
+              "term": "period",
+              "definition": "(also, series) horizontal row of the periodic table"
+            },
+            {
+              "id": "7c9a88aeb958",
+              "term": "periodic law",
+              "definition": "properties of the elements are periodic function of their atomic numbers."
+            },
+            {
+              "id": "b9ccbcad159c",
+              "term": "periodic table",
+              "definition": "table of the elements that places elements with similar chemical properties close together"
+            },
+            {
+              "id": "c12d9bf344b9",
+              "term": "pnictogen",
+              "definition": "element in group 15"
+            },
+            {
+              "id": "d1ec76ea16eb",
+              "term": "representative element",
+              "definition": "(also, main-group element) element in columns 1, 2, and 12–18"
+            },
+            {
+              "id": "9cda38ea3a2b",
+              "term": "series",
+              "definition": "(also, period) horizontal row of the period table"
+            },
+            {
+              "id": "2f632195053a",
+              "term": "transition metal",
+              "definition": "element in groups 3–12 (more strictly defined, 3–11; see chapter on transition metals and coordination chemistry)"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68696",
+          "title": "Ionic and Molecular Compounds",
+          "objectives": [
+            "Define ionic and molecular (covalent) compounds",
+            "Predict the type of compound formed from elements based on their location within the periodic table",
+            "Determine formulas for simple ionic compounds"
+          ],
+          "summary": "Metals (particularly those in groups 1 and 2) tend to lose the number of electrons that would leave them with the same number of electrons as in the preceding noble gas in the periodic table. By this means, a positively charged ion is formed. Similarly, nonmetals (especially those in groups 16 and 17, and, to a lesser extent, those in Group 15) can gain the number of electrons needed to provide atoms with the same number of electrons as in the next noble gas in the periodic table. Thus, nonmetals tend to form negative ions. Positively charged ions are called cations, and negatively charged ions are called anions. Ions can be either monatomic (containing only one atom) or polyatomic (containing more than one atom).",
+          "concepts": [
+            {
+              "id": "64149f4e584c",
+              "term": "covalent bond",
+              "definition": "attractive force between the nuclei of a molecule’s atoms and pairs of electrons between the atoms"
+            },
+            {
+              "id": "022ff85e6a0e",
+              "term": "covalent compound",
+              "definition": "(also, molecular compound) composed of molecules formed by atoms of two or more different elements"
+            },
+            {
+              "id": "a2b03eba8d12",
+              "term": "ionic bond",
+              "definition": "electrostatic forces of attraction between the oppositely charged ions of an ionic compound"
+            },
+            {
+              "id": "5e230740602f",
+              "term": "ionic compound",
+              "definition": "compound composed of cations and anions combined in ratios, yielding an electrically neutral substance"
+            },
+            {
+              "id": "a07b4f2b74eb",
+              "term": "molecular compound",
+              "definition": "(also, covalent compound) composed of molecules formed by atoms of two or more different elements"
+            },
+            {
+              "id": "67248dc500ee",
+              "term": "monatomic ion",
+              "definition": "ion composed of a single atom"
+            },
+            {
+              "id": "d378103a5c50",
+              "term": "oxyanion",
+              "definition": "polyatomic anion composed of a central atom bonded to oxygen atoms"
+            },
+            {
+              "id": "ab23a4f46b92",
+              "term": "polyatomic ion",
+              "definition": "ion composed of more than one atom"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68698",
+          "title": "Chemical Nomenclature",
+          "objectives": [
+            "Derive names for common types of inorganic compounds using a systematic approach"
+          ],
+          "excerpt": "To name an inorganic compound, we need to consider the answers to several questions. First, is the compound ionic or molecular? If the compound is ionic, does the metal form ions of only one type (fixed charge) or more than one type (variable charge)? Are the ions monatomic or polyatomic? If the compound is molecular, does it contain hydrogen? If so, does it also contain oxygen? From the answers we derive, we place the compound in an appropriate category and then name it accordingly.",
+          "concepts": [
+            {
+              "id": "33520516ecf7",
+              "term": "binary compound",
+              "definition": "compound containing two different elements."
+            },
+            {
+              "id": "6308a5349acb",
+              "term": "nomenclature",
+              "definition": "system of rules for naming objects of interest"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e24b00205b72",
+      "title": "Thermochemistry",
+      "sections": [
+        {
+          "id": "m68724",
+          "title": "Energy Basics",
+          "objectives": [
+            "Define energy, distinguish types of energy, and describe the nature of energy changes that accompany chemical and physical changes",
+            "Distinguish the related properties of heat, thermal energy, and temperature",
+            "Define and distinguish specific heat and heat capacity, and describe the physical implications of both",
+            "Perform calculations involving heat, specific heat, and temperature change"
+          ],
+          "summary": "Energy is the capacity to supply heat or do work (applying a force to move matter). Kinetic energy (KE) is the energy of motion; potential energy is energy due to relative position, composition, or condition. When energy is converted from one form into another, energy is neither created nor destroyed (law of conservation of energy or first law of thermodynamics).",
+          "concepts": [
+            {
+              "id": "4a4106da6d76",
+              "term": "calorie (cal)",
+              "definition": "unit of heat or other energy; the amount of energy required to raise 1 gram of water by 1 degree Celsius; 1 cal is defined as 4.184 J"
+            },
+            {
+              "id": "a268c568587a",
+              "term": "endothermic process",
+              "definition": "chemical reaction or physical change that absorbs heat"
+            },
+            {
+              "id": "381cfb6e1e42",
+              "term": "energy",
+              "definition": "capacity to supply heat or do work"
+            },
+            {
+              "id": "64fa12853765",
+              "term": "exothermic process",
+              "definition": "chemical reaction or physical change that releases heat"
+            },
+            {
+              "id": "aa31c1e89bc8",
+              "term": "heat (q)",
+              "definition": "transfer of thermal energy between two bodies"
+            },
+            {
+              "id": "711b818132a4",
+              "term": "heat capacity (C)",
+              "definition": "extensive property of a body of matter that represents the quantity of heat required to increase its temperature by 1 degree Celsius (or 1 kelvin)"
+            },
+            {
+              "id": "d8725eaff83f",
+              "term": "potential energy",
+              "definition": "energy of a particle or system of particles derived from relative position, composition, or condition"
+            },
+            {
+              "id": "96269bf62a13",
+              "term": "specific heat capacity (c)",
+              "definition": "intensive property of a substance that represents the quantity of heat required to raise the temperature of 1 gram of the substance by 1 degree Celsius (or 1 kelvin)"
+            },
+            {
+              "id": "b314ae60cb74",
+              "term": "temperature",
+              "definition": "intensive property of matter that is a quantitative measure of “hotness” and “coldness”"
+            },
+            {
+              "id": "71a4ad695c49",
+              "term": "thermal energy",
+              "definition": "kinetic energy associated with the random motion of atoms and molecules"
+            },
+            {
+              "id": "ce1737c080b0",
+              "term": "thermochemistry",
+              "definition": "study of measuring the amount of heat absorbed or released during a chemical reaction or a physical change"
+            },
+            {
+              "id": "ac94441a5c18",
+              "term": "work (w)",
+              "definition": "energy transfer due to changes in external, macroscopic variables such as pressure and volume; or causing matter to move against an opposing force"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68726",
+          "title": "Calorimetry",
+          "objectives": [
+            "Explain the technique of calorimetry",
+            "Calculate and interpret heat and related properties using typical calorimetry data"
+          ],
+          "summary": "Calorimetry is used to measure the amount of thermal energy transferred in a chemical or physical process. This requires careful measurement of the temperature change that occurs during the process and the masses of the system and surroundings. These measured quantities are then used to compute the amount of heat produced or consumed in the process using known mathematical relations.",
+          "concepts": [
+            {
+              "id": "8cf9b3a89091",
+              "term": "calorimeter",
+              "definition": "device used to measure the amount of heat absorbed or released in a chemical or physical process"
+            },
+            {
+              "id": "e3d4efbb2cf6",
+              "term": "calorimetry",
+              "definition": "process of measuring the amount of heat involved in a chemical or physical process"
+            },
+            {
+              "id": "78a460ca40fe",
+              "term": "nutritional calorie (Calorie)",
+              "definition": "unit used for quantifying energy provided by digestion of foods, defined as 1000 cal or 1 kcal"
+            },
+            {
+              "id": "3319492f4309",
+              "term": "surroundings",
+              "definition": "all matter other than the system being studied"
+            },
+            {
+              "id": "bbc5e661e106",
+              "term": "system",
+              "definition": "portion of matter undergoing a chemical or physical change being studied"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68727",
+          "title": "Enthalpy",
+          "objectives": [
+            "State the first law of thermodynamics",
+            "Define enthalpy and explain its classification as a state function",
+            "Write and balance thermochemical equations",
+            "Calculate enthalpy changes for various chemical reactions",
+            "Explain Hess’s law and use it to compute reaction enthalpies"
+          ],
+          "excerpt": "Thermochemistry is a branch of chemical thermodynamics, the science that deals with the relationships between heat, work, and other forms of energy in the context of chemical and physical processes. As we concentrate on thermochemistry in this chapter, we need to consider some widely used concepts of thermodynamics.",
+          "concepts": [
+            {
+              "id": "202a9b1b9061",
+              "term": "chemical thermodynamics",
+              "definition": "area of science that deals with the relationships between heat, work, and all forms of energy associated with chemical and physical processes"
+            },
+            {
+              "id": "4db0e4bb5d87",
+              "term": "enthalpy (H)",
+              "definition": "sum of a system’s internal energy and the mathematical product of its pressure and volume"
+            },
+            {
+              "id": "60f67cbb95ae",
+              "term": "enthalpy change (ΔH)",
+              "definition": "heat released or absorbed by a system under constant pressure during a chemical or physical process"
+            },
+            {
+              "id": "b6390dba2eff",
+              "term": "expansion work (pressure-volume work)",
+              "definition": "work done as a system expands or contracts against external pressure"
+            },
+            {
+              "id": "646dc31f8a81",
+              "term": "first law of thermodynamics",
+              "definition": "internal energy of a system changes due to heat flow in or out of the system or work done on or by the system"
+            },
+            {
+              "id": "742fc3e1881c",
+              "term": "Hess’s law",
+              "definition": "if a process can be represented as the sum of several steps, the enthalpy change of the process equals the sum of the enthalpy changes of the steps"
+            },
+            {
+              "id": "d91785dcd2ce",
+              "term": "hydrocarbon",
+              "definition": "compound composed only of hydrogen and carbon; the major component of fossil fuels"
+            },
+            {
+              "id": "b14a9df1cc5a",
+              "term": "internal energy (U)",
+              "definition": "total of all possible kinds of energy present in a substance or substances"
+            },
+            {
+              "id": "bf2c22c8fe10",
+              "term": "standard state",
+              "definition": "set of physical conditions as accepted as common reference conditions for reporting thermodynamic properties; 1 bar of pressure, and solutions at 1 molar concentrations, usually at a temperature of 298.15 K"
+            },
+            {
+              "id": "678bcb82f910",
+              "term": "state function",
+              "definition": "property depending only on the state of a system, and not the path taken to reach that state"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "3a53cb191106",
+      "title": "Electronic Structure and Periodic Properties of Elements",
+      "sections": [
+        {
+          "id": "m68729",
+          "title": "Electromagnetic Energy",
+          "objectives": [
+            "Explain the basic behavior of waves, including travelling waves and standing waves",
+            "Describe the wave nature of light",
+            "Use appropriate equations to calculate related light-wave properties such as frequency, wavelength, and energy",
+            "Distinguish between line and continuous emission spectra",
+            "Describe the particle nature of light"
+          ],
+          "excerpt": "Visible light and other forms of electromagnetic radiation play important roles in chemistry, since they can be used to infer the energies of electrons within atoms and molecules. Much of modern technology is based on electromagnetic radiation. For example, radio waves from a mobile phone, X-rays used by dentists, the energy used to cook food in your microwave, the radiant heat from red-hot objects, and the light from your television screen are forms of electromagnetic radiation that all exhibit wavelike behavior.",
+          "concepts": [
+            {
+              "id": "4fea05be302d",
+              "term": "amplitude",
+              "definition": "extent of the displacement caused by a wave"
+            },
+            {
+              "id": "5cfaf88089c9",
+              "term": "blackbody",
+              "definition": "idealized perfect absorber of all incident electromagnetic radiation; such bodies emit electromagnetic radiation in characteristic continuous spectra called blackbody radiation"
+            },
+            {
+              "id": "6ef4b1d81fe6",
+              "term": "continuous spectrum",
+              "definition": "electromagnetic radiation given off in an unbroken series of wavelengths (e.g., white light from the sun)"
+            },
+            {
+              "id": "051d2d9d2b3d",
+              "term": "electromagnetic radiation",
+              "definition": "energy transmitted by waves that have an electric-field component and a magnetic-field component"
+            },
+            {
+              "id": "901587a35502",
+              "term": "electromagnetic spectrum",
+              "definition": "range of energies that electromagnetic radiation can comprise, including radio, microwaves, infrared, visible, ultraviolet, X-rays, and gamma rays"
+            },
+            {
+              "id": "83bfee47790f",
+              "term": "frequency (ν)",
+              "definition": "number of wave cycles (peaks or troughs) that pass a specified point in space per unit time"
+            },
+            {
+              "id": "d0854ad1c7e2",
+              "term": "intensity",
+              "definition": "property of wave-propagated energy related to the amplitude of the wave, such as brightness of light or loudness of sound"
+            },
+            {
+              "id": "b00055b001f8",
+              "term": "interference pattern",
+              "definition": "pattern typically consisting of alternating bright and dark fringes; it results from constructive and destructive interference of waves"
+            },
+            {
+              "id": "2b678cec1d03",
+              "term": "line spectrum",
+              "definition": "electromagnetic radiation emitted at discrete wavelengths by a specific atom (or atoms) in an excited state"
+            },
+            {
+              "id": "545ea5384610",
+              "term": "node",
+              "definition": "any point of a standing wave with zero amplitude"
+            },
+            {
+              "id": "db44daf2e965",
+              "term": "photon",
+              "definition": "smallest possible packet of electromagnetic radiation, a particle of light"
+            },
+            {
+              "id": "00337646bb39",
+              "term": "quantization",
+              "definition": "limitation of some property to specific discrete values, not continuous"
+            },
+            {
+              "id": "355e7539578d",
+              "term": "standing wave",
+              "definition": "(also, stationary wave) localized wave phenomenon characterized by discrete wavelengths determined by the boundary conditions used to generate the waves; standing waves are inherently quantized"
+            },
+            {
+              "id": "4b125ec99a74",
+              "term": "wave",
+              "definition": "oscillation of a property over time or space; can transport energy from one point to another"
+            },
+            {
+              "id": "9294a63003b2",
+              "term": "wavelength (λ)",
+              "definition": "distance between two consecutive peaks or troughs in a wave"
+            },
+            {
+              "id": "8ca2bf07df7a",
+              "term": "wave-particle duality",
+              "definition": "observation that elementary particles can exhibit both wave-like and particle-like properties"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68732",
+          "title": "The Bohr Model",
+          "objectives": [
+            "Describe the Bohr model of the hydrogen atom",
+            "Use the Rydberg equation to calculate energies of light emitted or absorbed by hydrogen atoms"
+          ],
+          "summary": "Bohr incorporated Planck’s and Einstein’s quantization ideas into a model of the hydrogen atom that resolved the paradox of atom stability and discrete spectra. The Bohr model of the hydrogen atom explains the connection between the quantization of photons and the quantized emission from atoms. Bohr described the hydrogen atom in terms of an electron moving in a circular orbit about a nucleus. He postulated that the electron was restricted to certain orbits characterized by discrete energies. Transitions between these allowed orbits result in the absorption or emission of photons. When an electron moves from a higher-energy orbit to a more stable one, energy is emitted in the form of a photon. To move an electron from a stable orbit to a more excited one, a photon of energy must be absorbed. Using the Bohr model, we can calculate the energy of an electron and the radius of its orbit in any one-electron system.",
+          "concepts": [
+            {
+              "id": "64510922af9b",
+              "term": "Bohr’s model of the hydrogen atom",
+              "definition": "structural model in which an electron moves around the nucleus only in circular orbits, each with a specific allowed radius"
+            },
+            {
+              "id": "b4999fa340fb",
+              "term": "excited state",
+              "definition": "state having an energy greater than the ground-state energy"
+            },
+            {
+              "id": "b60306e99bbf",
+              "term": "ground state",
+              "definition": "state in which the electrons in an atom, ion, or molecule have the lowest energy possible"
+            },
+            {
+              "id": "b9a6e147443e",
+              "term": "quantum number",
+              "definition": "number having only specific allowed values and used to characterize the arrangement of electrons in an atom"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68733",
+          "title": "Development of Quantum Theory",
+          "objectives": [
+            "Extend the concept of wave–particle duality that was observed in electromagnetic radiation to matter as well",
+            "Understand the general idea of the quantum mechanical description of electrons in an atom, and that it uses the notion of three-dimensional wave functions, or orbitals, that define the distribution of probability to find an electron in a particular part of space",
+            "List and describe traits of the four quantum numbers that form the basis for completely specifying the state of an electron in an atom"
+          ],
+          "summary": "Macroscopic objects act as particles. Microscopic objects (such as electrons) have properties of both a particle and a wave. Their exact trajectories cannot be determined. The quantum mechanical model of atoms describes the three-dimensional position of the electron in a probabilistic manner according to a mathematical function called a wavefunction, often denoted as ψ. Atomic wavefunctions are also called orbitals. The squared magnitude of the wavefunction describes the distribution of the probability of finding the electron in a particular region in space. Therefore, atomic orbitals describe the areas in an atom where electrons are most likely to be found.",
+          "concepts": [
+            {
+              "id": "3860540994be",
+              "term": "secondary (angular momentum) quantum number (l)",
+              "definition": "quantum number distinguishing the different shapes of orbitals; it is also a measure of the orbital angular momentum"
+            },
+            {
+              "id": "118da1343448",
+              "term": "atomic orbital",
+              "definition": "mathematical function that describes the behavior of an electron in an atom (also called the wavefunction)"
+            },
+            {
+              "id": "7aa39c15da89",
+              "term": "d orbital",
+              "definition": "region of space with high electron density that is either four lobed or contains a dumbbell and torus shape; describes orbitals with l = 2."
+            },
+            {
+              "id": "7fe9653af504",
+              "term": "degenerate orbitals",
+              "definition": "orbitals that have the same energy"
+            },
+            {
+              "id": "65ffcd8bdc85",
+              "term": "electron density",
+              "definition": "a measure of the probability of locating an electron in a particular region of space, it is equal to the squared absolute value of the wave function ψ"
+            },
+            {
+              "id": "ee70ee6b4f8a",
+              "term": "f orbital",
+              "definition": "multilobed region of space with high electron density, describes orbitals with l = 3"
+            },
+            {
+              "id": "a1e14f4a6553",
+              "term": "Heisenberg uncertainty principle",
+              "definition": "rule stating that it is impossible to exactly determine both certain conjugate dynamical properties such as the momentum and the position of a particle at the same time. The uncertainty principle is a consequence of quantum particles exhibiting wave–particle duality"
+            },
+            {
+              "id": "5c08b800d765",
+              "term": "p orbital",
+              "definition": "dumbbell-shaped region of space with high electron density, describes orbitals with l = 1"
+            },
+            {
+              "id": "e8ac8a0a8194",
+              "term": "Pauli exclusion principle",
+              "definition": "specifies that no two electrons in an atom can have the same value for all four quantum numbers"
+            },
+            {
+              "id": "71a0cdb5333c",
+              "term": "principal quantum number (n)",
+              "definition": "quantum number specifying the shell an electron occupies in an atom"
+            },
+            {
+              "id": "c92057f601d9",
+              "term": "quantum mechanics",
+              "definition": "field of study that includes quantization of energy, wave-particle duality, and the Heisenberg uncertainty principle to describe matter"
+            },
+            {
+              "id": "e5abb62283bc",
+              "term": "s orbital",
+              "definition": "spherical region of space with high electron density, describes orbitals with l = 0"
+            },
+            {
+              "id": "ce635c4eabff",
+              "term": "shell",
+              "definition": "atomic orbitals with the same principal quantum number, n"
+            },
+            {
+              "id": "9ea919618311",
+              "term": "subshell",
+              "definition": "atomic orbitals with the same values of n and l"
+            },
+            {
+              "id": "e3937cc3694b",
+              "term": "wavefunction (ψ)",
+              "definition": "mathematical description of an atomic orbital that describes the shape of the orbital; it can be used to calculate the probability of finding the electron at any given location in the orbital, as well as dynamical variables such as the energy and the angular momentum"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68734",
+          "title": "Electronic Structure of Atoms (Electron Configurations)",
+          "objectives": [
+            "Derive the predicted ground-state electron configurations of atoms",
+            "Identify and explain exceptions to predicted electron configurations for atoms and ions",
+            "Relate electron configurations to element classifications in the periodic table"
+          ],
+          "summary": "The relative energy of the subshells determine the order in which atomic orbitals are filled (1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, and so on). Electron configurations and orbital diagrams can be determined by applying the Pauli exclusion principle (no two electrons can have the same set of four quantum numbers) and Hund’s rule (whenever possible, electrons retain unpaired spins in degenerate orbitals).",
+          "concepts": [
+            {
+              "id": "66f15eb9bcfb",
+              "term": "Aufbau principle",
+              "definition": "procedure in which the electron configuration of the elements is determined by “building” them in order of atomic numbers, adding one proton to the nucleus and one electron to the proper subshell at a time"
+            },
+            {
+              "id": "c73f8683debf",
+              "term": "core electron",
+              "definition": "electron in an atom that occupies the orbitals of the inner shells"
+            },
+            {
+              "id": "e2e030a6e55d",
+              "term": "electron configuration",
+              "definition": "listing that identifies the electron occupancy of an atom’s shells and subshells"
+            },
+            {
+              "id": "86c3e00591de",
+              "term": "Hund’s rule",
+              "definition": "every orbital in a subshell is singly occupied with one electron before any one orbital is doubly occupied, and all electrons in singly occupied orbitals have the same spin"
+            },
+            {
+              "id": "f6e0997f9c8a",
+              "term": "orbital diagram",
+              "definition": "pictorial representation of the electron configuration showing each orbital as a box and each electron as an arrow"
+            },
+            {
+              "id": "2423059d925b",
+              "term": "valence electrons",
+              "definition": "electrons in the high energy outer shell(s) of an atom"
+            },
+            {
+              "id": "bc8ff0109dab",
+              "term": "valence shell",
+              "definition": "high energy outer shell(s) of an atom"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68735",
+          "title": "Periodic Variations in Element Properties",
+          "objectives": [
+            "Describe and explain the observed trends in atomic size, ionization energy, and electron affinity of the elements"
+          ],
+          "summary": "Electron configurations allow us to understand many periodic trends. Covalent radius increases as we move down a group because the n level (orbital size) increases. Covalent radius mostly decreases as we move left to right across a period because the effective nuclear charge experienced by the electrons increases, and the electrons are pulled in tighter to the nucleus. Anionic radii are larger than the parent atom, while cationic radii are smaller, because the number of valence electrons has changed while the nuclear charge has remained constant. Ionization energy (the energy associated with forming a cation) decreases down a group and mostly increases across a period because it is easier to remove an electron from a larger, higher energy orbital. Electron affinity (the energy associated with forming an anion) is more favorable (exothermic) when electrons are placed into lower energy orbitals, closer to the nucleus. Therefore, electron affinity becomes increasingly negative as we move left to right across the periodic table and decreases as we move down a group. For both IE and electron affinity data, there are exceptions to the trends when dealing with completely filled or half-filled subshells.",
+          "concepts": [
+            {
+              "id": "f0a2b1442308",
+              "term": "covalent radius",
+              "definition": "one-half the distance between the nuclei of two identical atoms when they are joined by a covalent bond"
+            },
+            {
+              "id": "4e6d61b4bb36",
+              "term": "effective nuclear charge",
+              "definition": "charge that leads to the Coulomb force exerted by the nucleus on an electron, calculated as the nuclear charge minus shielding"
+            },
+            {
+              "id": "cfaf8ddc3977",
+              "term": "electron affinity",
+              "definition": "energy change associated with addition of an electron to a gaseous atom or ion"
+            },
+            {
+              "id": "26109bce6ece",
+              "term": "ionization energy",
+              "definition": "energy required to remove an electron from a gaseous atom or ion"
+            },
+            {
+              "id": "602953138724",
+              "term": "isoelectronic",
+              "definition": "group of ions or atoms that have identical electron configurations"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "68055d793157",
+      "title": "Chemical Bonding and Molecular Geometry",
+      "sections": [
+        {
+          "id": "m68737",
+          "title": "Ionic Bonding",
+          "objectives": [
+            "Explain the formation of cations, anions, and ionic compounds",
+            "Predict the charge of common metallic and nonmetallic elements, and write their electron configurations"
+          ],
+          "summary": "Atoms gain or lose electrons to form ions with particularly stable electron configurations. The charges of cations formed by the representative metals may be determined readily because, with few exceptions, the electronic structures of these ions have either a noble gas configuration or a completely filled electron shell. The charges of anions formed by the nonmetals may also be readily determined because these ions form when nonmetal atoms gain enough electrons to fill their valence shells.",
+          "concepts": [
+            {
+              "id": "2d2b7e268e86",
+              "term": "inert pair effect",
+              "definition": "tendency of heavy atoms to form ions in which their valence s electrons are not lost"
+            },
+            {
+              "id": "a2b03eba8d12",
+              "term": "ionic bond",
+              "definition": "strong electrostatic force of attraction between cations and anions in an ionic compound"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68738",
+          "title": "Covalent Bonding",
+          "objectives": [
+            "Describe the formation of covalent bonds",
+            "Define electronegativity and assess the polarity of covalent bonds"
+          ],
+          "summary": "Covalent bonds form when electrons are shared between atoms and are attracted by the nuclei of both atoms. In pure covalent bonds, the electrons are shared equally. In polar covalent bonds, the electrons are shared unequally, as one atom exerts a stronger force of attraction on the electrons than the other. The ability of an atom to attract a pair of electrons in a chemical bond is called its electronegativity. The difference in electronegativity between two atoms determines how polar a bond will be. In a diatomic molecule with two identical atoms, there is no difference in electronegativity, so the bond is nonpolar or pure covalent. When the electronegativity difference is very large, as is the case between metals and nonmetals, the bonding is characterized as ionic.",
+          "concepts": [
+            {
+              "id": "ad95ff11eac0",
+              "term": "bond length",
+              "definition": "distance between the nuclei of two bonded atoms at which the lowest potential energy is achieved"
+            },
+            {
+              "id": "64149f4e584c",
+              "term": "covalent bond",
+              "definition": "bond formed when electrons are shared between atoms"
+            },
+            {
+              "id": "4e23eacb6e0f",
+              "term": "electronegativity",
+              "definition": "tendency of an atom to attract electrons in a bond to itself"
+            },
+            {
+              "id": "57dab8fae8a7",
+              "term": "polar covalent bond",
+              "definition": "covalent bond between atoms of different electronegativities; a covalent bond with a positive end and a negative end"
+            },
+            {
+              "id": "b8b6524c1987",
+              "term": "pure covalent bond",
+              "definition": "(also, nonpolar covalent bond) covalent bond between atoms of identical electronegativities"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68739",
+          "title": "Lewis Symbols and Structures",
+          "objectives": [
+            "Write Lewis symbols for neutral atoms and ions",
+            "Draw Lewis structures depicting the bonding in simple molecules"
+          ],
+          "summary": "Valence electronic structures can be visualized by drawing Lewis symbols (for atoms and monatomic ions) and Lewis structures (for molecules and polyatomic ions). Lone pairs, unpaired electrons, and single, double, or triple bonds are used to indicate where the valence electrons are located around each atom in a Lewis structure. Most structures—especially those containing second row elements—obey the octet rule, in which every atom (except H) is surrounded by eight electrons. Exceptions to the octet rule occur for odd-electron molecules (free radicals), electron-deficient molecules, and hypervalent molecules.",
+          "concepts": [
+            {
+              "id": "7cf32afa7d62",
+              "term": "double bond",
+              "definition": "covalent bond in which two pairs of electrons are shared between two atoms"
+            },
+            {
+              "id": "77e1c86cd063",
+              "term": "free radical",
+              "definition": "molecule that contains an odd number of electrons"
+            },
+            {
+              "id": "e2c26e554ed3",
+              "term": "hypervalent molecule",
+              "definition": "molecule containing at least one main group element that has more than eight electrons in its valence shell"
+            },
+            {
+              "id": "417843b4fc6a",
+              "term": "Lewis structure",
+              "definition": "diagram showing lone pairs and bonding pairs of electrons in a molecule or an ion"
+            },
+            {
+              "id": "7a38399277c2",
+              "term": "Lewis symbol",
+              "definition": "symbol for an element or monatomic ion that uses a dot to represent each valence electron in the element or ion"
+            },
+            {
+              "id": "e5a8c4da8cdf",
+              "term": "lone pair",
+              "definition": "two (a pair of) valence electrons that are not used to form a covalent bond"
+            },
+            {
+              "id": "734442c0022b",
+              "term": "octet rule",
+              "definition": "guideline that states main group atoms will form structures in which eight valence electrons interact with each nucleus, counting bonding electrons as interacting with both atoms connected by the bond"
+            },
+            {
+              "id": "3cf0ebec2fed",
+              "term": "single bond",
+              "definition": "bond in which a single pair of electrons is shared between two atoms"
+            },
+            {
+              "id": "4373b21fc8c1",
+              "term": "triple bond",
+              "definition": "bond in which three pairs of electrons are shared between two atoms"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68740",
+          "title": "Formal Charges and Resonance",
+          "objectives": [
+            "Compute formal charges for atoms in any Lewis structure",
+            "Use formal charges to identify the most reasonable Lewis structure for a given molecule",
+            "Explain the concept of resonance and draw Lewis structures representing resonance forms for a given molecule"
+          ],
+          "summary": "In a Lewis structure, formal charges can be assigned to each atom by treating each bond as if one-half of the electrons are assigned to each atom. These hypothetical formal charges are a guide to determining the most appropriate Lewis structure. A structure in which the formal charges are as close to zero as possible is preferred. Resonance occurs in cases where two or more Lewis structures with identical arrangements of atoms but different distributions of electrons can be written. The actual distribution of electrons (the resonance hybrid) is an average of the distribution indicated by the individual Lewis structures (the resonance forms).",
+          "concepts": [
+            {
+              "id": "a8a61def446e",
+              "term": "formal charge",
+              "definition": "charge that would result on an atom by taking the number of valence electrons on the neutral atom and subtracting the nonbonding electrons and the number of bonds (one-half of the bonding electrons)"
+            },
+            {
+              "id": "f252d0505ee8",
+              "term": "molecular structure",
+              "definition": "arrangement of atoms in a molecule or ion"
+            },
+            {
+              "id": "2972f9afb85b",
+              "term": "resonance",
+              "definition": "situation in which one Lewis structure is insufficient to describe the bonding in a molecule and the average of multiple structures is observed"
+            },
+            {
+              "id": "e0c8eb7610b7",
+              "term": "resonance forms",
+              "definition": "two or more Lewis structures that have the same arrangement of atoms but different arrangements of electrons"
+            },
+            {
+              "id": "463ef088f11c",
+              "term": "resonance hybrid",
+              "definition": "average of the resonance forms shown by the individual Lewis structures"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68741",
+          "title": "Strengths of Ionic and Covalent Bonds",
+          "objectives": [
+            "Describe the energetics of covalent and ionic bond formation and breakage",
+            "Use the Born-Haber cycle to compute lattice energies for ionic compounds",
+            "Use average covalent bond energies to estimate enthalpies of reaction"
+          ],
+          "summary": "The strength of a covalent bond is measured by its bond dissociation energy, that is, the amount of energy required to break that particular bond in a mole of molecules. Multiple bonds are stronger than single bonds between the same atoms. The enthalpy of a reaction can be estimated based on the energy input required to break bonds and the energy released when new bonds are formed. For ionic bonds, the lattice energy is the energy required to separate one mole of a compound into its gas phase ions. Lattice energy increases for ions with higher charges and shorter distances between ions. Lattice energies are often calculated using the Born-Haber cycle, a thermochemical cycle including all of the energetic steps involved in converting elements into an ionic compound.",
+          "concepts": [
+            {
+              "id": "78e2beb3d906",
+              "term": "bond energy",
+              "definition": "(also, bond dissociation energy) energy required to break a covalent bond in a gaseous substance"
+            },
+            {
+              "id": "40e5138b68f2",
+              "term": "Born-Haber cycle",
+              "definition": "thermochemical cycle relating the various energetic steps involved in the formation of an ionic solid from the relevant elements"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68742",
+          "title": "Molecular Structure and Polarity",
+          "objectives": [
+            "Predict the structures of small molecules using valence shell electron pair repulsion (VSEPR) theory",
+            "Explain the concepts of polar covalent bonds and molecular polarity",
+            "Assess the polarity of a molecule based on its bonding and structure"
+          ],
+          "summary": "VSEPR theory predicts the three-dimensional arrangement of atoms in a molecule. It states that valence electrons will assume an electron-pair geometry that minimizes repulsions between areas of high electron density (bonds and/or lone pairs). Molecular structure, which refers only to the placement of atoms in a molecule and not the electrons, is equivalent to electron-pair geometry only when there are no lone electron pairs around the central atom. A dipole moment measures a separation of charge. For one bond, the bond dipole moment is determined by the difference in electronegativity between the two atoms. For a molecule, the overall dipole moment is determined by both the individual bond moments and how these dipoles are arranged in the molecular structure. Polar molecules (those with an appreciable dipole moment) interact with electric fields, whereas nonpolar molecules do not.",
+          "concepts": [
+            {
+              "id": "e3a3bba1336f",
+              "term": "axial position",
+              "definition": "location in a trigonal bipyramidal geometry in which there is another atom at a 180° angle and the equatorial positions are at a 90° angle"
+            },
+            {
+              "id": "7235e256745f",
+              "term": "bond angle",
+              "definition": "angle between any two covalent bonds that share a common atom"
+            },
+            {
+              "id": "d1cc8625fa03",
+              "term": "bond distance",
+              "definition": "(also, bond length) distance between the nuclei of two bonded atoms"
+            },
+            {
+              "id": "1c40ed62a7e3",
+              "term": "bond dipole moment",
+              "definition": "separation of charge in a bond that depends on the difference in electronegativity and the bond distance represented by partial charges or a vector"
+            },
+            {
+              "id": "1373113f9a1a",
+              "term": "dipole moment",
+              "definition": "property of a molecule that describes the separation of charge determined by the sum of the individual bond moments based on the molecular structure"
+            },
+            {
+              "id": "96ec942ae2be",
+              "term": "electron-pair geometry",
+              "definition": "arrangement around a central atom of all regions of electron density (bonds, lone pairs, or unpaired electrons)"
+            },
+            {
+              "id": "408238042204",
+              "term": "equatorial position",
+              "definition": "one of the three positions in a trigonal bipyramidal geometry with 120° angles between them; the axial positions are located at a 90° angle"
+            },
+            {
+              "id": "7f2fe580edb3",
+              "term": "linear",
+              "definition": "shape in which two outside groups are placed on opposite sides of a central atom"
+            },
+            {
+              "id": "f252d0505ee8",
+              "term": "molecular structure",
+              "definition": "structure that includes only the placement of the atoms in the molecule"
+            },
+            {
+              "id": "1944bd144171",
+              "term": "octahedral",
+              "definition": "shape in which six outside groups are placed around a central atom such that a three-dimensional shape is generated with four groups forming a square and the other two forming the apex of two pyramids, one above and one below the square plane"
+            },
+            {
+              "id": "c58220887835",
+              "term": "polar molecule",
+              "definition": "(also, dipole) molecule with an overall dipole moment"
+            },
+            {
+              "id": "a8271bb66dfb",
+              "term": "tetrahedral",
+              "definition": "shape in which four outside groups are placed around a central atom such that a three-dimensional shape is generated with four corners and 109.5° angles between each pair and the central atom"
+            },
+            {
+              "id": "9fade1fd5bf7",
+              "term": "trigonal bipyramidal",
+              "definition": "shape in which five outside groups are placed around a central atom such that three form a flat triangle with 120° angles between each pair and the central atom, and the other two form the apex of two pyramids, one above and one below the triangular plane"
+            },
+            {
+              "id": "1e0247db4bab",
+              "term": "trigonal planar",
+              "definition": "shape in which three outside groups are placed in a flat triangle around a central atom with 120° angles between each pair and the central atom"
+            },
+            {
+              "id": "cc34f06f87a2",
+              "term": "valence shell electron-pair repulsion theory (VSEPR)",
+              "definition": "theory used to predict the bond angles in a molecule based on positioning regions of high electron density as far apart as possible to minimize electrostatic repulsion"
+            },
+            {
+              "id": "b0d51c58c8b9",
+              "term": "vector",
+              "definition": "quantity having magnitude and direction"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a386f8822516",
+      "title": "Advanced Theories of Covalent Bonding",
+      "sections": [
+        {
+          "id": "m68744",
+          "title": "Valence Bond Theory",
+          "objectives": [
+            "Describe the formation of covalent bonds in terms of atomic orbital overlap",
+            "Define and give examples of σ and π bonds"
+          ],
+          "summary": "Valence bond theory describes bonding as a consequence of the overlap of two separate atomic orbitals on different atoms that creates a region with one pair of electrons shared between the two atoms. When the orbitals overlap along an axis containing the nuclei, they form a σ bond. When they overlap in a fashion that creates a node along this axis, they form a π bond.",
+          "concepts": [
+            {
+              "id": "fe55bd22d947",
+              "term": "overlap",
+              "definition": "coexistence of orbitals from two different atoms sharing the same region of space, leading to the formation of a covalent bond"
+            },
+            {
+              "id": "545ea5384610",
+              "term": "node",
+              "definition": "plane separating different lobes of orbitals, where the probability of finding an electron is zero"
+            },
+            {
+              "id": "6352285a88ef",
+              "term": "pi bond (π bond)",
+              "definition": "covalent bond formed by side-by-side overlap of atomic orbitals; the electron density is found on opposite sides of the internuclear axis"
+            },
+            {
+              "id": "e644bc4a7e82",
+              "term": "sigma bond (σ bond)",
+              "definition": "covalent bond formed by overlap of atomic orbitals along the internuclear axis"
+            },
+            {
+              "id": "998642842b33",
+              "term": "valence bond theory",
+              "definition": "description of bonding that involves atomic orbitals overlapping to form σ or π bonds, within which pairs of electrons are shared"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68745",
+          "title": "Hybrid Atomic Orbitals",
+          "objectives": [
+            "Explain the concept of atomic orbital hybridization",
+            "Determine the hybrid orbitals associated with various molecular geometries"
+          ],
+          "excerpt": "In the following sections, we shall discuss the common types of hybrid orbitals.",
+          "concepts": [
+            {
+              "id": "a2b4d5d921de",
+              "term": "hybrid orbital",
+              "definition": "orbital created by combining atomic orbitals on a central atom"
+            },
+            {
+              "id": "572870e1ca0f",
+              "term": "hybridization",
+              "definition": "model that describes the changes in the atomic orbitals of an atom when it forms a covalent compound"
+            },
+            {
+              "id": "69aea59f5bd8",
+              "term": "sp hybrid orbital",
+              "definition": "one of a set of two orbitals with a linear arrangement that results from combining one s and one p orbital"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68746",
+          "title": "Multiple Bonds",
+          "objectives": [
+            "Describe multiple covalent bonding in terms of atomic orbital overlap",
+            "Relate the concept of resonance to π-bonding and electron delocalization"
+          ],
+          "summary": "Multiple bonds consist of a σ bond located along the axis between two atoms and one or two π bonds. The σ bonds are usually formed by the overlap of hybridized atomic orbitals, while the π bonds are formed by the side-by-side overlap of unhybridized orbitals. Resonance occurs when there are multiple unhybridized orbitals with the appropriate alignment to overlap, so the placement of π bonds can vary.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m68747",
+          "title": "Molecular Orbital Theory",
+          "objectives": [
+            "Outline the basic quantum-mechanical approach to deriving molecular orbitals from atomic orbitals",
+            "Describe traits of bonding and antibonding molecular orbitals",
+            "Calculate bond orders based on molecular electron configurations",
+            "Write molecular electron configurations for first- and second-row diatomic molecules",
+            "Relate these electron configurations to the molecules’ stabilities and magnetic properties"
+          ],
+          "summary": "Molecular orbital (MO) theory describes the behavior of electrons in a molecule in terms of combinations of the atomic wave functions. The resulting molecular orbitals may extend over all the atoms in the molecule. Bonding molecular orbitals are formed by in-phase combinations of atomic wave functions, and electrons in these orbitals stabilize a molecule. Antibonding molecular orbitals result from out-of-phase combinations of atomic wave functions and electrons in these orbitals make a molecule less stable. Molecular orbitals located along an internuclear axis are called σ MOs. They can be formed from s orbitals or from p orbitals oriented in an end-to-end fashion. Molecular orbitals formed from p orbitals oriented in a side-by-side fashion have electron density on opposite sides of the internuclear axis and are called π orbitals.",
+          "concepts": [
+            {
+              "id": "de7fd3e9e122",
+              "term": "antibonding orbital",
+              "definition": "molecular orbital located outside of the region between two nuclei; electrons in an antibonding orbital destabilize the molecule"
+            },
+            {
+              "id": "3ba9d11e2310",
+              "term": "bond order",
+              "definition": "number of pairs of electrons between two atoms; it can be found by the number of bonds in a Lewis structure or by the difference between the number of bonding and antibonding electrons divided by two"
+            },
+            {
+              "id": "fd49d35b25ce",
+              "term": "bonding orbital",
+              "definition": "molecular orbital located between two nuclei; electrons in a bonding orbital stabilize a molecule"
+            },
+            {
+              "id": "7fe9653af504",
+              "term": "degenerate orbitals",
+              "definition": "orbitals that have the same energy"
+            },
+            {
+              "id": "0bec65b11608",
+              "term": "diamagnetism",
+              "definition": "phenomenon in which a material is not magnetic itself but is repelled by a magnetic field; it occurs when there are only paired electrons present"
+            },
+            {
+              "id": "741519ab4e98",
+              "term": "homonuclear diatomic molecule",
+              "definition": "molecule consisting of two identical atoms"
+            },
+            {
+              "id": "a14628bc22a1",
+              "term": "linear combination of atomic orbitals",
+              "definition": "technique for combining atomic orbitals to create molecular orbitals"
+            },
+            {
+              "id": "4aa49861b4fc",
+              "term": "molecular orbital",
+              "definition": "region of space in which an electron has a high probability of being found in a molecule"
+            },
+            {
+              "id": "b088932154c0",
+              "term": "molecular orbital diagram",
+              "definition": "visual representation of the relative energy levels of molecular orbitals"
+            },
+            {
+              "id": "ad439188321b",
+              "term": "molecular orbital theory",
+              "definition": "model that describes the behavior of electrons delocalized throughout a molecule in terms of the combination of atomic wave functions"
+            },
+            {
+              "id": "3272010465b2",
+              "term": "paramagnetism",
+              "definition": "phenomenon in which a material is not magnetic itself but is attracted to a magnetic field; it occurs when there are unpaired electrons present"
+            },
+            {
+              "id": "3a4e20accf85",
+              "term": "π bonding orbital",
+              "definition": "molecular orbital formed by side-by-side overlap of atomic orbitals, in which the electron density is found on opposite sides of the internuclear axis"
+            },
+            {
+              "id": "740455c3c768",
+              "term": "π* bonding orbital",
+              "definition": "antibonding molecular orbital formed by out of phase side-by-side overlap of atomic orbitals, in which the electron density is found on both sides of the internuclear axis, and there is a node between the nuclei"
+            },
+            {
+              "id": "758a7f3a67f5",
+              "term": "σ bonding orbital",
+              "definition": "molecular orbital in which the electron density is found along the axis of the bond"
+            },
+            {
+              "id": "86fd46886029",
+              "term": "σ* bonding orbital",
+              "definition": "antibonding molecular orbital formed by out-of-phase overlap of atomic orbital along the axis of the bond, generating a node between the nuclei"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "711272973b9e",
+      "title": "Gases",
+      "sections": [
+        {
+          "id": "m68750",
+          "title": "Gas Pressure",
+          "objectives": [
+            "Define the property of pressure",
+            "Define and convert among the units of pressure measurements",
+            "Describe the operation of common tools for measuring gas pressure",
+            "Calculate pressure from manometer data"
+          ],
+          "summary": "Gases exert pressure, which is force per unit area. The pressure of a gas may be expressed in the SI unit of pascal or kilopascal, as well as in many other units including torr, atmosphere, and bar. Atmospheric pressure is measured using a barometer; other gas pressures can be measured using one of several types of manometers.",
+          "concepts": [
+            {
+              "id": "4bb06c0997cc",
+              "term": "atmosphere (atm)",
+              "definition": "unit of pressure; 1 atm = 101,325 Pa"
+            },
+            {
+              "id": "fcde2b2edba5",
+              "term": "bar",
+              "definition": "(bar or b) unit of pressure; 1 bar = 100,000 Pa"
+            },
+            {
+              "id": "18a270eea689",
+              "term": "barometer",
+              "definition": "device used to measure atmospheric pressure"
+            },
+            {
+              "id": "e307067ce1fe",
+              "term": "hydrostatic pressure",
+              "definition": "pressure exerted by a fluid due to gravity"
+            },
+            {
+              "id": "756448ebdbcb",
+              "term": "manometer",
+              "definition": "device used to measure the pressure of a gas trapped in a container"
+            },
+            {
+              "id": "bebd81eee700",
+              "term": "pounds per square inch (psi)",
+              "definition": "unit of pressure common in the US"
+            },
+            {
+              "id": "b667446e6eb2",
+              "term": "pressure",
+              "definition": "force exerted per unit area"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68751",
+          "title": "Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+          "objectives": [
+            "Identify the mathematical relationships between the various properties of gases",
+            "Use the ideal gas law, and related gas laws, to compute the values of various gas properties under specified conditions"
+          ],
+          "summary": "The behavior of gases can be described by several laws based on experimental observations of their properties. The pressure of a given amount of gas is directly proportional to its absolute temperature, provided that the volume does not change (Amontons’s law). The volume of a given gas sample is directly proportional to its absolute temperature at constant pressure (Charles’s law). The volume of a given amount of gas is inversely proportional to its pressure when temperature is held constant (Boyle’s law). Under the same conditions of temperature and pressure, equal volumes of all gases contain the same number of molecules (Avogadro’s law).",
+          "concepts": [
+            {
+              "id": "3515f6b61bac",
+              "term": "absolute zero",
+              "definition": "temperature at which the volume of a gas would be zero according to Charles’s law."
+            },
+            {
+              "id": "cf7f4725070c",
+              "term": "Amontons’s law",
+              "definition": "(also, Gay-Lussac’s law) pressure of a given number of moles of gas is directly proportional to its kelvin temperature when the volume is held constant"
+            },
+            {
+              "id": "d853df10b718",
+              "term": "Avogadro’s law",
+              "definition": "volume of a gas at constant temperature and pressure is proportional to the number of gas molecules"
+            },
+            {
+              "id": "49b4a834db66",
+              "term": "Boyle’s law",
+              "definition": "volume of a given number of moles of gas held at constant temperature is inversely proportional to the pressure under which it is measured"
+            },
+            {
+              "id": "0a6c639448bc",
+              "term": "Charles’s law",
+              "definition": "volume of a given number of moles of gas is directly proportional to its kelvin temperature when the pressure is held constant"
+            },
+            {
+              "id": "fc1dfc9cf65a",
+              "term": "ideal gas",
+              "definition": "hypothetical gas whose physical properties are perfectly described by the gas laws"
+            },
+            {
+              "id": "fd364b642024",
+              "term": "ideal gas law",
+              "definition": "relation between the pressure, volume, amount, and temperature of a gas under conditions derived by combination of the simple gas laws"
+            },
+            {
+              "id": "2321cb3d5251",
+              "term": "standard conditions of temperature and pressure (STP)",
+              "definition": "273.15 K (0 °C) and 1 atm (101.325 kPa)"
+            },
+            {
+              "id": "e1787d09d3f1",
+              "term": "standard molar volume",
+              "definition": "volume of 1 mole of gas at STP, approximately 22.4 L for gases behaving ideally"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68752",
+          "title": "Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+          "objectives": [
+            "Use the ideal gas law to compute gas densities and molar masses",
+            "Perform stoichiometric calculations involving gaseous substances",
+            "State Dalton’s law of partial pressures and use it in calculations involving gaseous mixtures"
+          ],
+          "summary": "The ideal gas law can be used to derive a number of convenient equations relating directly measured quantities to properties of interest for gaseous substances and mixtures. Appropriate rearrangement of the ideal gas equation may be made to permit the calculation of gas densities and molar masses. Dalton’s law of partial pressures may be used to relate measured gas pressures for gaseous mixtures to their compositions. Avogadro’s law may be used in stoichiometric computations for chemical reactions involving gaseous reactants or products.",
+          "concepts": [
+            {
+              "id": "b646efad8422",
+              "term": "Dalton’s law of partial pressures",
+              "definition": "total pressure of a mixture of ideal gases is equal to the sum of the partial pressures of the component gases"
+            },
+            {
+              "id": "a86af35e9760",
+              "term": "mole fraction (X)",
+              "definition": "concentration unit defined as the ratio of the molar amount of a mixture component to the total number of moles of all mixture components"
+            },
+            {
+              "id": "cc35705d402d",
+              "term": "partial pressure",
+              "definition": "pressure exerted by an individual gas in a mixture"
+            },
+            {
+              "id": "a49cafd0b5bc",
+              "term": "vapor pressure of water",
+              "definition": "pressure exerted by water vapor in equilibrium with liquid water in a closed container at a specific temperature"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68754",
+          "title": "Effusion and Diffusion of Gases",
+          "objectives": [
+            "Define and explain effusion and diffusion",
+            "State Graham’s law and use it to compute relevant gas properties"
+          ],
+          "summary": "Gaseous atoms and molecules move freely and randomly through space. Diffusion is the process whereby gaseous atoms and molecules are transferred from regions of relatively high concentration to regions of relatively low concentration. Effusion is a similar process in which gaseous species pass from a container to a vacuum through very small orifices. The rates of effusion of gases are inversely proportional to the square roots of their densities or to the square roots of their atoms/molecules’ masses (Graham’s law).",
+          "concepts": [
+            {
+              "id": "151014a3ae7f",
+              "term": "diffusion",
+              "definition": "movement of an atom or molecule from a region of relatively high concentration to one of relatively low concentration (discussed in this chapter with regard to gaseous species, but applicable to species in any phase)"
+            },
+            {
+              "id": "adda1d12687a",
+              "term": "effusion",
+              "definition": "transfer of gaseous atoms or molecules from a container to a vacuum through very small openings"
+            },
+            {
+              "id": "4e13cf7a4167",
+              "term": "Graham’s law of effusion",
+              "definition": "rates of diffusion and effusion of gases are inversely proportional to the square roots of their molecular masses"
+            },
+            {
+              "id": "eb92d8390a8c",
+              "term": "mean free path",
+              "definition": "average distance a molecule travels between collisions"
+            },
+            {
+              "id": "29a2395d6bae",
+              "term": "rate of diffusion",
+              "definition": "amount of gas diffusing through a given area over a given time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68758",
+          "title": "The Kinetic-Molecular Theory",
+          "objectives": [
+            "State the postulates of the kinetic-molecular theory",
+            "Use this theory’s postulates to explain the gas laws"
+          ],
+          "summary": "The kinetic molecular theory is a simple but very effective model that effectively explains ideal gas behavior. The theory assumes that gases consist of widely separated molecules of negligible volume that are in constant motion, colliding elastically with one another and the walls of their container with average speeds determined by their absolute temperatures. The individual molecules of a gas exhibit a range of speeds, the distribution of these speeds being dependent on the temperature of the gas and the mass of its molecules.",
+          "concepts": [
+            {
+              "id": "678000ee66cc",
+              "term": "kinetic molecular theory",
+              "definition": "theory based on simple principles and assumptions that effectively explains ideal gas behavior"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68759",
+          "title": "Non-Ideal Gas Behavior",
+          "objectives": [
+            "Describe the physical factors that lead to deviations from ideal gas behavior",
+            "Explain how these factors are represented in the van der Waals equation",
+            "Define compressibility (Z) and describe how its variation with pressure reflects non-ideal behavior",
+            "Quantify non-ideal behavior by comparing computations of gas properties using the ideal gas law and the van der Waals equation"
+          ],
+          "summary": "Gas molecules possess a finite volume and experience forces of attraction for one another. Consequently, gas behavior is not necessarily described well by the ideal gas law. Under conditions of low pressure and high temperature, these factors are negligible, the ideal gas equation is an accurate description of gas behavior, and the gas is said to exhibit ideal behavior. However, at lower temperatures and higher pressures, corrections for molecular volume and molecular attractions are required to account for finite molecular size and attractive forces. The van der Waals equation is a modified version of the ideal gas law that can be used to account for the non-ideal behavior of gases under these conditions.",
+          "concepts": [
+            {
+              "id": "54d641872070",
+              "term": "compressibility factor (Z)",
+              "definition": "ratio of the experimentally measured molar volume for a gas to its molar volume as computed from the ideal gas equation"
+            },
+            {
+              "id": "53064b6cd071",
+              "term": "van der Waals equation",
+              "definition": "modified version of the ideal gas equation containing additional terms to account for non-ideal gas behavior"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4c6aab54ab7c",
+      "title": "Liquids and Solids",
+      "sections": [
+        {
+          "id": "m68761",
+          "title": "Intermolecular Forces",
+          "objectives": [
+            "Describe the types of intermolecular forces possible between atoms or molecules in condensed phases (dispersion forces, dipole-dipole attractions, and hydrogen bonding)",
+            "Identify the types of intermolecular forces experienced by specific molecules based on their structures",
+            "Explain the relation between the intermolecular forces present within a substance and the temperatures associated with changes in its physical state"
+          ],
+          "summary": "The physical properties of condensed matter (liquids and solids) can be explained in terms of the kinetic molecular theory. In a liquid, intermolecular attractive forces hold the molecules in contact, although they still have sufficient KE to move past each other.",
+          "concepts": [
+            {
+              "id": "fd8b62a31d9b",
+              "term": "dipole-dipole attraction",
+              "definition": "intermolecular attraction between two permanent dipoles"
+            },
+            {
+              "id": "09bbdcdf51d3",
+              "term": "dispersion force",
+              "definition": "(also, London dispersion force) attraction between two rapidly fluctuating, temporary dipoles; significant only when particles are very close together"
+            },
+            {
+              "id": "a547861c6a8b",
+              "term": "hydrogen bonding",
+              "definition": "occurs when exceptionally strong dipoles attract; bonding that exists when hydrogen is bonded to one of the three most electronegative elements: F, O, or N"
+            },
+            {
+              "id": "5c4de0bba0f0",
+              "term": "induced dipole",
+              "definition": "temporary dipole formed when the electrons of an atom or molecule are distorted by the instantaneous dipole of a neighboring atom or molecule"
+            },
+            {
+              "id": "2579119ba927",
+              "term": "instantaneous dipole",
+              "definition": "temporary dipole that occurs for a brief moment in time when the electrons of an atom or molecule are distributed asymmetrically"
+            },
+            {
+              "id": "578d52240c6a",
+              "term": "intermolecular force",
+              "definition": "noncovalent attractive force between atoms, molecules, and/or ions"
+            },
+            {
+              "id": "6d3abe6e0042",
+              "term": "polarizability",
+              "definition": "measure of the ability of a charge to distort a molecule’s charge distribution (electron cloud)"
+            },
+            {
+              "id": "c74ecd02e521",
+              "term": "van der Waals force",
+              "definition": "attractive or repulsive force between molecules, including dipole-dipole, dipole-induced dipole, and London dispersion forces; does not include forces due to covalent or ionic bonding, or the attraction between ions and molecules"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68764",
+          "title": "Properties of Liquids",
+          "objectives": [
+            "Distinguish between adhesive and cohesive forces",
+            "Define viscosity, surface tension, and capillary rise",
+            "Describe the roles of intermolecular attractive forces in each of these properties/phenomena"
+          ],
+          "summary": "The intermolecular forces between molecules in the liquid state vary depending upon their chemical identities and result in corresponding variations in various physical properties. Cohesive forces between like molecules are responsible for a liquid’s viscosity (resistance to flow) and surface tension (elasticity of a liquid surface). Adhesive forces between the molecules of a liquid and different molecules composing a surface in contact with the liquid are responsible for phenomena such as surface wetting and capillary rise.",
+          "concepts": [
+            {
+              "id": "8d3ed975c78b",
+              "term": "adhesive force",
+              "definition": "force of attraction between molecules of different chemical identities"
+            },
+            {
+              "id": "d55716057b80",
+              "term": "capillary action",
+              "definition": "flow of liquid within a porous material due to the attraction of the liquid molecules to the surface of the material and to other liquid molecules"
+            },
+            {
+              "id": "04117fe421d2",
+              "term": "cohesive force",
+              "definition": "force of attraction between identical molecules"
+            },
+            {
+              "id": "9ffb08584317",
+              "term": "surface tension",
+              "definition": "energy required to increase the area, or length, of a liquid surface by a given amount"
+            },
+            {
+              "id": "544d7eda1c3e",
+              "term": "viscosity",
+              "definition": "measure of a liquid’s resistance to flow"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68768",
+          "title": "Phase Transitions",
+          "objectives": [
+            "Define phase transitions and phase transition temperatures",
+            "Explain the relation between phase transition temperatures and intermolecular attractive forces",
+            "Describe the processes represented by typical heating and cooling curves, and compute heat flows and enthalpy changes accompanying these processes"
+          ],
+          "summary": "Phase transitions are processes that convert matter from one physical state into another. There are six phase transitions between the three phases of matter. Melting, vaporization, and sublimation are all endothermic processes, requiring an input of heat to overcome intermolecular attractions. The reciprocal transitions of freezing, condensation, and deposition are all exothermic processes, involving heat as intermolecular attractive forces are established or strengthened. The temperatures at which phase transitions occur are determined by the relative strengths of intermolecular attractions and are, therefore, dependent on the chemical identity of the substance.",
+          "concepts": [
+            {
+              "id": "d7d2f0a96b32",
+              "term": "boiling point",
+              "definition": "temperature at which the vapor pressure of a liquid equals the pressure of the gas above it"
+            },
+            {
+              "id": "6499537ae1dd",
+              "term": "Clausius-Clapeyron equation",
+              "definition": "mathematical relationship between the temperature, vapor pressure, and enthalpy of vaporization for a substance"
+            },
+            {
+              "id": "397d7847b96d",
+              "term": "condensation",
+              "definition": "change from a gaseous to a liquid state"
+            },
+            {
+              "id": "ebde46659032",
+              "term": "deposition",
+              "definition": "change from a gaseous state directly to a solid state"
+            },
+            {
+              "id": "56dcc94d3975",
+              "term": "dynamic equilibrium",
+              "definition": "state of a system in which reciprocal processes are occurring at equal rates"
+            },
+            {
+              "id": "7f1f8d597baa",
+              "term": "freezing",
+              "definition": "change from a liquid state to a solid state"
+            },
+            {
+              "id": "9cbff10a29e6",
+              "term": "freezing point",
+              "definition": "temperature at which the solid and liquid phases of a substance are in equilibrium; see also melting point"
+            },
+            {
+              "id": "aa463bda3b05",
+              "term": "melting",
+              "definition": "change from a solid state to a liquid state"
+            },
+            {
+              "id": "b290bb638483",
+              "term": "melting point",
+              "definition": "temperature at which the solid and liquid phases of a substance are in equilibrium; see also freezing point"
+            },
+            {
+              "id": "45a86ce7a610",
+              "term": "normal boiling point",
+              "definition": "temperature at which a liquid’s vapor pressure equals 1 atm (760 torr)"
+            },
+            {
+              "id": "8ec12d9c1994",
+              "term": "sublimation",
+              "definition": "change from solid state directly to gaseous state"
+            },
+            {
+              "id": "98b44d1a265d",
+              "term": "vapor pressure",
+              "definition": "(also, equilibrium vapor pressure) pressure exerted by a vapor in equilibrium with a solid or a liquid at a given temperature"
+            },
+            {
+              "id": "b896d2aebd88",
+              "term": "vaporization",
+              "definition": "change from liquid state to gaseous state"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68769",
+          "title": "Phase Diagrams",
+          "objectives": [
+            "Explain the construction and use of a typical phase diagram",
+            "Use phase diagrams to identify stable phases at given temperatures and pressures, and to describe phase transitions resulting from changes in these properties",
+            "Describe the supercritical fluid phase of matter"
+          ],
+          "summary": "The temperature and pressure conditions at which a substance exists in solid, liquid, and gaseous states are summarized in a phase diagram for that substance. Phase diagrams are combined plots of pressure-temperature equilibrium curves representing the relationships between phase transition temperatures and pressures. The point of intersection of any three curves in a phase diagram represents a substance’s triple point—the temperature and pressure at which three different phases are in equilibrium. At pressures below a solid-liquid-gas triple point, a substance cannot exist in the liquid state, regardless of its temperature. The terminus of the liquid-gas curve represents the substance’s critical point, the pressure and temperature above which a liquid phase cannot exist.",
+          "concepts": [
+            {
+              "id": "16f2bb0e6721",
+              "term": "critical point",
+              "definition": "temperature and pressure above which a gas cannot be condensed into a liquid"
+            },
+            {
+              "id": "ca8fe9479c06",
+              "term": "phase diagram",
+              "definition": "pressure-temperature graph summarizing conditions under which the phases of a substance can exist"
+            },
+            {
+              "id": "69897c5e0d5d",
+              "term": "supercritical fluid",
+              "definition": "substance at a temperature and pressure higher than its critical point; exhibits properties intermediate between those of gaseous and liquid states"
+            },
+            {
+              "id": "8812dbd2d152",
+              "term": "triple point",
+              "definition": "temperature and pressure at which three phases of a substance are in equilibrium"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68770",
+          "title": "The Solid State of Matter",
+          "objectives": [
+            "Define and describe the bonding and properties of ionic, molecular, metallic, and covalent network crystalline solids",
+            "Describe the main types of crystalline solids: ionic solids, metallic solids, covalent network solids, and molecular solids",
+            "Explain the ways in which crystal defects can occur in a solid"
+          ],
+          "summary": "Some substances form crystalline solids consisting of particles in a very organized structure; others form amorphous (noncrystalline) solids with an internal structure that is not ordered. The main types of crystalline solids are ionic solids, metallic solids, covalent network solids, and molecular solids. The properties of the different kinds of crystalline solids are due to the types of particles of which they consist, the arrangements of the particles, and the strengths of the attractions between them. Because their particles experience identical attractions, crystalline solids have distinct melting temperatures; the particles in amorphous solids experience a range of interactions, so they soften gradually and melt over a range of temperatures. Some crystalline solids have defects in the definite repeating pattern of their particles. These defects (which include vacancies, atoms or ions not in the regular positions, and impurities) change physical properties such as electrical conductivity, which is exploited in the silicon crystals used to manufacture computer chips.",
+          "concepts": [
+            {
+              "id": "b0a236630721",
+              "term": "amorphous solid",
+              "definition": "(also, noncrystalline solid) solid in which the particles lack an ordered internal structure"
+            },
+            {
+              "id": "246e04a736ba",
+              "term": "covalent network solid",
+              "definition": "solid whose particles are held together by covalent bonds"
+            },
+            {
+              "id": "52e1f593ce2c",
+              "term": "crystalline solid",
+              "definition": "solid in which the particles are arranged in a definite repeating pattern"
+            },
+            {
+              "id": "48b606dc5b10",
+              "term": "interstitial sites",
+              "definition": "spaces between the regular particle positions in any array of atoms or ions"
+            },
+            {
+              "id": "65fe06b3dec5",
+              "term": "ionic solid",
+              "definition": "solid composed of positive and negative ions held together by strong electrostatic attractions"
+            },
+            {
+              "id": "53a46eb9282f",
+              "term": "metallic solid",
+              "definition": "solid composed of metal atoms"
+            },
+            {
+              "id": "8f9e4cfbdede",
+              "term": "molecular solid",
+              "definition": "solid composed of neutral molecules held together by intermolecular forces of attraction"
+            },
+            {
+              "id": "51f362abd948",
+              "term": "vacancy",
+              "definition": "defect that occurs when a position that should contain an atom or ion is vacant"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68773",
+          "title": "Lattice Structures in Crystalline Solids",
+          "objectives": [
+            "Describe the arrangement of atoms and ions in crystalline structures",
+            "Compute ionic radii using unit cell dimensions",
+            "Explain the use of X-ray diffraction measurements in determining crystalline structures"
+          ],
+          "summary": "The structures of crystalline metals and simple ionic compounds can be described in terms of packing of spheres. Metal atoms can pack in hexagonal closest-packed structures, cubic closest-packed structures, body-centered structures, and simple cubic structures. The anions in simple ionic structures commonly adopt one of these structures, and the cations occupy the spaces remaining between the anions. Small cations usually occupy tetrahedral holes in a closest-packed array of anions. Larger cations usually occupy octahedral holes. Still larger cations can occupy cubic holes in a simple cubic array of anions. The structure of a solid can be described by indicating the size and shape of a unit cell and the contents of the cell. The type of structure and dimensions of the unit cell can be determined by X-ray diffraction measurements.",
+          "concepts": [
+            {
+              "id": "db3667dbe0b4",
+              "term": "body-centered cubic (BCC) solid",
+              "definition": "crystalline structure that has a cubic unit cell with lattice points at the corners and in the center of the cell"
+            },
+            {
+              "id": "b2818b3a5b84",
+              "term": "body-centered cubic unit cell",
+              "definition": "simplest repeating unit of a body-centered cubic crystal; it is a cube containing lattice points at each corner and in the center of the cube"
+            },
+            {
+              "id": "493fd2145502",
+              "term": "Bragg equation",
+              "definition": "equation that relates the angles at which X-rays are diffracted by the atoms within a crystal"
+            },
+            {
+              "id": "2ba3ac8a447a",
+              "term": "coordination number",
+              "definition": "number of atoms closest to any given atom in a crystal or to the central metal atom in a complex"
+            },
+            {
+              "id": "39d44def203c",
+              "term": "cubic closest packing (CCP)",
+              "definition": "crystalline structure in which planes of closely packed atoms or ions are stacked as a series of three alternating layers of different relative orientations (ABC)"
+            },
+            {
+              "id": "b767a98a02bc",
+              "term": "diffraction",
+              "definition": "redirection of electromagnetic radiation that occurs when it encounters a physical barrier of appropriate dimensions"
+            },
+            {
+              "id": "8b33e0eedc8a",
+              "term": "face-centered cubic (FCC) solid",
+              "definition": "crystalline structure consisting of a cubic unit cell with lattice points on the corners and in the center of each face"
+            },
+            {
+              "id": "087677e57bdb",
+              "term": "face-centered cubic unit cell",
+              "definition": "simplest repeating unit of a face-centered cubic crystal; it is a cube containing lattice points at each corner and in the center of each face"
+            },
+            {
+              "id": "8dfad455cef8",
+              "term": "hexagonal closest packing (HCP)",
+              "definition": "crystalline structure in which close packed layers of atoms or ions are stacked as a series of two alternating layers of different relative orientations (AB)"
+            },
+            {
+              "id": "39ee45519707",
+              "term": "hole",
+              "definition": "(also, interstice) space between atoms within a crystal"
+            },
+            {
+              "id": "e65bac640cd5",
+              "term": "isomorphous",
+              "definition": "possessing the same crystalline structure"
+            },
+            {
+              "id": "75f005e4df18",
+              "term": "octahedral hole",
+              "definition": "open space in a crystal at the center of six particles located at the corners of an octahedron"
+            },
+            {
+              "id": "e6f08d1996cf",
+              "term": "simple cubic unit cell",
+              "definition": "(also, primitive cubic unit cell) unit cell in the simple cubic structure"
+            },
+            {
+              "id": "cebe84f29aa5",
+              "term": "simple cubic structure",
+              "definition": "crystalline structure with a cubic unit cell with lattice points only at the corners"
+            },
+            {
+              "id": "467f4c76fd45",
+              "term": "space lattice",
+              "definition": "all points within a crystal that have identical environments"
+            },
+            {
+              "id": "1bf1549d2e85",
+              "term": "tetrahedral hole",
+              "definition": "tetrahedral space formed by four atoms or ions in a crystal"
+            },
+            {
+              "id": "1009445f7bf5",
+              "term": "unit cell",
+              "definition": "smallest portion of a space lattice that is repeated in three dimensions to form the entire lattice"
+            },
+            {
+              "id": "c3e9df9399cb",
+              "term": "X-ray crystallography",
+              "definition": "experimental technique for determining distances between atoms in a crystal by measuring the angles at which X-rays are diffracted when passing through the crystal"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "96f881aca722",
+      "title": "Solutions and Colloids",
+      "sections": [
+        {
+          "id": "m68778",
+          "title": "The Dissolution Process",
+          "objectives": [
+            "Describe the basic properties of solutions and how they form",
+            "Predict whether a given mixture will yield a solution based on molecular properties of its components",
+            "Explain why some solutions either produce or absorb heat when they form"
+          ],
+          "summary": "A solution forms when two or more substances combine physically to yield a mixture that is homogeneous at the molecular level. The solvent is the most concentrated component and determines the physical state of the solution. The solutes are the other components typically present at concentrations less than that of the solvent. Solutions may form endothermically or exothermically, depending upon the relative magnitudes of solute and solvent intermolecular attractive forces. Ideal solutions form with no appreciable change in energy.",
+          "concepts": [
+            {
+              "id": "65d9d6c5c7c2",
+              "term": "alloy",
+              "definition": "solid mixture of a metallic element and one or more additional elements"
+            },
+            {
+              "id": "9ffd3e8dc003",
+              "term": "ideal solution",
+              "definition": "solution that forms with no accompanying energy change"
+            },
+            {
+              "id": "7dbbfa258166",
+              "term": "solvation",
+              "definition": "exothermic process in which intermolecular attractive forces between the solute and solvent in a solution are established"
+            },
+            {
+              "id": "8f050365db99",
+              "term": "spontaneous process",
+              "definition": "physical or chemical change that occurs without the addition of energy from an external source"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68781",
+          "title": "Electrolytes",
+          "objectives": [
+            "Define and give examples of electrolytes",
+            "Distinguish between the physical and chemical changes that accompany dissolution of ionic and covalent electrolytes",
+            "Relate electrolyte strength to solute-solvent attractive forces"
+          ],
+          "summary": "Substances that dissolve in water to yield ions are called electrolytes. Electrolytes may be covalent compounds that chemically react with water to produce ions (for example, acids and bases), or they may be ionic compounds that dissociate to yield their constituent cations and anions, when dissolved. Dissolution of an ionic compound is facilitated by ion-dipole attractions between the ions of the compound and the polar water molecules. Soluble ionic substances and strong acids ionize completely and are strong electrolytes, while weak acids and bases ionize to only a small extent and are weak electrolytes. Nonelectrolytes are substances that do not produce ions when dissolved in water.",
+          "concepts": [
+            {
+              "id": "caa3522bee6e",
+              "term": "dissociation",
+              "definition": "physical process accompanying the dissolution of an ionic compound in which the compound’s constituent ions are solvated and dispersed throughout the solution"
+            },
+            {
+              "id": "fff5ec69d335",
+              "term": "electrolyte",
+              "definition": "substance that produces ions when dissolved in water"
+            },
+            {
+              "id": "e5cf58581410",
+              "term": "ion-dipole attraction",
+              "definition": "electrostatic attraction between an ion and a polar molecule"
+            },
+            {
+              "id": "0499cc46a66e",
+              "term": "nonelectrolyte",
+              "definition": "substance that does not produce ions when dissolved in water"
+            },
+            {
+              "id": "e1a3533536ee",
+              "term": "strong electrolyte",
+              "definition": "substance that dissociates or ionizes completely when dissolved in water"
+            },
+            {
+              "id": "08cfe9f956cb",
+              "term": "weak electrolyte",
+              "definition": "substance that ionizes only partially when dissolved in water"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68782",
+          "title": "Solubility",
+          "objectives": [
+            "Describe the effects of temperature and pressure on solubility",
+            "State Henry’s law and use it in calculations involving the solubility of a gas in a liquid",
+            "Explain the degrees of solubility possible for liquid-liquid solutions"
+          ],
+          "summary": "The extent to which one substance will dissolve in another is determined by several factors, including the types and relative strengths of intermolecular attractive forces that may exist between the substances’ atoms, ions, or molecules. This tendency to dissolve is quantified as a substance’s solubility, its maximum concentration in a solution at equilibrium under specified conditions. A saturated solution contains solute at a concentration equal to its solubility. A supersaturated solution is one in which a solute’s concentration exceeds its solubility—a nonequilibrium (unstable) condition that will result in solute precipitation when the solution is appropriately perturbed. Miscible liquids are soluble in all proportions, and immiscible liquids exhibit very low mutual solubility. Solubilities for gaseous solutes decrease with increasing temperature, while those for most, but not all, solid solutes increase with temperature. The concentration of a gaseous solute in a solution is proportional to the partial pressure of the gas to which the solution is exposed, a relation known as Henry’s law.",
+          "concepts": [
+            {
+              "id": "0e16e7e5fa5e",
+              "term": "Henry’s law",
+              "definition": "the proportional relationship between the concentration of dissolved gas in a solution and the partial pressure of the gas in contact with the solution"
+            },
+            {
+              "id": "f3cb988a701d",
+              "term": "immiscible",
+              "definition": "of negligible mutual solubility; typically refers to liquid substances"
+            },
+            {
+              "id": "da3d4418ba5d",
+              "term": "miscible",
+              "definition": "mutually soluble in all proportions; typically refers to liquid substances"
+            },
+            {
+              "id": "0ae93514d7ae",
+              "term": "partially miscible",
+              "definition": "of moderate mutual solubility; typically refers to liquid substances"
+            },
+            {
+              "id": "e4e60d4ebf35",
+              "term": "saturated",
+              "definition": "of concentration equal to solubility; containing the maximum concentration of solute possible for a given temperature and pressure"
+            },
+            {
+              "id": "5594db8f8222",
+              "term": "solubility",
+              "definition": "extent to which a solute may be dissolved in water, or any solvent"
+            },
+            {
+              "id": "77def09e46c2",
+              "term": "supersaturated",
+              "definition": "of concentration that exceeds solubility; a nonequilibrium state"
+            },
+            {
+              "id": "1c305d77e92a",
+              "term": "unsaturated",
+              "definition": "of concentration less than solubility"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68783",
+          "title": "Colligative Properties",
+          "objectives": [
+            "Express concentrations of solution components using mole fraction and molality",
+            "Describe the effect of solute concentration on various solution properties (vapor pressure, boiling point, freezing point, and osmotic pressure)",
+            "Perform calculations using the mathematical equations that describe these various colligative effects",
+            "Describe the process of distillation and its practical applications",
+            "Explain the process of osmosis and describe how it is applied industrially and in nature"
+          ],
+          "summary": "Properties of a solution that depend only on the concentration of solute particles are called colligative properties. They include changes in the vapor pressure, boiling point, and freezing point of the solvent in the solution. The magnitudes of these properties depend only on the total concentration of solute particles in solution, not on the type of particles. The total concentration of solute particles in a solution also determines its osmotic pressure. This is the pressure that must be applied to the solution to prevent diffusion of molecules of pure solvent through a semipermeable membrane into the solution. Ionic compounds may not completely dissociate in solution due to activity effects, in which case observed colligative effects may be less than predicted.",
+          "concepts": [
+            {
+              "id": "5b75d3d7c616",
+              "term": "boiling point elevation",
+              "definition": "elevation of the boiling point of a liquid by addition of a solute"
+            },
+            {
+              "id": "3b2414f001ef",
+              "term": "boiling point elevation constant",
+              "definition": "the proportionality constant in the equation relating boiling point elevation to solute molality; also known as the ebullioscopic constant"
+            },
+            {
+              "id": "7512ee5635c9",
+              "term": "colligative property",
+              "definition": "property of a solution that depends only on the concentration of a solute species"
+            },
+            {
+              "id": "53f3d2f65430",
+              "term": "crenation",
+              "definition": "process whereby biological cells become shriveled due to loss of water by osmosis"
+            },
+            {
+              "id": "54dfc39e2f07",
+              "term": "freezing point depression",
+              "definition": "lowering of the freezing point of a liquid by addition of a solute"
+            },
+            {
+              "id": "aec357147f14",
+              "term": "freezing point depression constant",
+              "definition": "(also, cryoscopic constant) proportionality constant in the equation relating freezing point depression to solute molality"
+            },
+            {
+              "id": "a150f16c5b63",
+              "term": "hemolysis",
+              "definition": "rupture of red blood cells due to the accumulation of excess water by osmosis"
+            },
+            {
+              "id": "a70c6432491b",
+              "term": "hypertonic",
+              "definition": "of greater osmotic pressure"
+            },
+            {
+              "id": "084204954be4",
+              "term": "hypotonic",
+              "definition": "of less osmotic pressure"
+            },
+            {
+              "id": "a491b1918a50",
+              "term": "ion pair",
+              "definition": "solvated anion/cation pair held together by moderate electrostatic attraction"
+            },
+            {
+              "id": "9b93df06cefa",
+              "term": "isotonic",
+              "definition": "of equal osmotic pressure"
+            },
+            {
+              "id": "b23eb18006cc",
+              "term": "molality (m)",
+              "definition": "a concentration unit defined as the ratio of the numbers of moles of solute to the mass of the solvent in kilograms"
+            },
+            {
+              "id": "a08ebfb6519e",
+              "term": "osmosis",
+              "definition": "diffusion of solvent molecules through a semipermeable membrane"
+            },
+            {
+              "id": "64bf81fa7308",
+              "term": "osmotic pressure (Π)",
+              "definition": "opposing pressure required to prevent bulk transfer of solvent molecules through a semipermeable membrane"
+            },
+            {
+              "id": "08e11e32dbb0",
+              "term": "Raoult’s law",
+              "definition": "the relationship between a solution’s vapor pressure and the vapor pressures and concentrations of its components"
+            },
+            {
+              "id": "968185eea5c9",
+              "term": "semipermeable membrane",
+              "definition": "a membrane that selectively permits passage of certain ions or molecules"
+            },
+            {
+              "id": "d8fb36a3290f",
+              "term": "van’t Hoff factor (i)",
+              "definition": "the ratio of the number of moles of particles in a solution to the number of moles of formula units dissolved in the solution"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68784",
+          "title": "Colloids",
+          "objectives": [
+            "Describe the composition and properties of colloidal dispersions",
+            "List and explain several technological applications of colloids"
+          ],
+          "summary": "Colloids are mixtures in which one or more substances are dispersed as relatively large solid particles or liquid droplets throughout a solid, liquid, or gaseous medium. The particles of a colloid remain dispersed and do not settle due to gravity, and they are often electrically charged. Colloids are widespread in nature and are involved in many technological applications.",
+          "concepts": [
+            {
+              "id": "443b17588c3f",
+              "term": "amphiphilic",
+              "definition": "molecules possessing both hydrophobic (nonpolar) and a hydrophilic (polar) parts"
+            },
+            {
+              "id": "3447d5e184c9",
+              "term": "colloid",
+              "definition": "(also, colloidal dispersion) mixture in which relatively large solid or liquid particles are dispersed uniformly throughout a gas, liquid, or solid"
+            },
+            {
+              "id": "0a8afe17d702",
+              "term": "dispersion medium",
+              "definition": "solid, liquid, or gas in which colloidal particles are dispersed"
+            },
+            {
+              "id": "a9d6d276e63e",
+              "term": "dispersed phase",
+              "definition": "substance present as relatively large solid or liquid particles in a colloid"
+            },
+            {
+              "id": "6c8db3f95987",
+              "term": "emulsifying agent",
+              "definition": "amphiphilic substance used to stabilize the particles of some emulsions"
+            },
+            {
+              "id": "a120fd6cf77a",
+              "term": "emulsion",
+              "definition": "colloid formed from immiscible liquids"
+            },
+            {
+              "id": "cdc00f6c62a5",
+              "term": "gel",
+              "definition": "colloidal dispersion of a liquid in a solid"
+            },
+            {
+              "id": "f06e8488f1a6",
+              "term": "suspension",
+              "definition": "heterogeneous mixture in which relatively large component particles are temporarily dispersed but settle out over time"
+            },
+            {
+              "id": "250a276dde5c",
+              "term": "Tyndall effect",
+              "definition": "scattering of visible light by a colloidal dispersion"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "762b2b4bb268",
+      "title": "Fundamental Equilibrium Concepts",
+      "sections": [
+        {
+          "id": "m68797",
+          "title": "Chemical Equilibria",
+          "objectives": [
+            "Describe the nature of equilibrium systems",
+            "Explain the dynamic nature of a chemical equilibrium"
+          ],
+          "summary": "A reversible reaction is at equilibrium when the forward and reverse processes occur at equal rates. Chemical equilibria are dynamic processes characterized by constant amounts of reactant and product species.",
+          "concepts": [
+            {
+              "id": "43136a6b3dca",
+              "term": "equilibrium",
+              "definition": "state of a reversible reaction in which the forward and reverse processes occur at equal rates"
+            },
+            {
+              "id": "0d4a2c2b707a",
+              "term": "reversible reaction",
+              "definition": "chemical reaction that can proceed in both the forward and reverse directions under given conditions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68798",
+          "title": "Equilibrium Constants",
+          "objectives": [
+            "Derive reaction quotients from chemical equations representing homogeneous and heterogeneous reactions",
+            "Calculate values of reaction quotients and equilibrium constants, using concentrations and pressures",
+            "Relate the magnitude of an equilibrium constant to properties of the chemical system"
+          ],
+          "summary": "The composition of a reaction mixture may be represented by a mathematical function known as the reaction quotient, Q. For a reaction at equilibrium, the composition is constant, and Q is called the equilibrium constant, K.",
+          "concepts": [
+            {
+              "id": "7378dece81e4",
+              "term": "heterogeneous equilibria",
+              "definition": "equilibria in which reactants and products occupy two or more different phases"
+            },
+            {
+              "id": "5b260519d204",
+              "term": "homogeneous equilibria",
+              "definition": "equilibria in which all reactants and products occupy the same phase"
+            },
+            {
+              "id": "e6f924ee3580",
+              "term": "law of mass action",
+              "definition": "when a reversible reaction has attained equilibrium at a given temperature, the reaction quotient remains constant"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68799",
+          "title": "Shifting Equilibria: Le Châtelier’s Principle",
+          "objectives": [
+            "Describe the ways in which an equilibrium system can be stressed",
+            "Predict the response of a stressed equilibrium using Le Châtelier’s principle"
+          ],
+          "summary": "Systems at equilibrium can be disturbed by changes to temperature, concentration, and, in some cases, volume and pressure. The system’s response to these disturbances is described by Le Châtelier’s principle: An equilibrium system subjected to a disturbance will shift in a way that counters the disturbance and re-establishes equilibrium. A catalyst will increase the rate of both the forward and reverse reactions of a reversible process, increasing the rate at which equilibrium is reached but not altering the equilibrium mixture’s composition (K does not change).",
+          "concepts": [
+            {
+              "id": "0b855bd2e557",
+              "term": "Le Châtelier’s principle",
+              "definition": "an equilibrium subjected to stress will shift in a way to counter the stress and re-establish equilibrium"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68801",
+          "title": "Equilibrium Calculations",
+          "objectives": [
+            "Identify the changes in concentration or pressure that occur for chemical species in equilibrium systems",
+            "Calculate equilibrium concentrations or pressures and equilibrium constants, using various algebraic approaches"
+          ],
+          "summary": "Calculating values for equilibrium constants and/or equilibrium concentrations is of practical benefit to many applications. A mathematical strategy that uses initial concentrations, changes in concentrations, and equilibrium concentrations (and goes by the acronym ICE) is useful for several types of equilibrium calculations.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9d0f505a9c95",
+      "title": "Acid-Base Equilibria",
+      "sections": [
+        {
+          "id": "m68803",
+          "title": "Brønsted-Lowry Acids and Bases",
+          "objectives": [
+            "Identify acids, bases, and conjugate acid-base pairs according to the Brønsted-Lowry definition",
+            "Write equations for acid and base ionization reactions",
+            "Use the ion-product constant for water to calculate hydronium and hydroxide ion concentrations",
+            "Describe the acid-base behavior of amphiprotic substances"
+          ],
+          "excerpt": "The first equation represents the reaction of bicarbonate as an acid with water as a base, whereas the second represents reaction of bicarbonate as a base with water as an acid. When bicarbonate is added to water, both these equilibria are established simultaneously and the composition of the resulting solution may be determined through appropriate equilibrium calculations, as described later in this chapter.",
+          "concepts": [
+            {
+              "id": "0baa4b57c287",
+              "term": "acid ionization",
+              "definition": "reaction involving the transfer of a proton from an acid to water, yielding hydronium ions and the conjugate base of the acid"
+            },
+            {
+              "id": "5c7dd0380954",
+              "term": "amphiprotic",
+              "definition": "species that may either donate or accept a proton in a Bronsted-Lowry acid-base reaction"
+            },
+            {
+              "id": "78ea2a52f3ad",
+              "term": "amphoteric",
+              "definition": "species that can act as either an acid or a base"
+            },
+            {
+              "id": "adbe582e576f",
+              "term": "autoionization",
+              "definition": "reaction between identical species yielding ionic products; for water, this reaction involves transfer of protons to yield hydronium and hydroxide ions"
+            },
+            {
+              "id": "03a0aab2858b",
+              "term": "base ionization",
+              "definition": "reaction involving the transfer of a proton from water to a base, yielding hydroxide ions and the conjugate acid of the base"
+            },
+            {
+              "id": "6bca824c981e",
+              "term": "Brønsted-Lowry acid",
+              "definition": "proton donor"
+            },
+            {
+              "id": "05fcb62286dc",
+              "term": "Brønsted-Lowry base",
+              "definition": "proton acceptor"
+            },
+            {
+              "id": "de9a79841565",
+              "term": "conjugate acid",
+              "definition": "substance formed when a base gains a proton"
+            },
+            {
+              "id": "b4dcff585077",
+              "term": "conjugate base",
+              "definition": "substance formed when an acid loses a proton"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68804",
+          "title": "pH and pOH",
+          "objectives": [
+            "Explain the characterization of aqueous solutions as acidic, basic, or neutral",
+            "Express hydronium and hydroxide ion concentrations on the pH and pOH scales",
+            "Perform calculations relating pH and pOH"
+          ],
+          "concepts": [
+            {
+              "id": "d18eae6d1eef",
+              "term": "pH",
+              "definition": "logarithmic measure of the concentration of hydronium ions in a solution"
+            },
+            {
+              "id": "e749b80faaf3",
+              "term": "pOH",
+              "definition": "logarithmic measure of the concentration of hydroxide ions in a solution"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68805",
+          "title": "Relative Strengths of Acids and Bases",
+          "objectives": [
+            "Assess the relative strengths of acids and bases according to their ionization constants",
+            "Rationalize trends in acid–base strength in relation to molecular structure",
+            "Carry out equilibrium calculations for weak acid–base systems"
+          ],
+          "excerpt": "but will vary depending on the base ionization constant and the initial concentration of the solution.",
+          "concepts": [
+            {
+              "id": "7a1c5734fb2f",
+              "term": "leveling effect",
+              "definition": "observation that acid-base strength of solutes in a given solvent is limited to that of the solvent’s characteristic acid and base species (in water, hydronium and hydroxide ions, respectively)"
+            },
+            {
+              "id": "e10b5e35913b",
+              "term": "oxyacid",
+              "definition": "ternary compound with acidic properties, molecules of which contain a central nonmetallic atom bonded to one or more O atoms, at least one of which is bonded to an ionizable H atom"
+            },
+            {
+              "id": "246f8d7e379e",
+              "term": "percent ionization",
+              "definition": "ratio of the concentration of ionized acid to initial acid concentration expressed as a percentage"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68806",
+          "title": "Hydrolysis of Salts",
+          "objectives": [
+            "Predict whether a salt solution will be acidic, basic, or neutral",
+            "Calculate the concentrations of the various species in a salt solution",
+            "Describe the acid ionization of hydrated metal ions"
+          ],
+          "summary": "The ions composing salts may possess acidic or basic character, ionizing when dissolved in water to yield acidic or basic solutions. Acidic cations are typically the conjugate partners of weak bases, and basic anions are the conjugate partners of weak acids. Many metal ions bond to water molecules when dissolved to yield complex ions that may function as acids.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m68807",
+          "title": "Polyprotic Acids",
+          "objectives": [
+            "Extend previously introduced equilibrium concepts to acids and bases that may donate or accept more than one proton"
+          ],
+          "summary": "An acid that contains more than one ionizable proton is a polyprotic acid. These acids undergo stepwise ionization reactions involving the transfer of single protons. The ionization constants for polyprotic acids decrease with each subsequent step; these decreases typically are large enough to permit simple equilibrium calculations that treat each step separately.",
+          "concepts": [
+            {
+              "id": "78e2cfcd378b",
+              "term": "diprotic acid",
+              "definition": "acid containing two ionizable hydrogen atoms per molecule"
+            },
+            {
+              "id": "e60519d8b59c",
+              "term": "diprotic base",
+              "definition": "base capable of accepting two protons"
+            },
+            {
+              "id": "d1b2639789ed",
+              "term": "monoprotic acid",
+              "definition": "acid containing one ionizable hydrogen atom per molecule"
+            },
+            {
+              "id": "c7dce035e763",
+              "term": "stepwise ionization",
+              "definition": "process in which a polyprotic acid is ionized by losing protons sequentially"
+            },
+            {
+              "id": "83de29ce9252",
+              "term": "triprotic acid",
+              "definition": "acid that contains three ionizable hydrogen atoms per molecule"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68808",
+          "title": "Buffers",
+          "objectives": [
+            "Describe the composition and function of acid–base buffers",
+            "Calculate the pH of a buffer before and after the addition of added acid or base"
+          ],
+          "summary": "Solutions that contain appreciable amounts of a weak conjugate acid-base pair are called buffers. A buffered solution will experience only slight changes in pH when small amounts of acid or base are added. Addition of large amounts of acid or base can exceed the buffer capacity, consuming most of one conjugate partner and preventing further buffering action.",
+          "concepts": [
+            {
+              "id": "c42d553df888",
+              "term": "buffer capacity",
+              "definition": "amount of an acid or base that can be added to a volume of a buffer solution before its pH changes significantly (usually by one pH unit)"
+            },
+            {
+              "id": "d0ca8c2ac0da",
+              "term": "buffer",
+              "definition": "mixture of appreciable amounts of a weak acid-base pair. The pH of a buffer resists change when small amounts of acid or base are added"
+            },
+            {
+              "id": "3701bf099012",
+              "term": "Henderson-Hasselbalch equation",
+              "definition": "logarithmic version of the acid ionization constant expression, conveniently formatted for calculating the pH of buffer solutions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68809",
+          "title": "Acid-Base Titrations",
+          "objectives": [
+            "Interpret titration curves for strong and weak acid-base systems",
+            "Compute sample pH at important stages of a titration",
+            "Explain the function of acid-base indicators"
+          ],
+          "summary": "The titration curve for an acid-base titration is typically a plot of pH versus volume of added titrant. These curves are useful in selecting appropriate acid-base indicators that will permit accurate determinations of titration end points.",
+          "concepts": [
+            {
+              "id": "ea89feb32d1d",
+              "term": "acid-base indicator",
+              "definition": "weak acid or base whose conjugate partner imparts a different solution color; used in visual assessments of solution pH"
+            },
+            {
+              "id": "abadb17e1014",
+              "term": "color-change interval",
+              "definition": "range in pH over which the color change of an indicator is observed"
+            },
+            {
+              "id": "6cc23ecb0c74",
+              "term": "titration curve",
+              "definition": "plot of some sample property (such as pH) versus volume of added titrant"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "89d5cc7f5ba4",
+      "title": "Thermodynamics",
+      "sections": [
+        {
+          "id": "m68816",
+          "title": "Spontaneity",
+          "objectives": [
+            "Distinguish between spontaneous and nonspontaneous processes",
+            "Describe the dispersal of matter and energy that accompanies certain spontaneous processes"
+          ],
+          "summary": "Chemical and physical processes have a natural tendency to occur in one direction under certain conditions. A spontaneous process occurs without the need for a continual input of energy from some external source, while a nonspontaneous process requires such. Systems undergoing a spontaneous process may or may not experience a gain or loss of energy, but they will experience a change in the way matter and/or energy is distributed within the system.",
+          "concepts": [
+            {
+              "id": "6210179114a9",
+              "term": "nonspontaneous process",
+              "definition": "process that requires continual input of energy from an external source"
+            },
+            {
+              "id": "4d62ab07b3d6",
+              "term": "spontaneous change",
+              "definition": "process that takes place without a continuous input of energy from an external source"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68817",
+          "title": "Entropy",
+          "objectives": [
+            "Define entropy",
+            "Explain the relationship between entropy and the number of microstates",
+            "Predict the sign of the entropy change for chemical and physical processes"
+          ],
+          "summary": "Entropy (S) is a state function that can be related to the number of microstates for a system (the number of ways the system can be arranged) and to the ratio of reversible heat to kelvin temperature. It may be interpreted as a measure of the dispersal or distribution of matter and/or energy in a system, and it is often described as representing the “disorder” of the system.",
+          "concepts": [
+            {
+              "id": "ccf63c718d3d",
+              "term": "entropy (S)",
+              "definition": "state function that is a measure of the matter and/or energy dispersal within a system, determined by the number of system microstates; often described as a measure of the disorder of the system"
+            },
+            {
+              "id": "6f3b61b184b8",
+              "term": "microstate",
+              "definition": "possible configuration or arrangement of matter and energy within a system"
+            },
+            {
+              "id": "ba54893616f6",
+              "term": "reversible process",
+              "definition": "process that takes place so slowly as to be capable of reversing direction in response to an infinitesimally small change in conditions; hypothetical construct that can only be approximated by real processes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68818",
+          "title": "The Second and Third Laws of Thermodynamics",
+          "objectives": [
+            "State and explain the second and third laws of thermodynamics",
+            "Calculate entropy changes for phase transitions and chemical reactions under standard conditions"
+          ],
+          "excerpt": "The previous section described the various contributions of matter and energy dispersal that contribute to the entropy of a system. With these contributions in mind, consider the entropy of a pure, perfectly crystalline solid possessing no kinetic energy (that is, at a temperature of absolute zero, 0 K). This system may be described by a single microstate, as its purity, perfect crystallinity and complete lack of motion means there is but one possible location for each identical atom or molecule comprising the crystal (W = 1). According to the Boltzmann equation, the entropy of this system is zero.",
+          "concepts": [
+            {
+              "id": "be1c61392fb1",
+              "term": "second law of thermodynamics",
+              "definition": "all spontaneous processes involve an increase in the entropy of the universe"
+            },
+            {
+              "id": "4e82d8719e38",
+              "term": "standard entropy (S°)",
+              "definition": "entropy for one mole of a substance at 1 bar pressure; tabulated values are usually determined at 298.15 K"
+            },
+            {
+              "id": "717c55b977c1",
+              "term": "standard entropy change (ΔS°)",
+              "definition": "change in entropy for a reaction calculated using the standard entropies"
+            },
+            {
+              "id": "9057687d2f69",
+              "term": "third law of thermodynamics",
+              "definition": "entropy of a perfect crystal at absolute zero (0 K) is zero"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m68819",
+          "title": "Free Energy",
+          "objectives": [
+            "Define Gibbs free energy, and describe its relation to spontaneity",
+            "Calculate free energy change for a process using free energies of formation for its reactants and products",
+            "Calculate free energy change for a process using enthalpies of formation and the entropies for its reactants and products",
+            "Explain how temperature affects the spontaneity of some processes",
+            "Relate standard free energy changes to equilibrium constants"
+          ],
+          "summary": "Gibbs free energy (G) is a state function defined with regard to system quantities only and may be used to predict the spontaneity of a process. A negative value for ΔG indicates a spontaneous process; a positive ΔG indicates a nonspontaneous process; and a ΔG of zero indicates that the system is at equilibrium. A number of approaches to the computation of free energy changes are possible.",
+          "concepts": [
+            {
+              "id": "ef09b0fabba3",
+              "term": "Gibbs free energy change (G)",
+              "definition": "thermodynamic property defined in terms of system enthalpy and entropy; all spontaneous processes involve a decrease in G"
+            },
+            {
+              "id": "e476a365071f",
+              "term": "standard free energy change (ΔG°)",
+              "definition": "change in free energy for a process occurring under standard conditions (1 bar pressure for gases, 1 M concentration for solutions)"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

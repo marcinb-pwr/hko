@@ -1,0 +1,1803 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-introduction-intellectual-property",
+  "commit": "55411cd2253d9d71104c7fe44c14ded7006585a8",
+  "date": "2024-02-05",
+  "slug": "introduction-intellectual-property",
+  "domain": "law",
+  "title": "Introduction to Intellectual Property",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m89847",
+  "chapters": [
+    {
+      "id": "e23beebc4938",
+      "title": "Patent Basics",
+      "sections": [
+        {
+          "id": "m89838",
+          "title": "The Foundations of Patent Protection",
+          "objectives": [
+            "Describe the philosophical logic behind granting patents.",
+            "Describe the role of patents in fostering invention."
+          ],
+          "excerpt": "Before reading this section, please watch the overview video below covering the usefulness of patents - how ironic that a system for granting exclusive rights to inventors is the greatest vehicle for knowledge-sharing and technology transfer ever devised by human beings.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "c3234f180b71",
+              "question": "A patent gives an inventor the exclusive right to which of the following?",
+              "options": [
+                "The ability to profit from their invention.",
+                "The ability to prevent others from making, using, offering for sale, or selling the invention.",
+                "The ability to prevent others from learning the secrets of the invention.",
+                "All of the above."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "a5e572249e25",
+              "question": "The “bargain” theory, a theoretical justification for patents, argues which of the following?",
+              "options": [
+                "In exchange for inventing something useful, society gives the inventor the exclusive right to their invention for a limited time.",
+                "The product of mental labor should be the property of its creator.",
+                "Government negotiates with inventors to determine the value of an invention.",
+                "None of the above."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "c613c0932dd7",
+              "question": "Through which of the following means do patents also promote knowledge sharing?",
+              "options": [
+                "To get a patent, inventors must disclose the secrets of their inventions.",
+                "Patents represent the world’s greatest library of technical knowledge.",
+                "Innovators keep up with technical trends by reading other inventors’ patents.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89839",
+          "title": "The Weakness of Early Patent Systems",
+          "objectives": [
+            "Outline the history of patents from antiquity through the 1700s.",
+            "Identify flaws in early European patent systems."
+          ],
+          "excerpt": "The first formal patent legal institutions were developed in the Republic of Venice in the mid-1400s. The Venetian Statute of 1474 decreed that the inventors of new and useful devices would be protected from infringers and copiers for ten years so long as they disclosed the details of their inventions. Most Venetian patents were granted in the field of glass making, and when a large number of these glass makers emigrated to other countries in Europe, they sought similar protections from the local authorities. This is how the notion of patent rights, and their expression in patent legal systems, began to spread and gain acceptance throughout Europe.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "d6c32a258c30",
+              "question": "The Statute of Monopolies in 1624 ended the practice of granting patents for which of the following?",
+              "options": [
+                "Inventions that were not truly novel.",
+                "The Crown’s favored inventors.",
+                "Trade in staples such as salt or soap rather than for actual inventions.",
+                "Inventions that helped industrialists monopolize whole industries."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "ad615d63485f",
+              "question": "Which of the following practices were common in early patent systems?",
+              "options": [
+                "Exorbitantly high patent fees.",
+                "Limited or no disclosure of the details of the invention.",
+                "No examination for patent validity.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "b1abf4314e3a",
+              "question": "Early patent systems tended to have which of the following effects on the overall economy?",
+              "options": [
+                "Innovation was limited to a small sector of the population.",
+                "Biased toward incumbent industries, early patent systems did not encourage disruptive change.",
+                "Early patent systems reinforced the wealth of elites, not the productive capacity of society.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89840",
+          "title": "America’s Uniquely Democratic Patent System",
+          "objectives": [
+            "Explain the role of the Founding Fathers in developing the U.S. patent system.",
+            "Explain the six unique features of the U.S. patent system. Never mind that intellectual capital accounts"
+          ],
+          "excerpt": "Before reading this section, please watch the overview video below covering why America developed the world’s first patent system for the common man, and what we got out of it as a result (hint: the strongest economy on the face of the earth).",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "18d584a7fc04",
+              "question": "The U.S. patent system was designed to tap the creative and productive potential of which of the following?",
+              "options": [
+                "Their abundant natural resources.",
+                "Their large stock of imported goods and machinery.",
+                "Rich agricultural lands.",
+                "An enterprising population with a “universal ambition to go forward”"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "00545fa75291",
+              "question": "Which of the following was NOT a unique feature of the U.S. patent system?",
+              "options": [
+                "It was affordable by the common person.",
+                "It had an examination system to determine patent validity.",
+                "Patentees were required to make or sell products based on their inventions.",
+                "It had simplified application procedures.",
+                "It required full disclosure of the details of the invention.",
+                "It allowed for the sale and licensing of patent rights."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89841",
+          "title": "The Role of the U.S. Legal System",
+          "objectives": [
+            "Describe the differences between U.S. and European patent laws.",
+            "Describe the history of patent litigation in the United States."
+          ],
+          "excerpt": "The relative uniformity and certainty of enforcement of patent rights by the courts also proved critical in encouraging capital to invest in commercializing those patent rights.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "bc6c159a3270",
+              "question": "Which of the following is NOT true of the U.S. patent system?",
+              "options": [
+                "Novelty, non-obviousness, and utility determine patent validity, not the identity or business model of the inventor.",
+                "Patents are freely transferable and tradable property rights.",
+                "You can’t infringe a patent if you honestly don’t know that it exists.",
+                "Patent holders are not required to make or sell products based on their inventions."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "a4632099b238",
+              "question": "Compared with the Industrial Revolution, what is the overall patent litigation rate today?",
+              "options": [
+                "It is twice what it used to be.",
+                "It is about the same as it used to be.",
+                "It is less than half what it used to be."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "61f94b20af0f",
+              "question": "Historically speaking, patent litigation has served to which of the following?",
+              "options": [
+                "Slow innovation and R&D.",
+                "Settle disputed rights to new technology so commercialization can proceed.",
+                "Block others from designing around patents."
+              ],
+              "correctIndex": 1
+            }
+          ]
+        },
+        {
+          "id": "m89842",
+          "title": "What the U.S. Patent System Wrought",
+          "objectives": [
+            "Explain the effects of the U.S. patent system on American economic development.",
+            "Describe trends in U.S. patenting over the years."
+          ],
+          "excerpt": "In 1630, the puritan John Winthrop, future governor of Massachusetts colony, declared that “We shall be as a city upon a hill, the eyes of all people are upon us.”",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "a40c17d4cc26",
+              "question": "How many years after the first patent law was signed in 1790 did it take for the United States to surpass Britain in the number of new inventions being patented?",
+              "options": [
+                "13 years.",
+                "75 years.",
+                "40 years.",
+                "100 years."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "4e4628129db4",
+              "question": "Historically, in the United States, there have been major surges in new patent filings after which of the following?",
+              "options": [
+                "A sharp increase in patent litigation.",
+                "New technological advances leading to the birth of new industries.",
+                "A Supreme Court decision on a major patent case.",
+                "None of the above."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "001eb5c03372",
+              "question": "What percentage of entrepreneurs say that patents are vital to securing venture funding?",
+              "options": [
+                "20 percent.",
+                "40 percent.",
+                "67 percent."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "aa0ef8ed1145",
+              "question": "The United States was the only nation to define its greatness in its capacity for which of the following?",
+              "options": [
+                "Economic growth.",
+                "Military superiority.",
+                "Bringing freedom to oppressed elsewhere in the world.",
+                "Technological progress."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89843",
+          "title": "Patent-Eligible Inventions",
+          "objectives": [
+            "Identify the characteristics of a patentable invention.",
+            "Understand what is not patentable and why."
+          ],
+          "excerpt": "All patented inventions fit into one of these four categories: machine, manufacture, process, or composition of matter. But not everything that fits in one of these four categories can be patented. And the most important reason why one thing is patentable and another is not lies in the difference between ideas and applications.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "452c753475ff",
+              "question": "Which of the following is NOT patentable?",
+              "options": [
+                "Electricity.",
+                "A random number generator.",
+                "A device that uses electricity to communicate."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "bb90e3be1005",
+              "question": "When might a software be patentable?",
+              "options": [
+                "If it contains a new, non-obvious, and useful algorithm.",
+                "If it takes a genuinely-inventive step to either trigger an action, employ a device, or in some other way produce a tangible transformative result.",
+                "If it records the sale of T-shirts over the Internet.",
+                "None of the above."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "41b9c8067d7c",
+              "question": "Which of the following cases was NOT one of the Supreme Court’s “software-eligibility trilogy” of cases?",
+              "options": [
+                "Gottschalk v. Benson",
+                "Williams & Wilkins v. United States",
+                "Parker v. Flook",
+                "Diamond v. Diehr"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "1c2f4855c105",
+              "question": "Which court case most severely limited software patentability?",
+              "options": [
+                "State Street Bank v. Signature Financial Group",
+                "In re Bilski",
+                "Mayo Collaborative Services v. Prometheus Laboratories",
+                "Alice v. CLS Bank"
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89844",
+          "title": "Criteria for Patenting",
+          "objectives": [
+            "Identify the criteria that an invention must meet to earn a patent.",
+            "Understand why non-obviousness is the most difficult hurdle to overcome."
+          ],
+          "excerpt": "Before reading this section, please watch the overview video below covering what you can and cannot patent. You can’t patent an idea (like an idea for a better mousetrap), only an application of that idea in a practical invention. Novelty, utility, and non-obviousness—the holy trinity of patents.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "4fde2ab19574",
+              "question": "Which of the following is NOT a requirement for patent eligibility?",
+              "options": [
+                "Novel.",
+                "Revolutionary.",
+                "Non-obvious.",
+                "Useful."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "8e7e6a8a8d09",
+              "question": "What does the term “prior art” refer to?",
+              "options": [
+                "Any previous private discussions of an invention or its components.",
+                "Any previous patent, publication, or public use of an invention.",
+                "Any previous speculation about an invention.",
+                "None of the above."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "e4db41cce980",
+              "question": "To meet the requirement for utility, which of the following must an invention do?",
+              "options": [
+                "Work or function as intended.",
+                "Be of some benefit to society.",
+                "Be a worthwhile product, process, or composition of matter.",
+                "All of the above."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "09c3c8ca0717",
+              "question": "Why would combining a camera with a cell phone in a smartphone pass the test for non-obviousness, whereas putting wheels from a chair onto an office cart would not?",
+              "options": [
+                "The technology in a smartphone is much more complicated.",
+                "Putting wheels from a chair onto a cart is less difficult.",
+                "Combining a camera and a cell phone produced an unexpected result."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89845",
+          "title": "Other Types of Patents",
+          "objectives": [
+            "Explain the diff ences among utility, plant, and design patents.",
+            "Describe common patent misconceptions."
+          ],
+          "excerpt": "Up to this point, we have focused only on the most common types of patents, called utility patents, which preclude others from making, using, or selling the invention during the term of the patent, which begins on the grant date and ends 20 years from the filing date (for an average of 17 to 18 years). But in addition to these, the Patent Act also provides for two other types of patents—plant patents and design patents.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "7fc3eef781d7",
+              "question": "For which of the following are plant patents granted?",
+              "options": [
+                "Bioengineered plants.",
+                "Naturally grown plants that are distinctively different.",
+                "Plants that are asexually cultivated, not grown from seeds.",
+                "All of the above."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "2db2aaf52932",
+              "question": "What are the three patentability criteria for plant patents?",
+              "options": [
+                "Novelty, utility, and non-obviousness.",
+                "Novelty, distinctiveness, and non-obviousness.",
+                "Novelty, beauty, and non-obviousness."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "56e41a17f4d6",
+              "question": "What are design patents granted for?",
+              "options": [
+                "Functional designs for manufactured items, like the shape of a chair.",
+                "Ornamental designs for items of manufacture, like the fabric design of a chair.",
+                "All of the above."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "aa2ea9de0a9d",
+              "question": "What are the three patentability criteria for a design patent?",
+              "options": [
+                "Novelty, utility, and non-obviousness.",
+                "Novelty, beauty, and non-obviousness.",
+                "Novelty, ornamentality, and non-obviousness."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89846",
+          "title": "The Patenting Process",
+          "objectives": [
+            "Describe the steps in the patent application process.",
+            "Discuss the importance of proper claims drafting."
+          ],
+          "excerpt": "Much is at stake in the process of applying for a patent. Depending upon how you draft the claims and write the specification of your application, you could win or lose patent rights at any point in the examination process. In addition, any patent rights you win can be worth a considerable amount of money, and can be enforced by the U.S. federal courts.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "97305d239c7b",
+              "question": "What is the advantage of a provisional patent application, which lasts only one year?",
+              "options": [
+                "It is less expensive.",
+                "It is not subject to examination.",
+                "It grants an early filing date while the inventor continues working on the invention.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "eeb437ed9d92",
+              "question": "What is the main disadvantage of a provisional patent application?",
+              "options": [
+                "It reserves an early filing date for a later, nonprovisional application.",
+                "The claims in a later, nonprovisional application must be completely consistent with the early description contained in the provisional application.",
+                "The provisional patent only contains the specifications, and drawings, if any.",
+                "All of the above."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "37c09509302f",
+              "question": "What is the most critical part of a patent application that determines both the inventor’s rights and an infringer’s liability?",
+              "options": [
+                "The claims.",
+                "The specification.",
+                "The drawings.",
+                "The abstract."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "52016c7da51f",
+              "question": "Which of the following is the best strategy in drafting claims in a patent application?",
+              "options": [
+                "Draft them as broadly as possible, to cover every possible use of the invention.",
+                "Draft them as narrowly as possible, so the examiner won’t reject them.",
+                "Draft them as broadly as the specifications and the prior art allows, then back up those broad claims with successively narrower claims as backup."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "968bcea4aa8c",
+      "title": "Patent Enforcement",
+      "sections": [
+        {
+          "id": "m89849",
+          "title": "The Right to Enforce Patents",
+          "objectives": [
+            "Understand the basic rights of patent owners.",
+            "Gain an appreciation of the complex process of patent litigation."
+          ],
+          "excerpt": "Patents issued by the United States Patent and Trademark Office (USPTO) can be enforced by their owners in U.S. federal courts. The USPTO is responsible only for examining and issuing patents—it does not enforce them. It is up to the owner of the patent to enforce it against infringers by filing a civil case in federal court for patent infringement.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "1e5a8eabd3ef",
+              "question": "Patent owners have which of the following rights under the law?",
+              "options": [
+                "The exclusive right to “practice” the patent—meaning the exclusive right to make or sell products based on the patent.",
+                "The right to exclude others from making, using, offering for sale, selling, or importing the invention covered by the patent throughout the United States.",
+                "Both of these."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "f2d9d5ad3cae",
+              "question": "Which of the following is required in order to infringe a patent?",
+              "options": [
+                "Intending to infringe the patent.",
+                "Making, using, or selling the patented invention without authorization.",
+                "Knowing that the patent exists."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "1e74e1831898",
+              "question": "Which of the following is the legal definition of patent infringement?",
+              "options": [
+                "One or more of a patent’s claims match (or “read on”) the features and functions of a device or process.",
+                "A device or process that performs a “substantially similar” functions to those described in a patent’s claims.",
+                "Both of the above are correct."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "164258d381a2",
+              "question": "Which of the following illustrates the “doctrine of equivalents”?",
+              "options": [
+                "If a device performs substantially the same function in substantially the same way as your patent claim, infringement exists if any differences are insignificant.",
+                "A patent calling for an “adhesive” connection (describing glue as the preferred adhesive) may be infringed by a device using a Velcro® fastener.",
+                "Both of the above are correct."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89850",
+          "title": "Deciding Whether and How to Enforce a Patent",
+          "objectives": [
+            "Understand the variety of options one has in enforcing patent rights.",
+            "Appreciate the time and expense involved in doing so."
+          ],
+          "excerpt": "The decision of how to proceed depends on the patentee’s objectives and a clear understanding of the risks and rewards of each potential course of action. If you do not know your objectives, you cannot decide on a course of action to achieve them.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "4458745ab307",
+              "question": "If you believe your patent is being infringed, you have how many options for recourse?",
+              "options": [
+                "Two. You can sue the infringer in federal court, or ignore the infringement.",
+                "Three. Besides the two above, you can simply demand he stop infringing.",
+                "Four. You can sue the infringer, demand he stop infringing and pay monetary damages, offer the infringer a license in return for royalties, or ignore it."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "a6263b5c64ae",
+              "question": "Patent infringement suits can take years and cost millions of dollars. Which of the following is another option patent owners have in seeking redress for infringement?",
+              "options": [
+                "Litigation financing in exchange for a share of any damages.",
+                "Out-of-court license and royalty settlements.",
+                "Contingency lawyers take the case for a share of any damages.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89851",
+          "title": "Patent Litigation",
+          "objectives": [
+            "Understand the pros and cons in deciding who, what, where, when, and how to sue an infringer."
+          ],
+          "excerpt": "Once a decision is made to enforce a patent via litigation, a complex series of steps begins that determine the “who, what, where, when, and how” of events that will unfold.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "29f513675b47",
+              "question": "If you think multiple parties are infringing, what is your best strategy?",
+              "options": [
+                "Sue them one at a time, so they don’t gang up on you.",
+                "Pick the one with the biggest pockets, as the settlement will likely be larger.",
+                "Sue them all simultaneously, and let them sort out their differences."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "d867a0bc8be9",
+              "question": "Should you alert an infringer beforehand that you intend to file suit?",
+              "options": [
+                "Always. This gives them the opportunity to settle prior to you filing a costly suit.",
+                "Never. They can then sue you preemptively, giving them the vital initiative in seeking a venue of their choice and a declaratory judgement of noninfringement.",
+                "Yes, but only if you file suit simultaneously or shortly afterwards."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "e3ebd9f4d7da",
+              "question": "How often do plaintiffs win at trial?",
+              "options": [
+                "60 to 75 percent of the time.",
+                "80 to 90 percent of the time.",
+                "40 to 50 percent of the time."
+              ],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "m89852",
+          "title": "Getting Started",
+          "objectives": [
+            "Understand the various pretrial motions available to parties in a litigation."
+          ],
+          "excerpt": "Once these initial pleadings are filed, which usually takes about 60 days from when the initial complaint is filed, the case is considered “at issue” and the pretrial proceedings commence.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "cd86eef8e3fc",
+              "question": "Which of the following is NOT a valid reason for filing a motion to dismiss once a suit is filed in a federal court?",
+              "options": [
+                "Improper jurisdiction.",
+                "Improper venue.",
+                "Improper (or invalid) patent.",
+                "Failure to state a proper claim."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "1ccc766e33cb",
+              "question": "Which of the following is NOT a possible defense in a defendant’s answer to a claim?",
+              "options": [
+                "The patent is invalid.",
+                "The patent is not infringed.",
+                "The plaintiff waited too long to file suit.",
+                "The patent covers a nonessential part of the allegedly infringing product."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "b05cbb50d3b2",
+              "question": "Why have defendants increasingly turned to post-grant review proceedings at the PTO, such as inter partes review, since the America Invents Act was passed in 2011?",
+              "options": [
+                "The PTO is less likely to judge that a patent has been infringed.",
+                "It's quicker than waiting for a trial.",
+                "The PTO has shown a strong likelihood of finding challenged patents invalid."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89853",
+          "title": "Pretrial Procedures",
+          "objectives": [
+            "Understand the multiple procedures involved in the pretrial phase of patent litigation.",
+            "Appreciate the costs involved and the ways they affect the ultimate trial outcome."
+          ],
+          "excerpt": "The scheduling order will also usually specify a length of the trial (e.g., 8 trial days), subject to revision at the final pretrial conference. A typical patent trial is scheduled to last from 5 to 20 trial days, but some can take much longer. Let’s look at each step of this schedule to understand what is happening.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "6065537d9518",
+              "question": "What role does discovery play in an infringement case?",
+              "options": [
+                "Through production of documents and interrogatories, either side may discover information that may be decisive in confirming or rebutting infringement claims.",
+                "Discovery is often an endless fishing expedition that escalates the costs to both parties exponentially.",
+                "Both of these describe the role of discovery in an infringement case."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "a252e47c6aac",
+              "question": "What is the most critical pretrial phase of every patent infringement case?",
+              "options": [
+                "Discovery.",
+                "Summary Judgment.",
+                "Claims construction (or Markman) hearings.",
+                "The Verdict."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89854",
+          "title": "Trial",
+          "objectives": [
+            "Understand the importance of jury selection and opposing arguments.",
+            "Grasp why patent trials are often called “morality plays.”"
+          ],
+          "excerpt": "Each judge has a procedure for picking a jury. Most involve a questionnaire that each prospective juror must complete and provide to the judge and the parties’ lawyers. The answers are intended to reveal whether any reason exists why a prospective juror should not serve on the jury. Typical reasons for excluding a prospective juror include that the juror works for or knows one of the lawyers in the case, works for or does business with one of the parties, has a close relative that works for one of the parties, knows something about the subject matter of the case, or is unable to serve because of a disability or a previously planned vacation for which they have already purchased a nonrefundable ticket. The judge also typically asks the prospective jurors whether they have a bias or prejudice that would prevent them from making a fair decision.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "2cfe4f534f14",
+              "question": "Why are patent trials often thought of as morality plays?",
+              "options": [
+                "The facts of the case, not each party’s moral views, are all that matters to a jury.",
+                "It is immoral to spend $3 million to $10 million on a patent suit.",
+                "Each party casts itself as in the right and its opponent as doing them wrong."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89855",
+          "title": "Post-Trial Procedures",
+          "objectives": [
+            "Grasp the significance of equitable proceedings in the post-trial phase."
+          ],
+          "excerpt": "Most district courts defer ruling on inequitable conduct defenses until after the liability trial addressing infringement, validity, and damages. This is a commonsense attempt at efficiency because if the patent is found invalid or not infringed at trial, the inequitable conduct issues became moot. Only if the patent is found valid and infringed does the court need to hold a separate hearing to adduce evidence of alleged inequitable conduct. The court then decides whether such conduct had been proven, which is exceedingly rare. Nevertheless, because the consequences of such a finding essentially kill the patent, defendants assert inequitable conduct whenever possible in a final effort to avoid liability.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "c3e74f7d2d17",
+              "question": "What’s the standard for proving willful infringement, leading to enhanced damages?",
+              "options": [
+                "Selling a product despite knowing that a patent exists that the product might be infringing.",
+                "Selling a product despite an objectively high likelihood that it infringed a valid patent and that this risk was known or should have been known to the infringer.",
+                "Deliberately not conducting a prior art search to determine if a patent exists that your product might be infringing."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "f1911422994a",
+              "question": "What is often the most serious damage that a court can impose upon an infringer?",
+              "options": [
+                "A very large award for monetary damages.",
+                "Pre- and post judgment interest payments on the damage award.",
+                "Injunctive relief barring further sales of the infringer’s products."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89856",
+          "title": "Appeals",
+          "objectives": [
+            "Understand what happens after a jury verdict is entered.",
+            "Appreciate the chances of success of appeals based on fact versus legal issues."
+          ],
+          "excerpt": "Appeals at the Federal Circuit are usually resolved within 18–24 months. Oral argument is usually scheduled within a year, depending on how much time the parties take to file their appeal briefs. Oral argument is requested and granted in almost all patent appeals. The argument occurs in the Federal Circuit courthouse in Washington, D.C., before a panel of three judges, although yearly the Federal Circuit travels to other cities to hear arguments at local law schools, which allows students, local practitioners, and the public to attend more easily. The parties are typically given 15 minutes per side to make their arguments, and after the argument, the court renders a written decision within 3–6 months.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "07b7495f0502",
+              "question": "Which of the following explain why patent infringement verdicts are almost always appealed?",
+              "options": [
+                "The cost of an appeal is orders of magnitude less than the cost of the trial itself.",
+                "Legal issues such as claim construction are reviewed de novo - meaning, without regard to the previous trial’s rulings.",
+                "The U.S. Court for the Federal Circuit, the appeals court, affirms in full less than 60 percent of the patent cases it decides on the merits.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89857",
+          "title": "Litigation Alternatives",
+          "objectives": [
+            "Understand the various alternative methods of dispute resolution.",
+            "Distinguish the pros and cons of arbitration versus mediation."
+          ],
+          "excerpt": "The high cost, delay, and disruption of litigation motivate many adversaries to seek alternatives to litigation to resolve their disputes. Mediation and arbitration are two popular alternative dispute resolution (ADR) methodologies. A thriving business exists in the United States providing adversaries the resources to conduct mediations or arbitrations. Retired or former judges or lawyers are available to serve as mediators or arbitrators.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "2387731d7c9a",
+              "question": "As an alternative to litigation, mediation is different from arbitration in what way?",
+              "options": [
+                "Mediations result in settlements only if both parties agree.",
+                "In arbitrations, the parties are bound by the decision of the arbitrator.",
+                "Both of these are accurate."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89858",
+          "title": "Patent Trolls and Efforts to Thwart Them",
+          "objectives": [
+            "Appreciate the threat posed by patent trolls to innocent businesses.",
+            "Understand the difference between legitimate patent holders enforcing their rights and extortionist patent trolls who try to game the legal system."
+          ],
+          "excerpt": "As plaintiffs, trolls seek to take advantage of the fact that U.S. patent litigation costs have become so high that many defendants are willing to pay to make such cases go away. Trolls file lawsuits not to protect a business from an infringing competitor, but to derive settlement revenue from defendants willing to settle for less than litigation costs. Trolls often acquire patents of ambiguous scope and questionable value, file suit against multiple defendants, and rely on the presumption of validity accorded all issued patents to extract settlements for less than it would cost any one defendant to defend against the infringement claim. Because trolls have few documents other than the patents and their file histories, and even fewer employees, they are not subject to the outsized expense of discovery that a commercial business with warehouses of documents and scores of employees faces in patent litigation. Because discovery costs for such defendants are so much greater than for troll plaintiffs, defendants feel pressure to settle for less than the cost of litigation, lining the pockets of trolls. Such activities in the aggregate have proven very profitable for trolls, and expensive for defendants.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "5b398fe71376",
+              "question": "Which of the following is the definition of a “patent troll”?",
+              "options": [
+                "A patent owner who licenses their patents rather than makes or sells products.",
+                "A patent owner whose main source of revenue is patent litigation.",
+                "A patent owner whose main source of revenue is “nuisance settlements” for less than the cost of litigation."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dbac136dd9aa",
+      "title": "Copyright Basics",
+      "sections": [
+        {
+          "id": "m89860",
+          "title": "The Basics of Copyright",
+          "objectives": [
+            "Understand the theoretical and legal underpinnings of copyright.",
+            "Appreciate the important differences between copyrights and patents."
+          ],
+          "excerpt": "A copyright is an intellectual property right granted by a government to the author of an original literary, dramatic, musical, artistic, or other eligible creative work that gives them the exclusive right to control how the work is published, reproduced, performed, or displayed—as well as whether or not derivative works (e.g., a movie version of a novel) may be produced.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "55c05513757d",
+              "question": "A copyright gives authors, artists, dramatists, architects, and other artistic creators the exclusive right to control what?",
+              "options": [
+                "How their work is published, reproduced, performed, or displayed.",
+                "The price at which their work is sold, performed, or displayed.",
+                "Whether or not the work becomes a classic on art, theater, or literature."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "93383f2d6d74",
+              "question": "Copyright is made possible by Article 1, Section 8, Clause 8 of the U.S. Constitution, which also gives Congress the authority to do what?",
+              "options": [
+                "Declare war.",
+                "Grant patents.",
+                "Make all laws necessary and proper to enforce copyrights."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "b9be423f43a5",
+              "question": "There is an extensive examination system for getting a patent approved. Why is there not a similar system in place for copyrights?",
+              "options": [
+                "The merit of an artistic or literary work is a wholly subjective determination.",
+                "Merit has nothing to do with whether or not a creative work is copyrightable.",
+                "Patent examiners can all agree that an invention is novel, non-obvious and useful, but art critics may never all agree that any one painting is beautiful.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "d2783db2133f",
+              "question": "How were copyrights viewed very differently from patent rights in terms of the interests of the general public?",
+              "options": [
+                "Copyrights were thought to be in less conflict with the public interest.",
+                "Copyrights were enforced with the same diligence as patent rights.",
+                "Patent rights were seen as more beneficial to the public than copyrights."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89861",
+          "title": "Early Copyright Systems",
+          "objectives": [
+            "Understand the role early copyright systems played in enforcing monopolies.",
+            "Appreciate the degree to which authors’ rights were ignored at that time."
+          ],
+          "excerpt": "As was the case with patents, the granting of book privileges (now called copyrights) began in the Republic of Venice in the fifteenth century. Prior to that, printed books were considered part of the public domain and anyone could copy or reproduce them. But in 1492—the same year Columbus sailed the Santa Maria to the New World—a Milanese author named Donatus Bossius petitioned the sixth duke of Milan, Gian Galeazzo Sforza, for an exclusive privilege for his book, arguing that without such a privilege he would be unjustly deprived of the fruit of his effort. He was granted a ten-year privilege, and the practice soon spread throughout Europe.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "634e5df59e84",
+              "question": "Copyrights began to be formally issued in what part of Europe?",
+              "options": [
+                "France in the sixteenth century.",
+                "England under Queen Anne.",
+                "The Republic of Venice in the fifteenth century."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "f158f440800e",
+              "question": "Initially, to whom were copyrights given?",
+              "options": [
+                "Authors.",
+                "Artists.",
+                "Printers and publishers."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "05db1a0d9bc9",
+              "question": "The copyright granted in 1669 to Jean-Baptiste Lully, director of the Paris Opera, gave him exclusive rights to? (Choose all that apply)",
+              "options": [
+                "All operatic performances.",
+                "The publication of operatic librettos.",
+                "The number of musicians who could perform outside the Paris Opera.",
+                "Bequeath his copyright monopoly to his heirs.",
+                "All of the above."
+              ],
+              "correctIndex": 4
+            },
+            {
+              "id": "23f39f82e5d6",
+              "question": "What did the 1709 Statute of Anne do to copyright practices?",
+              "options": [
+                "It required that copyrights be given to multiple printers, not just one monopoly.",
+                "It enabled copyrights to last as long as 150 years.",
+                "It enabled anyone to get a copyright lasting 14 years with the right to renew."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89862",
+          "title": "Copyright in America",
+          "objectives": [
+            "See the origins of copyright law in the United States.",
+            "Appreciate the importance the Founding Fathers attached to the public need for widespread access to learning and information."
+          ],
+          "excerpt": "Ever practical, the Founding Fathers sought to construct an intellectual property regime that above all else would encourage the growth of commerce and industry in order to ensure the survival of the young American nation during its precarious beginnings.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "663e56d26e55",
+              "question": "At the time of America’s first copyright laws, publications in America were mostly focused on which of the following?",
+              "options": [
+                "Literary works.",
+                "Practical guides, newspapers, and almanacs.",
+                "Poetry."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "1468ae2b0e8f",
+              "question": "Given America’s more utilitarian focus in publishing, what was the emphasis placed in the drafting of our first copyright laws?",
+              "options": [
+                "To guarantee the rights of authors.",
+                "To guarantee the rights of publishers and printers.",
+                "To ensure widespread public access to knowledge and information."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "1cdf8fec3b8e",
+              "question": "Copyrights for U.S. citizens last for what term?",
+              "options": [
+                "28 years.",
+                "14 years, with the right of renewal.",
+                "Life-plus 70 years."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "9af2d5028fbb",
+              "question": "The first U.S. copyright law was signed by George Washington when?",
+              "options": [
+                "1776.",
+                "1783.",
+                "1790."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89864",
+          "title": "Eligible Works",
+          "objectives": [
+            "Know what kinds of creative work are eligible for",
+            "Grasp the broad definition of \"authors\" and \"literary works.\""
+          ],
+          "excerpt": "Before reading this section, please watch the overview video covering the basics of copyright law—eligible works, the distinction between ideas and their expression, the rights granted to copyright owners, and is copyright term—life plus 70 years.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "bd66d8fc9bca",
+              "question": "Why is computer software eligible for copyright?",
+              "options": [
+                "It cannot be patented.",
+                "It is considered to be a literary work, which the Copyright Act defines as a work expressed in words, numbers, or other symbols that is creatively compiled.",
+                "It is able to display artistic or literary work on a TV or in an e-book."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "1d3328e48ded",
+              "question": "What is the difference between ideas and their expression under copyright law.",
+              "options": [
+                "You can’t copyright an idea for a movie, but you can patent it.",
+                "Ideas are just thoughts, not matter how creative. You can’t copyright thoughts.",
+                "You cannot copyright an idea for a space opera, but you can copyright Star Wars—the original expression of a space opera idea put to paper or film."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "7f936475d249",
+              "question": "Which of the following may be copyrightable?",
+              "options": [
+                "A mathematical formula.",
+                "Facts that you have discovered through research.",
+                "A compiled Chinese-American phone book that uses facts."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89865",
+          "title": "Rights and Term",
+          "objectives": [
+            "Discern the specific rights granted to copyright owners.",
+            "Understand the term of those rights as well as in some cases their limitations."
+          ],
+          "excerpt": "As noted earlier and discussed later in Section 3.9 of this chapter, these lengthy terms for copyright are controversial and opposed even by many supporters of copyright.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "0c3facfc476b",
+              "question": "How many exclusive rights does a copyright owner have?",
+              "options": [
+                "5.",
+                "6.",
+                "8."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "73142e5c95d6",
+              "question": "If the copyright in a work lasts for 95 years from first publication, it is copyright for:",
+              "options": [
+                "An individual.",
+                "A work of two or more authors.",
+                "A work for hire."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "185cd8652fb8",
+              "question": "How long will Michael Jackson’s copyrights last? (Note: He died in 2009)",
+              "options": [
+                "Until 2025.",
+                "Until 2079.",
+                "Until 2110."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "41199d7baa3e",
+              "question": "What is the “first-sale” doctrine?",
+              "options": [
+                "It states that copyright begins with the first sale of your manuscript to a publisher.",
+                "It gives you the right to protect the integrity of your work after publication.",
+                "It terminates your distribution rights after you (or your publisher) sell your work to a bookstore, art gallery, etc."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89866",
+          "title": "Infringement and Remedies",
+          "objectives": [
+            "Discuss the specific requirements for proving copyright infringement.",
+            "Understand how copyright is affecting a changing music industry."
+          ],
+          "excerpt": "Before reading this section, please watch the overview video below covering what you can do if your novel, blog post, photograph, or song is used by another without permission, and what the famous “Blurred Lines” copyright trial means to you.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "c9cb68e97d63",
+              "question": "In addition to the $5.3 million jury award, why was the Thicke and Williams copyright infringement case considered to be so significant within the music industry?",
+              "options": [
+                "It shows that you can’t get away with stealing other people’s work.",
+                "The verdict seemed ironic in light of Williams’s smash hit “Happy.”",
+                "It challenged the growing practice in music of incorporating elements, features, themes, and even the “feel” and “mood” of the work of other artists and genres."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "6d9cb3d916a5",
+              "question": "The jury’s decision also drew criticism from many copyright and music experts. Why?",
+              "options": [
+                "The $5.3 million award was thought to be outrageously large.",
+                "Critics said that although Marvin Gaye may have been the Prince of Soul, he didn’t own a copyright to the whole genre.",
+                "Not a single word, melody, or beat from Gaye’s song was actually copied."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "08bac3fef2da",
+              "question": "In what way has the Marvin Gaye case already made musicians and producers more cautious?",
+              "options": [
+                "Singers are more willing to license the work of previous artists from whom they gain “look and feel” ideas and inspiration.",
+                "Sam Smith granted Tom Petty songwriting credit and royalties to Smith’s song “Stay With Me,” which bore a resemblance to Petty’s hit “I Won’t Back Down.”",
+                "Both of these are accurate."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "0e72e7544838",
+              "question": "Which of the following are NOT one of the types of damages that copyright owners may receive if their work is infringed?",
+              "options": [
+                "Actual.",
+                "Punitive.",
+                "Statutory."
+              ],
+              "correctIndex": 1
+            }
+          ]
+        },
+        {
+          "id": "m89868",
+          "title": "Changes in Copyright Law",
+          "objectives": [
+            "See how copyright law has continually adapted to technological change.",
+            "Note how digital entertainment industries in particular have been affected by changes in copyright law."
+          ],
+          "excerpt": "As noted earlier, the nineteenth century saw copyright expand to include a variety of new technologies, such as mechanical reproductions of musical compositions (player pianos and phonographs), photography, and eventually motion pictures. But those changes were small compared with the enormous advances of the twentieth century. The invention of radio, broadcast television, cable television, the video cassette recorder (VCR), personal computers, computer software and video games, digital audio recorders, compact discs, the digital video recorder (DVR), the Internet, iTunes media players, and now the streaming of music and movies all offered consumers new forms of creative content—and offered creators a new means of reproducing and distributing it. Each of these required an adjustment in U.S. copyright law.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "b76d90b14b1c",
+              "question": "The Digital Millennium Copyright Act of 1998 made it a crime to circumvent digital rights management (DRM) measures that control access to digital music and ebooks as a means of preventing piracy. So why are so many listeners, readers, and book and music publishers voluntarily abandoning DRM measures?",
+              "options": [
+                "It prevents people from sharing their digital music and e-books with friends and family, like they can with regular music CDs and printed books.",
+                "DRM measures alienate consumers and limit their choices.",
+                "The elimination of DRM measures will grow the market for digital books and music much more rapidly.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89869",
+          "title": "New Technology Challenges to Copyright",
+          "objectives": [
+            "See how a changing music industry has been affected by copyright.",
+            "Appreciate the challenges that continued technology advances may pose for copyright in the future."
+          ],
+          "excerpt": "One of the newest technology challenges facing copyright law concerns royalty rates for streaming music online. As it stands, royalty rates are much lower for music played over satellite and cable radio outlets like Sirius XM than they are for music streaming services like Pandora.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "5a00e07c8f55",
+              "question": "On December 16, 2015, the Copyright Royalty Board changed the royalty rates paid by music services like Pandora. What change was made?",
+              "options": [
+                "The board reduced the rate from 14 cents per 100 songs played to 11 cents.",
+                "The board raised the rate to 17 cents per 100 songs played.",
+                "The board raised the rate to 20 cents per 100 songs played."
+              ],
+              "correctIndex": 1
+            }
+          ]
+        },
+        {
+          "id": "m89870",
+          "title": "Alternative Forms of Copyright",
+          "objectives": [
+            "Understand how alternative forms of copyright are emerging in today’s increasingly digital ecosystem."
+          ],
+          "excerpt": "Up to now, we have focused on traditional copyright situations in which an author usually pursues some sort of monetary gain in exchange for the use of their creative work as well as situations in which the author also wants to prevent any alteration of their work. But what if an author simply wants to get their work out before the broadest possible readership and monetary gain is not an issue? What if an author would welcome others adding to the original work? In these cases, there are new kinds of copyright licenses that may be employed by authors.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "728fdb8951ec",
+              "question": "Which of the following alternative channels for licensing copyright never allows users to change, modify, or reuse original content?",
+              "options": [
+                "Open source software licensing.",
+                "Open access publishing.",
+                "Creative Commons licenses."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "da873e655368",
+              "question": "Changes to copyright law in the future are likely to focus on which issues?",
+              "options": [
+                "Reducing or eliminating DRM.",
+                "Adjusting to new advances in digital technology.",
+                "Enabling and regulating a secondary market for digital content.",
+                "Shortening copyright term.",
+                "All of the above."
+              ],
+              "correctIndex": 4
+            }
+          ]
+        },
+        {
+          "id": "m89871",
+          "title": "Copyright in a Changing World",
+          "objectives": [
+            "Understand how copyright law is showing signs of strain today.",
+            "Realize that it may very well need to adapt to an increasingly mobile world."
+          ],
+          "excerpt": "Comprehensive copyright reform may soon be on the horizon. On March 20, 2013, Register of Copyrights at the United States Copyright Office Maria A. Pallante testified before the House Judiciary Committee that the time had come for a comprehensive review and updating of the Copyright Act.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a5155e3d339e",
+      "title": "Trademark Basics",
+      "sections": [
+        {
+          "id": "m89873",
+          "title": "Core Concepts",
+          "objectives": [
+            "Understand trademarks and their properties.",
+            "Identify differences between trademarks and other intellectual property rights."
+          ],
+          "excerpt": "A trademark is an intellectual property right granted by a government to an individual, business, or legal entity that creates and uses a distinctive word, name, symbol, or device to distinguish its products or services from those from any other entity in the marketplace.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "20a6687fa2bf",
+              "question": "What is the purpose of the intellectual property right we call a trademark?",
+              "options": [
+                "To protect the inventions of businesses.",
+                "To indicate the origin of goods or services.",
+                "To reward businesses for their creative works."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "0e9488b1c41d",
+              "question": "Which of the following is NOT true of trademarks?",
+              "options": [
+                "They protect the public by preventing confusion or deception about the source of goods and services.",
+                "They protect the market reputation and goodwill of the producers of goods.",
+                "They are granted at the moment of creation.",
+                "They are excellent marketing and advertising tools."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "cd49e06838a7",
+              "question": "How much did Nike pay a graphic designer in 1971 to produce its swoosh logo now estimated to be worth as much as $20 billion?",
+              "options": [
+                "$850,000.",
+                "$25,000.",
+                "$35."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "c7a2462e02ff",
+              "question": "What value do trademarks provide society?",
+              "options": [
+                "They encourage and reward creative enterprise.",
+                "They marshal the benefits of this creativity to the public good.",
+                "They protect the consumer from deception.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89874",
+          "title": "Early Trademark Systems",
+          "objectives": [
+            "Discuss the origins of trademarks.",
+            "Analyze examples of early forms of trademarks."
+          ],
+          "excerpt": "Scholars of antiquity give Early Bronze Age potters the credit for creating the world’s first trademarks by imprinting their works with distinctive markings. We assume that these marks were meant to indicate the origin of a particular work or the identity of its craftsman, but the historical record is not conclusive on this point. But an examination of the potters’ seals found on Corinthian artifacts dating to 2000 BC suggests this is a reasonable supposition. Trade and commerce between the tribes and early civilizations of that era were expanding rapidly, and in order to be mutually beneficial, trade requires a certain amount of trust in the provenance and quality of goods. These early potters’ trademarks seemed to have served that purpose by distinguishing the goods of quality craftsmen from those of unknown or uncertain sources.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "daac24f83f32",
+              "question": "Why did trademarks not emerge until the start of widespread trade in the Bronze Age?",
+              "options": [
+                "There was no government agency to register trademarks before that time.",
+                "That was when written records of trademarks could be printed.",
+                "Widespread trade requires a certain level of public trust in the provenance and quality of goods, which trademarks helped to build."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "1ba527c35392",
+              "question": "Besides indicating the source of a good or service, how did trademarks change with the emergence of guilds in the Middle Ages?",
+              "options": [
+                "The guilds issued trademarks only to their own members.",
+                "They became a means by which guilds could ensure the quality of work done by guild members.",
+                "The guilds started charging money to issue a trademark."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "c161bb7d3fa0",
+              "question": "What is one of the oldest trademarks still in existence?",
+              "options": [
+                "The Royal Dutch Tulip Company.",
+                "Wedgewood china.",
+                "Löwenbräu Brewery."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "4c0f41429446",
+              "question": "What is the significance of an old lawsuit known as Sanforth’s Case?",
+              "options": [
+                "It proves that 250 years before the Industrial Revolution, trademark infringement was viewed as deceit and a violation of laws against unfair competition.",
+                "It is the first trademark infringement case known to be recorded.",
+                "It serves as the foundation for modern trademark laws and policies.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89875",
+          "title": "U.S. Trademark Law",
+          "objectives": [
+            "Grasp the basics of trademark law.",
+            "Analyze notable trademark cases."
+          ],
+          "excerpt": "Two years later, Congress instead acted under the Commerce Clause of the Constitution to pass the Trade Mark Act of 1881. This first national trademark law, however, only regulated trademarks used in commerce with other nations and with Indian tribes. It wasn’t until 1905 that Congress passed another trademark statute regulating the use of marks within the United States.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "c74b077dc667",
+              "question": "What caused U.S. trademark laws to evolve from a patchwork of state laws into a unitary federal trademark system?",
+              "options": [
+                "The Industrial Revolution transformed America’s many local and regional markets into a unified national economy.",
+                "Producers of goods and services began to grow into national entities.",
+                "State laws often conflicted with each other.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "0d437cd7cdc9",
+              "question": "Why were the first two national trademark laws ruled unconstitutional by the Supreme Court?",
+              "options": [
+                "The court ruled that they infringed on non-trademark owners’ first amendment rights to free speech.",
+                "The court ruled in 1879 that the patent and copyright clauses of the Constitution gave Congress no authority to regulate trademarks.",
+                "The court ruled that they were too vaguely written."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "53c66bd43faa",
+              "question": "What was the chief weakness of the Trade Mark Act of 1881?",
+              "options": [
+                "It only regulated the trademarks used in commerce with other nations and with Indian tribes.",
+                "It only allowed for the registration but not the enforcement of trademarks.",
+                "It derived its authority from the Commerce Clause of the U.S. Constitution."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "fa942afb25cb",
+              "question": "The Lanham Act is the principal federal law on trademarks in the United States. Which of the following was NOT a feature of trademark law enacted by the act?",
+              "options": [
+                "It broadened the national system of trademark registration.",
+                "It set the trademark renewal period.",
+                "It required registration of trademarks before owners could gain access to the federal courts for redress.",
+                "It established remedies in the case of infringement."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89876",
+          "title": "The Four Types of Trademarks",
+          "objectives": [
+            "Identify the four types of trademarks.",
+            "Compare differences between types of trademarks."
+          ],
+          "excerpt": "Before reading this section, please watch the overview video below covering the four types of trademarks and what they are used for, the subject matter of trademarks, and why trademarks are important—not just to their owners, but even more so, to the general public.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "5e0f3c316f44",
+              "question": "Of the four individual types of marks, what does a trademark identify?",
+              "options": [
+                "Services provided to either consumers or other businesses.",
+                "Physical goods or commodities that are manufactured, produced, grown, or that exist naturally.",
+                "Both of the above."
+              ],
+              "correctIndex": 1
+            }
+          ]
+        },
+        {
+          "id": "m89877",
+          "title": "The Subject Matter of Trademarks",
+          "objectives": [
+            "Learn the subject matter of trademarks.",
+            "Analyze characteristics of various forms of trademarks."
+          ],
+          "excerpt": "As discussed, there are four types of trademarks: trademarks, service marks, certification marks, and collective marks. But what does it mean to say that a trademark may be a “word [or phrase], name, symbol [or design], or device.” The answers may in some cases surprise you.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "8ac0d0bf0293",
+              "question": "Why has no company been able to gain trademark protection for “87 Octane” as a brand of gasoline?",
+              "options": [
+                "It’s a number.",
+                "It’s not trade dress.",
+                "It doesn’t indicate the origin of the gas—whether Exxon, Shell, or another company."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "ae5f179d067c",
+              "question": "What’s the difference between a design protected as a trademark and trade dress?",
+              "options": [
+                "A trademark-protected design consists of a discrete symbol or logo on the product or service, whereas trade dress is its overall “look and feel.”",
+                "A trademarked trade dress covers a product or service’s overall features like its size, shape, and color combinations rather than a particular symbol or design.",
+                "Both of these."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "906fef9994c7",
+              "question": "In what way are trademarked designs and trade dress similar to design patents?",
+              "options": [
+                "All three protect the unique look of a company’s products from being infringed.",
+                "All three protect only the nonfunctional elements of the product’s appearance.",
+                "Both of these."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89878",
+          "title": "The Spectrum of Distinctiveness",
+          "objectives": [
+            "Discover the elements of distinctiveness within trademarks.",
+            "Identify the various kinds of marks used."
+          ],
+          "excerpt": "The fundamental and overriding requirement for a trademark is distinctiveness. The requirement for distinctiveness is analogous to the requirement for novelty in patent rights and originality in copyright. Without distinctiveness, there can be no trademark.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "120584056e10",
+              "question": "What is the trademark world’s corollary to novelty in patents?",
+              "options": [
+                "Non-obviousness.",
+                "Distinctiveness.",
+                "Originality."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "f3c9436d6a00",
+              "question": "Of the following five categories of marks—fanciful, arbitrary, suggestive, descriptive, and generic—which one of them can never be protected as a trademark?",
+              "options": [
+                "Descriptive.",
+                "Generic.",
+                "Fanciful."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "7794f0644f5f",
+              "question": "Why was the store Toys “R” Us able to gain trademark protection for its name, even though “toys” is a generic word used by thousands of toy stores nationwide?",
+              "options": [
+                "Because Toys “R” Us was the first to use the name “toys” and thus has priority.",
+                "Because Toys “R” Us was the first to use the name nationwide.",
+                "Because of the fanciful spelling of its name."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89880",
+          "title": "Bars to Trademark",
+          "objectives": [
+            "Identify the bars to trademark.",
+            "Dissect criteria for trademark registration."
+          ],
+          "excerpt": "The design of a chair presents an interesting dilemma, however. Does the design enable a person to sit—i.e., does it have a functional purpose? Or does the design distinctively mark an otherwise perfectly functional chair as coming from an identifiable producer?",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "5eb2ccb87277",
+              "question": "What are some of the bars to getting a trademark?",
+              "options": [
+                "The prior use bar.",
+                "The functionality bar.",
+                "Subject matter bars.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "116dcd6e7ef0",
+              "question": "If geographic marks that are deceptively misdescriptive are ineligible for trademark protection, then why was Amazon able to gain trademark protection for its name, which refers to a geographic area of South America?",
+              "options": [
+                "The name “Amazon” is not indicative of the geographic source of the retailer’s goods, nor do consumers think those goods come from the Amazonian region.",
+                "The name “Amazon” is not a factor in whether or not consumers decide to purchase books, clothing, electronics, or anything else from the company.",
+                "Amazon’s brand stands for low prices and great customer service, not for anything of a geographic nature.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89881",
+          "title": "Establishing Trademark Protection",
+          "objectives": [
+            "Identify the reasons for establishing trademark registration.",
+            "Understand the process of trademark protection."
+          ],
+          "excerpt": "Because registration costs money, many small businesses choose to rely upon the common law protections afforded trademarks, especially when just starting up. A case in point was Google, which used an unregistered trademark for its first six years in operation. Only in 2006 did the company formally apply for a registered trademark for “Google.” It was registered in 2012.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "ec8c2f7cd82c",
+              "question": "As with copyrights, trademarks do not have to be registered with the federal government, but doing so gives their owners all of the following additional rights EXCEPT for which one?",
+              "options": [
+                "The exclusive right to use the mark in their geographic area of business.",
+                "The ability to seek assistance from the U.S. Customs and Border Protection Service in preventing the importation of infringing foreign goods.",
+                "The exclusive right to use the mark nationwide.",
+                "The right to use the federal registration symbol ® instead of the ™ symbol."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "44e33d03868e",
+              "question": "Which of the following explains why a trademark owner may assign it to another?",
+              "options": [
+                "A business name change.",
+                "A bankruptcy proceeding.",
+                "As collateral for a loan.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89882",
+          "title": "Trademark Infringement",
+          "objectives": [
+            "Identify the factors involved in trademark infringement.",
+            "Understand the basis for determining similarity."
+          ],
+          "excerpt": "Before reading this section, please watch the overview video below covering similarity, market confusion, vicarious infringement, and getting back what’s yours.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "00a6bafb5822",
+              "question": "How does trademark infringement harm consumers?",
+              "options": [
+                "By confusing consumers about the source of goods or services.",
+                "By allowing others to “palm off” lower-quality knockoffs in place of the high-quality goods they are seeking to buy.",
+                "By damaging trust between consumers and providers of goods and services.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m89883",
+          "title": "Trademark Remedies",
+          "objectives": [
+            "Explain remedies for trademark infringement.",
+            "Discuss effects of infringement."
+          ],
+          "excerpt": "Remedies for trademark infringement are similar to those available to owners of other intellectual property, including the possibility of receiving monetary damages for lost profits and injunctive relief. But even more so than is the case with patent and copyright owners, trademark owners almost invariably insist on injunctive (e.g. prohibiting continued sales) to cure the infringement. That’s because when a trademark is infringed, the biggest loss to the owner is not necessarily revenue but the potential damage to the reputation of the brand in the minds of consumers.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "ce3c4d52215c",
+              "question": "Which of the following is true about trademark remedies?",
+              "options": [
+                "Damages can be significantly increased if trademark infringement is deemed willful.",
+                "Courts frequently use injunctions based on trademark law to stop the importation of products that once carried infringing marks even after those marks have been removed.",
+                "Federal trademark law also provides for punitive damages for trademark infringement."
+              ],
+              "correctIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e13b24f8f17",
+      "title": "Trade Secret Basics",
+      "sections": [
+        {
+          "id": "m89886",
+          "title": "Trade Secret Protection",
+          "objectives": [
+            "Define trade secrets.",
+            "Identify the advantages and disadvantages of protecting intellectual property through trade secrets."
+          ],
+          "excerpt": "There are both advantages and disadvantages to protecting intellectual property through the use of trade secret law. The decision of whether to use trade secret law as opposed to other legal means of protecting knowledge or information is governed primarily by the nature of the intellectual property to be protected.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "5e347a40245c",
+              "question": "Which of the following best describes a trade secret?",
+              "options": [
+                "Information that many people do not know about how a product like a smartphone is made.",
+                "Virtually any information that is of value as a result of not being generally known.",
+                "Any information relating to the finances of a publicly held company."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "6d7a2c674da5",
+              "question": "Trade secret theft or misappropriation costs the world’s richest 40 nations approximately how much of their gross domestic product, or GDP, each year?",
+              "options": [
+                "1 to 3 percent.",
+                "4 to 6 percent.",
+                "7 to 10 percent."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "fa1e8fb829fc",
+              "question": "What is one key advantage of trade secret protection versus patent protection?",
+              "options": [
+                "It protects the information to be kept secret indefinitely.",
+                "It prevents others from ever independently deriving the same information.",
+                "Both of the above are correct."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "43d2d710d47d",
+              "question": "What did the Supreme Court note in the case of Bonito Boats v. Thunder Craft Boats?",
+              "options": [
+                "One cannot legally misappropriate trade secrets.",
+                "Nobody is above the law, not even a trade secret owner.",
+                "The holder of a trade secret does not have protection against reverse engineering."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89887",
+          "title": "The Foundations of Trade Secrets Law",
+          "objectives": [
+            "Identify the roots of trade secret law in the United States.",
+            "Explain the purpose of the Uniform Trade Secrets Act."
+          ],
+          "excerpt": "Unlike patents and copyrights that are issued in accordance with federal law, trade secret protection until very recently emanated from state law. But on May 11, 2016, the federal Defend Trade Secrets Act (DTSA) was signed into law, thereby creating a federal cause of action for trade secret misappropriation that largely mirrors the current state of the law under the Uniform Trade Secrets Act (UTSA), which has been adopted by 48 states.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "3ca6845671f2",
+              "question": "In which country did trade secret law first originate in the early 1800s?",
+              "options": [
+                "France.",
+                "The United States.",
+                "England."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "af937e52ecb9",
+              "question": "What impact did the Uniform Trade Secrets Act (UTSA) of 1979 have on trade secret protection in the United States?",
+              "options": [
+                "It was the first trade secret law binding on every state.",
+                "It served as a model that was adopted by 48 of the 50 U.S. states.",
+                "It served as a model that was adopted by every state."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "eeb635666f7e",
+              "question": "Which of the following best describes the problem with the current lack of uniform federal protection of trade secrets?",
+              "options": [
+                "There is no real protection against misappropriation of trade secrets.",
+                "The protections against trade secret theft are very uneven.",
+                "A federal trade secret law would merely replicate state protections."
+              ],
+              "correctIndex": 1
+            }
+          ]
+        },
+        {
+          "id": "m89888",
+          "title": "Elements of a Trade Secret",
+          "objectives": [
+            "Identify the key criteria used to qualify as a trade secret.",
+            "Explain how ideas can be protected as trade secrets."
+          ],
+          "excerpt": "To qualify as a trade secret, the information in question must meet two essential criteria. First, the information must attain its value from the fact that it is not generally known.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "01f8e70ea223",
+              "question": "Which of the following could be considered a trade secret so long as reasonable steps had been taken to prevent its disclosure?",
+              "options": [
+                "Sales information.",
+                "Customer lists.",
+                "Manufacturing techniques.",
+                "All of the above."
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "8820930d3850",
+              "question": "Is information not known to the public considered to be a trade secret?",
+              "options": [
+                "Yes.",
+                "No.",
+                "It depends."
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m89889",
+          "title": "The Secrecy Requirement",
+          "objectives": [
+            "Explain the steps that businesses can take in order to protect trade secrets.",
+            "Describe how trade secrets can be accessed through passive and active disclosure."
+          ],
+          "excerpt": "Because the UTSA may be varied by any state, the level of secrecy required varies from state to state. For example, a version of the UTSA adopted by some states contains a provision that reduces the burden of secrecy placed on the owner of a trade secret. Specifically, this version of the UTSA provides that the existence of a trade secret is not negated merely because an employee or other person has acquired the trade secret without express or specific notice that it is a trade secret if, under all the circumstances, the employee or other person knows or has reason to know that the owner intends or expects the secrecy of the type of information comprising the trade secret to be maintained. Although this provision tips the scales in favor of trade secret protection, it should not be viewed as removing the affirmative obligation the UTSA places on one seeking protection of trade secrets. In both states that have and have not modified the UTSA in this manner, the measures taken to secure the information are key to finding whether the information will be protected as a trade secret.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "02866cc57e92",
+              "question": "To gain trade secret protection, what must the owner do with confidential information?",
+              "options": [
+                "Publicize it as widely as possible.",
+                "Not disclose it.",
+                "Take active steps to keep the information secret."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "2df24e5f6f9b",
+              "question": "What are the benefits of developing a written trade secret plan?",
+              "options": [
+                "It serves as a policy manual that prevents situations in which unwritten rules are followed and security procedures are ignored.",
+                "In the event of litigation, it can serve as proof that you took active steps to keep the information secret.",
+                "Both of these."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "f13040e4cc6e",
+              "question": "How should companies handle written trade secrets?",
+              "options": [
+                "Shred them.",
+                "Mark them “secret” or “confidential,” among other measures taken.",
+                "Never store them on a computer."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "f90cf182d7e7",
+              "question": "Which of these is an example of “passive disclosure” of a trade secret?",
+              "options": [
+                "Leaving confidential documents lying around for anyone to see.",
+                "Inadvertently disseminating information at trade shows or conferences.",
+                "Disclosing confidential information in press releases, newspaper articles, or marketing collateral."
+              ],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "m89890",
+          "title": "Misappropriation of Trade Secrets",
+          "objectives": [
+            "Describe the differences between the misappropriation of a trade secret through improper means and disclosure without consent.",
+            "Explain how trade secret owners use direct evidence and circumstantial evidence to prove that a misappropriation of trade secrets has occurred."
+          ],
+          "excerpt": "The UTSA’s definition of misappropriation is rather broad. The protection granted to trade secret owners under the UTSA is further expanded by prohibiting not only the actual, but also the threatened, misappropriation of trade secrets. The distinction between these two types of misappropriation is basically one of timing. The UTSA prohibits the actual disclosure of trade secrets and provides remedies for those whose trade secrets have already been misappropriated. A more difficult question arises, however, with respect to a trade secret owner’s rights prior to the actual misappropriation of trade secrets. To address a trade secret owner’s legitimate concerns that misappropriation may occur in the future, the UTSA prohibits “threatened” misappropriation.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "f41644454d29",
+              "question": "Which of the following is NOT an example of misappropriation of a trade secret?",
+              "options": [
+                "Acquisition of a trade secret through improper means.",
+                "Deliberate disclosure of a trade secret by the trade secret owner.",
+                "Disclosure of a trade secret without consent."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "c5354b792f97",
+              "question": "The UTSA not only prohibits the actual disclosure or use of a trade secret, it also protects against the “threatened” disclosure of trade secrets. When might a court intervene to stop a “threatened” disclosure before the actual disclosure takes place?",
+              "options": [
+                "An employee goes to work for another company in a different industry.",
+                "An employee caught embezzling is fired and the employer believes the same lack of morals will lead to the fired employee disclosing trade secrets.",
+                "An employee goes to work for an arch competitor in a comparable job position."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "24928911df91",
+              "question": "The burden of proof in a threatened trade secret misappropriation case lies with whom?",
+              "options": [
+                "The trade secret owner.",
+                "The former employee who leaves to go work for a competitor.",
+                "The competitor, who must prove he did no wrong by hiring the ex-employee."
+              ],
+              "correctIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "instruments": {
+    "id": "physics-m54331-dd29442deca6",
+    "question": "Which feature of the instrument changes the sound you hear?"
+  },
+  "genres": {
+    "id": "psychology-2e-m82192-9327b46b590a",
+    "question": "Which features can two listeners check, and which depend on how each listener perceives them?"
+  },
+  "music": {
+    "id": "psychology-2e-m82192-9327b46b590a",
+    "question": "Which features can two listeners check, and which depend on how each listener perceives them?"
+  },
+  "music-theory": {
+    "id": "psychology-2e-m82192-9327b46b590a",
+    "question": "Which features can two listeners check, and which depend on how each listener perceives them?"
+  },
+  "art": {
+    "id": "psychology-2e-m82192-9327b46b590a",
+    "question": "Which visible details shape how someone perceives the work?"
+  },
+  "design": {
+    "id": "psychology-2e-m82192-9327b46b590a",
+    "question": "Which visible details shape how someone perceives the work?"
+  },
+  "architecture": {
+    "id": "oewn-06014015-n",
+    "question": "Which geometric feature would you measure or draw to describe this structure?"
+  },
+  "dance": {
+    "id": "physics-m54108-dcd2d24e4ae9",
+    "question": "Choose one movement. How would you describe the change in position?"
+  },
+  "athletics": {
+    "id": "physics-m54108-dcd2d24e4ae9",
+    "question": "Choose one movement. How would you describe the change in position?"
+  },
+  "craft": {
+    "id": "chemistry-2e-m68670-abd07b15fda1",
+    "question": "Which physical property of a material matters to its use here?"
+  },
+  "textiles": {
+    "id": "chemistry-2e-m68670-abd07b15fda1",
+    "question": "Which physical property of a material matters to its use here?"
+  },
+  "literature": {
+    "id": "psychology-2e-m82206-a4ef304ba42a",
+    "question": "Which choices of words or sound help communicate the intended effect?"
+  },
+  "linguistics": {
+    "id": "psychology-2e-m82206-a4ef304ba42a",
+    "question": "How does this feature of language affect what a listener understands?"
+  },
+  "pedagogy": {
+    "id": "psychology-2e-m82213-c064fbca9d9d",
+    "question": "What would be a fair way to check what someone remembers a week later?"
+  },
+  "education": {
+    "id": "psychology-2e-m82213-c064fbca9d9d",
+    "question": "What would be a fair way to check what someone remembers a week later?"
+  },
+  "meteorology": {
+    "id": "biology-2e-m66419-10db699812d0",
+    "question": "How might long-term weather patterns affect an example of this?"
+  },
+  "hydrology": {
+    "id": "biology-2e-m66419-10db699812d0",
+    "question": "How might long-term weather patterns affect an example of this?"
+  },
+  "geology": {
+    "id": "biology-2e-m66701-570dd38dc5ba",
+    "question": "How might the local geology shape a habitat?"
+  },
+  "farming": {
+    "id": "biology-2e-m66701-570dd38dc5ba",
+    "question": "What local ecological conditions could change the result?"
+  },
+  "food": {
+    "id": "introduction-anthropology-m00019-e927e9b3889c",
+    "question": "What could an example tell you about the food practices of a community?"
+  },
+  "everyday": {
+    "id": "introduction-anthropology-m00019-e927e9b3889c",
+    "question": "What can this object tell you about the lives of its users?"
+  },
+  "electrical": {
+    "id": "physics-m54446-bd20d7f1ba7a",
+    "question": "How would you distinguish the rate of energy transfer from the total transferred?"
+  },
+  "grid": {
+    "id": "physics-m54446-bd20d7f1ba7a",
+    "question": "How would you distinguish the rate of energy transfer from the total transferred?"
+  },
+  "energy-systems": {
+    "id": "physics-m54271-381cfb6e1e42",
+    "question": "What form of energy is being measured, moved, used or accounted for here?"
+  },
+  "renewables": {
+    "id": "physics-m54271-381cfb6e1e42",
+    "question": "What form of energy is being measured, moved, used or accounted for here?"
+  },
+  "energy-economics": {
+    "id": "principles-economics-3e-m63601-683b531f41ec",
+    "question": "Which price or cost would matter in a practical example, and to whom?"
+  },
+  "environment": {
+    "id": "biology-2e-m66419-2c4e580c1d49",
+    "question": "What evidence would you need before linking this topic to changes in the atmosphere?"
+  },
+  "fossil-energy": {
+    "id": "biology-2e-m66419-2c4e580c1d49",
+    "question": "What evidence would you need before linking this topic to changes in the atmosphere?"
+  },
+  "end-use": {
+    "id": "physics-m54287-5a2a0ed9aa3a",
+    "question": "Would heat transfer matter in this example? Explain the boundary of the system."
+  },
+  "machines": {
+    "id": "physics-m54135-32500d7500ce",
+    "question": "Which pushes or pulls would help explain how this works?"
+  },
+  "engineering": {
+    "id": "physics-m54135-32500d7500ce",
+    "question": "Which pushes or pulls would help explain how this works?"
+  },
+  "measurement": {
+    "id": "prealgebra-2e-m81245-69ea741e98fd",
+    "question": "How would a difference between two readings be interpreted?"
+  },
+  "programming": {
+    "id": "psychology-2e-m82207-b1eb2ec8ac9f",
+    "question": "Where would this feature fit in a step-by-step solution to a problem?"
+  },
+  "computer-hardware": {
+    "id": "psychology-2e-m82207-b1eb2ec8ac9f",
+    "question": "Where would this feature fit in a step-by-step solution to a problem?"
+  },
+  "software": {
+    "id": "psychology-2e-m82207-b1eb2ec8ac9f",
+    "question": "Where would this feature fit in a step-by-step solution to a problem?"
+  },
+  "history": {
+    "id": "introduction-sociology-3e-m90142-f1947f79fdfb",
+    "question": "What cultural practice or expectation shaped this event or idea?"
+  },
+  "world-history": {
+    "id": "introduction-sociology-3e-m90142-f1947f79fdfb",
+    "question": "What cultural practice or expectation shaped this event or idea?"
+  },
+  "modern-history": {
+    "id": "introduction-sociology-3e-m90142-f1947f79fdfb",
+    "question": "What cultural practice or expectation shaped this event or idea?"
+  },
+  "ancient-history": {
+    "id": "introduction-sociology-3e-m90142-f1947f79fdfb",
+    "question": "What cultural practice or expectation shaped this event or idea?"
+  },
+  "american-history": {
+    "id": "introduction-sociology-3e-m90142-f1947f79fdfb",
+    "question": "What cultural practice or expectation shaped this event or idea?"
+  },
+  "sociology": {
+    "id": "world-history-volume-1-m00104-f1947f79fdfb",
+    "question": "How might the historical setting change the meaning of this concept?"
+  },
+  "anthropology": {
+    "id": "world-history-volume-1-m00104-f1947f79fdfb",
+    "question": "How might the historical setting change the meaning of this concept?"
+  },
+  "business": {
+    "id": "principles-economics-3e-m63594-1b7bbb8854d4",
+    "question": "What alternative would someone give up when making a decision about this?"
+  },
+  "leadership": {
+    "id": "principles-economics-3e-m63594-1b7bbb8854d4",
+    "question": "What alternative would someone give up when making a decision about this?"
+  },
+  "enterprise": {
+    "id": "principles-economics-3e-m63594-1b7bbb8854d4",
+    "question": "What alternative would someone give up when making a decision about this?"
+  },
+  "marketing": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "Whose responses would you sample to test a marketing assumption here?"
+  },
+  "politics": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "If a survey reported public views on this topic, whose opinions might the sample miss?"
+  },
+  "government": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "If a survey reported public views on this topic, whose opinions might the sample miss?"
+  },
+  "mental-health": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "Which population would you sample before generalizing a finding about this topic?"
+  },
+  "psychology": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "Which population would you sample before generalizing a finding about this topic?"
+  },
+  "social-psychology": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "Which population would you sample before generalizing a finding about this topic?"
+  },
+  "development": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "Which population would you sample before generalizing a finding about this topic?"
+  },
+  "cognition": {
+    "id": "introductory-statistics-2e-m46909-95a2f1edb08a",
+    "question": "Which population would you sample before generalizing a finding about this topic?"
+  },
+  "economics": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "finance": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "portfolio": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "microeconomics": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "macroeconomics": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "trade": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "corporate-finance": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "accounting": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "personal-finance": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Which quantities need a common time frame or denominator for a fair comparison?"
+  },
+  "logic": {
+    "id": "psychology-2e-m82215-fa4824e83746",
+    "question": "Where could an unexamined assumption influence a conclusion?"
+  },
+  "philosophy": {
+    "id": "psychology-2e-m82215-fa4824e83746",
+    "question": "Where could an unexamined assumption influence a conclusion?"
+  },
+  "epistemology": {
+    "id": "psychology-2e-m82215-fa4824e83746",
+    "question": "Where could an unexamined assumption influence a conclusion?"
+  },
+  "ethics": {
+    "id": "psychology-2e-m82215-fa4824e83746",
+    "question": "Where could an unexamined assumption influence a conclusion?"
+  },
+  "business-ethics": {
+    "id": "psychology-2e-m82215-fa4824e83746",
+    "question": "Where could an unexamined assumption influence a conclusion?"
+  },
+  "evolution": {
+    "id": "biology-2e-m66419-10db699812d0",
+    "question": "Which features of the environment could affect this example over time?"
+  },
+  "animal": {
+    "id": "biology-2e-m66419-10db699812d0",
+    "question": "Which features of the environment could affect this example over time?"
+  },
+  "botany": {
+    "id": "biology-2e-m66419-10db699812d0",
+    "question": "Which features of the environment could affect this example over time?"
+  },
+  "photosynthesis": {
+    "id": "biology-2e-m66419-10db699812d0",
+    "question": "Which features of the environment could affect this example over time?"
+  },
+  "religion": {
+    "id": "introduction-sociology-3e-m90142-f1947f79fdfb",
+    "question": "What additional cultural context would help explain this example?"
+  },
+  "space": {
+    "id": "oewn-11494354-n",
+    "question": "How could measurements of light provide evidence about this?"
+  },
+  "stars": {
+    "id": "oewn-11494354-n",
+    "question": "How could measurements of light provide evidence about this?"
+  },
+  "planetary": {
+    "id": "oewn-11494354-n",
+    "question": "How could measurements of light provide evidence about this?"
+  },
+  "cosmology": {
+    "id": "oewn-11494354-n",
+    "question": "How could measurements of light provide evidence about this?"
+  },
+  "observing": {
+    "id": "oewn-11494354-n",
+    "question": "How could measurements of light provide evidence about this?"
+  },
+  "ecology": {
+    "id": "oewn-11545095-n",
+    "question": "How could short-term weather influence the observations in a field study?"
+  },
+  "media": {
+    "id": "introduction-anthropology-m00037-d4e16994df90",
+    "question": "Who sends the message, who receives it and what constrains the channel?"
+  },
+  "chemistry": {
+    "id": "physics-m54271-381cfb6e1e42",
+    "question": "Which energy changes would you look for in a physical example?"
+  },
+  "chemical-structure": {
+    "id": "physics-m54271-381cfb6e1e42",
+    "question": "Which energy changes would you look for in a physical example?"
+  },
+  "solutions": {
+    "id": "physics-m54271-381cfb6e1e42",
+    "question": "Which energy changes would you look for in a physical example?"
+  },
+  "physical-chemistry": {
+    "id": "physics-m54271-381cfb6e1e42",
+    "question": "Which energy changes would you look for in a physical example?"
+  },
+  "electromagnetism": {
+    "id": "eia-abbd64e0f7c2",
+    "question": "How could you apply this idea to an electrical supply problem?"
+  },
+  "thermal": {
+    "id": "eia-41e9655a6ad7",
+    "question": "Which energy inputs and outputs would matter to someone measuring this process?"
+  },
+  "modern-physics": {
+    "id": "principles-economics-3e-m63582-9372c470eead",
+    "question": "How could a simplified model help in physics and economics, and what would each leave out?"
+  },
+  "functions": {
+    "id": "introduction-business-m67765-8db76e93a029",
+    "question": "Could you illustrate this mathematical idea with a financial comparison?"
+  },
+  "algebra": {
+    "id": "introduction-business-m67765-8db76e93a029",
+    "question": "Could you illustrate this mathematical idea with a financial comparison?"
+  },
+  "arithmetic": {
+    "id": "introduction-business-m67765-8db76e93a029",
+    "question": "Could you illustrate this mathematical idea with a financial comparison?"
+  },
+  "math": {
+    "id": "introduction-business-m67765-8db76e93a029",
+    "question": "Could you illustrate this mathematical idea with a financial comparison?"
+  },
+  "discrete": {
+    "id": "introduction-business-m67765-8db76e93a029",
+    "question": "Could you illustrate this mathematical idea with a financial comparison?"
+  },
+  "geometry": {
+    "id": "oewn-03183448-n",
+    "question": "Where might this shape or relationship constrain a designer?"
+  },
+  "statistics": {
+    "id": "psychology-2e-m82168-af2bdbe1aa9b",
+    "question": "How would this idea affect your interpretation of a sample in psychology?"
+  },
+  "probability": {
+    "id": "psychology-2e-m82168-af2bdbe1aa9b",
+    "question": "How would this idea affect your interpretation of a sample in psychology?"
+  },
+  "descriptive": {
+    "id": "psychology-2e-m82168-af2bdbe1aa9b",
+    "question": "How would this idea affect your interpretation of a sample in psychology?"
+  },
+  "inference": {
+    "id": "psychology-2e-m82168-af2bdbe1aa9b",
+    "question": "How would this idea affect your interpretation of a sample in psychology?"
+  },
+  "physics": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Would a rate help express this idea? Identify the quantities and their units."
+  },
+  "waves": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Would a rate help express this idea? Identify the quantities and their units."
+  },
+  "mechanics": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Would a rate help express this idea? Identify the quantities and their units."
+  },
+  "optics": {
+    "id": "prealgebra-2e-m81303-c549779d79e5",
+    "question": "Would a rate help express this idea? Identify the quantities and their units."
+  }
+}

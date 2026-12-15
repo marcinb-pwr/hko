@@ -1,0 +1,170 @@
+[
+  {
+    "entries": [
+      "astronomy-2e-m59777-d4e3fc7b0477",
+      "oewn-11484542-n"
+    ],
+    "question": "If two rocks are far from Earth, do they still attract each other? Which part of each definition supports your answer?",
+    "answer": "Yes. Both descriptions concern mutual attraction between masses. Falling toward Earth is one familiar case."
+  },
+  {
+    "entries": [
+      "psychology-2e-m82207-b1eb2ec8ac9f",
+      "oewn-05855965-n"
+    ],
+    "question": "Which is closer to an algorithm, “sort the names somehow” or “repeatedly move the alphabetically first remaining name into the output”?",
+    "answer": "The second specifies a repeatable rule. The first names a desired result but leaves the procedure open."
+  },
+  {
+    "entries": [
+      "psychology-2e-m82213-c064fbca9d9d",
+      "oewn-03749767-n"
+    ],
+    "question": "Why would buying another memory module fail to explain how someone recalls a childhood event?",
+    "answer": "One source describes computer hardware. The other concerns the mental processes of encoding, retaining and retrieving information."
+  },
+  {
+    "entries": [
+      "physics-m54446-bd20d7f1ba7a",
+      "eia-abbd64e0f7c2"
+    ],
+    "question": "Two lamps transfer the same energy. One takes half as long. How do their average powers compare?",
+    "answer": "Power measures transfer per unit time. With equal energy the faster lamp has twice the average power."
+  },
+  {
+    "entries": [
+      "introductory-statistics-2e-m46928-daab7c435134",
+      "eia-19f46f5a7bfc"
+    ],
+    "question": "The measurements arrive as 8, 2, 20, 3, 5. Is 20 the median because it arrived third?",
+    "answer": "Sort the measurements first. The middle of 2, 3, 5, 8, 20 is 5."
+  },
+  {
+    "entries": [
+      "prealgebra-2e-m81302-e642b12901a6",
+      "oewn-06874680-n"
+    ],
+    "question": "A musician mentions a mode while a statistician lists 2, 2, 3. What differs about the questions they are asking?",
+    "answer": "The musician is referring to an arrangement of pitches. The statistician wants the value with highest frequency, which is 2."
+  },
+  {
+    "entries": [
+      "prealgebra-2e-m81332-42dc5d1744b5",
+      "oewn-13902604-n"
+    ],
+    "question": "Can a triangle with side lengths 4, 4 and 5 be a regular three-sided polygon?",
+    "answer": "No. Three equal sides are required. The third side differs in length."
+  },
+  {
+    "entries": [
+      "physics-m54410-0380db97ec50",
+      "eia-9a8907fa54a4"
+    ],
+    "question": "A copper sheet carries charge easily. Which definition directly covers it even when it is not a wire, cable or bus bar?",
+    "answer": "The physics definition describes any material that allows charge to move easily. The energy glossary focuses on equipment used to carry current."
+  },
+  {
+    "entries": [
+      "university-physics-volume-1-m58308-a055e89869bd",
+      "eia-70511f715b19"
+    ],
+    "question": "For the same object at everyday speeds, what happens to kinetic energy if speed triples?",
+    "answer": "The speed is squared. At fixed mass the kinetic energy increases by a factor of nine."
+  },
+  {
+    "entries": [
+      "world-history-volume-1-m00107-343ccdf39358",
+      "oewn-11505141-n"
+    ],
+    "question": "What makes the South Asian monsoon a regional example of a broader atmospheric pattern?",
+    "answer": "The history text describes South Asian winds and rain. The general definition covers winds that change direction with the seasons in any region."
+  },
+  {
+    "entries": [
+      "biology-2e-m66419-e5e72beb4e3c",
+      "oewn-11545095-n"
+    ],
+    "question": "Can a report of today’s temperature, wind and rain describe the climate of a city on its own?",
+    "answer": "It describes atmospheric conditions over a short period. Climate requires observations over a much longer interval."
+  },
+  {
+    "entries": [
+      "astronomy-2e-m59763-25d3e422e9a0",
+      "oewn-11548676-n"
+    ],
+    "question": "Hold up one finger and alternate which eye you close. What plays the role of the two eyes when astronomers measure annual parallax?",
+    "answer": "Two positions of Earth along its orbit provide different viewpoints. The apparent shift against a distant background is the common feature."
+  },
+  {
+    "entries": [
+      "introduction-business-m67639-d23be8d11414",
+      "eia-8b415b037863"
+    ],
+    "question": "A shop earns 700 in revenue and incurs 520 in total costs for the same period. What is its profit?",
+    "answer": "Subtract the costs from the revenue. Both definitions point to the 180 remaining."
+  },
+  {
+    "entries": [
+      "university-physics-volume-2-m58387-5a2a0ed9aa3a",
+      "oewn-11486442-n"
+    ],
+    "question": "What must drive an energy transfer for both sources to call it heat?",
+    "answer": "A temperature difference. Describing an object as having energy does not establish that heat is being transferred."
+  },
+  {
+    "entries": [
+      "university-physics-volume-2-m58430-01112e706d9e",
+      "eia-3bee108598c3"
+    ],
+    "question": "A charge of two coulombs gains six joules of potential energy. What is the magnitude of the potential difference?",
+    "answer": "Voltage is energy change per unit charge. Six joules divided by two coulombs gives three volts."
+  },
+  {
+    "entries": [
+      "physics-m54271-07d715edb696",
+      "oewn-11473433-n"
+    ],
+    "question": "One motor does 60 joules of work in three seconds and another does 80 in eight. Which delivers more average power?",
+    "answer": "The first delivers 20 watts and the second 10 watts. Compare work per second."
+  },
+  {
+    "entries": [
+      "astronomy-2e-m59799-61b27e15e6ab",
+      "oewn-11533612-n"
+    ],
+    "question": "A passing siren changes pitch. What makes that relevant when studying a shift in the light from a star?",
+    "answer": "Both are waves whose observed frequency can change with relative motion along the line of sight. Light and sound travel differently, so their quantitative formulas can differ."
+  },
+  {
+    "entries": [
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "oewn-13806028-n"
+    ],
+    "question": "A rule assigns the input 2 both 5 and 7. Could it be a function with a single numerical output?",
+    "answer": "No. A function assigns exactly one output to each input. Several different inputs can still share one output."
+  },
+  {
+    "entries": [
+      "lifespan-development-m00011-93b8edb0066d",
+      "oewn-06186038-n"
+    ],
+    "question": "What changes between “Dogs chase cats” and “Cats chase dogs” even though the same words appear?",
+    "answer": "Word order changes which noun functions as the subject and which as the object. Syntax concerns the rules and structure of those arrangements."
+  },
+  {
+    "entries": [
+      "principles-finance-m00042-8db76e93a029",
+      "eia-4c9c5e635173"
+    ],
+    "question": "A business has 120 in current assets and 80 in current liabilities. What does its current ratio tell you?",
+    "answer": "The ratio is 1.5. The business reports 1.50 of current assets per unit of current liabilities. The timing of cash receipts still matters."
+  },
+  {
+    "entries": [
+      "eia-6e221942c9e4",
+      "oewn-11530115-n"
+    ],
+    "question": "Can a solar water heater and a photovoltaic panel both use solar energy even though only one supplies electricity?",
+    "answer": "Yes. Sunlight can become useful heat in a water heater or electrical energy in a photovoltaic panel."
+  }
+]

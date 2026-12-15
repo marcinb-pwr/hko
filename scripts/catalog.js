@@ -6,7 +6,9 @@ const Books=require('../lib/books');
 const {load}=require('../hko');
 const db=load();
 const write=(name,lines)=>fs.writeFileSync(path.join(__dirname,'..','docs',name),lines.join('\n')+'\n');
-const {counts,books}=db.reference;
+const {counts,books,concepts}=db.reference;
+const stats=concepts.counts;
+fs.writeFileSync(path.join(__dirname,'..','data','concepts.jsonl'),concepts.directory());
 const sources=[
   '# Library sources and attribution','',
   'Selected material from **OpenStax, Rice University and the credited authors of each book**. '+
@@ -29,12 +31,25 @@ sources.push('| **Total** | '+[counts.chapters,counts.sections,counts.concepts,c
   '## Reproduce the selection','',
   'Use [the lock file](../scripts/books.lock.json) to check out each repository at its recorded commit. Put the files under a local source directory with the prefix openstax/osbooks- removed from each folder name. The two history volumes share one checkout. For example, the astronomy collection should be at SOURCE_DIR/astronomy/collections/astronomy-2e.collection.xml.','',
   '```sh','python3 scripts/import_books.py SOURCE_DIR regenerated.local.books',
-  'diff -qr data/books regenerated.local.books','node scripts/catalog.js','node --test','```','',
+  'diff -qr data/books regenerated.local.books','npm run refresh','node --test','```','',
   'Use Python 3.10+ and Node 20+. The importer reads local XML and checks both the repository license header and the collection license. Verify the commit of each checkout separately. Never silently refresh to a new license or overwrite a reviewed source. The program has no network dependency.');
+sources.push('','## Additional references','',
+  'The [supplemental records](../data/references/) use a separate [schema](../schema/reference.schema.json). Each definition links back to a source entry. The authors and organizations listed below have not reviewed or endorsed HKO.','');
+for (const r of concepts.references) {
+  sources.push('### '+r.title,'',r.credit+' '+r.entries.length+' definitions. [Original]('+r.source+') · [Reuse terms]('+r.licenseUrl+').','');
+}
+sources.push('Open English Wordnet is a lexical reference. The broader-term links are its direct hypernyms, filtered to selected noun families. Cite John P. McCrae, Alexandre Rademaker, Francis Bond, Ewa Rudnicka and Christiane Fellbaum, [English WordNet 2019](https://aclanthology.org/2019.gwc-1.31/). The 2026 distribution supplies the senses here. The selection preserves up to three alternate names per entry. See the [original license and attribution](https://github.com/globalwordnet/english-wordnet).','',
+  'The energy glossary has US-specific definitions, including regulatory and historical ones. The selected paragraphs retain the original wording, with markup removed and whitespace normalized. Material with external links and incomplete entries is excluded. The source does not give a single publication date for these entries.','',
+  'The [importer](../scripts/import_references.py) expects the Wordnet XML gzip download saved as SOURCE_DIR/oewn.xml.gz and the 26 [EIA glossary pages](https://www.eia.gov/tools/glossary/index.php?id=A) with the id parameter from A to Z saved under SOURCE_DIR/eia/A.html through Z.html. The [source lock](../scripts/references.lock.json) pins the raw SHA-256 digests. A changed live page requires inspection before refreshing its recorded hash. All study features work using the committed records without fetching any pages.','',
+  '```sh','python3 -B scripts/import_references.py SOURCE_DIR regenerated.local.references','diff -qr data/references regenerated.local.references','npm run refresh','node --test','```');
 write('SOURCES.md',sources);
+const graph=db.reference.graph.counts, basis=graph.byBasis;
 const lines=['# Coverage by field','',
-  'Counts roll up to each parent. A zero is an explicit gap. The book counts refer to source text, the skill counts to authored tasks. A skill can support several paths. Goal counts overlap across fields.','',
-  '| Domain | Sections | Definitions | Skills | Paths using a skill |','|---|---:|---:|---:|---:|'];
+  'The [concept directory](../data/concepts.jsonl) groups '+stats.definitions+' source definitions into '+stats.labels+' distinct normalized labels from '+stats.sources+' sources. '+stats.multiSource+' labels occur in multiple sources, including '+stats.multiProvider+' across publishers. A shared spelling can hide different meanings. These counts do not measure independent confirmation.','',
+  'The [graph](../data/graph/) contains '+graph.links+' directed links. '+graph.crossField+' go between different field IDs, including '+graph.crossFamily+' crossing top-level families. '+graph.crossFieldNodes+' definitions have at least one link to another field. The links include '+graph.byKind.requires+' mapped prerequisite edges and '+graph.byKind.application+' cross-field exercises. A source and target pair is counted once per direction.','',
+  '**Depth coverage** · '+basis.foundation+' scoped foundations, '+basis.mapped+' other mapped definitions, '+basis.estimate+' estimates, '+basis.minimum+' provisional lower bounds and '+basis.unknown+' unknown. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).','',
+  'There are '+stats.broader+' explicit broader-term links. Counts below include descendants. Terms may occur in multiple domains. Skills and paths count authored curricula only. A zero indicates a gap.','',
+  '| Domain | Book sections | All definitions | Distinct labels | Skills | Paths using a skill |','|---|---:|---:|---:|---:|---:|'];
 const goalSkills=[...db.goals.keys()].map(id=>new Set(require('../lib/core').plan(db,[{id,level:5}]).steps.map(s=>s.skill.id)));
 function visit(d,depth) {
   const below=id=>{
@@ -42,10 +57,11 @@ function visit(d,depth) {
     return false;
   };
   const sections=[...db.reference.sections.values()].filter(r=>below(r.domain));
-  const terms=sections.reduce((n,r)=>n+r.section.concepts.length,0);
+  const records=[...concepts.byId.values()].filter(r=>below(r.domain));
+  const terms=new Set(records.map(r=>require('../lib/core').normalize(r.term))).size;
   const skills=[...db.skills.values()].filter(s=>below(s.domain));
   const paths=goalSkills.filter(g=>skills.some(s=>g.has(s.id)));
-  lines.push('| '+(depth?'↳ '.repeat(depth)+d.label:'**'+d.label+'**')+' | '+[sections.length,terms,skills.length,paths.length].join(' | ')+' |');
+  lines.push('| '+(depth?'↳ '.repeat(depth)+d.label:'**'+d.label+'**')+' | '+[sections.length,records.length,terms,skills.length,paths.length].join(' | ')+' |');
   for(const child of children(d.id))visit(child,depth+1);
 }
 function children(parent){return [...db.domains.values()].filter(d=>d.parent===parent).sort((a,b)=>a.label.localeCompare(b.label,'en'));}

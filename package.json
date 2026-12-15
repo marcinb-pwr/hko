@@ -8,6 +8,7 @@
   "scripts": {
     "test": "node --test",
     "validate": "node hko.js validate",
-    "build": "node hko.js build"
+    "build": "node hko.js build",
+    "refresh": "node scripts/connect.js && node scripts/catalog.js && node hko.js build && node scripts/atlas.js"
   }
 }

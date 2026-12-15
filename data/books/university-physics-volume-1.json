@@ -1,0 +1,2908 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-university-physics-bundle",
+  "commit": "9364cbc32511afea3d4695e70a88687ffc1a3696",
+  "date": "2024-12-02",
+  "slug": "university-physics-volume-1",
+  "domain": "physics",
+  "title": "University Physics Volume 1",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m62204",
+  "chapters": [
+    {
+      "id": "51fe3c6cfa56",
+      "title": "Units and Measurement",
+      "sections": [
+        {
+          "id": "m58269",
+          "title": "The Scope and Scale of Physics",
+          "objectives": [
+            "Describe the scope of physics.",
+            "Calculate the order of magnitude of a quantity.",
+            "Compare measurable length, mass, and timescales quantitatively.",
+            "Describe the relationships among models, theories, and laws."
+          ],
+          "excerpt": "Physics is devoted to the understanding of all natural phenomena. In physics, we try to understand physical phenomena at all scales—from the world of subatomic particles to the entire universe. Despite the breadth of the subject, the various subfields of physics share a common core. The same basic training in physics will prepare you to work in any area of physics and the related areas of science and engineering. In this section, we investigate the scope of physics; the scales of length, mass, and time over which the laws of physics have been shown to be applicable; and the process by which science in general, and physics in particular, operates.",
+          "concepts": [
+            {
+              "id": "8f1f74adf658",
+              "term": "law",
+              "definition": "description, using concise language or a mathematical formula, of a generalized pattern in nature supported by scientific evidence and repeated experiments"
+            },
+            {
+              "id": "9372c470eead",
+              "term": "model",
+              "definition": "representation of something often too difficult (or impossible) to display directly"
+            },
+            {
+              "id": "43d84ded534e",
+              "term": "order of magnitude",
+              "definition": "the size of a quantity as it relates to a power of 10"
+            },
+            {
+              "id": "742b27454919",
+              "term": "physics",
+              "definition": "science concerned with describing the interactions of energy, matter, space, and time; especially interested in what fundamental mechanisms underlie every phenomenon"
+            },
+            {
+              "id": "f4397b4805e0",
+              "term": "theory",
+              "definition": "testable explanation for patterns in nature supported by scientific evidence and verified multiple times by various groups of researchers"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58270",
+          "title": "Units and Standards",
+          "objectives": [
+            "Describe how SI base units are defined.",
+            "Describe how derived units are created from base units.",
+            "Express quantities given in SI units using metric prefixes."
+          ],
+          "excerpt": "As we saw previously, the range of objects and phenomena studied in physics is immense. From the incredibly short lifetime of a nucleus to the age of Earth, from the tiny sizes of subnuclear particles to the vast distance to the edges of the known universe, from the force exerted by a jumping flea to the force between Earth and the Sun, there are enough factors of 10 to challenge the imagination of even the most experienced scientist. Giving numerical values for physical quantities and equations for physical principles allows us to understand nature much more deeply than qualitative descriptions alone. To comprehend these vast ranges, we must also have accepted units in which to express them. We shall find that even in the potentially mundane discussion of meters, kilograms, and seconds, a profound simplicity of nature appears: all physical quantities can be expressed as combinations of only seven base physical units.",
+          "concepts": [
+            {
+              "id": "bf158ceabc43",
+              "term": "base quantity",
+              "definition": "physical quantity chosen by convention and practical considerations such that all other physical quantities can be expressed as algebraic combinations of them"
+            },
+            {
+              "id": "0bb304da28b2",
+              "term": "base unit",
+              "definition": "standard for expressing the measurement of a base quantity within a particular system of units; defined by a particular procedure used to measure the corresponding base quantity"
+            },
+            {
+              "id": "3c730cc641c5",
+              "term": "derived quantity",
+              "definition": "physical quantity defined using algebraic combinations of base quantities"
+            },
+            {
+              "id": "6529258505e1",
+              "term": "derived units",
+              "definition": "units that can be calculated using algebraic combinations of the fundamental units"
+            },
+            {
+              "id": "aa02b13e2416",
+              "term": "English units",
+              "definition": "system of measurement used in the United States; includes units of measure such as feet, gallons, and pounds"
+            },
+            {
+              "id": "16db10b28489",
+              "term": "kilogram",
+              "definition": "SI unit for mass, abbreviated kg"
+            },
+            {
+              "id": "5eff322a1bd4",
+              "term": "meter",
+              "definition": "SI unit for length, abbreviated m"
+            },
+            {
+              "id": "c1124f968683",
+              "term": "metric system",
+              "definition": "system in which values can be calculated in factors of 10"
+            },
+            {
+              "id": "2816d9a868f8",
+              "term": "physical quantity",
+              "definition": "characteristic or property of an object that can be measured or calculated from other measurements"
+            },
+            {
+              "id": "16367aacb67a",
+              "term": "second",
+              "definition": "the SI unit for time, abbreviated s"
+            },
+            {
+              "id": "ecb4a42bc15e",
+              "term": "SI units",
+              "definition": "the international system of units that scientists in most countries have agreed to use; includes units such as meters, liters, and grams"
+            },
+            {
+              "id": "c981a30c0e7b",
+              "term": "units",
+              "definition": "standards used for expressing and comparing measurements"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58271",
+          "title": "Unit Conversion",
+          "objectives": [
+            "Use conversion factors to express the value of a given quantity in different units."
+          ],
+          "concepts": [
+            {
+              "id": "051ffcab1681",
+              "term": "conversion factor",
+              "definition": "a ratio that expresses how many of one unit are equal to another unit"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58272",
+          "title": "Dimensional Analysis",
+          "objectives": [
+            "Find the dimensions of a mathematical expression involving physical quantities.",
+            "Determine whether an equation involving physical quantities is dimensionally consistent."
+          ],
+          "excerpt": "If either of these rules is violated, an equation is not dimensionally consistent and cannot possibly be a correct statement of physical law. This simple fact can be used to check for typos or algebra mistakes, to help remember the various laws of physics, and even to suggest the form that new laws of physics might take. This last use of dimensions is beyond the scope of this text, but is something you may learn later in your academic career.",
+          "concepts": [
+            {
+              "id": "6fa7e30776ae",
+              "term": "dimensionally consistent",
+              "definition": "equation in which every term has the same dimensions and the arguments of any mathematical functions appearing in the equation are dimensionless"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58273",
+          "title": "Estimates and Fermi Calculations",
+          "objectives": [
+            "Estimate the values of physical quantities."
+          ],
+          "excerpt": "How many piano tuners are there in New York City? How many leaves are on that tree? If you are studying photosynthesis or thinking of writing a smartphone app for piano tuners, then the answers to these questions might be of great interest to you. Otherwise, you probably couldn’t care less what the answers are. However, these are exactly the sorts of estimation problems that people in various tech industries have been asking potential employees to evaluate their quantitative reasoning skills. If building physical intuition and evaluating quantitative claims do not seem like sufficient reasons for you to practice estimation problems, how about the fact that being good at them just might land you a high-paying job?",
+          "concepts": [
+            {
+              "id": "b6dfe33841f2",
+              "term": "estimation",
+              "definition": "using prior experience and sound physical reasoning to arrive at a rough idea of a quantity’s value; sometimes called an “order-of-magnitude approximation,” a “guesstimate,” a “back-of-the-envelope calculation”, or a “Fermi calculation”"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58274",
+          "title": "Significant Figures",
+          "objectives": [
+            "Determine the correct number of significant figures for the result of a computation.",
+            "Describe the relationship between the concepts of accuracy, precision, uncertainty, and discrepancy.",
+            "Calculate the percent uncertainty of a measurement, given its value and its uncertainty.",
+            "Determine the uncertainty of the result of a computation involving quantities with given uncertainties."
+          ],
+          "excerpt": "Science is based on observation and experiment—that is, on measurements. Accuracy is how close a measurement is to the accepted reference value for that measurement. For example, let’s say we want to measure the length of standard printer paper. The packaging in which we purchased the paper states that it is 11.0 in. long. We then measure the length of the paper three times and obtain the following measurements: 11.1 in., 11.2 in., and 10.9 in. These measurements are quite accurate because they are very close to the reference value of 11.0 in. In contrast, if we had obtained a measurement of 12 in., our measurement would not be very accurate. Notice that the concept of accuracy requires that an accepted reference value be given.",
+          "concepts": [
+            {
+              "id": "5879092f86c5",
+              "term": "accuracy",
+              "definition": "the degree to which a measured value agrees with an accepted reference value for that measurement"
+            },
+            {
+              "id": "10065436b400",
+              "term": "discrepancy",
+              "definition": "the difference between the measured value and a given standard or expected value"
+            },
+            {
+              "id": "60e3475dbf01",
+              "term": "method of adding percents",
+              "definition": "the percent uncertainty in a quantity calculated by multiplication or division is the sum of the percent uncertainties in the items used to make the calculation."
+            },
+            {
+              "id": "ca6b899254d2",
+              "term": "percent uncertainty",
+              "definition": "the ratio of the uncertainty of a measurement to the measured value, expressed as a percentage"
+            },
+            {
+              "id": "68c2f9ee3147",
+              "term": "precision",
+              "definition": "the degree to which repeated measurements agree with each other"
+            },
+            {
+              "id": "c9472cad920e",
+              "term": "significant figures",
+              "definition": "used to express the precision of a measuring tool used to measure a value"
+            },
+            {
+              "id": "9019f8058b99",
+              "term": "uncertainty",
+              "definition": "a quantitative measure of how much measured values deviate from one another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58275",
+          "title": "Solving Problems in Physics",
+          "objectives": [
+            "Describe the process for developing a problem-solving strategy.",
+            "Explain how to find the numerical solution to a problem.",
+            "Summarize the process for assessing the significance of the numerical solution to a problem."
+          ],
+          "excerpt": "Problem-solving skills are clearly essential to success in a quantitative course in physics. More important, the ability to apply broad physical principles—usually represented by equations—to specific situations is a very powerful form of knowledge. It is much more powerful than memorizing a list of facts. Analytical skills and problem-solving abilities can be applied to new situations whereas a list of facts cannot be made long enough to contain every possible circumstance. Such analytical skills are useful both for solving problems in this text and for applying physics in everyday life.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "20bded12116d",
+      "title": "Vectors",
+      "sections": [
+        {
+          "id": "m58277",
+          "title": "Scalars and Vectors",
+          "objectives": [
+            "Describe the difference between vector and scalar quantities.",
+            "Identify the magnitude and direction of a vector.",
+            "Explain the effect of multiplying a vector quantity by a scalar.",
+            "Describe how one-dimensional vector quantities are added or subtracted.",
+            "Explain the geometric construction for the addition or subtraction of vectors in a plane.",
+            "Distinguish between a vector equation and a scalar equation."
+          ],
+          "concepts": [
+            {
+              "id": "f939fe14770f",
+              "term": "associative",
+              "definition": "terms can be grouped in any fashion"
+            },
+            {
+              "id": "aa41e2ec70ea",
+              "term": "commutative",
+              "definition": "operations can be performed in any order"
+            },
+            {
+              "id": "f156bf76676e",
+              "term": "difference of two vectors",
+              "definition": "vector sum of the first vector with the vector antiparallel to the second"
+            },
+            {
+              "id": "dcd2d24e4ae9",
+              "term": "displacement",
+              "definition": "change in position"
+            },
+            {
+              "id": "40fed323b27e",
+              "term": "distributive",
+              "definition": "multiplication can be distributed over terms in summation"
+            },
+            {
+              "id": "cdcb99c2404c",
+              "term": "magnitude",
+              "definition": "length of a vector"
+            },
+            {
+              "id": "a1eb8e58f590",
+              "term": "parallelogram rule",
+              "definition": "geometric construction of the vector sum in a plane"
+            },
+            {
+              "id": "6b775cfe3464",
+              "term": "parallel vectors",
+              "definition": "two vectors with exactly the same direction angles"
+            },
+            {
+              "id": "c4b425fe6863",
+              "term": "resultant vector",
+              "definition": "vector sum of two (or more) vectors"
+            },
+            {
+              "id": "da3a456ba70b",
+              "term": "scalar",
+              "definition": "a number, synonymous with a scalar quantity in physics"
+            },
+            {
+              "id": "d3b11513d6a7",
+              "term": "scalar equation",
+              "definition": "equation in which the left-hand and right-hand sides are numbers"
+            },
+            {
+              "id": "64d6a32ccc35",
+              "term": "scalar quantity",
+              "definition": "quantity that can be specified completely by a single number with an appropriate physical unit"
+            },
+            {
+              "id": "22259011669e",
+              "term": "tail-to-head geometric construction",
+              "definition": "geometric construction for drawing the resultant vector of many vectors"
+            },
+            {
+              "id": "ea83e1c76567",
+              "term": "unit vector",
+              "definition": "vector of a unit magnitude that specifies direction; has no physical unit"
+            },
+            {
+              "id": "b0d51c58c8b9",
+              "term": "vector",
+              "definition": "mathematical object with magnitude and direction"
+            },
+            {
+              "id": "0a4764444be2",
+              "term": "vector equation",
+              "definition": "equation in which the left-hand and right-hand sides are vectors"
+            },
+            {
+              "id": "df8b8d6639d8",
+              "term": "vector quantity",
+              "definition": "physical quantity described by a mathematical vector—that is, by specifying both its magnitude and its direction; synonymous with a vector in physics"
+            },
+            {
+              "id": "37702a70f19f",
+              "term": "vector sum",
+              "definition": "resultant of the combination of two (or more) vectors"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58278",
+          "title": "Coordinate Systems and Components of a Vector",
+          "objectives": [
+            "Describe vectors in two and three dimensions in terms of their components, using unit vectors along the axes.",
+            "Distinguish between the vector components of a vector and the scalar components of a vector.",
+            "Explain how the magnitude of a vector is defined in terms of the components of a vector.",
+            "Identify the direction angle of a vector in a plane.",
+            "Explain the connection between polar coordinates and Cartesian coordinates in a plane."
+          ],
+          "excerpt": "In many applications, the magnitudes and directions of vector quantities are known and we need to find the resultant of many vectors. For example, imagine 400 cars moving on the Golden Gate Bridge in San Francisco in a strong wind. Each car gives the bridge a different push in various directions and we would like to know how big the resultant push can possibly be. We have already gained some experience with the geometric construction of vector sums, so we know the task of finding the resultant by drawing the vectors and measuring their lengths and angles may become intractable pretty quickly, leading to huge errors. Worries like this do not appear when we use analytical methods. The very first step in an analytical approach is to find vector components when the direction and magnitude of a vector are known.",
+          "concepts": [
+            {
+              "id": "dd8066631b2f",
+              "term": "component form of a vector",
+              "definition": "a vector written as the vector sum of its components in terms of unit vectors"
+            },
+            {
+              "id": "aa364b5914a5",
+              "term": "direction angle",
+              "definition": "in a plane, an angle between the positive direction of the x-axis and the vector, measured counterclockwise from the axis to the vector"
+            },
+            {
+              "id": "b74103d6ec2a",
+              "term": "polar coordinate system",
+              "definition": "an orthogonal coordinate system where location in a plane is given by polar coordinates"
+            },
+            {
+              "id": "689e6ef0a5a7",
+              "term": "polar coordinates",
+              "definition": "a radial coordinate and an angle"
+            },
+            {
+              "id": "49871cba79fc",
+              "term": "radial coordinate",
+              "definition": "distance to the origin in a polar coordinate system"
+            },
+            {
+              "id": "aba50f33e92e",
+              "term": "scalar component",
+              "definition": "a number that multiplies a unit vector in a vector component of a vector"
+            },
+            {
+              "id": "b0f514ad2690",
+              "term": "unit vectors of the axes",
+              "definition": "unit vectors that define orthogonal directions in a plane or in space"
+            },
+            {
+              "id": "42be10b4091b",
+              "term": "vector components",
+              "definition": "orthogonal components of a vector; a vector is the vector sum of its vector components."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58279",
+          "title": "Algebra of Vectors",
+          "objectives": [
+            "Apply analytical methods of vector algebra to find resultant vectors and to solve vector equations for unknown vectors.",
+            "Interpret physical situations in terms of vector expressions."
+          ],
+          "excerpt": "Two vectors are equal when their corresponding scalar components are equal.",
+          "concepts": [
+            {
+              "id": "df63d7b6a20c",
+              "term": "equal vectors",
+              "definition": "two vectors are equal if and only if all their corresponding components are equal; alternately, two parallel vectors of equal magnitudes"
+            },
+            {
+              "id": "2df31acb90c6",
+              "term": "null vector",
+              "definition": "a vector with all its components equal to zero"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58280",
+          "title": "Products of Vectors",
+          "objectives": [
+            "Explain the difference between the scalar product and the vector product of two vectors.",
+            "Determine the scalar product of two vectors.",
+            "Determine the vector product of two vectors.",
+            "Describe how the products of vectors are used in physics."
+          ],
+          "excerpt": "A vector can be multiplied by another vector but may not be divided by another vector. There are two kinds of products of vectors used broadly in physics and engineering. One kind of multiplication is a scalar multiplication of two vectors. Taking a scalar product of two vectors results in a number (a scalar), as its name indicates. Scalar products are used to define work and energy relations. For example, the work that a force (a vector) performs on an object while causing its displacement (a vector) is defined as a scalar product of the force vector with the displacement vector. A quite different kind of multiplication is a vector multiplication of vectors. Taking a vector product of two vectors returns as a result a vector, as its name suggests. Vector products are used to define other derived vector quantities. For example, in describing rotations, a vector quantity called torque is defined as a vector product of an applied force (a vector) and its distance from pivot to force (a vector). It is important to distinguish between these two kinds of vector multiplications because the scalar product is a scalar quantity and a vector product is a vector quantity.",
+          "concepts": [
+            {
+              "id": "b52d8821f622",
+              "term": "anticommutative property",
+              "definition": "change in the order of operation introduces the minus sign"
+            },
+            {
+              "id": "bfe578daee99",
+              "term": "corkscrew right-hand rule",
+              "definition": "a rule used to determine the direction of the vector product"
+            },
+            {
+              "id": "ce3b4a8b0844",
+              "term": "cross product",
+              "definition": "the result of the vector multiplication of vectors is a vector called a cross product; also called a vector product"
+            },
+            {
+              "id": "e01902fe6691",
+              "term": "dot product",
+              "definition": "the result of the scalar multiplication of two vectors is a scalar called a dot product; also called a scalar product"
+            },
+            {
+              "id": "b50490fea3f0",
+              "term": "scalar product",
+              "definition": "the result of the scalar multiplication of two vectors is a scalar called a scalar product; also called a dot product"
+            },
+            {
+              "id": "dcb0619ec7f9",
+              "term": "vector product",
+              "definition": "the result of the vector multiplication of vectors is a vector called a vector product; also called a cross product"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "27090c3a8f77",
+      "title": "Motion Along a Straight Line",
+      "sections": [
+        {
+          "id": "m58282",
+          "title": "Position, Displacement, and Average Velocity",
+          "objectives": [
+            "Define position, displacement, and distance traveled.",
+            "Calculate the total displacement given the position as a function of time.",
+            "Determine the total distance traveled.",
+            "Calculate the average velocity given the displacement and elapsed time."
+          ],
+          "excerpt": "When you’re in motion, the basic questions to ask are: Where are you? Where are you going? How fast are you getting there? The answers to these questions require that you specify your position, your displacement, and your average velocity—the terms we define in this section.",
+          "concepts": [
+            {
+              "id": "f06ec8c17edd",
+              "term": "average velocity",
+              "definition": "the displacement divided by the time over which displacement occurs under constant acceleration"
+            },
+            {
+              "id": "dcd2d24e4ae9",
+              "term": "displacement",
+              "definition": "the change in position of an object"
+            },
+            {
+              "id": "9a07deef0be6",
+              "term": "distance traveled",
+              "definition": "the total length of the path traveled between two positions"
+            },
+            {
+              "id": "371fd9de1795",
+              "term": "elapsed time",
+              "definition": "the difference between the ending time and the beginning time"
+            },
+            {
+              "id": "fa3d2e3ced4f",
+              "term": "kinematics",
+              "definition": "the description of motion through properties such as position, time, velocity, and acceleration"
+            },
+            {
+              "id": "5a452459503b",
+              "term": "position",
+              "definition": "the location of an object at a particular time"
+            },
+            {
+              "id": "02696ee392ed",
+              "term": "total displacement",
+              "definition": "the sum of individual displacements over a given time period"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58283",
+          "title": "Instantaneous Velocity and Speed",
+          "objectives": [
+            "Explain the difference between average velocity and instantaneous velocity.",
+            "Describe the difference between velocity and speed.",
+            "Calculate the instantaneous velocity given the mathematical equation for the position.",
+            "Calculate the speed given the instantaneous velocity."
+          ],
+          "excerpt": "We have now seen how to calculate the average velocity between two positions. However, since objects in the real world move continuously through space and time, we would like to find the velocity of an object at any single point. We can find the velocity of the object anywhere along its path by using some fundamental principles of calculus. This section gives us better insight into the physics of motion and will be useful in later chapters.",
+          "concepts": [
+            {
+              "id": "48b5970b97f2",
+              "term": "instantaneous velocity",
+              "definition": "the velocity at a specific instant or time point"
+            },
+            {
+              "id": "cfe3fbff2062",
+              "term": "instantaneous speed",
+              "definition": "the absolute value of the instantaneous velocity"
+            },
+            {
+              "id": "d7e0019db939",
+              "term": "average speed",
+              "definition": "the total distance traveled divided by elapsed time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58284",
+          "title": "Average and Instantaneous Acceleration",
+          "objectives": [
+            "Calculate the average acceleration between two points in time.",
+            "Calculate the instantaneous acceleration given the functional form of velocity.",
+            "Explain the vector nature of instantaneous acceleration and velocity.",
+            "Explain the difference between average acceleration and instantaneous acceleration.",
+            "Find instantaneous acceleration at a specified time on a graph of velocity versus time."
+          ],
+          "excerpt": "The importance of understanding acceleration spans our day-to-day experience, as well as the vast reaches of outer space and the tiny world of subatomic physics. In everyday conversation, to accelerate means to speed up; applying the brake pedal causes a vehicle to slow down. We are familiar with the acceleration of our car, for example. The greater the acceleration, the greater the change in velocity over a given time. Acceleration is widely seen in experimental physics. In linear particle accelerator experiments, for example, subatomic particles are accelerated to very high velocities in collision experiments, which tell us information about the structure of the subatomic world as well as the origin of the universe. In space, cosmic rays are subatomic particles that have been accelerated to very high energies in supernovas (exploding massive stars) and active galactic nuclei. It is important to understand the processes that accelerate cosmic rays because these rays contain highly penetrating radiation that can damage electronics flown on spacecraft, for example.",
+          "concepts": [
+            {
+              "id": "61874145e6e6",
+              "term": "average acceleration",
+              "definition": "the rate of change in velocity; the change in velocity over time"
+            },
+            {
+              "id": "164e561a815b",
+              "term": "instantaneous acceleration",
+              "definition": "acceleration at a specific point in time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58285",
+          "title": "Motion with Constant Acceleration",
+          "objectives": [
+            "Identify which equations of motion are to be used to solve for unknowns.",
+            "Use appropriate equations of motion to solve a two-body pursuit problem."
+          ],
+          "excerpt": "You might guess that the greater the acceleration of, say, a car moving away from a stop sign, the greater the car’s displacement in a given time. But, we have not developed a specific equation that relates acceleration and displacement. In this section, we look at some convenient equations for kinematic relationships, starting from the definitions of displacement, velocity, and acceleration. We first investigate a single object in motion, called single-body motion. Then we investigate the motion of two objects, called two-body pursuit problems.",
+          "concepts": [
+            {
+              "id": "8db584b3f01b",
+              "term": "two-body pursuit problem",
+              "definition": "a kinematics problem in which the unknowns are calculated by solving the kinematic equations simultaneously for two moving objects"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58286",
+          "title": "Free Fall",
+          "objectives": [
+            "Use the kinematic equations with the variables y and g to analyze free-fall motion.",
+            "Describe how the values of the position, velocity, and acceleration change during a free fall.",
+            "Solve for the position, velocity, and acceleration as functions of time when an object is in a free fall."
+          ],
+          "excerpt": "In the real world, air resistance can cause a lighter object to fall slower than a heavier object of the same size. A tennis ball reaches the ground after a baseball dropped at the same time. (It might be difficult to observe the difference if the height is not large.) Air resistance opposes the motion of an object through the air, and friction between objects—such as between clothes and a laundry chute or between a stone and a pool into which it is dropped—also opposes motion between them.",
+          "concepts": [
+            {
+              "id": "2b236af7fa02",
+              "term": "acceleration due to gravity",
+              "definition": "acceleration of an object as a result of gravity"
+            },
+            {
+              "id": "479271b8e95b",
+              "term": "free fall",
+              "definition": "the state of movement that results from gravitational force only"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "bd6f589ee4fa",
+      "title": "Motion in Two and Three Dimensions",
+      "sections": [
+        {
+          "id": "m58289",
+          "title": "Displacement and Velocity Vectors",
+          "objectives": [
+            "Calculate position vectors in a multidimensional displacement problem.",
+            "Solve for the displacement in two or three dimensions.",
+            "Calculate the velocity vector given the position vector as a function of time.",
+            "Calculate the average velocity in multiple dimensions."
+          ],
+          "excerpt": "Displacement and velocity in two or three dimensions are straightforward extensions of the one-dimensional definitions. However, now they are vector quantities, so calculations with them have to follow the rules of vector algebra, not scalar algebra.",
+          "concepts": [
+            {
+              "id": "3725bd422679",
+              "term": "displacement vector",
+              "definition": "vector from the initial position to a final position on a trajectory of a particle"
+            },
+            {
+              "id": "7301a10be73b",
+              "term": "position vector",
+              "definition": "vector from the origin of a chosen coordinate system to the position of a particle in two- or three-dimensional space"
+            },
+            {
+              "id": "3d6b726eea61",
+              "term": "velocity vector",
+              "definition": "vector that gives the instantaneous speed and direction of a particle; tangent to the trajectory"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58290",
+          "title": "Acceleration Vector",
+          "objectives": [
+            "Calculate the acceleration vector given the velocity function in unit vector notation.",
+            "Describe the motion of a particle with a constant acceleration in three dimensions.",
+            "Use the one-dimensional motion equations along perpendicular axes to solve a problem in two or three dimensions with a constant acceleration.",
+            "Express the acceleration in unit vector notation."
+          ],
+          "excerpt": "The following example illustrates a practical use of the kinematic equations in two dimensions.",
+          "concepts": [
+            {
+              "id": "e5ad36b24903",
+              "term": "acceleration vector",
+              "definition": "instantaneous acceleration found by taking the derivative of the velocity function with respect to time in unit vector notation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58291",
+          "title": "Projectile Motion",
+          "objectives": [
+            "Use one-dimensional motion in perpendicular directions to analyze projectile motion.",
+            "Calculate the range, time of flight, and maximum height of a projectile that is launched and impacts a flat, horizontal surface.",
+            "Find the time of flight and impact velocity of a projectile that lands at a different height from that of launch.",
+            "Calculate the trajectory of a projectile."
+          ],
+          "excerpt": "Projectile motion is the motion of an object thrown or projected into the air, subject only to acceleration as a result of gravity. The applications of projectile motion in physics and engineering are numerous. Some examples include meteors as they enter Earth’s atmosphere, fireworks, and the motion of any ball in sports. Such objects are called projectiles and their path is called a trajectory. The motion of falling objects as discussed in Motion Along a Straight Line is a simple one-dimensional type of projectile motion in which there is no horizontal movement. In this section, we consider two-dimensional projectile motion, and our treatment neglects the effects of air resistance.",
+          "concepts": [
+            {
+              "id": "ddacfc03a8b7",
+              "term": "projectile motion",
+              "definition": "motion of an object subject only to the acceleration of gravity"
+            },
+            {
+              "id": "2269c0be009b",
+              "term": "range",
+              "definition": "maximum horizontal distance a projectile travels"
+            },
+            {
+              "id": "82cbd3335be7",
+              "term": "time of flight",
+              "definition": "elapsed time a projectile is in the air"
+            },
+            {
+              "id": "c32662785b59",
+              "term": "trajectory",
+              "definition": "path of a projectile through the air"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58292",
+          "title": "Uniform and Nonuniform Circular Motion",
+          "objectives": [
+            "Solve for the centripetal acceleration of an object moving on a circular path.",
+            "Use the equations of circular motion to find the position, velocity, and acceleration of a particle executing circular motion.",
+            "Explain the differences between centripetal acceleration and tangential acceleration resulting from nonuniform circular motion.",
+            "Evaluate centripetal and tangential acceleration in nonuniform circular motion, and find the total acceleration vector."
+          ],
+          "excerpt": "Uniform circular motion is a specific type of motion in which an object travels in a circle with a constant speed. For example, any point on a propeller spinning at a constant rate is executing uniform circular motion. Other examples are the second, minute, and hour hands of a watch. It is remarkable that points on these rotating objects are actually accelerating, although the rotation rate is a constant. To see this, we must analyze the motion in terms of vectors.",
+          "concepts": [
+            {
+              "id": "67627fcd3a8b",
+              "term": "centripetal acceleration",
+              "definition": "component of acceleration of an object moving in a circle that is directed radially inward toward the center of the circle"
+            },
+            {
+              "id": "27017752dd29",
+              "term": "tangential acceleration",
+              "definition": "magnitude of which is the time rate of change of speed. Its direction is tangent to the circle."
+            },
+            {
+              "id": "83309ef6bcea",
+              "term": "total acceleration",
+              "definition": "vector sum of centripetal and tangential accelerations"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58293",
+          "title": "Relative Motion in One and Two Dimensions",
+          "objectives": [
+            "Explain the concept of reference frames.",
+            "Write the position and velocity vector equations for relative motion.",
+            "Draw the position and velocity vectors for relative motion.",
+            "Analyze one-dimensional and two-dimensional relative motion problems using the position and velocity vector equations."
+          ],
+          "excerpt": "Motion does not happen in isolation. If you’re riding in a train moving at 10 m/s east, this velocity is measured relative to the ground on which you’re traveling. However, if another train passes you at 15 m/s east, your velocity relative to this other train is different from your velocity relative to the ground. Your velocity relative to the other train is 5 m/s west. To explore this idea further, we first need to establish some terminology.",
+          "concepts": [
+            {
+              "id": "5aedcb08b3d6",
+              "term": "reference frame",
+              "definition": "coordinate system in which the position, velocity, and acceleration of an object at rest or moving is measured"
+            },
+            {
+              "id": "91f245b16787",
+              "term": "relative velocity",
+              "definition": "velocity of an object as observed from a particular reference frame, or the velocity of one reference frame with respect to another reference frame"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "803a6a6382a4",
+      "title": "Newton's Laws of Motion",
+      "sections": [
+        {
+          "id": "m58295",
+          "title": "Forces",
+          "objectives": [
+            "Distinguish between kinematics and dynamics",
+            "Understand the definition of force",
+            "Identify simple free-body diagrams",
+            "Define the SI unit of force, the newton",
+            "Describe force as a vector"
+          ],
+          "excerpt": "The study of motion is called kinematics, but kinematics only describes the way objects move—their velocity and their acceleration. Dynamics is the study of how forces affect the motion of objects and systems. It considers the causes of motion of objects and systems of interest, where a system is anything being analyzed. The foundation of dynamics are the laws of motion stated by Isaac Newton (1642–1727). These laws provide an example of the breadth and simplicity of principles under which nature functions. They are also universal laws in that they apply to situations on Earth and in space.",
+          "concepts": [
+            {
+              "id": "c6e10c13cff8",
+              "term": "dynamics",
+              "definition": "study of how forces affect the motion of objects and systems"
+            },
+            {
+              "id": "170d496ad65c",
+              "term": "external force",
+              "definition": "force acting on an object or system that originates outside of the object or system"
+            },
+            {
+              "id": "32500d7500ce",
+              "term": "force",
+              "definition": "push or pull on an object with a specific magnitude and direction; can be represented by vectors or expressed as a multiple of a standard force"
+            },
+            {
+              "id": "c38f1b6b2759",
+              "term": "free-body diagram",
+              "definition": "sketch showing all external forces acting on an object or system; the system is represented by a single isolated point, and the forces are represented by vectors extending outward from that point"
+            },
+            {
+              "id": "ae5752a8ffae",
+              "term": "net external force",
+              "definition": "vector sum of all external forces acting on an object or system; causes a mass to accelerate"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58296",
+          "title": "Newton's First Law",
+          "objectives": [
+            "Describe Newton's first law of motion",
+            "Recognize friction as an external force",
+            "Define inertia",
+            "Identify inertial reference frames",
+            "Calculate equilibrium for a system"
+          ],
+          "excerpt": "Experience suggests that an object at rest remains at rest if left alone and that an object in motion tends to slow down and stop unless some effort is made to keep it moving. However, Newton’s first law gives a deeper explanation of this observation.",
+          "concepts": [
+            {
+              "id": "4a49c3b2035a",
+              "term": "inertia",
+              "definition": "ability of an object to resist changes in its motion"
+            },
+            {
+              "id": "7a72bb57400a",
+              "term": "inertial reference frame",
+              "definition": "reference frame moving at constant velocity relative to an inertial frame is also inertial; a reference frame accelerating relative to an inertial frame is not inertial"
+            },
+            {
+              "id": "5c67e9a46c87",
+              "term": "law of inertia",
+              "definition": "see Newton’s first law of motion"
+            },
+            {
+              "id": "fbcf1bcd841c",
+              "term": "Newton’s first law of motion",
+              "definition": "body at rest remains at rest or, if in motion, remains in motion at constant velocity unless acted on by a net external force; also known as the law of inertia"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58297",
+          "title": "Newton's Second Law",
+          "objectives": [
+            "Distinguish between external and internal forces",
+            "Describe Newton's second law of motion",
+            "Explain the dependence of acceleration on net force and mass"
+          ],
+          "excerpt": "Newton’s second law is closely related to his first law. It mathematically gives the cause-and-effect relationship between force and changes in motion. Newton’s second law is quantitative and is used extensively to calculate what happens in situations involving a force. Before we can write down Newton’s second law as a simple equation that gives the exact relationship of force, mass, and acceleration, we need to sharpen some ideas we mentioned earlier.",
+          "concepts": [
+            {
+              "id": "4e8692a84183",
+              "term": "Newton’s second law of motion",
+              "definition": "acceleration of a system is directly proportional to and in the same direction as the net external force acting on the system and is inversely proportional to its mass"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58298",
+          "title": "Mass and Weight",
+          "objectives": [
+            "Explain the difference between mass and weight",
+            "Explain why objects falling through the air are never truly in free fall",
+            "Describe the concept of weightlessness"
+          ],
+          "excerpt": "Mass and weight are often used interchangeably in everyday conversation. For example, our medical records often show our weight in kilograms but never in the correct units of newtons. In physics, however, there is an important distinction. Weight is the pull of Earth on an object. It depends on the distance from the center of Earth. Unlike weight, mass does not vary with location. The mass of an object is the same on Earth, in orbit, or on the surface of the Moon.",
+          "concepts": [
+            {
+              "id": "479271b8e95b",
+              "term": "free fall",
+              "definition": "situation in which the only force acting on an object is gravity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58299",
+          "title": "Newton’s Third Law",
+          "objectives": [
+            "State Newton’s third law of motion",
+            "Identify the action and reaction forces in different situations",
+            "Apply Newton’s third law to define systems and solve problems of motion"
+          ],
+          "excerpt": "We have thus far considered force as a push or a pull; however, if you think about it, you realize that no push or pull ever occurs by itself. When you push on a wall, the wall pushes back on you. This brings us to Newton’s third law.",
+          "concepts": [
+            {
+              "id": "8c56d80e0d6a",
+              "term": "Newton’s third law of motion",
+              "definition": "whenever one body exerts a force on a second body, the first body experiences a force that is equal in magnitude and opposite in direction to the force that it exerts"
+            },
+            {
+              "id": "2081cc0de301",
+              "term": "thrust",
+              "definition": "reaction force that pushes a body forward in response to a backward force"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58300",
+          "title": "Common Forces",
+          "objectives": [
+            "Define normal and tension forces",
+            "Distinguish between real and fictitious forces",
+            "Apply Newton’s laws of motion to solve problems involving a variety of forces"
+          ],
+          "excerpt": "Forces are given many names, such as push, pull, thrust, and weight. Traditionally, forces have been grouped into several categories and given names relating to their source, how they are transmitted, or their effects. Several of these categories are discussed in this section, together with some interesting applications. Further examples of forces are discussed later in this text.",
+          "concepts": [
+            {
+              "id": "a7b62c85abca",
+              "term": "Hooke’s law",
+              "definition": "in a spring, a restoring force proportional to and in the opposite direction of the imposed displacement"
+            },
+            {
+              "id": "50cefb6732ed",
+              "term": "normal force",
+              "definition": "force supporting the weight of an object, or a load, that is perpendicular to the surface of contact between the load and its support; the surface applies this force to an object to support the weight of the object"
+            },
+            {
+              "id": "4ae1b844e0e9",
+              "term": "tension",
+              "definition": "pulling force that acts along a stretched flexible connector, such as a rope or cable"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58301",
+          "title": "Drawing Free-Body Diagrams",
+          "objectives": [
+            "Explain the rules for drawing a free-body diagram",
+            "Construct free-body diagrams for different situations"
+          ],
+          "excerpt": "In Forces, we gave a brief problem-solving strategy to help you understand free-body diagrams. Here, we add some details to the strategy that will help you in constructing these diagrams.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e2dfb72c07e8",
+      "title": "Applications of Newton's Laws",
+      "sections": [
+        {
+          "id": "m58303",
+          "title": "Solving Problems with Newton’s Laws",
+          "objectives": [
+            "Apply problem-solving techniques to solve for quantities in more complex systems of forces",
+            "Use concepts from kinematics to solve problems using Newton’s laws of motion",
+            "Solve more complex equilibrium problems",
+            "Solve more complex acceleration problems",
+            "Apply calculus to more advanced dynamics problems"
+          ],
+          "excerpt": "Success in problem solving is necessary to understand and apply physical principles. We developed a pattern of analyzing and setting up the solutions to problems involving Newton’s laws in Newton’s Laws of Motion; in this chapter, we continue to discuss these strategies and apply a step-by-step process.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58304",
+          "title": "Friction",
+          "objectives": [
+            "Describe the general characteristics of friction",
+            "List the various types of friction",
+            "Calculate the magnitude of static and kinetic friction, and use these in problems involving Newton’s laws of motion"
+          ],
+          "excerpt": "When a body is in motion, it has resistance because the body interacts with its surroundings. This resistance is a force of friction. Friction opposes relative motion between systems in contact but also allows us to move, a concept that becomes obvious if you try to walk on ice. Friction is a common yet complex force, and its behavior still not completely understood. Still, it is possible to understand the circumstances in which it behaves.",
+          "concepts": [
+            {
+              "id": "b0de598f2e8e",
+              "term": "friction",
+              "definition": "force that opposes relative motion or attempts at motion between systems in contact"
+            },
+            {
+              "id": "36926a5fb6cd",
+              "term": "kinetic friction",
+              "definition": "force that opposes the motion of two systems that are in contact and moving relative to each other"
+            },
+            {
+              "id": "4df091ba60a1",
+              "term": "static friction",
+              "definition": "force that opposes the motion of two systems that are in contact and are not moving relative to each other"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58305",
+          "title": "Centripetal Force",
+          "objectives": [
+            "Explain the equation for centripetal acceleration",
+            "Apply Newton’s second law to develop the equation for centripetal force",
+            "Use circular motion concepts in solving problems involving Newton’s laws of motion"
+          ],
+          "excerpt": "Angular velocity gives the rate at which the object is turning through the curve, in units of rad/s. This acceleration acts along the radius of the curved path and is thus also referred to as a radial acceleration.",
+          "concepts": [
+            {
+              "id": "fcf4649d1ca1",
+              "term": "banked curve",
+              "definition": "curve in a road that is sloping in a manner that helps a vehicle negotiate the curve"
+            },
+            {
+              "id": "738ae4208e4a",
+              "term": "centripetal force",
+              "definition": "any net force causing uniform circular motion"
+            },
+            {
+              "id": "81799ae74af0",
+              "term": "Coriolis force",
+              "definition": "inertial force causing the apparent deflection of moving objects when viewed in a rotating frame of reference"
+            },
+            {
+              "id": "3c6ffd404e71",
+              "term": "ideal banking",
+              "definition": "sloping of a curve in a road, where the angle of the slope allows the vehicle to negotiate the curve at a certain speed without the aid of friction between the tires and the road; the net external force on the vehicle equals the horizontal centripetal force in the absence of friction"
+            },
+            {
+              "id": "8d4dbc02b407",
+              "term": "inertial force",
+              "definition": "force that has no physical origin"
+            },
+            {
+              "id": "d528d47d67d7",
+              "term": "noninertial frame of reference",
+              "definition": "accelerated frame of reference"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58306",
+          "title": "Drag Force and Terminal Speed",
+          "objectives": [
+            "Express the drag force mathematically",
+            "Describe applications of the drag force",
+            "Define terminal velocity",
+            "Determine an object’s terminal velocity given its mass"
+          ],
+          "excerpt": "Another interesting force in everyday life is the force of drag on an object when it is moving in a fluid (either a gas or a liquid). You feel the drag force when you move your hand through water. You might also feel it if you move your hand during a strong wind. The faster you move your hand, the harder it is to move. You feel a smaller drag force when you tilt your hand so only the side goes through the air—you have decreased the area of your hand that faces the direction of motion.",
+          "concepts": [
+            {
+              "id": "40c228790b9d",
+              "term": "drag force",
+              "definition": "force that always opposes the motion of an object in a fluid; unlike simple friction, the drag force is proportional to some function of the velocity of the object in that fluid"
+            },
+            {
+              "id": "358d4f406269",
+              "term": "terminal velocity",
+              "definition": "constant velocity achieved by a falling object, which occurs when the weight of the object is balanced by the upward drag force"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "3168162383db",
+      "title": "Work and Kinetic Energy",
+      "sections": [
+        {
+          "id": "m58719",
+          "title": "Work",
+          "objectives": [
+            "Represent the work done by any force",
+            "Evaluate the work done for various forces"
+          ],
+          "excerpt": "Then, we can add up the contributions for infinitesimal displacements, along a path between two positions, to get the total work.",
+          "concepts": [
+            {
+              "id": "00e13ed7af55",
+              "term": "work",
+              "definition": "done when a force acts on something that undergoes a displacement from one position to another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58308",
+          "title": "Kinetic Energy",
+          "objectives": [
+            "Calculate the kinetic energy of a particle given its mass and its velocity or momentum",
+            "Evaluate the kinetic energy of a body, relative to different frames of reference"
+          ],
+          "excerpt": "Since objects (or systems) of interest vary in complexity, we first define the kinetic energy of a particle with mass m.",
+          "concepts": [
+            {
+              "id": "a055e89869bd",
+              "term": "kinetic energy",
+              "definition": "energy of motion, one-half an object’s mass times the square of its speed"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58309",
+          "title": "Work-Energy Theorem",
+          "objectives": [
+            "Apply the work-energy theorem to find information about the motion of a particle, given the forces acting on it",
+            "Use the work-energy theorem to find information about the forces acting on a particle, given information about its motion"
+          ],
+          "excerpt": "We have discussed how to find the work done on a particle by the forces that act on it, but how is that work manifested in the motion of the particle? According to Newton’s second law of motion, the sum of all the forces acting on a particle, or the net force, determines the rate of change in the momentum of the particle, or its motion. Therefore, we should consider the work done by all the forces acting on a particle, or the net work, to see what effect it has on the particle’s motion.",
+          "concepts": [
+            {
+              "id": "f1babb1759d8",
+              "term": "net work",
+              "definition": "work done by all the forces acting on an object"
+            },
+            {
+              "id": "821b5cb7c0e1",
+              "term": "work-energy theorem",
+              "definition": "net work done on a particle is equal to the change in its kinetic energy"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58310",
+          "title": "Power",
+          "objectives": [
+            "Relate the work done during a time interval to the power delivered",
+            "Find the power expended by a force acting on a moving body"
+          ],
+          "excerpt": "The concept of work involves force and displacement; the work-energy theorem relates the net work done on a body to the difference in its kinetic energy, calculated between two points on its trajectory. None of these quantities or relations involves time explicitly, yet we know that the time available to accomplish a particular amount of work is frequently just as important to us as the amount itself. In the chapter-opening figure, several sprinters may have achieved the same velocity at the finish, and therefore did the same amount of work, but the winner of the race did it in the least amount of time.",
+          "concepts": [
+            {
+              "id": "450bf2c236a4",
+              "term": "average power",
+              "definition": "work done in a time interval divided by the time interval"
+            },
+            {
+              "id": "07d715edb696",
+              "term": "power",
+              "definition": "(or instantaneous power) rate of doing work"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4f7b09e6c3db",
+      "title": "Potential Energy and Conservation of Energy",
+      "sections": [
+        {
+          "id": "m58312",
+          "title": "Potential Energy of a System",
+          "objectives": [
+            "Relate the difference of potential energy to work done on a particle for a system without friction or air drag",
+            "Explain the meaning of the zero of the potential energy function for a system",
+            "Calculate and apply the gravitational potential energy for an object near Earth’s surface and the elastic potential energy of a mass-spring system"
+          ],
+          "excerpt": "In Work, we saw that the work done on an object by the constant gravitational force, near the surface of Earth, over any displacement is a function only of the difference in the positions of the end-points of the displacement. This property allows us to define a different kind of energy for the system than its kinetic energy, which is called potential energy. We consider various properties and types of potential energy in the following subsections.",
+          "concepts": [
+            {
+              "id": "d8725eaff83f",
+              "term": "potential energy",
+              "definition": "function of position, energy possessed by an object relative to the system considered"
+            },
+            {
+              "id": "e5a1e6437d6d",
+              "term": "potential energy difference",
+              "definition": "negative of the work done acting between two points in space"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58313",
+          "title": "Conservative and Non-Conservative Forces",
+          "objectives": [
+            "Characterize a conservative force in several different ways",
+            "Specify mathematical conditions that must be satisfied by a conservative force and its components",
+            "Relate the conservative force between particles of a system to the potential energy of the system",
+            "Calculate the components of a conservative force in various cases"
+          ],
+          "excerpt": "which indicates it is a non-conservative force. Can you see what you could change to make it a conservative force?",
+          "concepts": [
+            {
+              "id": "10fc6a7c5411",
+              "term": "conservative force",
+              "definition": "force that does work independent of path"
+            },
+            {
+              "id": "25a0ab17db4f",
+              "term": "exact differential",
+              "definition": "is the total differential of a function and requires the use of partial derivatives if the function involves more than one dimension"
+            },
+            {
+              "id": "9c2a57773abb",
+              "term": "non-conservative force",
+              "definition": "force that does work that depends on path"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58314",
+          "title": "Conservation of Energy",
+          "objectives": [
+            "Formulate the principle of conservation of mechanical energy, with or without the presence of non-conservative forces",
+            "Use the conservation of mechanical energy to calculate various properties of simple systems"
+          ],
+          "excerpt": "The terms ‘conserved quantity’ and ‘conservation law’ have specific, scientific meanings in physics, which are different from the everyday meanings associated with the use of these words. (The same comment is also true about the scientific and everyday uses of the word ‘work.’) In everyday usage, you could conserve water by not using it, or by using less of it, or by re-using it. Water is composed of molecules consisting of two atoms of hydrogen and one of oxygen. Bring these atoms together to form a molecule and you create water; dissociate the atoms in such a molecule and you destroy water. However, in scientific usage, a conserved quantity for a system stays constant, changes by a definite amount that is transferred to other systems, and/or is converted into other forms of that quantity. A conserved quantity, in the scientific sense, can be transformed, but not strictly created or destroyed. Thus, there is no physical law of conservation of water.",
+          "concepts": [
+            {
+              "id": "831e435925c9",
+              "term": "conserved quantity",
+              "definition": "one that cannot be created or destroyed, but may be transformed between different forms of itself"
+            },
+            {
+              "id": "bfc562a9378e",
+              "term": "energy conservation",
+              "definition": "total energy of an isolated system is constant"
+            },
+            {
+              "id": "a9560de39035",
+              "term": "mechanical energy",
+              "definition": "sum of the kinetic and potential energies"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58315",
+          "title": "Potential Energy Diagrams and Stability",
+          "objectives": [
+            "Create and interpret graphs of potential energy",
+            "Explain the connection between stability and potential energy"
+          ],
+          "excerpt": "Often, you can get a good deal of useful information about the dynamical behavior of a mechanical system just by interpreting a graph of its potential energy as a function of position, called a potential energy diagram. This is most easily accomplished for a one-dimensional system, whose potential energy can be plotted in one two-dimensional graph—for example, U(x) versus x—on a piece of paper or a computer program. For systems whose motion is in more than one dimension, the motion needs to be studied in three-dimensional space. We will simplify our procedure for one-dimensional motion only.",
+          "concepts": [
+            {
+              "id": "12d4a30a3c2f",
+              "term": "equilibrium point",
+              "definition": "position where the assumed conservative, net force on a particle, given by the slope of its potential energy curve, is zero"
+            },
+            {
+              "id": "0374c11a0618",
+              "term": "potential energy diagram",
+              "definition": "graph of a particle’s potential energy as a function of position"
+            },
+            {
+              "id": "9b7d5bf99339",
+              "term": "turning point",
+              "definition": "position where the velocity of a particle, in one-dimensional motion, changes sign"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58661",
+          "title": "Sources of Energy",
+          "objectives": [
+            "Describe energy transformations and conversions in general terms",
+            "Explain what it means for an energy source to be renewable or nonrenewable"
+          ],
+          "excerpt": "The transformation of energy from one form into another happens all the time. The chemical energy in food is converted into thermal energy through metabolism; light energy is converted into chemical energy through photosynthesis. Another example of energy conversion occurs in a solar cell. Sunlight impinging on a solar cell produces electricity, which can be used to run electric motors or heat water. In an example encompassing many steps, the chemical energy contained in coal is converted into thermal energy as it burns in a furnace, to transform water into steam, in a boiler. Some of the thermal energy in the steam is then converted into mechanical energy as it expands and spins a turbine, which is connected to a generator to produce electrical energy. In these examples, not all of the initial energy is converted into the forms mentioned, because some energy is always transferred to the environment.",
+          "concepts": [
+            {
+              "id": "56956dd74998",
+              "term": "non-renewable",
+              "definition": "energy source that is not renewable, but is depleted by human consumption"
+            },
+            {
+              "id": "18f0350e2896",
+              "term": "renewable",
+              "definition": "energy source that is replenished by natural processes, over human time scales"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c218e64bd972",
+      "title": "Linear Momentum and Collisions",
+      "sections": [
+        {
+          "id": "m58318",
+          "title": "Linear Momentum",
+          "objectives": [
+            "Explain what momentum is, physically",
+            "Calculate the momentum of a moving object"
+          ],
+          "concepts": [
+            {
+              "id": "446be308664e",
+              "term": "momentum",
+              "definition": "measure of the quantity of motion that an object has; it takes into account both how fast the object is moving, and its mass; specifically, it is the product of mass and velocity; it is a vector quantity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58319",
+          "title": "Impulse and Collisions",
+          "objectives": [
+            "Explain what an impulse is, physically",
+            "Describe what an impulse does",
+            "Relate impulses to collisions",
+            "Apply the impulse-momentum theorem to solve problems"
+          ],
+          "excerpt": "We have defined momentum to be the product of mass and velocity. Therefore, if an object’s velocity should change (due to the application of a force on the object), then necessarily, its momentum changes as well. This indicates a connection between momentum and force. The purpose of this section is to explore and describe that connection.",
+          "concepts": [
+            {
+              "id": "d490624d0f21",
+              "term": "impulse",
+              "definition": "effect of applying a force on a system for a time interval; this time interval is usually small, but does not have to be"
+            },
+            {
+              "id": "bc757ba3c10f",
+              "term": "impulse-momentum theorem",
+              "definition": "change of momentum of a system is equal to the impulse applied to the system"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58320",
+          "title": "Conservation of Linear Momentum",
+          "objectives": [
+            "Explain the meaning of “conservation of momentum”",
+            "Correctly identify if a system is, or is not, closed",
+            "Define a system whose momentum is conserved",
+            "Mathematically express conservation of momentum for a given system",
+            "Calculate an unknown quantity using conservation of momentum"
+          ],
+          "excerpt": "This says that during the interaction, although object 1’s momentum changes, and object 2’s momentum also changes, these two changes cancel each other out, so that the total change of momentum of the two objects together is zero.",
+          "concepts": [
+            {
+              "id": "9d577d0ddedc",
+              "term": "closed system",
+              "definition": "system for which the mass is constant and the net external force on the system is zero"
+            },
+            {
+              "id": "253e045883c5",
+              "term": "Law of Conservation of Momentum",
+              "definition": "total momentum of a closed system cannot change"
+            },
+            {
+              "id": "bbc5e661e106",
+              "term": "system",
+              "definition": "object or collection of objects whose motion is currently under investigation; however, your system is defined at the start of the problem, you must keep that definition for the entire problem"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58321",
+          "title": "Types of Collisions",
+          "objectives": [
+            "Identify the type of collision",
+            "Correctly label a collision as elastic or inelastic",
+            "Use kinetic energy along with momentum and impulse to analyze a collision"
+          ],
+          "excerpt": "It’s useful, therefore, to categorize different types of interactions, according to how the interacting objects move before and after the interaction.",
+          "concepts": [
+            {
+              "id": "986051385fea",
+              "term": "elastic",
+              "definition": "collision that conserves kinetic energy"
+            },
+            {
+              "id": "4e33d57d8955",
+              "term": "explosion",
+              "definition": "single object breaks up into multiple objects; kinetic energy is not conserved in explosions"
+            },
+            {
+              "id": "862be9846b7d",
+              "term": "inelastic",
+              "definition": "collision that does not conserve kinetic energy"
+            },
+            {
+              "id": "4664732ebe65",
+              "term": "perfectly inelastic",
+              "definition": "collision after which all objects are motionless, the final kinetic energy is zero, and the loss of kinetic energy is a maximum"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58322",
+          "title": "Collisions in Multiple Dimensions",
+          "objectives": [
+            "Express momentum as a two-dimensional vector",
+            "Write equations for momentum conservation in component form",
+            "Calculate momentum in two dimensions, as a vector quantity"
+          ],
+          "excerpt": "The first idea we need is that momentum is a vector; like all vectors, it can be expressed as a sum of perpendicular components (usually, though not always, an x-component and a y-component, and a z-component if necessary). Thus, when we write down the statement of conservation of momentum for a problem, our momentum vectors can be, and usually will be, expressed in component form.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58323",
+          "title": "Center of Mass",
+          "objectives": [
+            "Explain the meaning and usefulness of the concept of center of mass",
+            "Calculate the center of mass of a given system",
+            "Apply the center of mass concept in two and three dimensions",
+            "Calculate the velocity and acceleration of the center of mass"
+          ],
+          "excerpt": "We have been avoiding an important issue up to now: When we say that an object moves (more correctly, accelerates) in a way that obeys Newton’s second law, we have been ignoring the fact that all objects are actually made of many constituent particles. A car has an engine, steering wheel, seats, passengers; a football is leather and rubber surrounding air; a brick is made of atoms. There are many different types of particles, and they are generally not distributed uniformly in the object. How do we include these facts into our calculations?",
+          "concepts": [
+            {
+              "id": "eba1d6cb57bb",
+              "term": "center of mass",
+              "definition": "weighted average position of the mass"
+            },
+            {
+              "id": "170d496ad65c",
+              "term": "external force",
+              "definition": "force applied to an extended object that changes the momentum of the extended object as a whole"
+            },
+            {
+              "id": "717d05789133",
+              "term": "internal force",
+              "definition": "force that the simple particles that make up an extended object exert on each other. Internal forces can be attractive or repulsive"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58324",
+          "title": "Rocket Propulsion",
+          "objectives": [
+            "Describe the application of conservation of momentum when the mass changes with time, as well as the velocity",
+            "Calculate the speed of a rocket in empty space, at some time, given initial conditions",
+            "Calculate the speed of a rocket in Earth’s gravity field, at some time, given initial conditions"
+          ],
+          "excerpt": "Here’s a description of what happens, so that you get a feel for the physics involved.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "51585eb9ca42",
+      "title": "Fixed-Axis Rotation",
+      "sections": [
+        {
+          "id": "m58326",
+          "title": "Rotational Variables",
+          "objectives": [
+            "Describe the physical meaning of rotational variables as applied to fixed-axis rotation",
+            "Explain how angular velocity is related to tangential speed",
+            "Calculate the instantaneous angular velocity given the angular position function",
+            "Find the angular velocity and angular acceleration in a rotating system",
+            "Calculate the average angular acceleration when the angular velocity is changing",
+            "Calculate the instantaneous angular acceleration given the angular velocity function"
+          ],
+          "excerpt": "So far in this text, we have mainly studied translational motion, including the variables that describe it: displacement, velocity, and acceleration. Now we expand our description of motion to rotation—specifically, rotational motion about a fixed axis. We will find that rotational motion is described by a set of related variables similar to those we used in translational motion.",
+          "concepts": [
+            {
+              "id": "a6b6071a1175",
+              "term": "angular acceleration",
+              "definition": "time rate of change of angular velocity"
+            },
+            {
+              "id": "02aac46fb164",
+              "term": "angular position",
+              "definition": "angle a body has rotated through in a fixed coordinate system"
+            },
+            {
+              "id": "62c4cf3f39b4",
+              "term": "angular velocity",
+              "definition": "time rate of change of angular position"
+            },
+            {
+              "id": "af9f4c276dd6",
+              "term": "instantaneous angular acceleration",
+              "definition": "derivative of angular velocity with respect to time"
+            },
+            {
+              "id": "6d3a47b2bfa5",
+              "term": "instantaneous angular velocity",
+              "definition": "derivative of angular position with respect to time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58327",
+          "title": "Rotation with Constant Angular Acceleration",
+          "objectives": [
+            "Derive the kinematic equations for rotational motion with constant angular acceleration",
+            "Select from the kinematic equations for rotational motion with constant angular acceleration the appropriate equations to solve for unknowns in the analysis of systems undergoing fixed-axis rotation",
+            "Use solutions found with the kinematic equations to verify the graphical analysis of fixed-axis rotation with constant angular acceleration"
+          ],
+          "excerpt": "In the preceding section, we defined the rotational variables of angular displacement, angular velocity, and angular acceleration. In this section, we work with these definitions to derive relationships among these variables and use these relationships to analyze rotational motion for a rigid body about a fixed axis under a constant angular acceleration. This analysis forms the basis for rotational kinematics. If the angular acceleration is constant, the equations of rotational kinematics simplify, similar to the equations of linear kinematics discussed in Motion along a Straight Line and Motion in Two and Three Dimensions. We can then use this simplified set of equations to describe many applications in physics and engineering where the angular acceleration of the system is constant. Rotational kinematics is also a prerequisite to the discussion of rotational dynamics later in this chapter.",
+          "concepts": [
+            {
+              "id": "b8b29ee7cafe",
+              "term": "kinematics of rotational motion",
+              "definition": "describes the relationships among rotation angle, angular velocity, angular acceleration, and time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58328",
+          "title": "Relating Angular and Translational Quantities",
+          "objectives": [
+            "Given the linear kinematic equation, write the corresponding rotational kinematic equation",
+            "Calculate the linear distances, velocities, and accelerations of points on a rotating system given the angular velocities and accelerations"
+          ],
+          "excerpt": "Note that if the angular acceleration is zero, the total linear acceleration is equal to the centripetal acceleration.",
+          "concepts": [
+            {
+              "id": "8a9926345890",
+              "term": "total linear acceleration",
+              "definition": "vector sum of the centripetal acceleration vector and the tangential acceleration vector"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58329",
+          "title": "Moment of Inertia and Rotational Kinetic Energy",
+          "objectives": [
+            "Describe the differences between rotational and translational kinetic energy",
+            "Define the physical concept of moment of inertia in terms of the mass distribution from the rotational axis",
+            "Explain how the moment of inertia of rigid bodies affects their rotational kinetic energy",
+            "Use conservation of mechanical energy to analyze systems undergoing both rotation and translation",
+            "Calculate the angular velocity of a rotating system when there are energy losses due to nonconservative forces"
+          ],
+          "excerpt": "So far in this chapter, we have been working with rotational kinematics: the description of motion for a rotating rigid body with a fixed axis of rotation. In this section, we define two new quantities that are helpful for analyzing properties of rotating objects: moment of inertia and rotational kinetic energy. With these properties defined, we will have two important tools we need for analyzing rotational dynamics.",
+          "concepts": [
+            {
+              "id": "f4c49e45fb66",
+              "term": "moment of inertia",
+              "definition": "rotational mass of rigid bodies that relates to how easy or hard it will be to change the angular velocity of the rotating rigid body"
+            },
+            {
+              "id": "af9da78ace0c",
+              "term": "rotational kinetic energy",
+              "definition": "kinetic energy due to the rotation of an object; this is part of its total kinetic energy"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58330",
+          "title": "Calculating Moments of Inertia",
+          "objectives": [
+            "Calculate the moment of inertia for uniformly shaped, rigid bodies",
+            "Apply the parallel axis theorem to find the moment of inertia about any axis parallel to one already known",
+            "Calculate the moment of inertia for compound objects"
+          ],
+          "excerpt": "In the preceding section, we defined the moment of inertia but did not show how to calculate it. In this section, we show how to calculate the moment of inertia for several standard types of objects, as well as how to use known moments of inertia to find the moment of inertia for a shifted axis or for a compound object. This section is very useful for seeing how to apply a general equation to complex objects (a skill that is critical for more advanced physics and engineering courses).",
+          "concepts": [
+            {
+              "id": "3295349f1702",
+              "term": "parallel axis",
+              "definition": "axis of rotation that is parallel to an axis about which the moment of inertia of an object is known"
+            },
+            {
+              "id": "04929efb3853",
+              "term": "parallel-axis theorem",
+              "definition": "if the moment of inertia is known for a given axis, it can be found for any axis parallel to it"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58331",
+          "title": "Torque",
+          "objectives": [
+            "Describe how the magnitude of a torque depends on the magnitude of the lever arm and the angle the force vector makes with the lever arm",
+            "Determine the sign (positive or negative) of a torque using the right-hand rule",
+            "Calculate individual torques about a common axis and sum them to find the net torque"
+          ],
+          "excerpt": "An important quantity for describing the dynamics of a rotating rigid body is torque. We see the application of torque in many ways in our world. We all have an intuition about torque, as when we use a large wrench to unscrew a stubborn bolt. Torque is at work in unseen ways, as when we press on the accelerator in a car, causing the engine to put additional torque on the drive train. Or every time we move our bodies from a standing position, we apply a torque to our limbs. In this section, we define torque and make an argument for the equation for calculating torque for a rigid body with fixed-axis rotation.",
+          "concepts": [
+            {
+              "id": "9036db992dbb",
+              "term": "lever arm",
+              "definition": "perpendicular distance from the line that the force vector lies on to a given axis"
+            },
+            {
+              "id": "77c1f0ad5be9",
+              "term": "torque",
+              "definition": "cross product of a force and a lever arm to a given axis"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58332",
+          "title": "Newton’s Second Law for Rotation",
+          "objectives": [
+            "Calculate the torques on rotating systems about a fixed axis to find the angular acceleration",
+            "Explain how changes in the moment of inertia of a rotating system affect angular acceleration with a fixed applied torque"
+          ],
+          "excerpt": "The torque on the particle is equal to the moment of inertia about the rotation axis times the angular acceleration. We can generalize this equation to a rigid body rotating about a fixed axis.",
+          "concepts": [
+            {
+              "id": "f624d60ff448",
+              "term": "Newton’s second law for rotation",
+              "definition": "sum of the torques on a rotating system equals its moment of inertia times its angular acceleration"
+            },
+            {
+              "id": "7a63a89109f4",
+              "term": "rotational dynamics",
+              "definition": "analysis of rotational motion using the net torque and moment of inertia to find the angular acceleration"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58333",
+          "title": "Work and Power for Rotational Motion",
+          "objectives": [
+            "Use the work-energy theorem to analyze rotation to find the work done on a system when it is rotated about a fixed axis for a finite angular displacement",
+            "Solve for the angular velocity of a rotating rigid body using the work-energy theorem",
+            "Find the power delivered to a rotating rigid body given the applied torque and angular velocity",
+            "Summarize the rotational variables and equations and relate them to their translational counterparts"
+          ],
+          "excerpt": "We give a strategy for using this equation when analyzing rotational motion.",
+          "concepts": [
+            {
+              "id": "938d82758ec5",
+              "term": "rotational work",
+              "definition": "work done on a rigid body due to the sum of the torques integrated over the angle through with the body rotates"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "91e8a1789a65",
+      "title": "Angular Momentum",
+      "sections": [
+        {
+          "id": "m58335",
+          "title": "Rolling Motion",
+          "objectives": [
+            "Describe the physics of rolling motion without slipping",
+            "Explain how linear variables are related to angular variables for the case of rolling motion without slipping",
+            "Find the linear and angular accelerations in rolling motion with and without slipping",
+            "Calculate the static friction force associated with rolling motion without slipping",
+            "Use energy conservation to analyze rolling motion"
+          ],
+          "excerpt": "Rolling motion is that common combination of rotational and translational motion that we see everywhere, every day. Think about the different situations of wheels moving on a car along a highway, or wheels on a plane landing on a runway, or wheels on a robotic explorer on another planet. Understanding the forces and torques involved in rolling motion is a crucial factor in many different types of situations.",
+          "concepts": [
+            {
+              "id": "18898b751b08",
+              "term": "rolling motion",
+              "definition": "combination of rotational and translational motion with or without slipping"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58336",
+          "title": "Angular Momentum",
+          "objectives": [
+            "Describe the vector nature of angular momentum",
+            "Find the total angular momentum and torque about a designated origin of a system of particles",
+            "Calculate the angular momentum of a rigid body rotating about a fixed axis",
+            "Calculate the torque on a rigid body rotating about a fixed axis",
+            "Use conservation of angular momentum in the analysis of objects that change their rotation rate"
+          ],
+          "excerpt": "Why does Earth keep on spinning? What started it spinning to begin with? Why doesn’t Earth’s gravitational attraction not bring the Moon crashing in toward Earth? And how does an ice skater manage to spin faster and faster simply by pulling her arms in? Why does she not have to exert a torque to spin faster?",
+          "concepts": [
+            {
+              "id": "91aca08187b0",
+              "term": "angular momentum",
+              "definition": "rotational analog of linear momentum, found by taking the product of moment of inertia and angular velocity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58337",
+          "title": "Conservation of Angular Momentum",
+          "objectives": [
+            "Apply conservation of angular momentum to determine the angular velocity of a rotating system in which the moment of inertia is changing",
+            "Explain how the rotational kinetic energy changes when a system undergoes changes in both moment of inertia and angular velocity"
+          ],
+          "excerpt": "We continue our discussion with an example that has applications to engineering.",
+          "concepts": [
+            {
+              "id": "669237263bd5",
+              "term": "law of conservation of angular momentum",
+              "definition": "angular momentum is conserved, that is, the initial angular momentum is equal to the final angular momentum when no external torque is applied to the system"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58338",
+          "title": "Precession of a Gyroscope",
+          "objectives": [
+            "Describe the physical processes underlying the phenomenon of precession",
+            "Calculate the precessional angular velocity of a gyroscope"
+          ],
+          "excerpt": "We all know how easy it is for a bicycle to tip over when sitting on it at rest. But when riding the bicycle at a good pace, tipping it over involves changing the angular momentum vector of the spinning wheels.",
+          "concepts": [
+            {
+              "id": "0b7c8e74e213",
+              "term": "precession",
+              "definition": "circular motion of the pole of the axis of a spinning object around another axis due to a torque"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "50d586ec666b",
+      "title": "Static Equilibrium and Elasticity",
+      "sections": [
+        {
+          "id": "m58340",
+          "title": "Conditions for Static Equilibrium",
+          "objectives": [
+            "Identify the physical conditions of static equilibrium.",
+            "Draw a free-body diagram for a rigid body acted on by forces.",
+            "Explain how the conditions for equilibrium allow us to solve statics problems."
+          ],
+          "excerpt": "We say that a rigid body is in equilibrium when both its linear and angular acceleration are zero relative to an inertial frame of reference. This means that a body in equilibrium can be moving, but if so, its linear and angular velocities must be constant. We say that a rigid body is in static equilibrium when it is at rest in our selected frame of reference. Notice that the distinction between the state of rest and a state of uniform motion is artificial—that is, an object may be at rest in our selected frame of reference, yet to an observer moving at constant velocity relative to our frame, the same object appears to be in uniform motion with constant velocity. Because the motion is relative, what is in static equilibrium to us is in dynamic equilibrium to the moving observer, and vice versa. Since the laws of physics are identical for all inertial reference frames, in an inertial frame of reference, there is no distinction between static equilibrium and equilibrium.",
+          "concepts": [
+            {
+              "id": "c255a988c9da",
+              "term": "center of gravity",
+              "definition": "point where the weight vector is attached"
+            },
+            {
+              "id": "43136a6b3dca",
+              "term": "equilibrium",
+              "definition": "body is in equilibrium when its linear and angular accelerations are both zero relative to an inertial frame of reference"
+            },
+            {
+              "id": "1d11e0bacb4d",
+              "term": "first equilibrium condition",
+              "definition": "expresses translational equilibrium; all external forces acting on the body balance out and their vector sum is zero"
+            },
+            {
+              "id": "5417e7394284",
+              "term": "gravitational torque",
+              "definition": "torque on the body caused by its weight; it occurs when the center of gravity of the body is not located on the axis of rotation"
+            },
+            {
+              "id": "6eaefe6b391c",
+              "term": "second equilibrium condition",
+              "definition": "expresses rotational equilibrium; all torques due to external forces acting on the body balance out and their vector sum is zero"
+            },
+            {
+              "id": "925d43b76498",
+              "term": "static equilibrium",
+              "definition": "body is in static equilibrium when it is at rest in our selected inertial frame of reference"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58341",
+          "title": "Examples of Static Equilibrium",
+          "objectives": [
+            "Identify and analyze static equilibrium situations",
+            "Set up a free-body diagram for an extended object in static equilibrium",
+            "Set up and solve static equilibrium conditions for objects in equilibrium in various physical situations"
+          ],
+          "excerpt": "Note that setting up a free-body diagram for a rigid-body equilibrium problem is the most important component in the solution process. Without the correct setup and a correct diagram, you will not be able to write down correct conditions for equilibrium. Also note that a free-body diagram for an extended rigid body that may undergo rotational motion is different from a free-body diagram for a body that experiences only translational motion (as you saw in the chapters on Newton’s laws of motion). In translational dynamics, a body is represented as its CM, where all forces on the body are attached and no torques appear. This does not hold true in rotational dynamics, where an extended rigid body cannot be represented by one point alone. The reason for this is that in analyzing rotation, we must identify torques acting on the body, and torque depends both on the acting force and on its lever arm. Here, the free-body diagram for an extended rigid body helps us identify external torques.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58342",
+          "title": "Stress, Strain, and Elastic Modulus",
+          "objectives": [
+            "Explain the concepts of stress and strain in describing elastic deformations of materials",
+            "Describe the types of elastic deformation of objects and materials"
+          ],
+          "excerpt": "A model of a rigid body is an idealized example of an object that does not deform under the actions of external forces. It is very useful when analyzing mechanical systems—and many physical objects are indeed rigid to a great extent. The extent to which an object can be perceived as rigid depends on the physical properties of the material from which it is made. For example, a ping-pong ball made of plastic is brittle, and a tennis ball made of rubber is elastic when acted upon by squashing forces. However, under other circumstances, both a ping-pong ball and a tennis ball may bounce well as rigid bodies. Similarly, someone who designs prosthetic limbs may be able to approximate the mechanics of human limbs by modeling them as rigid bodies; however, the actual combination of bones and tissues is an elastic medium.",
+          "concepts": [
+            {
+              "id": "46d6f7ea159c",
+              "term": "bulk modulus",
+              "definition": "elastic modulus for the bulk stress"
+            },
+            {
+              "id": "307b9952b889",
+              "term": "bulk strain",
+              "definition": "(or volume strain) strain under the bulk stress, given as fractional change in volume"
+            },
+            {
+              "id": "191837f51869",
+              "term": "bulk stress",
+              "definition": "(or volume stress) stress caused by compressive forces, in all directions"
+            },
+            {
+              "id": "415c023a0aca",
+              "term": "compressibility",
+              "definition": "reciprocal of the bulk modulus"
+            },
+            {
+              "id": "1026b3719cc6",
+              "term": "compressive strain",
+              "definition": "strain that occurs when forces are contracting an object, causing its shortening"
+            },
+            {
+              "id": "416a8a445e2d",
+              "term": "compressive stress",
+              "definition": "stress caused by compressive forces, only in one direction"
+            },
+            {
+              "id": "809d9faf6d0f",
+              "term": "elastic modulus",
+              "definition": "proportionality constant in linear relation between stress and strain, in SI pascals"
+            },
+            {
+              "id": "881ab08c4f03",
+              "term": "normal pressure",
+              "definition": "pressure of one atmosphere, serves as a reference level for pressure"
+            },
+            {
+              "id": "afa1b0e9d601",
+              "term": "pascal (Pa)",
+              "definition": "SI unit of stress, SI unit of pressure"
+            },
+            {
+              "id": "b667446e6eb2",
+              "term": "pressure",
+              "definition": "force pressing in normal direction on a surface per the surface area, the bulk stress in fluids"
+            },
+            {
+              "id": "ac15b3ea8cd8",
+              "term": "shear modulus",
+              "definition": "elastic modulus for shear stress"
+            },
+            {
+              "id": "e7355bbd8037",
+              "term": "shear strain",
+              "definition": "strain caused by shear stress"
+            },
+            {
+              "id": "593e3e17701d",
+              "term": "shear stress",
+              "definition": "stress caused by shearing forces"
+            },
+            {
+              "id": "cf0fa94d4532",
+              "term": "strain",
+              "definition": "dimensionless quantity that gives the amount of deformation of an object or medium under stress"
+            },
+            {
+              "id": "f43dc8790ed6",
+              "term": "stress",
+              "definition": "quantity that contains information about the magnitude of force causing deformation, defined as force per unit area"
+            },
+            {
+              "id": "89cbbd04bbd9",
+              "term": "tensile strain",
+              "definition": "strain under tensile stress, given as fractional change in length, which occurs when forces are stretching an object, causing its elongation"
+            },
+            {
+              "id": "a965109b8bea",
+              "term": "tensile stress",
+              "definition": "stress caused by tensile forces, only in one direction, which occurs when forces are stretching an object, causing its elongation"
+            },
+            {
+              "id": "e8be79bf08c1",
+              "term": "Young’s modulus",
+              "definition": "elastic modulus for tensile or compressive stress"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58343",
+          "title": "Elasticity and Plasticity",
+          "objectives": [
+            "Explain the limit where a deformation of material is elastic",
+            "Describe the range where materials show plastic behavior",
+            "Analyze elasticity and plasticity on a stress-strain diagram"
+          ],
+          "excerpt": "We referred to the proportionality constant between stress and strain as the elastic modulus. But why do we call it that? What does it mean for an object to be elastic and how do we describe its behavior?",
+          "concepts": [
+            {
+              "id": "08b1e907965f",
+              "term": "breaking stress (ultimate stress)",
+              "definition": "value of stress at the fracture point"
+            },
+            {
+              "id": "986051385fea",
+              "term": "elastic",
+              "definition": "object that comes back to its original size and shape when the load is no longer present"
+            },
+            {
+              "id": "8d49b3d258a6",
+              "term": "elastic limit",
+              "definition": "stress value beyond which material no longer behaves elastically and becomes permanently deformed"
+            },
+            {
+              "id": "902e154463d4",
+              "term": "linearity limit (proportionality limit)",
+              "definition": "largest stress value beyond which stress is no longer proportional to strain"
+            },
+            {
+              "id": "9aeef2f0ed45",
+              "term": "plastic behavior",
+              "definition": "material deforms irreversibly, does not go back to its original shape and size when load is removed and stress vanishes"
+            },
+            {
+              "id": "246ddc247ad5",
+              "term": "stress-strain diagram",
+              "definition": "graph showing the relationship between stress and strain, characteristic of a material"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "16f4f622d5c8",
+      "title": "Gravitation",
+      "sections": [
+        {
+          "id": "m58345",
+          "title": "Newton's Law of Universal Gravitation",
+          "objectives": [
+            "List the significant milestones in the history of gravitation",
+            "Calculate the gravitational force between two point masses",
+            "Estimate the gravitational force between collections of mass"
+          ],
+          "excerpt": "We first review the history of the study of gravitation, with emphasis on those phenomena that for thousands of years have inspired philosophers and scientists to search for an explanation. Then we examine the simplest form of Newton’s law of universal gravitation and how to apply it.",
+          "concepts": [
+            {
+              "id": "244ceceb4828",
+              "term": "Newton’s law of gravitation",
+              "definition": "every mass attracts every other mass with a force proportional to the product of their masses, inversely proportional to the square of the distance between them, and with direction along the line connecting the center of mass of each"
+            },
+            {
+              "id": "bbe49155051c",
+              "term": "universal gravitational constant",
+              "definition": "constant representing the strength of the gravitational force, that is believed to be the same throughout the universe"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58346",
+          "title": "Gravitation Near Earth's Surface",
+          "objectives": [
+            "Determine the mass of an astronomical body from free-fall acceleration at its surface"
+          ],
+          "excerpt": "As we saw in Applications of Newton’s Laws, objects moving at constant speed in a circle have a centripetal acceleration directed toward the center of the circle, which means that there must be a net force directed toward the center of that circle. Since all objects on the surface of Earth move through a circle every 24 hours, there must be a net centripetal force on each object directed toward the center of that circle.",
+          "concepts": [
+            {
+              "id": "a02b9420edaa",
+              "term": "apparent weight",
+              "definition": "reading of the weight of an object on a scale that does not account for acceleration"
+            },
+            {
+              "id": "ab76a27dc1c8",
+              "term": "gravitational field",
+              "definition": "vector field that surrounds the mass creating the field; the field is represented by field lines, in which the direction of the field is tangent to the lines, and the magnitude (or field strength) is inversely proportional to the spacing of the lines; other masses respond to this field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58347",
+          "title": "Gravitational Potential Energy and Total Energy",
+          "objectives": [
+            "Determine changes in gravitational potential energy over great distances",
+            "Apply conservation of energy to determine escape velocity",
+            "Determine whether astronomical bodies are gravitationally bound"
+          ],
+          "excerpt": "We studied gravitational potential energy in Potential Energy and Conservation of Energy, where the value of g remained constant. We now develop an expression that works over distances such that g is not constant. This is necessary to correctly calculate the energy needed to place satellites in orbit or to send them on missions in space.",
+          "concepts": [
+            {
+              "id": "0bf5e5a162c4",
+              "term": "escape velocity",
+              "definition": "initial velocity an object needs to escape the gravitational pull of another; it is more accurately defined as the velocity of an object with zero total mechanical energy"
+            },
+            {
+              "id": "a582c901fdc5",
+              "term": "gravitationally bound",
+              "definition": "two object are gravitationally bound if their orbits are closed; gravitationally bound systems have a negative total mechanical energy"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58348",
+          "title": "Satellite Orbits and Energy",
+          "objectives": [
+            "Describe the mechanism for circular orbits",
+            "Find the orbital periods and speeds of satellites",
+            "Determine whether objects are gravitationally bound"
+          ],
+          "excerpt": "The Moon orbits Earth. In turn, Earth and the other planets orbit the Sun. The space directly above our atmosphere is filled with artificial satellites in orbit. We examine the simplest of these orbits, the circular orbit, to understand the relationship between the speed and period of planets and satellites in relation to their positions and the bodies that they orbit.",
+          "concepts": [
+            {
+              "id": "c315995172d0",
+              "term": "orbital period",
+              "definition": "time required for a satellite to complete one orbit"
+            },
+            {
+              "id": "e12a3c0c17f8",
+              "term": "orbital speed",
+              "definition": "speed of a satellite in a circular orbit; it can be also be used for the instantaneous speed for noncircular orbits in which the speed is not constant"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58350",
+          "title": "Kepler's Laws of Planetary Motion",
+          "objectives": [
+            "Describe the conic sections and how they relate to orbital motion",
+            "Describe how orbital velocity is related to conservation of angular momentum",
+            "Determine the period of an elliptical orbit from its major axis"
+          ],
+          "excerpt": "Using the precise data collected by Tycho Brahe, Johannes Kepler carefully analyzed the positions in the sky of all the known planets and the Moon, plotting their positions at regular intervals of time. From this analysis, he formulated three laws, which we address in this section.",
+          "concepts": [
+            {
+              "id": "b0d557ec10ed",
+              "term": "aphelion",
+              "definition": "farthest point from the Sun of an orbiting body; the corresponding term for the Moon’s farthest point from Earth is the apogee"
+            },
+            {
+              "id": "3329e860fe28",
+              "term": "Kepler’s first law",
+              "definition": "law stating that every planet moves along an ellipse, with the Sun located at a focus of the ellipse"
+            },
+            {
+              "id": "95f7fc630d0f",
+              "term": "Kepler’s second law",
+              "definition": "law stating that a planet sweeps out equal areas in equal times, meaning it has a constant areal velocity"
+            },
+            {
+              "id": "c1aa91d7c50c",
+              "term": "Kepler’s third law",
+              "definition": "law stating that the square of the period is proportional to the cube of the semi-major axis of the orbit"
+            },
+            {
+              "id": "fd821357caae",
+              "term": "perihelion",
+              "definition": "point of closest approach to the Sun of an orbiting body; the corresponding term for the Moon’s closest approach to Earth is the perigee"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58351",
+          "title": "Tidal Forces",
+          "objectives": [
+            "Explain the origins of Earth’s ocean tides",
+            "Describe how neap and leap tides differ",
+            "Describe how tidal forces affect binary systems"
+          ],
+          "excerpt": "The origin of Earth’s ocean tides has been a subject of continuous investigation for over 2000 years. But the work of Newton is considered to be the beginning of the true understanding of the phenomenon. Ocean tides are the result of gravitational tidal forces. These same tidal forces are present in any astronomical body. They are responsible for the internal heat that creates the volcanic activity on Io, one of Jupiter’s moons, and the breakup of stars that get too close to black holes.",
+          "concepts": [
+            {
+              "id": "5181b4d6875d",
+              "term": "neap tide",
+              "definition": "low tide created when the Moon and the Sun form a right triangle with Earth"
+            },
+            {
+              "id": "db71996f7e0c",
+              "term": "spring tide",
+              "definition": "high tide created when the Moon, the Sun, and Earth are along one line"
+            },
+            {
+              "id": "4b0045a999e6",
+              "term": "tidal force",
+              "definition": "difference between the gravitational force at the center of a body and that at any other location on the body; the tidal force stretches the body"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58352",
+          "title": "Einstein's Theory of Gravity",
+          "objectives": [
+            "Describe how the theory of general relativity approaches gravitation",
+            "Explain the principle of equivalence",
+            "Calculate the Schwarzschild radius of an object",
+            "Summarize the evidence for black holes"
+          ],
+          "excerpt": "Newton’s law of universal gravitation accurately predicts much of what we see within our solar system. Indeed, only Newton’s laws have been needed to accurately send every space vehicle on its journey. The paths of Earth-crossing asteroids, and most other celestial objects, can be accurately determined solely with Newton’s laws. Nevertheless, many phenomena have shown a discrepancy from what Newton’s laws predict, including the orbit of Mercury and the effect that gravity has on light. In this section, we examine a different way of envisioning gravitation.",
+          "concepts": [
+            {
+              "id": "26b2db0a8e7e",
+              "term": "action-at-a-distance force",
+              "definition": "type of force exerted without physical contact"
+            },
+            {
+              "id": "94a28063dcd0",
+              "term": "black hole",
+              "definition": "mass that becomes so dense, that it collapses in on itself, creating a singularity at the center surround by an event horizon"
+            },
+            {
+              "id": "644760fceb2f",
+              "term": "event horizon",
+              "definition": "location of the Schwarzschild radius and is the location near a black hole from within which no object, even light, can escape"
+            },
+            {
+              "id": "42bf0421502a",
+              "term": "neutron star",
+              "definition": "most compact object known—outside of a black hole itself"
+            },
+            {
+              "id": "5850f36777b3",
+              "term": "non-Euclidean geometry",
+              "definition": "geometry of curved space, describing the relationships among angles and lines on the surface of a sphere, hyperboloid, etc."
+            },
+            {
+              "id": "3db3559cd5a8",
+              "term": "principle of equivalence",
+              "definition": "part of the general theory of relativity, it states that there no difference between free fall and being weightless, or a uniform gravitational field and uniform acceleration"
+            },
+            {
+              "id": "e0762a43ea9d",
+              "term": "space-time",
+              "definition": "concept of space-time is that time is essentially another coordinate that is treated the same way as any individual spatial coordinate; in the equations that represent both special and general relativity, time appears in the same context as do the spatial coordinates"
+            },
+            {
+              "id": "c5613a516fbb",
+              "term": "theory of general relativity",
+              "definition": "Einstein’s theory for gravitation and accelerated reference frames; in this theory, gravitation is the result of mass and energy distorting the space-time around it; it is also often referred to as Einstein’s theory of gravity"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "d4e7fb227b85",
+      "title": "Fluid Mechanics",
+      "sections": [
+        {
+          "id": "m58353",
+          "title": "Fluids, Density, and Pressure",
+          "objectives": [
+            "State the different phases of matter",
+            "Describe the characteristics of the phases of matter at the molecular or atomic level",
+            "Distinguish between compressible and incompressible materials",
+            "Define density and its related SI units",
+            "Compare and contrast the densities of various substances",
+            "Define pressure and its related SI units"
+          ],
+          "excerpt": "Matter most commonly exists as a solid, liquid, or gas; these states are known as the three common phases of matter. We will look at each of these phases in detail in this section.",
+          "concepts": [
+            {
+              "id": "06f8382071a4",
+              "term": "density",
+              "definition": "mass per unit volume of a substance or object"
+            },
+            {
+              "id": "e817554809a5",
+              "term": "fluids",
+              "definition": "liquids and gases; a fluid is a state of matter that yields to shearing forces"
+            },
+            {
+              "id": "b667446e6eb2",
+              "term": "pressure",
+              "definition": "force per unit area exerted perpendicular to the area over which the force acts"
+            },
+            {
+              "id": "71369b207195",
+              "term": "specific gravity",
+              "definition": "ratio of the density of an object to a fluid (usually water)"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58354",
+          "title": "Measuring Pressure",
+          "objectives": [
+            "Define gauge pressure and absolute pressure",
+            "Explain various methods for measuring pressure",
+            "Understand the working of open-tube barometers",
+            "Describe in detail how manometers and barometers operate"
+          ],
+          "excerpt": "In the preceding section, we derived a formula for calculating the variation in pressure for a fluid in hydrostatic equilibrium. As it turns out, this is a very useful calculation. Measurements of pressure are important in daily life as well as in science and engineering applications. In this section, we discuss different ways that pressure can be reported and measured.",
+          "concepts": [
+            {
+              "id": "b9046b24931b",
+              "term": "absolute pressure",
+              "definition": "sum of gauge pressure and atmospheric pressure"
+            },
+            {
+              "id": "7493cc392023",
+              "term": "gauge pressure",
+              "definition": "pressure relative to atmospheric pressure"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58355",
+          "title": "Pascal's Principle and Hydraulics",
+          "objectives": [
+            "State Pascal’s principle",
+            "Describe applications of Pascal’s principle",
+            "Derive relationships between forces in a hydraulic system"
+          ],
+          "excerpt": "In 1653, the French philosopher and scientist Blaise Pascal published his Treatise on the Equilibrium of Liquids, in which he discussed principles of static fluids. A static fluid is a fluid that is not in motion. When a fluid is not flowing, we say that the fluid is in static equilibrium. If the fluid is water, we say it is in hydrostatic equilibrium. For a fluid in static equilibrium, the net force on any part of the fluid must be zero; otherwise the fluid will start to flow.",
+          "concepts": [
+            {
+              "id": "fd9cdf7edea1",
+              "term": "hydraulic jack",
+              "definition": "simple machine that uses cylinders of different diameters to distribute force"
+            },
+            {
+              "id": "aa5719725f0f",
+              "term": "hydrostatic equilibrium",
+              "definition": "state at which water is not flowing, or is static"
+            },
+            {
+              "id": "854a87ae2aa2",
+              "term": "Pascal’s principle",
+              "definition": "change in pressure applied to an enclosed fluid is transmitted undiminished to all portions of the fluid and to the walls of its container"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58356",
+          "title": "Archimedes’ Principle and Buoyancy",
+          "objectives": [
+            "Define buoyant force",
+            "State Archimedes’ principle",
+            "Describe the relationship between density and Archimedes’ principle"
+          ],
+          "excerpt": "This principle is named after the Greek mathematician and inventor Archimedes (ca. 287–212 BCE), who stated this principle long before concepts of force were well established.",
+          "concepts": [
+            {
+              "id": "4a4ee6b3550d",
+              "term": "Archimedes’ principle",
+              "definition": "buoyant force on an object equals the weight of the fluid it displaces"
+            },
+            {
+              "id": "7310e1880042",
+              "term": "buoyant force",
+              "definition": "net upward force on any object in any fluid due to the pressure difference at different depths"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58357",
+          "title": "Fluid Dynamics",
+          "objectives": [
+            "Describe the characteristics of flow",
+            "Calculate flow rate",
+            "Describe the relationship between flow rate and velocity",
+            "Explain the consequences of the equation of continuity to the conservation of mass"
+          ],
+          "excerpt": "The first part of this chapter dealt with fluid statics, the study of fluids at rest. The rest of this chapter deals with fluid dynamics, the study of fluids in motion. Even the most basic forms of fluid motion can be quite complex. For this reason, we limit our investigation to ideal fluids in many of the examples. An ideal fluid is a fluid with negligible viscosity. Viscosity is a measure of the internal friction in a fluid; we examine it in more detail in Viscosity and Turbulence. In a few examples, we examine an incompressible fluid—one for which an extremely large force is required to change the volume—since the density in an incompressible fluid is constant throughout.",
+          "concepts": [
+            {
+              "id": "bbf4b0ea54bd",
+              "term": "ideal fluid",
+              "definition": "fluid with negligible viscosity"
+            },
+            {
+              "id": "153d428d01ef",
+              "term": "laminar flow",
+              "definition": "type of fluid flow in which layers do not mix"
+            },
+            {
+              "id": "eada37726c19",
+              "term": "turbulent flow",
+              "definition": "type of fluid flow in which layers mix together via eddies and swirls"
+            },
+            {
+              "id": "544d7eda1c3e",
+              "term": "viscosity",
+              "definition": "measure of the internal friction in a fluid"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58358",
+          "title": "Bernoulli’s Equation",
+          "objectives": [
+            "Explain the terms in Bernoulli’s equation",
+            "Explain how Bernoulli’s equation is related to the conservation of energy",
+            "Describe how to derive Bernoulli’s principle from Bernoulli’s equation",
+            "Perform calculations using Bernoulli’s principle",
+            "Describe some applications of Bernoulli’s principle"
+          ],
+          "excerpt": "The net work done increases the fluid’s kinetic energy. As a result, the pressure drops in a rapidly moving fluid whether or not the fluid is confined to a tube.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58359",
+          "title": "Viscosity and Turbulence",
+          "objectives": [
+            "Explain what viscosity is",
+            "Calculate flow and resistance with Poiseuille's law",
+            "Explain how pressure drops due to resistance",
+            "Calculate the Reynolds number for an object moving through a fluid",
+            "Use the Reynolds number for a system to determine whether it is laminar or turbulent",
+            "Describe the conditions under which an object has a terminal speed"
+          ],
+          "excerpt": "In Applications of Newton’s Laws, which introduced the concept of friction, we saw that an object sliding across the floor with an initial velocity and no applied force comes to rest due to the force of friction. Friction depends on the types of materials in contact and is proportional to the normal force. We also discussed drag and air resistance in that same chapter. We explained that at low speeds, the drag is proportional to the velocity, whereas at high speeds, drag is proportional to the velocity squared. In this section, we introduce the forces of friction that act on fluids in motion. For example, a fluid flowing through a pipe is subject to resistance, a type of friction, between the fluid and the walls. Friction also occurs between the different layers of fluid. These resistive forces affect the way the fluid flows through the pipe.",
+          "concepts": [
+            {
+              "id": "ef8a0a1f61f2",
+              "term": "Reynolds number",
+              "definition": "dimensionless parameter that can reveal whether a particular flow is laminar or turbulent"
+            },
+            {
+              "id": "5800768b32a5",
+              "term": "turbulence",
+              "definition": "fluid flow in which layers mix together via eddies and swirls"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e35595aa0d7f",
+      "title": "Oscillations",
+      "sections": [
+        {
+          "id": "m58361",
+          "title": "Simple Harmonic Motion",
+          "objectives": [
+            "Define the terms period and frequency",
+            "List the characteristics of simple harmonic motion",
+            "Explain the concept of phase shift",
+            "Write the equations of motion for the system of a mass and spring undergoing simple harmonic motion",
+            "Describe the motion of a mass oscillating on a vertical spring"
+          ],
+          "excerpt": "In the absence of friction, the time to complete one oscillation remains constant and is called the period (T). Its units are usually seconds, but may be any convenient unit of time. The word ‘period’ refers to the time for some event whether repetitive or not, but in this chapter, we shall deal primarily in periodic motion, which is by definition repetitive.",
+          "concepts": [
+            {
+              "id": "574adc021716",
+              "term": "amplitude (A)",
+              "definition": "maximum displacement from the equilibrium position of an object oscillating around the equilibrium position"
+            },
+            {
+              "id": "84e0bd0d9412",
+              "term": "equilibrium position",
+              "definition": "position where the spring is neither stretched nor compressed"
+            },
+            {
+              "id": "bcac6e118065",
+              "term": "force constant (k)",
+              "definition": "characteristic of a spring which is defined as the ratio of the force applied to the spring to the displacement caused by the force"
+            },
+            {
+              "id": "e93cabc32f3c",
+              "term": "frequency (f)",
+              "definition": "number of events per unit of time"
+            },
+            {
+              "id": "3c479ac8a249",
+              "term": "oscillation",
+              "definition": "single fluctuation of a quantity, or repeated and regular fluctuations of a quantity, between two extreme values around an equilibrium or average value"
+            },
+            {
+              "id": "6a3eaf1a1cf3",
+              "term": "periodic motion",
+              "definition": "motion that repeats itself at regular time intervals"
+            },
+            {
+              "id": "e4f3efecb100",
+              "term": "period (T)",
+              "definition": "time taken to complete one oscillation"
+            },
+            {
+              "id": "b177d0bae37e",
+              "term": "phase shift",
+              "definition": "angle, in radians, that is used in a cosine or sine function to shift the function left or right, used to match up the function with the initial conditions of data"
+            },
+            {
+              "id": "61a6bc4dbe41",
+              "term": "simple harmonic motion (SHM)",
+              "definition": "oscillatory motion in a system where the restoring force is proportional to the displacement, which acts in the direction opposite to the displacement"
+            },
+            {
+              "id": "2b9a455e342e",
+              "term": "simple harmonic oscillator",
+              "definition": "a device that oscillates in SHM where the restoring force is proportional to the displacement and acts in the direction opposite to the displacement"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58362",
+          "title": "Energy in Simple Harmonic Motion",
+          "objectives": [
+            "Describe the energy conservation of the system of a mass and a spring",
+            "Explain the concepts of stable and unstable equilibrium points"
+          ],
+          "excerpt": "To produce a deformation in an object, we must do work. That is, whether you pluck a guitar string or compress a car’s shock absorber, a force must be exerted through a distance. If the only result is deformation, and no work goes into thermal, sound, or kinetic energy, then all the work is initially stored in the deformed object as some form of potential energy.",
+          "concepts": [
+            {
+              "id": "792343ab3ec8",
+              "term": "elastic potential energy",
+              "definition": "potential energy stored as a result of deformation of an elastic object, such as the stretching of a spring"
+            },
+            {
+              "id": "f4e6138e7c69",
+              "term": "restoring force",
+              "definition": "force acting in opposition to the force caused by a deformation"
+            },
+            {
+              "id": "a7094deb0dc2",
+              "term": "stable equilibrium point",
+              "definition": "point where the net force on a system is zero, but a small displacement of the mass will cause a restoring force that points toward the equilibrium point"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58364",
+          "title": "Pendulums",
+          "objectives": [
+            "State the forces that act on a simple pendulum",
+            "Determine the angular frequency, frequency, and period of a simple pendulum in terms of the length of the pendulum and the acceleration due to gravity",
+            "Define the period for a physical pendulum",
+            "Define the period for a torsional pendulum"
+          ],
+          "excerpt": "Pendulums are in common usage. Grandfather clocks use a pendulum to keep time and a pendulum can be used to measure the acceleration due to gravity. For small displacements, a pendulum is a simple harmonic oscillator.",
+          "concepts": [
+            {
+              "id": "dde263a3cec6",
+              "term": "physical pendulum",
+              "definition": "any extended object that swings like a pendulum"
+            },
+            {
+              "id": "20da9b883cd7",
+              "term": "simple pendulum",
+              "definition": "point mass, called a pendulum bob, attached to a near massless string"
+            },
+            {
+              "id": "9d3c43fc172f",
+              "term": "torsional pendulum",
+              "definition": "any suspended object that oscillates by twisting its suspension"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58365",
+          "title": "Damped Oscillations",
+          "objectives": [
+            "Describe the motion of damped harmonic motion",
+            "Write the equations of motion for damped harmonic oscillations",
+            "Describe the motion of driven, or forced, damped harmonic motion",
+            "Write the equations of motion for forced, damped harmonic motion"
+          ],
+          "excerpt": "In the real world, oscillations seldom follow true SHM. Friction of some sort usually acts to dampen the motion so it dies away, or needs more force to continue. In this section, we examine some examples of damped harmonic motion and see how to modify the equations of motion to describe this more general case.",
+          "concepts": [
+            {
+              "id": "2fb037a5d726",
+              "term": "critically damped",
+              "definition": "condition in which the damping of an oscillator causes it to return as quickly as possible to its equilibrium position without oscillating back and forth about this position"
+            },
+            {
+              "id": "f57c90c95ecd",
+              "term": "natural angular frequency",
+              "definition": "angular frequency of a system oscillating in SHM"
+            },
+            {
+              "id": "1b6e1d76c001",
+              "term": "overdamped",
+              "definition": "condition in which damping of an oscillator causes it to return to equilibrium without oscillating; oscillator moves more slowly toward equilibrium than in the critically damped system"
+            },
+            {
+              "id": "ff9181078ccc",
+              "term": "underdamped",
+              "definition": "condition in which damping of an oscillator causes the amplitude of oscillations of a damped harmonic oscillator to decrease over time, eventually approaching zero"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58366",
+          "title": "Forced Oscillations",
+          "objectives": [
+            "Define forced oscillations",
+            "List the equations of motion associated with forced oscillations",
+            "Explain the concept of resonance and its impact on the amplitude of an oscillator",
+            "List the characteristics of a system oscillating in resonance"
+          ],
+          "excerpt": "Note that a small-amplitude driving force can produce a large-amplitude response. This phenomenon is known as resonance. A common example of resonance is a parent pushing a small child on a swing. When the child wants to go higher, the parent does not move back and then, getting a running start, slam into the child, applying a great force in a short interval. Instead, the parent applies small pushes to the child at just the right frequency, and the amplitude of the child’s swings increases.",
+          "concepts": [
+            {
+              "id": "2972f9afb85b",
+              "term": "resonance",
+              "definition": "large amplitude oscillations in a system produced by a small amplitude driving force, which has a frequency equal to the natural frequency"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "ad5b8321811a",
+      "title": "Waves",
+      "sections": [
+        {
+          "id": "m58368",
+          "title": "Traveling Waves",
+          "objectives": [
+            "Describe the basic characteristics of wave motion",
+            "Define the terms wavelength, amplitude, period, frequency, and wave speed",
+            "Explain the difference between longitudinal and transverse waves, and give examples of each type",
+            "List the different types of waves"
+          ],
+          "excerpt": "A wave is a disturbance that propagates, or moves from the place it was created. There are three basic types of waves: mechanical waves, electromagnetic waves, and matter waves.",
+          "concepts": [
+            {
+              "id": "895573bad891",
+              "term": "longitudinal wave",
+              "definition": "wave in which the disturbance is parallel to the direction of propagation"
+            },
+            {
+              "id": "64ceb0f825c4",
+              "term": "mechanical wave",
+              "definition": "wave that is governed by Newton’s laws and requires a medium"
+            },
+            {
+              "id": "d136f12d519c",
+              "term": "transverse wave",
+              "definition": "wave in which the disturbance is perpendicular to the direction of propagation"
+            },
+            {
+              "id": "4b125ec99a74",
+              "term": "wave",
+              "definition": "disturbance that moves from its source and carries energy"
+            },
+            {
+              "id": "e0d86b094863",
+              "term": "wave velocity",
+              "definition": "velocity at which the disturbance moves; also called the propagation velocity"
+            },
+            {
+              "id": "8031a3d1235d",
+              "term": "wave speed",
+              "definition": "magnitude of the wave velocity"
+            },
+            {
+              "id": "cbf73350941b",
+              "term": "wavelength",
+              "definition": "distance between adjacent identical parts of a wave"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58369",
+          "title": "Mathematics of Waves",
+          "objectives": [
+            "Model a wave, moving with a constant wave velocity, with a mathematical expression",
+            "Calculate the velocity and acceleration of the medium",
+            "Show how the velocity of the medium differs from the wave velocity (propagation velocity)"
+          ],
+          "excerpt": "In the previous section, we described periodic waves by their characteristics of wavelength, period, amplitude, and wave speed of the wave. Waves can also be described by the motion of the particles of the medium through which the waves move. The position of particles of the medium can be mathematically modeled as wave functions, which can be used to find the position, velocity, and acceleration of the particles of the medium of the wave at any time.",
+          "concepts": [
+            {
+              "id": "0344d59fa2aa",
+              "term": "linear wave equation",
+              "definition": "equation describing waves that result from a linear restoring force of the medium; any function that is a solution to the wave equation describes a wave moving in the positive x-direction or the negative x-direction with a constant wave speed v"
+            },
+            {
+              "id": "41b589ea15f2",
+              "term": "pulse",
+              "definition": "single disturbance that moves through a medium, transferring energy but not mass"
+            },
+            {
+              "id": "2c637a16a692",
+              "term": "wave function",
+              "definition": "mathematical model of the position of particles of the medium"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58370",
+          "title": "Wave Speed on a Stretched String",
+          "objectives": [
+            "Determine the factors that affect the speed of a wave on a string",
+            "Write a mathematical expression for the speed of a wave on a string and generalize these concepts for other media"
+          ],
+          "excerpt": "Solving for v, we see that the speed of the wave on a string depends on the tension and the linear density.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58371",
+          "title": "Energy and Power of a Wave",
+          "objectives": [
+            "Explain how energy travels with a pulse or wave",
+            "Describe, using a mathematical expression, how the energy in a wave depends on the amplitude of the wave"
+          ],
+          "excerpt": "The energy of the wave depends on both the amplitude and the frequency. If the energy of each wavelength is considered to be a discrete packet of energy, a high-frequency wave will deliver more of these packets per unit time than a low-frequency wave. We will see that the average rate of energy transfer in mechanical waves is proportional to both the square of the amplitude and the square of the frequency. If two mechanical waves have equal amplitudes, but one wave has a frequency equal to twice the frequency of the other, the higher-frequency wave will have a rate of energy transfer a factor of four times as great as the rate of energy transfer of the lower-frequency wave. It should be noted that although the rate of energy transport is proportional to both the square of the amplitude and square of the frequency in mechanical waves, the rate of energy transfer in electromagnetic waves is proportional to the square of the amplitude, but independent of the frequency.",
+          "concepts": [
+            {
+              "id": "0c8ca7818aa9",
+              "term": "intensity (I)",
+              "definition": "power per unit area"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58372",
+          "title": "Interference of Waves",
+          "objectives": [
+            "Explain how mechanical waves are reflected and transmitted at the boundaries of a medium",
+            "Define the terms interference and superposition",
+            "Find the resultant wave of two identical sinusoidal waves that differ only by a phase shift"
+          ],
+          "excerpt": "Up to now, we have been studying mechanical waves that propagate continuously through a medium, but we have not discussed what happens when waves encounter the boundary of the medium or what happens when a wave encounters another wave propagating through the same medium. Waves do interact with boundaries of the medium, and all or part of the wave can be reflected. For example, when you stand some distance from a rigid cliff face and yell, you can hear the sound waves reflect off the rigid surface as an echo. Waves can also interact with other waves propagating in the same medium. If you throw two rocks into a pond some distance from one another, the circular ripples that result from the two stones seem to pass through one another as they propagate out from where the stones entered the water. This phenomenon is known as interference. In this section, we examine what happens to waves encountering a boundary of a medium or another wave propagating in the same medium. We will see that their behavior is quite different from the behavior of particles and rigid bodies. Later, when we study modern physics, we will see that only at the scale of atoms do we see similarities in the properties of waves and particles.",
+          "concepts": [
+            {
+              "id": "c67ff718f747",
+              "term": "constructive interference",
+              "definition": "when two waves arrive at the same point exactly in phase; that is, the crests of the two waves are precisely aligned, as are the troughs"
+            },
+            {
+              "id": "8c0dba409413",
+              "term": "destructive interference",
+              "definition": "when two identical waves arrive at the same point exactly out of phase; that is, precisely aligned crest to trough"
+            },
+            {
+              "id": "612ffaf8edc0",
+              "term": "fixed boundary condition",
+              "definition": "when the medium at a boundary is fixed in place so it cannot move"
+            },
+            {
+              "id": "c8fde7ed7932",
+              "term": "free boundary condition",
+              "definition": "exists when the medium at the boundary is free to move"
+            },
+            {
+              "id": "e3b1f58e9bd1",
+              "term": "interference",
+              "definition": "overlap of two or more waves at the same point and time"
+            },
+            {
+              "id": "f2cb73a7b411",
+              "term": "superposition",
+              "definition": "phenomenon that occurs when two or more waves arrive at the same point"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58373",
+          "title": "Standing Waves and Resonance",
+          "objectives": [
+            "Describe standing waves and explain how they are produced",
+            "Describe the modes of a standing wave on a string",
+            "Provide examples of standing waves beyond the waves on a string"
+          ],
+          "excerpt": "Throughout this chapter, we have been studying traveling waves, or waves that transport energy from one place to another. Under certain conditions, waves can bounce back and forth through a particular region, effectively becoming stationary. These are called standing waves.",
+          "concepts": [
+            {
+              "id": "cfaafafd96ee",
+              "term": "antinode",
+              "definition": "location of maximum amplitude in standing waves"
+            },
+            {
+              "id": "1875733da1a2",
+              "term": "fundamental frequency",
+              "definition": "lowest frequency that will produce a standing wave"
+            },
+            {
+              "id": "545ea5384610",
+              "term": "node",
+              "definition": "point where the string does not move; more generally, nodes are where the wave disturbance is zero in a standing wave"
+            },
+            {
+              "id": "b6e10c1d963c",
+              "term": "normal mode",
+              "definition": "possible standing wave pattern for a standing wave on a string"
+            },
+            {
+              "id": "59328e374e80",
+              "term": "overtone",
+              "definition": "frequency that produces standing waves and is higher than the fundamental frequency"
+            },
+            {
+              "id": "355e7539578d",
+              "term": "standing wave",
+              "definition": "wave that can bounce back and forth through a particular region, effectively becoming stationary"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "46124e023603",
+      "title": "Sound",
+      "sections": [
+        {
+          "id": "m58375",
+          "title": "Sound Waves",
+          "objectives": [
+            "Explain the difference between sound and hearing",
+            "Describe sound as a wave",
+            "List the equations used to model sound waves",
+            "Describe compression and rarefactions as they relate to sound"
+          ],
+          "excerpt": "Not shown in the figure is the amplitude of a sound wave as it decreases with distance from its source, because the energy of the wave is spread over a larger and larger area. The intensity decreases as it moves away from the speaker, as discussed in Waves. The energy is also absorbed by objects and converted into thermal energy by the viscosity of the air. In addition, during each compression, a little heat transfers to the air; during each rarefaction, even less heat transfers from the air, and these heat transfers reduce the organized disturbance into random thermal motions. Whether the heat transfer from compression to rarefaction is significant depends on how far apart they are—that is, it depends on wavelength. Wavelength, frequency, amplitude, and speed of propagation are important characteristics for sound, as they are for all waves.",
+          "concepts": [
+            {
+              "id": "cf1a8e2ff02d",
+              "term": "hearing",
+              "definition": "perception of sound"
+            },
+            {
+              "id": "dd29442deca6",
+              "term": "sound",
+              "definition": "traveling pressure wave that may be periodic; the wave can be modeled as a pressure wave or as an oscillation of molecules"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58376",
+          "title": "Speed of Sound",
+          "objectives": [
+            "Explain the relationship between wavelength and frequency of sound",
+            "Determine the speed of sound in different media",
+            "Derive the equation for the speed of sound in air",
+            "Determine the speed of sound in air for a given temperature"
+          ],
+          "excerpt": "As stated earlier, the speed of sound in a medium depends on the medium and the state of the medium. The derivation of the equation for the speed of sound in air starts with the mass flow rate and continuity equation discussed in Fluid Mechanics.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58377",
+          "title": "Sound Intensity",
+          "objectives": [
+            "Define the term intensity",
+            "Explain the concept of sound intensity level",
+            "Describe how the human ear translates sound"
+          ],
+          "excerpt": "The outer ear, or ear canal, carries sound to the recessed, protected eardrum. The air column in the ear canal resonates and is partially responsible for the sensitivity of the ear to sounds in the 2000–5000-Hz range. The middle ear converts sound into mechanical vibrations and applies these vibrations to the cochlea.",
+          "concepts": [
+            {
+              "id": "36e3d2997154",
+              "term": "loudness",
+              "definition": "perception of sound intensity"
+            },
+            {
+              "id": "ab5aa97074c4",
+              "term": "notes",
+              "definition": "basic unit of music with specific names, combined to generate tunes"
+            },
+            {
+              "id": "28e294e60bab",
+              "term": "phon",
+              "definition": "numerical unit of loudness"
+            },
+            {
+              "id": "4502846f2b07",
+              "term": "pitch",
+              "definition": "perception of the frequency of a sound"
+            },
+            {
+              "id": "2c153d1746e8",
+              "term": "sound intensity level",
+              "definition": "unitless quantity telling you the level of the sound relative to a fixed standard"
+            },
+            {
+              "id": "14965d2be419",
+              "term": "sound pressure level",
+              "definition": "ratio of the pressure amplitude to a reference pressure"
+            },
+            {
+              "id": "a1b8112c63f6",
+              "term": "timbre",
+              "definition": "number and relative intensity of multiple sound frequencies"
+            },
+            {
+              "id": "e518594c0043",
+              "term": "transducer",
+              "definition": "device that converts energy of a signal into measurable energy form, for example, a microphone converts sound waves into an electrical signal"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58378",
+          "title": "Normal Modes of a Standing Sound Wave",
+          "objectives": [
+            "Explain the mechanism behind sound-reducing headphones",
+            "Describe resonance in a tube closed at one end and open at the other end",
+            "Describe resonance in a tube open at both ends"
+          ],
+          "excerpt": "One way for two identical waves that are initially in phase to become out of phase with one another is to have the waves travel different distances; that is, they have different path lengths. Sound waves provide an excellent example of a phase shift due to a path difference. As we have discussed, sound waves can basically be modeled as longitudinal waves, where the molecules of the medium oscillate around an equilibrium position, or as pressure waves.",
+          "concepts": [
+            {
+              "id": "c215cc7ced6a",
+              "term": "fundamental",
+              "definition": "the lowest-frequency resonance"
+            },
+            {
+              "id": "66a05402fdb7",
+              "term": "harmonics",
+              "definition": "the term used to refer collectively to the fundamental and its overtones"
+            },
+            {
+              "id": "b1770aa6cffe",
+              "term": "overtones",
+              "definition": "all resonant frequencies higher than the fundamental"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58379",
+          "title": "Sources of Musical Sound",
+          "objectives": [
+            "Describe the resonant frequencies in instruments that can be modeled as a tube with symmetrical boundary conditions",
+            "Describe the resonant frequencies in instruments that can be modeled as a tube with anti-symmetrical boundary conditions"
+          ],
+          "excerpt": "Resonant frequencies are produced by longitudinal waves that travel down the tubes and interfere with the reflected waves traveling in the opposite direction. A pipe organ is manufactured with various tubes of fixed lengths to produce different frequencies. The waves are the result of compressed air allowed to expand in the tubes. Even in open tubes, some reflection occurs due to the constraints of the sides of the tubes and the atmospheric pressure outside the open tube.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m58380",
+          "title": "Beats",
+          "objectives": [
+            "Determine the beat frequency produced by two sound waves that differ in frequency",
+            "Describe how beats are produced by musical instruments"
+          ],
+          "excerpt": "The study of music provides many examples of the superposition of waves and the constructive and destructive interference that occurs. Very few examples of music being performed consist of a single source playing a single frequency for an extended period of time. You will probably agree that a single frequency of sound for an extended period might be boring to the point of irritation, similar to the unwanted drone of an aircraft engine or a loud fan. Music is pleasant and interesting due to mixing the changing frequencies of various instruments and voices.",
+          "concepts": [
+            {
+              "id": "1cc502b87d1e",
+              "term": "beat frequency",
+              "definition": "frequency of beats produced by sound waves that differ in frequency"
+            },
+            {
+              "id": "d5803722f398",
+              "term": "beats",
+              "definition": "constructive and destructive interference of two or more frequencies of sound"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58381",
+          "title": "The Doppler Effect",
+          "objectives": [
+            "Explain the change in observed frequency as a moving source of sound approaches or departs from a stationary observer",
+            "Explain the change in observed frequency as an observer moves toward or away from a stationary source of sound"
+          ],
+          "excerpt": "The characteristic sound of a motorcycle buzzing by is an example of the Doppler effect. Specifically, if you are standing on a street corner and observe an ambulance with a siren sounding passing at a constant speed, you notice two characteristic changes in the sound of the siren. First, the sound increases in loudness as the ambulance approaches and decreases in loudness as it moves away, which is expected. But in addition, the high-pitched siren shifts dramatically to a lower-pitched sound. As the ambulance passes, the frequency of the sound heard by a stationary observer changes from a constant high frequency to a constant lower frequency, even though the siren is producing a constant source frequency. The closer the ambulance brushes by, the more abrupt the shift. Also, the faster the ambulance moves, the greater the shift. We also hear this characteristic shift in frequency for passing cars, airplanes, and trains.",
+          "concepts": [
+            {
+              "id": "61b27e15e6ab",
+              "term": "Doppler effect",
+              "definition": "alteration in the observed frequency of a sound due to motion of either the source or the observer"
+            },
+            {
+              "id": "a926a79724e3",
+              "term": "Doppler shift",
+              "definition": "actual change in frequency due to relative motion of source and observer"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m58382",
+          "title": "Shock Waves",
+          "objectives": [
+            "Explain the mechanism behind sonic booms",
+            "Describe the difference between sonic booms and shock waves",
+            "Describe a bow wake"
+          ],
+          "excerpt": "You will see that interesting phenomena occur when a source approaches and exceeds the speed of sound.",
+          "concepts": [
+            {
+              "id": "11ef3397f2c6",
+              "term": "bow wake",
+              "definition": "v-shaped disturbance created when the wave source moves faster than the wave propagation speed"
+            },
+            {
+              "id": "784d804bc463",
+              "term": "shock wave",
+              "definition": "wave front that is produced when a sound source moves faster than the speed of sound"
+            },
+            {
+              "id": "563518701492",
+              "term": "sonic boom",
+              "definition": "loud noise that occurs as a shock wave as it sweeps along the ground"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

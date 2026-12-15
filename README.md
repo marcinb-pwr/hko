@@ -1,12 +1,22 @@
 # HKO · Human Knowledge Organizer
 
-**Turn “I want to understand X” into the next useful thing to learn.** Choose what success looks like, try an optional check, and spend your time on the gaps. A private profile remembers evidence across subjects.
+[![HKO knowledge atlas. A circle of thirteen fields connected by links from 19,248 source definitions. Explore 16,620 distinct terms.](assets/atlas.svg)](https://marcinb-pwr.github.io/hko/)
 
-## Try it in a minute
+**Start with a question. Find the next thing you can learn, skip what you already know and check your understanding.**
 
-[Download HKO.html](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) and open the saved file in a current browser with gzip decompression support. The paths and the searchable library work offline. On GitHub, use **Download raw file** if you see source code.
+[Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
 
-1. Ask *How does quantum cryptography work?* Choose **Explain**. HKO shows one task you can attempt now, why it comes next and any skills it will unlock.
+## Follow one idea
+
+[![Depth 0 musical instrument, 1 stringed instrument, 2 bowed stringed instrument, 3 violin. A separate exercise connects the violin to sound in physics.](assets/depth.svg)](https://marcinb-pwr.github.io/hko/#node=oewn-04544161-n)
+
+Open [violin](https://marcinb-pwr.github.io/hko/#node=oewn-04544161-n). What makes it different from another stringed instrument? Choose **Study this meaning**, try explaining it from memory, then reveal the source. Follow the link to **sound** to investigate how changing an instrument changes what you hear.
+
+**Depth** measures the longest chain of prerequisites leading to a meaning. A mapped foundation starts at zero. The physics exercise is optional, so it leaves the violin’s depth at three. The atlas marks estimates and gaps. Try [memory](https://marcinb-pwr.github.io/hko/#search=memory) to see how a single word leads to different starting points in psychology and computing.
+
+## Try a personalized path
+
+1. Open [How does quantum cryptography work?](https://marcinb-pwr.github.io/hko/HKO.html#ask=How%20does%20quantum%20cryptography%20work%3F) Choose **Explain**. HKO shows one task you can attempt now, why it comes next and any skills it will unlock.
 2. Already familiar? Try the optional **Quick check**. For a demonstration, select only “Publicly comparing bases need not disclose every retained bit.” HKO will suggest practicing measurements in two bases before retrying the original problem.
 3. Complete the task or check your work against the answer. Use **I can do this** to record a self-assessment. Open **My progress** to revisit an inferred skill. You can export the checklist at any time.
 
@@ -14,27 +24,30 @@
 
 The nine example paths cover quantum key distribution, fusion energy, Fermat’s Last Theorem, plant oxygen production, long-term investing, a 3×3 cube, hard rock songwriting, English tenses and Chinese writing. The 78 skills, 45 level outcomes and 18 quick checks are educational starting points. They have not undergone independent subject review.
 
-## Knowledge that ships with the app
+## What ships in this repository
 
-Ask *How do ocean tides work?* Try explaining what causes tides on Earth from memory, then compare your account with **Ocean Tides and the Moon**. Or choose a section in **Library** and click **Build a path from this**. HKO can suggest an exercise based on an objective or definition in 1,634 of the 1,677 sections. These suggestions carry no skill credit.
-
-| Layer | Included |
+| Layer | Contents |
 |---|---|
-| [Knowledge library](data/books/) | 20 source books, 354 chapters and 1,677 sections |
-| Reference material | 7,580 contextual definitions, 4,618 learning objectives and 634 answered questions |
-| [Learning graph](data/packs/) | 63 domain and subdomain records, 78 assessed skills and 92 prerequisite links |
-| [Personal learning](lib/profile.js) | Private evidence, inferred foundations, practice requests and adaptive session order |
+| [Term directory](data/concepts.jsonl) | 16,620 normalized terms across 34 reference sources. 1,473 terms occur in more than one source. |
+| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 40,177 directed links, including 6,635 across top-level fields. |
+| [Field hierarchy](data/packs/fields.json) | 133 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
+| [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
+| [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
+| [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
+| [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
 
-The library includes astronomy, biology, physics, economics, history, philosophy, psychology, programming, writing and other fields. Definitions keep their original context. The same word can have several meanings. Some fields are still empty. See [coverage by field](docs/COVERAGE.md).
+Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. Only explicit skill prerequisites affect required tasks. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
-Selected text is adapted from OpenStax, Rice University and the credited authors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [source revisions, attribution, changes and reproduction instructions](docs/SOURCES.md). Each book has its own JSON file and a [schema](schema/book.schema.json). A textbook section is reference material. The nine authored paths add skill dependencies, assessment and adaptive planning.
+Depth is explicitly mapped for **270 definitions**. Another **10,048** have a proposed estimate or provisional lower bound. **8,930** have unknown depth. The estimates use broader meanings or terms appearing in definitions and can be wrong. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+
+[Sources and reuse terms](docs/SOURCES.md) include author credits, editions, import instructions and licenses. Selected OpenStax material and Open English Wordnet are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The EIA selection uses US public domain material. A term appearing in several sources can have different meanings. Check the original context.
 
 ## Bring a new X
 
-Type a question, even if it is outside those examples. Close word matches are offered as suggestions. The app searches local book material, asks what you want to do and gives a provisional worksheet for explaining, performing, deciding, proving or creating.
+Type a question, even if it is outside those examples. Close word matches are offered as suggestions. The app searches the local collection, asks what you want to do and gives a provisional worksheet for explaining, performing, deciding, proving or creating.
 
 - **With a model of your choice**, click **Copy model prompt**, run the prompt and choose **Paste draft**. HKO checks the JSON structure and graph before opening the draft. Save the draft to revisit it.
-- **With the optional local server**, set `OPENAI_API_KEY` in your environment and run `node hko.js serve --model MODEL_ID`. Replace `MODEL_ID` with a Responses API model that supports JSON mode. Visit <http://127.0.0.1:4173/> and click **Generate draft** on a new question. This sends your question, context and curriculum references to OpenAI and may incur charges.
+- **With the [optional server](docs/WEB.md)**, generate a draft or ask a question about a selected definition, reading or skill. The operator supplies a model and API key. Model requests send your text and selected material to OpenAI and may incur charges. GitHub Pages runs the static app with model calls disabled.
 - **Without a model**, use the worksheet to structure your research. It does not generate subject facts. You can also write a pack by hand.
 
 Try [an additional path about misleading charts](examples/charts.json) with **Open draft**. A draft can be structurally valid and factually wrong. Check citations, examples, answers, safety and prerequisite claims before teaching from it. Drafts are temporary previews. Nothing is automatically published.
@@ -45,7 +58,7 @@ Try [an additional path about misleading charts](examples/charts.json) with **Op
 
 **Private learning** records self-assessed demonstrations, select-all results, requested practice and notes against the same skill IDs. Passing a harder task provisionally covers its required foundations. An explicit request for practice overrides an inference. No quiz or badge certifies expertise.
 
-Your progress lives in browser storage when available. Export it from **My progress** before moving files, clearing storage or changing browsers. The JSON includes notes. Keep it private. The app never sends learner records to the model.
+Your progress lives in browser storage when available. The [downloadable HTML file](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) includes the library and works offline in a current browser with gzip support. The downloaded copy and the website may use separate storage. Export it from **My progress** before moving files, clearing storage or changing browsers. The JSON includes notes. Keep it private. The app never sends learner records to the model.
 
 ## Run locally
 
@@ -55,7 +68,9 @@ Node 20 or later, no package installation. Use the repository root.
 node hko.js next oxygen --level 2
 node hko.js next oxygen --level 2 --known water
 node hko.js next "How do ocean tides work?"
-node hko.js list
+node hko.js concepts memory
+node hko.js graph violin --json
+node hko.js study violin
 node hko.js books
 node hko.js find "ocean tides"
 node hko.js read astronomy-2e/m59789
@@ -64,7 +79,7 @@ node hko.js plan fusion --level 4 --also investing:2 --known ratio,ledger --per-
 node hko.js outline "How can I negotiate a salary?" --type perform
 node hko.js prompt "How do tides work?" --context "I can read graphs but have no physics background"
 node hko.js validate
-node hko.js build
+npm run refresh
 node --test
 node hko.js serve
 ```
@@ -81,4 +96,4 @@ This is an open-ended educational framework with a searchable reference library 
 
 The earlier 12,245-topic experiment informed the design. Its generated records, prompts and exports stay outside this repository. If you have the historical master, `node hko.js audit /path/to/master.json` checks it locally. The optional `--library` flag adds search candidates. Avoid including private material in prompts or builds you share.
 
-Read the [authoring guide and graph design](docs/FRAMEWORK.md) for a worked example, review criteria and lessons from the earlier project. The [pack schema](schema/pack.schema.json) and [plant path](data/packs/oxygen.json) are starting points for authors. Edit the sources under `data/`, `lib/` and `web/`, then run `node hko.js build` to refresh the single-file app.
+Read the [authoring guide and graph design](docs/FRAMEWORK.md) for a worked example, review criteria and lessons from the earlier project. The [pack schema](schema/pack.schema.json) and [plant path](data/packs/oxygen.json) are starting points for authors. Edit the sources under `data/`, `lib/` and `web/`, then run `npm run refresh` to rebuild the graph, directory, reports, standalone app and atlas. [Publishing and server guide](docs/WEB.md).
