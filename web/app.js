@@ -63,7 +63,7 @@
       }).join('') + '</ul></details>';
   }
   const glyphs = {oxygen:'O₂',quantum:'ψ',fermat:'xⁿ',fusion:'☉',investing:'%',cube:'◇',rock:'♫',english:'Aa',chinese:'文'};
-  const level = g => profile.levels[g.id] || 2;
+  const level = g => profile.levels[g.id] || (g.id==='cube'?3:2);
   function study(g) {
     return Learner.curriculum(db,[{id:g.id,level:level(g)}],profile);
   }
@@ -157,6 +157,7 @@
           <p>Open any covered skill to revisit it or test your assumptions.</p>
           ${depth<5?button('level','Continue to '+HKO.stages[depth],depth+1,'primary'):button('home','Try another question','','primary')}</div>`}
       </div></div>`;
+    if($('.cube-guide')) CubeGuide.mount($('.cube-guide'),focus);
     $('#pace').onchange = e => { profile.perSession=Number(e.target.value);save();render(); };
     if ($('#note')) $('#note').oninput = e => {
       if (!profile.evidence[focus]) Learner.record(profile,focus,'untried');
@@ -192,6 +193,7 @@
     return `<article class="panel detail"><div class="spread"><span class="eyebrow">${header}</span>
       <small>${esc(domains.slice(-2).join(' / '))} · Prerequisite depth ${s.depth}</small></div>
       <h2>${esc(s.title)}</h2>
+      ${goal.id==='cube'?CubeGuide.html():''}
       ${next ? `<div class="reason"><strong>Why now?</strong> ${esc(next.why)}
         ${next.unlocks.length ? '<p><strong>Unlocks</strong> '+esc(next.unlocks.map(id=>db.skills.get(id).title).join(' · '))+'</p>' : ''}</div>`:''}
       ${via.length ? `<div class="callout">Inferred from ${via.map(link).join(', ')}. You can reopen this skill.</div>`:''}

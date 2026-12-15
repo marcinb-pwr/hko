@@ -167,3 +167,34 @@ a,button,li,h1,h2,h3,p,summary{overflow-wrap:anywhere}
   .route-shortcut,.prep{padding:12px 14px}.route-shortcut{gap:8px}.study-route .outcome{font-size:13px}
   .study-route .levels button{font-size:13px}
 }
+
+/* Step through a worked example without claiming mastery. */
+.cube-guide{padding:15px;background:#eef3ed;border:1px solid #d5e0d9;border-radius:16px;min-width:0}
+.cube-guide select{width:100%;min-width:0;font:600 15px/1.5 system-ui;background:white;border-radius:9px;padding:10px;border:1px solid #bacfc5;margin:6px 0 10px}
+.cube-guide button{padding:10px}
+.cube-guide .spread{gap:4px}
+.cube-guide p{font-size:15px;line-height:1.45}
+.cube-panel{padding:16px 14px 12px;color:#f7fbf9;background:#123339;border-radius:12px;margin:12px 0}
+.cube-views{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:14px}
+.cube-diagram{display:block;width:100%;max-width:210px;margin:auto;font-family:system-ui,sans-serif}
+.cube-prompt span,.cube-colors{color:#b9dcd5;font-size:13px;font-weight:600}
+.cube-prompt strong{display:block;line-height:1.1;margin:7px 0 9px;font-size:32px;color:#ffdc91}
+.cube-colors{text-align:center;margin:10px 0}
+.cube-turns,.cube-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px}
+.cube-turns span{font:600 14px monospace;padding:4px 6px;background:#27494e;border-radius:5px}
+.cube-turns .live{color:#222;background:#ffdc91}.cube-turns .past{color:#9bc6bf}
+.cube-actions{justify-content:space-between}.cube-actions button:disabled{cursor:default}
+.cube-guide details{font-size:14px;margin-top:12px}.cube-guide details p{margin:8px 0}
+.cube-guide .cube-code{font-family:monospace;font-size:16px;line-height:1.7}
+.cube-note{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cube-views.flat{display:block}.cube-views.flat svg{max-width:370px}
+.flat .cube-prompt{margin-top:8px}.flat .cube-prompt strong{display:inline-block;margin:2px 0 3px 12px;font-size:21px}
+@media(max-width:850px){
+  .cube-guide{padding:10px}.cube-panel{padding:12px 10px}
+  .cube-guide button{padding:9px 6px}
+}
+@media(max-width:490px),(min-width:681px) and (max-width:810px){
+  .cube-views{display:block}.cube-diagram{max-width:162px}
+  .cube-prompt{margin-top:10px}.cube-prompt strong{display:inline-block;font-size:23px;margin:0 0 3px 15px}
+  .cube-colors{font-size:12px}.cube-guide p{font-size:14px}
+}

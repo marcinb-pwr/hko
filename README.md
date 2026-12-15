@@ -28,6 +28,12 @@ Why does a computer label “book” differently in “book a room” and “a g
 
 The [planner](lib/routes.js) works offline. Every definition supports a short practice sequence. Longer plans depend on the mapped prerequisites and any optional preparation you select. An open question can still need a new lesson.
 
+## Try a hands-on skill
+
+[Follow a 3×3 cube solve](https://marcinb-pwr.github.io/hko/HKO.html#ask=how%20to%20solve%20rubik%20cube). Find the two circled stickers and predict where they will move. Choose **Do R** and check your prediction. The guide follows one legal scramble through 13 stages. Switch to all six faces to inspect the bottom, or jump to the first unfinished stage and open **My cube looks different** for a different starting pattern.
+
+The diagrams are original and run locally. Replaying a solution earns no credit. Use a fresh scramble for the independent task. [Turn model and worked example](lib/cube.js) · [Checkpoint tests](tests/cube.test.js)
+
 ## Follow one idea
 
 [![Depth 0 musical instrument, 1 stringed instrument, 2 bowed stringed instrument, 3 violin. A separate exercise connects the violin to sound in physics.](assets/depth.svg)](https://marcinb-pwr.github.io/hko/#node=oewn-04544161-n)

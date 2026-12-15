@@ -30,10 +30,10 @@
     {
       "id": "pieces",
       "domain": "spatial",
-      "title": "Locate a piece by its colors",
-      "learn": "On a standard 3×3, six centers define the face colors relative to one another. Each of 12 edges has two stickers. Each of eight corners has three. A face can look finished while its side colors are wrong.",
-      "check": "Pick one edge and one corner on a scrambled cube. Point to their homes without turning any faces.",
-      "passCriterion": "Use all colors and adjacent centers to identify both positions. Distinguish correct location from correct orientation.",
+      "title": "Find the white and green edge",
+      "learn": "The center square names each side. An edge joins two sides and a corner joins three. Find the edge with one white sticker and one green sticker. Its home is the gap between the white and green centers.",
+      "check": "In the first diagram, follow the two circled stickers through the right turn. Where did the white sticker go? On your cube, find another white edge and point to its home.",
+      "passCriterion": "White moves from the front to the top. Green moves from the right to the front. The piece is now a petal. It still needs to reach the bottom, between white and green.",
       "sources": [
         "beginner"
       ],
@@ -68,18 +68,14 @@
       "id": "moves",
       "domain": "cubing",
       "title": "Read, perform and undo a turn sequence",
-      "learn": "R, U, F, L and D mean right, up, front, left and down. A letter turns that face clockwise as you look directly at it. A prime reverses it and 2 means a half turn. Keep a fixed front.",
-      "check": "From solved, do R U R′ U′. Undo the whole sequence by reasoning about order.",
-      "passCriterion": "Perform U R U′ R′ to return to solved. Show how each inverse cancels its partner.",
+      "learn": "Keep the same front for one group of turns. R means look straight at the right side and turn it clockwise. R′ reverses it. R2 is a half turn. U, F, B, L and D mean top, front, back, left and bottom. Only lowercase x or y tells you to turn the whole cube.",
+      "check": "On a solved cube, try R and undo it with R′. Then try the four turns R U R′ U′. Which turn would you undo first?",
+      "passCriterion": "Undo U′ first with U. Do U R U′ R′ in that order. The cube returns to six solid colors.",
       "sources": [
         "notation",
         "beginner"
       ],
       "requires": [
-        {
-          "id": "sequence",
-          "why": "A fixed chunk makes it easier to track the turn order."
-        },
         {
           "id": "pieces",
           "why": "Following a turn requires tracking the whole piece, including the stickers you can no longer see."
@@ -93,9 +89,9 @@
       "id": "cross",
       "domain": "cubing",
       "title": "Build a cross aligned with four centers",
-      "learn": "On a white-opposite-yellow cube, arrange the white edges like petals around the yellow center. Match each petal’s side sticker to its center by turning the top, then turn that side 180° to send it down.",
-      "check": "Make the white cross on the bottom. Check the sides without disturbing it.",
-      "passCriterion": "All four bottom edges show white and each side edge matches its center. Redo a misplaced edge rather than trusting the white face alone.",
+      "learn": "Hold the yellow center up. Make a daisy of white edges around it. Find a white edge in the middle row and turn its side to lift it into an empty top position. For white facing down, turn the matching side halfway. For a side-facing white sticker in the top or bottom row, bring the edge into the middle row first.",
+      "check": "Turn the top until a petal’s side sticker matches the center beneath it. Turn that side halfway to send the white edge down. Do this for all four petals, checking the side color each time.",
+      "passCriterion": "White makes a plus on the bottom and each of the four side stickers matches its center. For a mismatch, turn that side halfway to lift the white edge, match the side color and send it back down.",
       "sources": [
         "beginner"
       ],
@@ -170,7 +166,7 @@
       "domain": "cubing",
       "title": "Orient and align the last four edges",
       "learn": "With yellow up, look only at yellow edge stickers. Hold a line horizontally or an L at back and left. From a dot use any front. Apply F R U R′ U′ F′, reassess and repeat to make the cross. Turn U to match two or four sides. For two, hold adjacent matches at back and right, or opposite matches in either opposite arrangement. Apply R U R′ U R U2 R′ U and reassess.",
-      "check": "Build a yellow cross with all four side colors aligned. Use the illustrated cases in steps 4–5 if the pattern changes.",
+      "check": "Make the yellow plus first. Then look at the four stickers directly above the side centers. If two adjacent sides match, put those at back and right before the second sequence.",
       "passCriterion": "Check all four edge side colors and the lower layers. If the opposite pair did not finish, set up the adjacent pair next.",
       "sources": [
         "beginner"
@@ -187,7 +183,7 @@
       "domain": "cubing",
       "title": "Position and then orient the last corners",
       "learn": "Place a correctly located yellow corner at top front right, regardless of twist. With none correct, choose any front. Apply U R U′ L′ U R′ U′ L and reassess until all four are located. Flip the cube to put yellow down. At bottom front right repeat full R U R′ U′ groups until yellow faces down. Turn only D to bring each next unsolved corner there. Finish by aligning D.",
-      "check": "Solve from a fresh scramble with the illustrated method available. Continue through temporarily disrupted layers during the final twists.",
+      "check": "After all four yellow corners are in their correct locations, flip yellow down. Finish every four-turn group before looking at the bottom front right sticker. Repeat for the next corner and realign the bottom row.",
       "passCriterion": "End with six uniform faces. Explain why rotating the whole cube between final twists or skipping the last U′ causes trouble.",
       "sources": [
         "beginner"
@@ -203,7 +199,7 @@
       "id": "recover",
       "domain": "cubing",
       "title": "Diagnose a solve that stalls",
-      "learn": "Inspect the most recent checkpoint that should be complete. Separate an orientation error from a location error and a setup error from a turn error.",
+      "learn": "Find the first checkpoint that no longer holds. A white cross with a mismatched side is a placement problem. A yellow corner with the correct three colors facing the wrong way needs twisting in place. During the final twists, finish the current group before judging the lower layers.",
       "check": "Pause during a new solve. Deliberately apply a single recorded wrong turn between stages. Identify the broken checkpoint and recover without starting over.",
       "passCriterion": "Name the affected layer, undo the turn and complete the solve. Explain when temporary disruption is expected.",
       "sources": [
@@ -249,9 +245,15 @@
         "cube solving",
         "solve a cube",
         "speedcubing",
-        "solve rubik cube"
+        "solve rubik cube",
+        "rubik's cube",
+        "how to solve a rubik's cube",
+        "solve a rubiks cube",
+        "solve the rubik's cube",
+        "rubix cube",
+        "3 by 3 cube"
       ],
-      "scope": "Use a standard, legally scrambled 3×3 with white opposite yellow. Follow one beginner method from setup to independent solving. No group theory is required.",
+      "scope": "Start with yellow up and white down. Walk through one complete solve, or jump to the first stage where your own cube differs.",
       "levels": [
         {
           "outcome": "Identify pieces and their homes.",

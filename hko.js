@@ -78,7 +78,7 @@ function load(file, extra, unlinked=false) {
 function build(db) {
   const data = JSON.stringify({schema, packs:db.packs, topics:db.topics.size ? [...db.topics.values()] : []})
     .replace(/</g, '\\u003c');
-  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'ROUTES':'lib/routes.js', 'APP':'web/app.js'};
+  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'ROUTES':'lib/routes.js', 'CUBE':'lib/cube.js', 'GUIDE':'web/cube.js', 'APP':'web/app.js'};
   const corpus = gzipSync(JSON.stringify({books:db.reference.books,classification:db.reference.classification,
     references:db.reference.concepts.references,comparisons:db.reference.concepts.comparisons,
     teaching:db.reference.teaching.data,graph:[...db.reference.graph.nodes.values()],bridges:db.reference.graph.bridges}),{level:9}).toString('base64');
