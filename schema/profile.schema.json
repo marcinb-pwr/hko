@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private HKO learner v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "perSession",
+    "levels",
+    "evidence"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "perSession": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "levels": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,62}$"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,62}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "state",
+          "at",
+          "note"
+        ],
+        "properties": {
+          "state": {
+            "enum": [
+              "checked",
+              "passed",
+              "practice",
+              "untried"
+            ]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "note": {
+            "type": "string"
+          },
+          "missed": {
+            "type": "boolean"
+          },
+          "recovered": {
+            "type": "boolean"
+          },
+          "quizPassed": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

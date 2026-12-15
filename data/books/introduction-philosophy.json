@@ -1,0 +1,2341 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-introduction-philosophy",
+  "commit": "ec2804507cf93609bcdd72cc2f2f5aea054a8ae5",
+  "date": "2024-03-01",
+  "slug": "introduction-philosophy",
+  "domain": "philosophy",
+  "title": "Introduction to Philosophy",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m00077",
+  "chapters": [
+    {
+      "id": "5095b8637f2c",
+      "title": "Introduction to Philosophy",
+      "sections": [
+        {
+          "id": "m00002",
+          "title": "What Is Philosophy?",
+          "objectives": [
+            "Identify sages (early philosophers) across historical traditions.",
+            "Explain the connection between ancient philosophy and the origin of the sciences.",
+            "Describe philosophy as a discipline that makes coherent sense of a whole.",
+            "Summarize the broad and diverse origins of philosophy."
+          ],
+          "summary": "The word “philosophy” derives from ancient Greek, in which the philosopher is a lover or pursuer (philia) of wisdom (sophia). The earliest Greek philosophers were not known as philosophers; they were simply known as sages. The sage tradition is a largely prehistoric tradition that provides a narrative about how intellect, wisdom, piety, and virtue lead to the innovations central to the flourishing of ancient civilizations. Particularly in Greece, the sage tradition blends into a period of natural philosophy, where ancient scientists or philosophers try to explain nature using rational methods.",
+          "concepts": [
+            {
+              "id": "31c566975708",
+              "term": "Milesians",
+              "definition": "a school of early philosophers from Miletus; followers of Thales. They were known for examining the underlying causes of natural phenomena."
+            },
+            {
+              "id": "7f3d81eb0817",
+              "term": "Philosophy",
+              "definition": "the “love of wisdom.” An academic discipline that attempts to grasp the broadest possible understanding of things. It is characterized by rational explanation and a willingness to question assumptions."
+            },
+            {
+              "id": "5faa713a75d7",
+              "term": "Sage",
+              "definition": "a wise person. Many ancient cultures designated important wise figures as “sages.”"
+            },
+            {
+              "id": "59bc3179db8c",
+              "term": "Sanatana dharma",
+              "definition": "the core or absolute set of moral and religious duties ordained for all people of ancient India, regardless of class or caste, and that predate the term Hinduism."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00003",
+          "title": "How Do Philosophers Arrive at Truth?",
+          "objectives": [
+            "Identify philosophical methods of inquiry.",
+            "Explain the role of logical consequences in assessing a philosophical position.",
+            "Define conceptual analysis, coherence, argument, intuition, and experimental philosophy.",
+            "Explain the importance of trade-offs in establishing a philosophical position."
+          ],
+          "summary": "The goal of philosophy is to provide a coherent story of how the world as it appears to us can be explained in a way that also makes sense of what the sciences tells us. Given the influence of philosophy on world history, it is worthwhile to engage with the writings of past philosophers to inform our understanding of pressing philosophical questions of today.",
+          "concepts": [
+            {
+              "id": "481da3a767b1",
+              "term": "Argument",
+              "definition": "a set of sentences, where some of those sentences (called premises) provide support for another sentence, called the conclusion."
+            },
+            {
+              "id": "83b9e27e13d5",
+              "term": "Coherence",
+              "definition": "a situation in which it is possible for a set of beliefs or statements to be true at the same time."
+            },
+            {
+              "id": "861c648a0785",
+              "term": "Common sense",
+              "definition": "knowledge primarily derived from perception that seems clearly or obviously true."
+            },
+            {
+              "id": "e46a08b1c224",
+              "term": "Conceptual analysis",
+              "definition": "the process of taking apart and making sense of sentences or claims by examining their component parts."
+            },
+            {
+              "id": "b0816277abe6",
+              "term": "Definite description",
+              "definition": "a method of conceptual analysis that substitutes a descriptive phrase that uniquely identifies the object or thing named for an object term or proper name."
+            },
+            {
+              "id": "df9e302d15f0",
+              "term": "Enumeration",
+              "definition": "the listing of the component parts of a concept, notion, or thing."
+            },
+            {
+              "id": "63fd937c0d5e",
+              "term": "Experimental philosophy",
+              "definition": "philosophy that uses methods from experimental science to test claims made in philosophy."
+            },
+            {
+              "id": "680274b27b43",
+              "term": "Intuition",
+              "definition": "certain and evident cognition; the kind of knowledge that is so clear that it seems impossible for it to be false."
+            },
+            {
+              "id": "7c400199bada",
+              "term": "Logic",
+              "definition": "the formalization of reasoning."
+            },
+            {
+              "id": "c403f8fb2b27",
+              "term": "Predicate",
+              "definition": "the portion of a sentence that provides the description or characterization of an object or name. (A philosophical predicate is different from the predicate of grammar, and their definitions should not be confused.)"
+            },
+            {
+              "id": "dde7e3b3550c",
+              "term": "Reflective equilibrium",
+              "definition": "a process of reviewing a theoretical position by going back and forth between the theory and its practical applications. This process seeks coherence between theory and practice."
+            },
+            {
+              "id": "3a0a68c81101",
+              "term": "Thought experiment",
+              "definition": "an imaginative scenario that tests some philosophical theory or concept by considering how it might apply in the imagined situation."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00004",
+          "title": "Socrates as a Paradigmatic Historical Philosopher",
+          "objectives": [
+            "Explain Socrates’s appreciation for the limits of human knowledge.",
+            "Identify Socrates’s primary moral principles.",
+            "Describe Socrates’s life, death, and philosophical interests.",
+            "Compare Socrates’s moral philosophy with classical Indian philosophy."
+          ],
+          "summary": "Most of what we know about Socrates is derived from Plato’s depiction of him as the primary questioner in most of the dialogues. The idea that a life which is “unexamined” is not worth living strikes at the heart of what Socrates tells us motivated him to live a philosophical life. The first form of examination that Socrates clearly advises is self-examination. Even though Socrates rarely claims to have knowledge about anything at all, the few instances where he does profess knowledge relate directly to morality. In particular, Socrates asserts a pair of moral principles that are quite controversial and may appear at first glance false. Socrates claims the following: 1) No one willingly chooses what is harmful to themselves; 2) When a person does harm to others, they actually harm themselves.",
+          "concepts": [
+            {
+              "id": "cc4a81293a25",
+              "term": "Ahimsa",
+              "definition": "one of the highest virtues of classical Indian religions. It is the practice of refraining from harming other living things."
+            },
+            {
+              "id": "c155995eb4d5",
+              "term": "Socratic method",
+              "definition": "a method of questioning used by Socrates (and named after him later) to help people understand what they were thinking and to arrive at some truth."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00005",
+          "title": "An Overview of Contemporary Philosophy",
+          "objectives": [
+            "Identify the role of professional philosophers in academics and beyond.",
+            "Identify the structure, organization, and thematic goals of the textbook."
+          ],
+          "summary": "Contemporary academic philosophy is different from the classical traditions, although the motivation for doing philosophy remains the same. If you are interested in pursuing a career in academic philosophy, a graduate degree—most likely a PhD—is required. However, philosophy majors at any level can have fulfilling and rewarding careers in a variety of fields.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9e0724ff0196",
+      "title": "Critical Thinking, Research, Reading, and Writing",
+      "sections": [
+        {
+          "id": "m00007",
+          "title": "The Brain Is an Inference Machine",
+          "objectives": [
+            "Describe the role of emotion in thought.",
+            "Explain how cognitive systems produce inferences without conscious thought."
+          ],
+          "summary": "Our brains facilitate our survival and promote our ability to find a partner and reproduce by using thought, calculation, prediction, and inference. For this reason, our natural and genetically primed ways of thinking do not necessarily serve the goals of philosophy, science, or truth.",
+          "concepts": [
+            {
+              "id": "58e7e1ec977a",
+              "term": "Allostasis",
+              "definition": "the biological process whereby the body prepares itself for anticipated needs."
+            },
+            {
+              "id": "703744d9d88c",
+              "term": "Cognitive science",
+              "definition": "the study of the brain and the mechanisms underlying thought, perception, memory, emotion, and other functions of the brain."
+            },
+            {
+              "id": "fe610461f56d",
+              "term": "Heuristics",
+              "definition": "mental shortcuts or rules of thumb that provide a method of problem-solving that is not necessarily optimal but is efficient."
+            },
+            {
+              "id": "53e829b5af69",
+              "term": "Homeostasis",
+              "definition": "the biological process whereby the body regulates itself to maintain a state of equilibrium."
+            },
+            {
+              "id": "ae5b8a4c6ac9",
+              "term": "Inference",
+              "definition": "the mental process that leads from one set of information (premises, data, or information) to another (a conclusion, construction, or projection)."
+            },
+            {
+              "id": "15ecda5bfdb8",
+              "term": "Representation",
+              "definition": "an information-bearing unit of thought. Representations are the objects that minds consider when they think."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00008",
+          "title": "Overcoming Cognitive Biases and Engaging in Critical Reflection",
+          "objectives": [
+            "Label the conditions that make critical thinking possible.",
+            "Classify and describe cognitive biases.",
+            "Apply critical reflection strategies to resist cognitive biases."
+          ],
+          "summary": "Metacognition means thinking about thinking and involves the kind of self-awareness that engages higher order thinking skills. Cognition, or the way we typically engage with the world around us, is first-order thinking, while metacognition is higher-order thinking.",
+          "concepts": [
+            {
+              "id": "a62717c639c3",
+              "term": "Anchoring bias",
+              "definition": "the tendency to make estimates based on an earlier initial value."
+            },
+            {
+              "id": "875d34ea7446",
+              "term": "Availability heuristic",
+              "definition": "the tendency to evaluate new information based on the most recent or most easily recalled examples."
+            },
+            {
+              "id": "9d971b3018d0",
+              "term": "Bandwagon fallacy",
+              "definition": "the fallacy that we ought to do something or believe something because many other people do or believe the same thing."
+            },
+            {
+              "id": "1784697ab263",
+              "term": "Cognitive bias",
+              "definition": "a systematic pattern of reasoning that deviates from a rationally optimal or logical judgment based on available facts and probabilities."
+            },
+            {
+              "id": "bc29ea63831f",
+              "term": "Confirmation bias",
+              "definition": "the tendency to search for, interpret, favor, and recall information that confirms or supports established beliefs."
+            },
+            {
+              "id": "e935784c4526",
+              "term": "Gambler’s fallacy",
+              "definition": "the reasoning that holds that if a chance event has happened less frequently in the recent past, it is more likely to happen in the near future (or vice versa)."
+            },
+            {
+              "id": "2a23e718a449",
+              "term": "Metacognition",
+              "definition": "the process of thinking about thinking. Metacognition engages self-awareness and higher-order thinking skills so that an individual can regulate, monitor, and critically analyze their own thought processes."
+            },
+            {
+              "id": "51c877eda74d",
+              "term": "Sunk-cost fallacy",
+              "definition": "the fallacy of attaching a greater value to something than is warranted because a person has already invested time, resources, and emotion in that thing (or person)."
+            },
+            {
+              "id": "f680707c7857",
+              "term": "Tribalism",
+              "definition": "the tendency for human beings to align their beliefs and attitudes with groups of people who have similar attitudes, practices, or beliefs."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00009",
+          "title": "Developing Good Habits of Mind",
+          "objectives": [
+            "Define epistemic humility and the Dunning-Kruger effect.",
+            "Identify three strategies to increase the ability to think objectively.",
+            "Analyze emotional responses to information."
+          ],
+          "summary": "One of the ways to respond to cognitive biases is to develop good habits of mind. There are no quick fixes or easy solutions to cognitive biases, but some strategies can be helpful.",
+          "concepts": [
+            {
+              "id": "238945c5dd13",
+              "term": "Dunning-Kruger effect",
+              "definition": "the cognitive bias in which people with little expertise in a specific task rate their knowledge too highly relative to others with more knowledge."
+            },
+            {
+              "id": "bfad1273970b",
+              "term": "Epistemic humility",
+              "definition": "a stance in philosophical and scientific investigation that recognizes the limits of one’s own ability to know truth and reality in a direct or complete way."
+            },
+            {
+              "id": "d2f0d8abffe3",
+              "term": "Steelmanning",
+              "definition": "a strategy for making opposing arguments as strong as possible so that it is difficult to knock them down."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00010",
+          "title": "Gathering Information, Evaluating Sources, and Understanding Evidence",
+          "objectives": [
+            "Identify four moves for fact-checking.",
+            "Apply fact-checking to specific exercises."
+          ],
+          "summary": "Effective internet research requires knowing how to find information and evaluate the quality of sources. The SIFT method for evaluating sources teaches students how to become seasoned fact-checkers when searching online. The four moves for student fact checkers are: stop, investigate the source, find better coverage, trace the claims to the original context.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00011",
+          "title": "Reading Philosophy",
+          "objectives": [
+            "Describe strategies for reading philosophy.",
+            "Distinguish the goals of philosophical reading from other types of reading.",
+            "Employ a three-part method for reading philosophy."
+          ],
+          "summary": "Read at a table with a comfortable chair, instead of on a couch or in a bed. Sitting up straight improves concentration. Have something to drink nearby, and avoid distractions, like the TV or music with lyrics. Next, choose an annotation tool. You will need to write notes, underline, and flag portions of the reading, so use text you can alter whenever possible.",
+          "concepts": [
+            {
+              "id": "52daa916cec4",
+              "term": "Dialectic",
+              "definition": "a method of discovering truth that comes from dialogue and uses the exchange of different points of view to arrive at a position that is more likely to be true."
+            },
+            {
+              "id": "c245acec722d",
+              "term": "Principle of charity",
+              "definition": "the interpretative principle that says a reader ought to interpret the author’s statements in the most rational and best possible way."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00012",
+          "title": "Writing Philosophy Papers",
+          "objectives": [
+            "Identify and characterize the format of a philosophy paper.",
+            "Create thesis statements that are manageable and sufficiently specific.",
+            "Collect evidence and formulate arguments.",
+            "Organize ideas into a coherent written presentation."
+          ],
+          "summary": "Most philosophy papers require students to produce an argument in support of a claim about the readings in philosophy class. The first and most important step to writing a good argumentative paper is to find a clear, defensible thesis. The next step is to construct an argument using evidence from assigned readings and external research, original arguments, and applied cases. However, the goal of writing in philosophy is to approach truth, not just to win an argument.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f6e477badf1d",
+      "title": "The Early History of Philosophy around the World",
+      "sections": [
+        {
+          "id": "m00014",
+          "title": "Indigenous Philosophy",
+          "objectives": [
+            "Identify challenges in the study of Indigenous philosophies.",
+            "Describe metaphysical and epistemological ideas explored by Indigenous African philosophies.",
+            "Describe metaphysical and epistemological ideas explored by Indigenous Native American philosophies.",
+            "Describe metaphysical and epistemological ideas explored by Mesoamerican philosophies."
+          ],
+          "summary": "When humans shift from religious answers to questions about purpose and meaning to more naturalistic and logical answers, they move from the realm of myth to reason. In Greek, this movement is described as a move from mythos to logos, where mythos signifies the supernatural stories we tell, while logos signifies the rational, logical, and scientific stories we tell. Rather than seeing a decisive break from mythological thinking to rational thinking, we should understand the transition from mythos to logos as a gradual, uneven, and zig-zagging progression.",
+          "concepts": [
+            {
+              "id": "9f973ddbcdcf",
+              "term": "Codices",
+              "definition": "singular codex; Maya books that transmitted the collective mathematical, scientific, historical, religious, and metaphysical knowledge of the Maya."
+            },
+            {
+              "id": "307339a2847d",
+              "term": "Epistemology",
+              "definition": "the study of knowledge, involving questions such as how humans know what they know, what is the nature of true knowledge, and what are the limits to what humans can know."
+            },
+            {
+              "id": "9dd9cf2c198a",
+              "term": "Ethnophilosophy",
+              "definition": "the study of the philosophies of Indigenous peoples."
+            },
+            {
+              "id": "9f8688da2331",
+              "term": "Indigenous philosophy",
+              "definition": "the ideas of Indigenous peoples pertaining to the nature of the world, human existence, ethics, ideal social and political structures, and other topics also considered by traditional academic philosophy."
+            },
+            {
+              "id": "2b0709236ba2",
+              "term": "Logos",
+              "definition": "a way of thinking that rationally analyzes abstract concepts and phenomena independent of accepted belief systems."
+            },
+            {
+              "id": "09c12d591ffd",
+              "term": "Mythos",
+              "definition": "a way of thinking that relies on the folk knowledge and narratives that often form part of the spiritual beliefs of a people."
+            },
+            {
+              "id": "ad7d86378a9d",
+              "term": "Transformative model of identity",
+              "definition": "an understanding of social identity as spiraling both outward and inward through expanding and retracting influences over a certain area of land."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00015",
+          "title": "Classical Indian Philosophy",
+          "objectives": [
+            "Identify key Indian metaphysical concepts.",
+            "Distinguish between major schools of Indian thought.",
+            "Compare and contrast Indian philosophical writings with other areas of philosophy."
+          ],
+          "summary": "Indian philosophical traditions are a few centuries older than the earliest European philosophical traditions.",
+          "concepts": [
+            {
+              "id": "437d08d2ff54",
+              "term": "Darshana",
+              "definition": "a way of beholding the sacred or manifestations of the divine in Hindu thought."
+            },
+            {
+              "id": "cc1d44cc02fc",
+              "term": "Prakriti",
+              "definition": "in Hindu thought, matter; one of two elements that make up the universe."
+            },
+            {
+              "id": "585be68d438c",
+              "term": "Purusha",
+              "definition": "in Hindu thought, pure, absolute consciousness; one of two elements that make up the universe."
+            },
+            {
+              "id": "f5d890d20688",
+              "term": "Samkhya",
+              "definition": "a dualist approach in Hindu metaphysics that views the universe as composed of pure consciousness and matter, which undergoes an evolutionary process."
+            },
+            {
+              "id": "b1ce3e40ce5c",
+              "term": "Upanishads",
+              "definition": "Hindu texts that contain the philosophical core of Hinduism."
+            },
+            {
+              "id": "ef44c6b98579",
+              "term": "Vedas",
+              "definition": "the four oldest books within Hinduism, consisting of the Rigveda, the Samaveda, the Yajurveda, and the Atharvaveda."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00016",
+          "title": "Classical Chinese Philosophy",
+          "objectives": [
+            "Distinguish the three main schools of classical Chinese philosophy: Confucianism, Mohism, and Daoism.",
+            "Explain the five constant virtues of Confucian moral philosophy.",
+            "Identify the key principles of Mohism.",
+            "Evaluate Daoism’s approach to ethics."
+          ],
+          "summary": "Early Chinese writings show the beginnings of the theory of yin and yang, the two fundamental forces that are characterized as male and female, dark and light, inactivity and activity. In Confucianism, the five constant virtues are benevolence (ren), righteousness (yi), propriety (li), wisdom (zhi), and trustworthiness (xin). The unifying theme among Daoist religions is a focus on a naturalistic, nontheological view of the underlying basis for morality and goodness. The general moral guidance of Daoism involves becoming aware of the dao, or the natural way of things, and ensuring that one’s actions don’t oppose those natural forces.",
+          "concepts": [
+            {
+              "id": "67fcb396b230",
+              "term": "Confucianism",
+              "definition": "a normative moral theory developed in ancient China during the Warring States period that proposes that the development of individual character is key to the achievement of an ethical and harmonious society."
+            },
+            {
+              "id": "b1d428b0d918",
+              "term": "Dao",
+              "definition": "in Confucianism, ethical principles or a path by which to live; in Daoism, the natural way of the universe and all things."
+            },
+            {
+              "id": "e1ef4dec23f9",
+              "term": "Daoism",
+              "definition": "a belief system developed in ancient China that encourages the practice of living in accordance with the dao, the natural way of the universe and all things."
+            },
+            {
+              "id": "9d04337eef59",
+              "term": "Filial piety",
+              "definition": "the ethical obligation of children to their parents."
+            },
+            {
+              "id": "314b7e4f1ef1",
+              "term": "Junzi",
+              "definition": "in Confucianism, a person who is an exemplary ethical figure and lives according to the dao."
+            },
+            {
+              "id": "3d368a0b9735",
+              "term": "Li",
+              "definition": "rituals and practice that develop a person’s ethical character as they interact with others."
+            },
+            {
+              "id": "8f60b097fc02",
+              "term": "Mohism",
+              "definition": "a type of consequentialism established in ancient China by Mozi during the Warring States period."
+            },
+            {
+              "id": "2c826edf4924",
+              "term": "Ren",
+              "definition": "a central concept in Confucianism that refers either to specific virtues or to someone with complete virtue."
+            },
+            {
+              "id": "93fe929b960b",
+              "term": "Skepticism",
+              "definition": "a philosophical position that claims people do not know things they ordinarily think they know."
+            },
+            {
+              "id": "2b9a7114c10c",
+              "term": "Wuwei",
+              "definition": "a natural way of acting that is spontaneous or immediate, in which a person’s actions are in harmony with the flow of nature or existence."
+            },
+            {
+              "id": "92a2404957af",
+              "term": "Yin and yang",
+              "definition": "an explanation of natural phenomena through two fundamental forces, the male yin and the female yang."
+            },
+            {
+              "id": "7ca87dda3d36",
+              "term": "Virtue ethics",
+              "definition": "an approach to normative ethics that focuses on character."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "21f8fe3c17cf",
+      "title": "The Emergence of Classical Philosophy",
+      "sections": [
+        {
+          "id": "m00020",
+          "title": "Historiography and the History of Philosophy",
+          "objectives": [
+            "List and briefly describe three different approaches to the history of philosophy.",
+            "Identify the strengths of each of the three different approaches to the history of philosophy.",
+            "Identify the weaknesses of each of the three different approaches to the history of philosophy."
+          ],
+          "summary": "Scholars adopt three main approaches to the history of philosophy. The presentist approach to the history of philosophy examines philosophical texts for the arguments they contain and judges whether their conclusions remain relevant for philosophical concerns today. While making the wisdom of the past available for present applications, this approach has been critiqued on two points: 1) in reading philosophical texts too narrowly, past philosophers are judged by contemporary standards; 2) this approach may also result in anachronistic errors, as ideas from contemporary philosophy may be inaccurately attributed to historical philosophers. A contextualist approach interprets philosophy in terms of the historical and cultural contexts in which it was written. While this approach can yield deep understanding of historical moments and historical ways of thinking, it can be blind to the lasting value of philosophical inquiry. A hermeneutic approach attempts to take the best of the presentist and contextualists approaches, viewing the historical context of original texts seriously but also recognizing that our interpretation of history is connected to and conditioned by our contemporary context.",
+          "concepts": [
+            {
+              "id": "d6a421181dd3",
+              "term": "Contextualist approach",
+              "definition": "an approach to the philosophy that interprets the ideas of philosophers in terms of the historical and cultural contexts in which they wrote."
+            },
+            {
+              "id": "88533695d82f",
+              "term": "Hermeneutic approach",
+              "definition": "an approach to philosophy that takes the historical context of the original text seriously but also recognizes the influence of contemporary issues and perspectives."
+            },
+            {
+              "id": "a4b9a7a1a9e7",
+              "term": "Presentist approach",
+              "definition": "an approach to philosophy that examines philosophical texts for the arguments they contain and judges how and whether they remain relevant today."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00021",
+          "title": "Classical Philosophy",
+          "objectives": [
+            "Evaluate the influence of Egyptian scholarship on classical Greek philosophy.",
+            "Describe the key ideas of the most influential Greek philosophers.",
+            "Describe the key ideas of the most influential Roman philosophers.",
+            "Distinguish between major schools of classical thought."
+          ],
+          "excerpt": "Classical philosophy emerged in ancient Greece, following a procession from what are known as the Presocratics; to the three great philosophers, Socrates (470–399 BCE), Plato (c. 428–347 BCE), and Aristotle (384–322 BCE); and then to later schools of thought, including the Epicureans and Stoics. As is the case with all ancient societies, knowledge of these thinkers is limited by the documentation that has survived. Socrates, for example, wrote down nothing. Rather, Plato wrote dialogues featuring his mentor Socrates engaged in philosophical debate with various individuals in Athens, some of them his fellow citizens and other prominent visitors to the city. The material that has survived from ancient Greece has fueled philosophical discourse for two millennia.",
+          "concepts": [
+            {
+              "id": "2a27d53e16a7",
+              "term": "Empiricism",
+              "definition": "a belief that all knowledge is derived inductively from sense experience."
+            },
+            {
+              "id": "d3f43ba0917a",
+              "term": "Monism",
+              "definition": "the belief that the universe is made up of one substance."
+            },
+            {
+              "id": "1ea0b98d4000",
+              "term": "Natural philosophy",
+              "definition": "the fields of study that eventually gave rise to science."
+            },
+            {
+              "id": "efbc9e79cc6a",
+              "term": "Plurism",
+              "definition": "the belief that the universe is made up of more than one substance."
+            },
+            {
+              "id": "d380973fdde4",
+              "term": "Theory of the forms",
+              "definition": "a metaphysical doctrine that holds that every particular thing that exists in our changing, material world participates in an immaterial form or essence, which is unchanging, invisible, and perfect and which gives this thing its identity."
+            },
+            {
+              "id": "4274a59cbd98",
+              "term": "Zeno’s paradoxes",
+              "definition": "paradoxes proposed by Zeno that attempt to prove that change and motion are illusory."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00022",
+          "title": "Jewish, Christian, and Islamic Philosophy",
+          "objectives": [
+            "Describe what constitutes Jewish, Christian, and Islamic philosophy.",
+            "Outline the historical path of classical ideas up until the early modern era.",
+            "Identify the ideas of key philosophers in Africa and Europe."
+          ],
+          "summary": "Greek and Roman imperialism in the Middle East and North Africa brought Jews—and later, Christians—into the intellectual sphere of Hellenism. Jewish and later Christian scholars incorporated ideas of classical Greek and Roman philosophy into their own theological studies. As Arab conquerors and traders expanded into the Middle East and Africa, the Muslim world adopted and advanced classical philosophy and the natural sciences. Yet a tension at all times runs through these works as philosophers tried to balance theological revelation and freedom of intellectual exploration. Unlike the classical Greek and Roman philosophers, the Jewish, Christian, or Muslim philosopher always works with a partner, the events and facts central to the religion. It is only in the early modern age that philosophers replace the primacy of God as the source of truth with reason.",
+          "concepts": [
+            {
+              "id": "2b0709236ba2",
+              "term": "Logos",
+              "definition": "the thoughts of God, which according to Philo of Alexandria serve as the means by which God creates the physical world."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e5ab3719561b",
+      "title": "Logic and Reasoning",
+      "sections": [
+        {
+          "id": "m00026",
+          "title": "Philosophical Methods for Discovering Truth",
+          "objectives": [
+            "Describe the role that dialectics plays in logic and reasoning.",
+            "Define “argument” and “negation of a argument.”",
+            "Define the laws of noncontradiction and the excluded middle."
+          ],
+          "summary": "Logic is the study of reasoning and is a key tool for discovering truth in philosophy and other disciplines. Early philosophers used dialectics—reasoned debates with the goal of getting closer to the truth—to practice and develop reason. Dialectics usually start with a question. An interlocutor offers an answer to the question, which is then scrutinized by all participants. Early forms of arguments are evident in written dialogues. Arguments are reasons offered in support of a conclusion. We use logic to test hypotheses in philosophy and other domains. There are laws of logic—the law of noncontradiction and the law of the excluded middle. Laws of logic can be thought of as rules of thought. Logical laws are rules that underlie thinking itself. The rules or laws of logic are normative—they describe how we ought to reason.",
+          "concepts": [
+            {
+              "id": "a5331d5a94b8",
+              "term": "Contradiction",
+              "definition": "a statement that is always false. A contradiction is the conjunction of any statement and its negation."
+            },
+            {
+              "id": "3f3781cd402b",
+              "term": "Hypothesis",
+              "definition": "a proposed explanation for an observed process or phenomenon."
+            },
+            {
+              "id": "505e8b5a11d3",
+              "term": "Law of noncontradiction",
+              "definition": "a logical law that states that contradictory statements/propositions can never be true in the same sense at the same time."
+            },
+            {
+              "id": "5eaaac2775bd",
+              "term": "Law of the excluded middle",
+              "definition": "a logical law that states that for any statement, either that statement or its negation is true."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00027",
+          "title": "Logical Statements",
+          "objectives": [
+            "Identify the necessary and sufficient conditions in conditionals and universal affirmative statements.",
+            "Describe counterexamples for statements.",
+            "Assess the truth of conditionals and universal statements using counterexamples."
+          ],
+          "summary": "Logical statements can be conditionals or universal affirmative statements. Both are important since they express the important logical relations (also called “conditions”) of necessity and sufficiency. If something is sufficient, it is always sufficient for something else. And if something is necessary, it is always necessary for something else. If you want to prove that a conditional or universal affirmative statement is false (which is to also prove that the necessary and sufficient conditions they express do not hold), then you must offer a counterexample.",
+          "concepts": [
+            {
+              "id": "f0d15abed6bc",
+              "term": "Conditional",
+              "definition": "a logical statement that expresses a necessary and a sufficient condition. Conditionals are usually formulated as if–then statements."
+            },
+            {
+              "id": "b906d92e28f7",
+              "term": "Counterexample",
+              "definition": "an example that proves that either a statement is false or an argument is invalid."
+            },
+            {
+              "id": "f8e1df282532",
+              "term": "Logical analysis",
+              "definition": "the process of determining whether the logical inferences made in an argument are good. A logical analysis determines whether the premises in an argument logically support the conclusion."
+            },
+            {
+              "id": "c3c5379c2f7d",
+              "term": "Necessary condition",
+              "definition": "X is a necessary condition for Y if and only if X must be true given the truth of Y. If X is necessary for Y, then X is guaranteed by Y—without the truth of X, Y cannot be true."
+            },
+            {
+              "id": "6171b2a46120",
+              "term": "Statement",
+              "definition": "a sentence with a truth value—a sentence that must be either true or false."
+            },
+            {
+              "id": "37b7cc53a763",
+              "term": "Sufficient condition",
+              "definition": "X is a sufficient condition for Y if and only if the truth of X guarantees the truth of Y. If X is sufficient for Y, then the truth of X is enough to prove the truth of Y."
+            },
+            {
+              "id": "56c63ca72ff1",
+              "term": "Universal affirmative statement",
+              "definition": "statements that take two groups of things and claim all members of the first group are also members of the second groups."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00028",
+          "title": "Arguments",
+          "objectives": [
+            "Define key components of an argument.",
+            "Categorize components of sample arguments.",
+            "Explain the difference between assessing logic and assessing truth."
+          ],
+          "summary": "An argument is a set of reasons offered in support of a conclusion. The reasons are called premises, and they are meant to logically support the conclusion. Identifying the premises involves critically identifying what is meant to be evidence for the conclusion. Both the premises and conclusion can be indicated by phrases and words. Evaluations of arguments take place on two levels: assessing truth and assessing logic. Logic and truth are separate features of arguments. Logical assessment involves determining whether the truth of the premises do support the conclusion. Logically good arguments contain inferences—a reasoning process that leads from one idea to another, through which we formulate conclusions—where the inference does support the conclusion.",
+          "concepts": [
+            {
+              "id": "481da3a767b1",
+              "term": "Argument",
+              "definition": "a set of reasons offered in support of a conclusion."
+            },
+            {
+              "id": "89db2ad881f2",
+              "term": "Conclusion",
+              "definition": "the result of an argument. A conclusion is that which is meant to be proved by the reasoning and premises used in an argument."
+            },
+            {
+              "id": "7ca7e06b7809",
+              "term": "Premise",
+              "definition": "evidence or a reason offered in support of a conclusion."
+            },
+            {
+              "id": "479de3e02585",
+              "term": "Truth analysis",
+              "definition": "the process of determining whether statements made in an argument are either true or false."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00029",
+          "title": "Types of Inferences",
+          "objectives": [
+            "Define deductive, inductive, and abductive inferences.",
+            "Classify inferences as deductive, inductive, or abductive.",
+            "Explain different explanatory virtues used in abductive reasoning."
+          ],
+          "summary": "There are three different types of inferences: deductive, inductive, and abductive. Deductive inferences, when valid, guarantee the truth of their conclusions. Inductive inferences, when strong, offer probable support for the conclusion. And good abductive inferences offer probable support for their conclusions. Deductive inferences that cannot guarantee the truth of their conclusions are called invalid. A counterexample can be offered to prove that a deductive inference is invalid. Inductive inferences involve using observations based on experience to draw general conclusions about the world. Abductive inferences involve offering explanations for accepted evidence. Abduction is sometimes called “inference to the best explanation.”",
+          "concepts": [
+            {
+              "id": "2f89ebde0ebb",
+              "term": "Abductive",
+              "definition": "having to do with abduction/abductive reasoning. Abduction is probabilistic form of inference in which an explanation is offered to justify and explain evidence."
+            },
+            {
+              "id": "e09bdb8f94ef",
+              "term": "Deductive",
+              "definition": "having to do with deduction/deductive reasoning. Deduction is a form of inference that can guarantee the truth of its conclusions, given the truth of the premises."
+            },
+            {
+              "id": "30dad14a7b73",
+              "term": "Explanatory virtues",
+              "definition": "aspects of an explanation that generally make it strong; four such virtues are that a good hypothesis should be explanatory, simple, and conservative, and have depth."
+            },
+            {
+              "id": "1b91b4759925",
+              "term": "Inductive",
+              "definition": "having to do with induction/inductive reasoning. Induction is a probabilistic form of inference in which observation or experience is used to draw conclusions about the world."
+            },
+            {
+              "id": "ae5b8a4c6ac9",
+              "term": "Inference",
+              "definition": "a reasoning process that moves from one idea to another, resulting in conclusions."
+            },
+            {
+              "id": "a1931380863f",
+              "term": "Invalidity",
+              "definition": "a property of bad deductive inferences. An invalid inference/argument is one in which the truth of the premises does not guarantee the truth of the conclusion."
+            },
+            {
+              "id": "9c3050e867bf",
+              "term": "Validity",
+              "definition": "a property of deductive arguments where the structure of an argument is such that if the premises are true, then the conclusion is guaranteed to be true. A valid inference is a logically good inference."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00030",
+          "title": "Informal Fallacies",
+          "objectives": [
+            "Explain the four general categories of informal fallacies.",
+            "Classify fallacies by general category.",
+            "Identify fallacies in ordinary language."
+          ],
+          "summary": "A fallacy is a poor form of reasoning. Fallacies that cannot be reduced to the structure of an argument are called informal fallacies. There are many types of informal fallacies, which can be sorted into four general categories according to how the reasoning fails. These categories are fallacies of relevance, fallacies of weak induction, fallacies of unwarranted assumption, and fallacies of diversion. A fallacy of relevance occurs when the arguer presents evidence that is not relevant for logically establishing their conclusion. The fallacies of weak induction occur when the evidence used is relevant but is too weak to support the desired conclusion. The fallacies of unwarranted assumption occur when an argument assumes, as evidence, some reason that requires further justification. The fallacies of diversion occur when the arguer attempts to distract the attention of the audience from the argument at hand.",
+          "concepts": [
+            {
+              "id": "ff08f1800525",
+              "term": "Ad hominin attack",
+              "definition": "fallacy of relevance that argues against someone’s idea or suggestion by attacking the individual personally, rather than pointing out problems with the idea or suggestion."
+            },
+            {
+              "id": "27ccf3397247",
+              "term": "Appeal to ignorance",
+              "definition": "a fallacy of weak induction that relies on the lack of knowledge or evidence for a thing (our ignorance of it) to draw a definite conclusion about that thing."
+            },
+            {
+              "id": "3a6515436741",
+              "term": "Begging the question",
+              "definition": "a fallacy of unwarranted assumption that either assumes the truth of a conclusion in the course of trying to prove it or assumes the truth of a contentious claim."
+            },
+            {
+              "id": "f0a76ccfaa15",
+              "term": "Biased sample",
+              "definition": "a fallacy of weak induction that draws a conclusion using evidence that is biased in some way."
+            },
+            {
+              "id": "68290ab2582d",
+              "term": "Emotional appeal",
+              "definition": "fallacy of relevance that appeals to feelings (whether positive or negative) rather than discussing the merits of an idea or proposal."
+            },
+            {
+              "id": "00a5cf0709cd",
+              "term": "Fallacy",
+              "definition": "a poor form of reasoning."
+            },
+            {
+              "id": "35995f6483d1",
+              "term": "Fallacy of diversion",
+              "definition": "a general category of informal fallacies in which an arguer presents evidence that functions to divert the attention of the audience from the current subject of argument."
+            },
+            {
+              "id": "5fe77d0b00a0",
+              "term": "Fallacy of relevance",
+              "definition": "a general category of informal fallacies in which an arguer relies on reasons that are not relevant for establishing a conclusion."
+            },
+            {
+              "id": "e21d92d00df0",
+              "term": "Fallacy of unwarranted assumption",
+              "definition": "a general category of informal fallacies in which an arguer implicitly or explicitly relies on reasons that require further justification."
+            },
+            {
+              "id": "707ef174b83f",
+              "term": "Fallacy of weak induction",
+              "definition": "a general category of informal fallacies in which an arguer’s evidence or reasons are too weak to firmly establish their conclusion."
+            },
+            {
+              "id": "7f059675a6a6",
+              "term": "False cause",
+              "definition": "fallacy of weak induction in which a causal relation is assumed to exist between two events or things that are not causally connected; “correlation does not equal causation”."
+            },
+            {
+              "id": "90e6a0196d39",
+              "term": "False dichotomy",
+              "definition": "a fallacy of unwarranted assumption in which a limited number of possibilities are assumed to be the only available options."
+            },
+            {
+              "id": "278eeb42ffb1",
+              "term": "Hasty generalization",
+              "definition": "fallacy of weak induction that draws a conclusion using too little evidence to support the conclusion."
+            },
+            {
+              "id": "fbc4f6035042",
+              "term": "Red herring",
+              "definition": "fallacy of diversion that ignores the opponent’s position and simply changes the subject."
+            },
+            {
+              "id": "1dd34345bf37",
+              "term": "Strawman",
+              "definition": "fallacy of diversion that utilizes a weaker version of the position being argued against in order to make the position easier to defeat."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "7cd33c261294",
+      "title": "Metaphysics",
+      "sections": [
+        {
+          "id": "m00032",
+          "title": "Substance",
+          "objectives": [
+            "Identify what constitutes a substance.",
+            "Articulate the difference between monism and pluralism.",
+            "Contrast Aristotle’s and Plato’s views of form and substance.",
+            "Compare theories of substance in Greek and Indian philosophy."
+          ],
+          "summary": "The Latin term substantia, translated as “substance,” is often used to refer to the basic reality supporting or standing under features that are incidental to that same thing. Ancient Greek philosophers were both monists and dualists. Indian philosophers developed the idea of atomism. The challenge of persistence (i.e., whether a thing could be said to retain identity despite changes introduced through time) can be explored through the Ship of Theseus thought experiment.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00033",
+          "title": "Self and Identity",
+          "objectives": [
+            "Apply the dilemma of persistence to self and identity.",
+            "Outline Western and Eastern theological views of self.",
+            "Describe secular views of the self.",
+            "Describe the mind-body problem."
+          ],
+          "summary": "There are different answers to the question “What is the self?” The Judeo-Christian view tends to posit the “really real,” or the true self, in terms of a soul. Hindu and Buddhist views identify the self with the “atman.” Atman is an ancient term and has many meanings, but typically the term is translated as eternal self, soul, or even breath. Unlike in the Judeo-Christian view, the soul is reincarnated until the self attains release from reincarnation (moksha). The Buddhist doctrine of No Self (anatman) challenged the Western view in which the self is understood as enduring. There is no persistent self; within Buddhism, the “me” is ephemeral.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00034",
+          "title": "Cosmology and the Existence of God",
+          "objectives": [
+            "Describe teleological and moral arguments for the existence of God.",
+            "Outline Hindu cosmology and arguments for and against the divine.",
+            "Explain Anselm’s ontological argument for the existence of God.",
+            "Articulate the distinction between the logical and evidential problems of evil."
+          ],
+          "summary": "The attempt to demonstrate the existence of God has taken many forms and occurred across multiple cultures. Cosmological arguments consider that which is found in experience—that is, they are a posteriori and move from observed effects to cause. Ontological arguments are not based in experience but call upon people as thinkers to apply reason in order to reach a conclusion (i.e., they are a priori arguments). These arguments, much as a geometer might consider the nature of a triangle and then prove a theorem concerning triangularity, do not appeal to experience. Rather, they pose that the basic attributes of God are known through reason. Moral theorists argue for the existence of a divine being through a consideration of the possibility of objective values.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00035",
+          "title": "Free Will",
+          "objectives": [
+            "Define free will.",
+            "Explain how determinism, libertarianism, and compatibilism are different."
+          ],
+          "summary": "Does the sensation of freedom prove the existence of freedom? The metaphysical libertarian response declares that human action are free and outside of the causality observed governing natural objects. Because free choices exist, we are culpable for our decisions. The determinist response, in its so-called hard form, states that all actions are governed by the laws and principles observed in nature. According to this view, people’s actions, although accompanied by a feeling of freedom, are not in fact free. This section considers the soft determinist position, in which, as long as the moral agent did not face internal constraints concerning the choice at hand, the action could be free. Soft determinism is considered a compatibilist position, as the lack of alternative possibilities was considered compatible with freedom. Indeterminism, observing the inability of human reason to capture reality and all cause-and-effect chains in totality, asserts that the possibility of one event being outside of a cause-and-effect sequence is enough to assert the possibility of human freedom.",
+          "concepts": [
+            {
+              "id": "5eae79f9d6e4",
+              "term": "Anatman",
+              "definition": "a Buddhist concept of the self as no-self (as not retaining identity through time)."
+            },
+            {
+              "id": "468ecc80bb4d",
+              "term": "Actuality",
+              "definition": "in Aristotelian thought, the level to which a being has realized its purpose."
+            },
+            {
+              "id": "8c8244d4f610",
+              "term": "Compatibilism",
+              "definition": "the view that a lack of freedom for the human moral agent is compatible with moral culpability for that same agent."
+            },
+            {
+              "id": "179d3da5bd7e",
+              "term": "Cosmological argument",
+              "definition": "a type of argument for the existence of God based upon consideration of cosmic causality."
+            },
+            {
+              "id": "d9ab6440a5d8",
+              "term": "Determinism",
+              "definition": "the belief that human actions are governed by the laws of nature."
+            },
+            {
+              "id": "274a5fe13ee9",
+              "term": "Dualism",
+              "definition": "a view that posits two types of being in order to account fully for the nature of the thing under scrutiny."
+            },
+            {
+              "id": "0ba4ffbc32a1",
+              "term": "Libertarianism",
+              "definition": "within the problem of freedom, the view that human actions are freely chosen and outside of the causality that governs natural objects."
+            },
+            {
+              "id": "7cd33c261294",
+              "term": "Metaphysics",
+              "definition": "the field of philosophy concerned with identifying that which is real."
+            },
+            {
+              "id": "d3f43ba0917a",
+              "term": "Monism",
+              "definition": "the view that reality is comprised of one fundamental type of being."
+            },
+            {
+              "id": "baa4c6abefed",
+              "term": "Naturalism",
+              "definition": "the rejection of any non-natural or appeal to supernatural explanatory concepts within philosophy."
+            },
+            {
+              "id": "5173ab7a9f0f",
+              "term": "Ontological argument",
+              "definition": "an argument for the existence of God built upon a consideration of the attribute of God’s existence."
+            },
+            {
+              "id": "4790d18b96a6",
+              "term": "Ontology",
+              "definition": "a field within metaphysics dedicated to the study of being."
+            },
+            {
+              "id": "ce974e9b77a8",
+              "term": "Particular",
+              "definition": "when discussing being, the instance of a specific being."
+            },
+            {
+              "id": "7eb5d3043089",
+              "term": "Physicalism",
+              "definition": "the notion that being is material or physical."
+            },
+            {
+              "id": "cbceb2417053",
+              "term": "Pluralism",
+              "definition": "asserts that fundamental reality consists of many types of being."
+            },
+            {
+              "id": "7602150d8652",
+              "term": "Potentiality",
+              "definition": "in Aristotelian thought, the level to which a being’s purpose might reach."
+            },
+            {
+              "id": "e7e5a5723c9c",
+              "term": "Substance",
+              "definition": "the most enduring and underlying reality of a thing; from the Latin substantiaI or that which supports a thing."
+            },
+            {
+              "id": "a068e8a042f7",
+              "term": "Teleological argument",
+              "definition": "an argument for the existence of God based upon the presence of ends (goals or purpose) as observed within nature."
+            },
+            {
+              "id": "b23b6b4d0614",
+              "term": "Universal",
+              "definition": "when discussing being, a reality or concept that accounts for the shared whatness of a specific type of being."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "307339a2847d",
+      "title": "Epistemology",
+      "sections": [
+        {
+          "id": "m00039",
+          "title": "What Epistemology Studies",
+          "objectives": [
+            "Describe the study of epistemology.",
+            "Explain how the counterexample method works in conceptual analysis.",
+            "Explain the difference between a priori and a posteriori knowledge.",
+            "Categorize knowledge as either propositional, procedural, or by acquaintance."
+          ],
+          "summary": "Epistemology is the study of knowledge and its associated concepts, such as truth and justification. The discipline of epistemology uses many tools, including conceptual analysis, argumentation, and research. Traditional epistemology focuses on propositional knowledge, which is knowledge of facts or statements. There are other types of knowledge, including procedural knowledge and knowledge by acquaintance. Because knowledge and justification are treated as valuable and epistemology studies these concepts, epistemology is both descriptive and a normative discipline.",
+          "concepts": [
+            {
+              "id": "c873f0ed6444",
+              "term": "A posteriori knowledge",
+              "definition": "knowledge gained through experience."
+            },
+            {
+              "id": "2e100f04b078",
+              "term": "A priori knowledge",
+              "definition": "knowledge that can be gained prior to or independent of experience."
+            },
+            {
+              "id": "89053194568f",
+              "term": "Knowledge by acquaintance",
+              "definition": "knowledge gained from direct contact with something and not mediated by inference."
+            },
+            {
+              "id": "519a5e573cae",
+              "term": "Procedural knowledge",
+              "definition": "knowledge of how to successfully complete a task."
+            },
+            {
+              "id": "951fd2e0e174",
+              "term": "Propositional knowledge",
+              "definition": "knowledge of facts that can be expressed as statements."
+            },
+            {
+              "id": "6171b2a46120",
+              "term": "Statement",
+              "definition": "A declarative sentence that has a truth value, meaning that it must be either true or false."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00040",
+          "title": "Knowledge",
+          "objectives": [
+            "Identify and explain the elements of Plato’s traditional account of knowledge.",
+            "Describe the Gettier problem.",
+            "Recall a Gettier case and explain how it is a counterexample to the traditional account of knowledge.",
+            "Identify and explain a way of thinking that attempts to solve the Gettier problem."
+          ],
+          "summary": "The traditional understanding of knowledge, which comes from Plato, is that it consists of justified true belief. Plato’s account was generally accepted until the 1960s, when philosopher Edmund Gettier offered counterexamples, known as Gettier cases. Gettier cases reveal that justified true belief is not sufficient for knowledge, a problemed called the Gettier problem. Many theorists attempt to solve the Gettier problem by strengthening Plato’s account. Fixes include adding another condition to the definition and clarifying what justification is.",
+          "concepts": [
+            {
+              "id": "a185ab243d7c",
+              "term": "Gettier case",
+              "definition": "a case, usually presented as a hypothetical scenario, that acts as a counterexample to the traditional account of knowledge as justified true belief."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00041",
+          "title": "Justification",
+          "objectives": [
+            "Explain what justification means in the context of epistemology.",
+            "Explain the difference between internal and external theories of justification.",
+            "Describe the similarities and differences between coherentism and foundationalism.",
+            "Classify beliefs according to their source of justification."
+          ],
+          "summary": "Justification for a belief makes the belief more likely to be true. How justification works and the nature of justification are important to the study of epistemology. Internalism is the view that justification is entirely dependent on factors internal to the mind of the knower. Externalism is the view that at least some elements that determine justification are external to the mind of the knower. Attempts to solve the Gettier problem have come in both internal and external forms. Theorists also study justification as it exists in the structure of entire belief systems. Foundationalists believe that all beliefs rest on a foundation of basic beliefs, while coherentists hold that beliefs exist in a web of mutually supporting and consistent beliefs. Justification has many sources, but all of them are fallible, which means that even justified beliefs can be false.",
+          "concepts": [
+            {
+              "id": "04455c6ffb16",
+              "term": "Coherentism",
+              "definition": "the theory that a belief is justified if it is part of a coherent system of interconnected beliefs."
+            },
+            {
+              "id": "e69aedac6341",
+              "term": "Externalism",
+              "definition": "any epistemological theory that does not solely use a subjects’ mental states to determine justification."
+            },
+            {
+              "id": "4d03e186e2a9",
+              "term": "Foundationalism",
+              "definition": "the belief that all truth is either self-evident or derivable from some truth that is self-evident."
+            },
+            {
+              "id": "2a8656fe4b7a",
+              "term": "Historical reliabilism",
+              "definition": "an epistemological theory that proposes that processes that reliably produce true beliefs confer justification on those beliefs."
+            },
+            {
+              "id": "f154c9fcf2df",
+              "term": "Internalism",
+              "definition": "any epistemological theory that focuses solely on subjects’ mental states to determine justification."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00042",
+          "title": "Skepticism",
+          "objectives": [
+            "Define skepticism as it is used in philosophy.",
+            "Compare and contrast global and local skepticism.",
+            "Offer and explain a skeptical hypothesis.",
+            "Outline the general structure of argument for global skepticism."
+          ],
+          "summary": "Skepticism is the view that all or some of our knowledge is impossible. A global skeptic rejects the possibility of all knowledge and often focuses on the possibility of justification for beliefs of the external world. Global skeptics usually put forth a skeptical hypothesis—a way that the world could be that would entail that all our beliefs are false—and show that we cannot rule out the hypothesis. Skeptical hypotheses include the possibility that we are dreaming, that a powerful demon is tricking us, and that we are brains in vats or trapped in virtual reality. All skeptical arguments take advantage of the fact that we cannot rule out skeptical hypotheses on the evidence we have. Those who argue against skepticism claim we do not need the level of justification that skeptics claim we do.",
+          "concepts": [
+            {
+              "id": "1e7c21c987dd",
+              "term": "Contextualism",
+              "definition": "the view that the truth of knowledge attributions depends on the context."
+            },
+            {
+              "id": "a0147d7de5f0",
+              "term": "Global skeptic",
+              "definition": "someone who rejects the possibility of knowledge in general."
+            },
+            {
+              "id": "e25f3016a9b8",
+              "term": "Local skeptic",
+              "definition": "someone who question the possibility of knowledge only in particular areas of study."
+            },
+            {
+              "id": "93fe929b960b",
+              "term": "Skepticism",
+              "definition": "the view that some or all knowledge is impossible."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00043",
+          "title": "Applied Epistemology",
+          "objectives": [
+            "Define applied epistemology.",
+            "Describe the social aspect of knowledge and justification.",
+            "Describe standpoint epistemology.",
+            "Identify examples of epistemic injustice."
+          ],
+          "summary": "Applied epistemology uses the concepts, methods, and theories particular to epistemology and applies them to current social issues and practices. An important area of applied epistemology is social epistemology, which focuses on the social facets of knowledge and justification and how groups form beliefs. Testimony refers to how we gain knowledge from and share knowledge with others. Social epistemology studies how to evaluate our beliefs when they conflict with the testimony of others. Social epistemology also illuminates how injustice can arise in epistemological endeavors in a social world. Testimonial injustice occurs when the opinions of individuals are systematically discounted or ignored unfairly. Hermeneutical injustice occurs when a society’s language and concepts cannot adequately capture the experience of all its members.",
+          "concepts": [
+            {
+              "id": "93cb45d0cd9c",
+              "term": "Epistemic injustice",
+              "definition": "injustice that arises from or is related to epistemological issues."
+            },
+            {
+              "id": "82794baa57db",
+              "term": "Epistemic peer",
+              "definition": "a person who is in an equal epistemic position as you relative to some domain."
+            },
+            {
+              "id": "09a1bd85d686",
+              "term": "Hermeneutical injustice",
+              "definition": "a type of epistemic injustice that occurs when a society’s language and concepts cannot adequately capture the experience of people, thereby limiting understanding of their experiences."
+            },
+            {
+              "id": "877fd507aaa0",
+              "term": "Standpoint epistemology",
+              "definition": "study of the relationship between an individual’s social status and their epistemic position."
+            },
+            {
+              "id": "f0f9a60d1613",
+              "term": "Testimonial injustice",
+              "definition": "a type of epistemic injustice that occurs when the opinions of individuals or groups are unfairly ignored or treated as untrustworthy."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "698361e6d94d",
+      "title": "Value Theory",
+      "sections": [
+        {
+          "id": "m00045",
+          "title": "The Fact-Value Distinction",
+          "objectives": [
+            "Articulate the fact-value distinction.",
+            "Distinguish between descriptive and evaluative claims.",
+            "Explain the is-ought problem",
+            "Describe the naturalistic fallacy",
+            "Evaluate objections to the fact-value distinction."
+          ],
+          "summary": "The fact-value distinction distinguishes between what is the case (facts) and what we think ought to be the case (values) based on beliefs about what is good, beautiful, important, etc. Descriptive claims are statements about matters of fact, whereas evaluative claims express a judgment about something’s value. Descriptive claims make statements about how the world is. Evaluative claims make statements about how the world ought to be.",
+          "concepts": [
+            {
+              "id": "b08898a494ba",
+              "term": "Descriptive claims",
+              "definition": "statements that describe matters of fact or how the world is."
+            },
+            {
+              "id": "3a8908b747d3",
+              "term": "Evaluative claims",
+              "definition": "statements that express a judgment about something’s value or how the world ought to be."
+            },
+            {
+              "id": "2d1614b410cb",
+              "term": "Fact-value distinction",
+              "definition": "the distinction between what is the case (facts) and what people think ought to be the case (values) based on beliefs about what is good, beautiful, important, etc."
+            },
+            {
+              "id": "00a5cf0709cd",
+              "term": "Fallacy",
+              "definition": "an error in logical reasoning—for example, jumping to a conclusion without proper evidence."
+            },
+            {
+              "id": "57838c2e431b",
+              "term": "Is-ought problem",
+              "definition": "problem that asserts the challenge of moving from statements of fact (something is) to statements of value (something ought to be)."
+            },
+            {
+              "id": "90b5521187bd",
+              "term": "Moral realism",
+              "definition": "the philosophical position that morality is objective, not subjective."
+            },
+            {
+              "id": "19dd9fc82531",
+              "term": "Moral skepticism",
+              "definition": "the philosophical position that morality is not objective."
+            },
+            {
+              "id": "dc0374c7bbf9",
+              "term": "Naturalistic fallacy",
+              "definition": "an error in reasoning that assumes one can derive values (what people ought to do) from facts about the world (what is the case)."
+            },
+            {
+              "id": "81478459b1f7",
+              "term": "Open-question argument",
+              "definition": "G. E. Moore’s argument against the naturalistic fallacy, which he sees as trying to derive non-natural properties from natural properties. For Moore, arguing that something is “good” (a non-natural property) based on natural properties is circular and leaves an open question."
+            },
+            {
+              "id": "6ed447eaff34",
+              "term": "Telos",
+              "definition": "the purpose, end, or goal of something."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00046",
+          "title": "Basic Questions about Values",
+          "objectives": [
+            "Relate extrinsic values to intrinsic values.",
+            "Distinguish between monism and pluralism in value theory.",
+            "Explain the concept of incommensurability in value theory.",
+            "Compare and contrast moral pluralism and moral relativism."
+          ],
+          "summary": "Something has intrinsic value if it is valuable for its own sake. Something has extrinsic value if it is valuable for the sake of something else. The question of fundamentality is the question of whether there is only one intrinsic value or many. Monism argues that there is only one fundamental intrinsic value that forms the foundation for all other values. Pluralism argues that there are multiple fundamental intrinsic values, rather than one.",
+          "concepts": [
+            {
+              "id": "804f229d7c16",
+              "term": "Extrinsic value",
+              "definition": "the quality of being valued for the sake of something else."
+            },
+            {
+              "id": "f49776c28337",
+              "term": "Fundamentality",
+              "definition": "the issue of foundations, the philosophical inquiry into the basis for an idea or system of ideas."
+            },
+            {
+              "id": "998385cf33a9",
+              "term": "Incommensurability",
+              "definition": "when there is no standard of evaluation between two or more goods or values."
+            },
+            {
+              "id": "bb3fec84f3af",
+              "term": "Intrinsic value",
+              "definition": "the quality of being valued for its own sake."
+            },
+            {
+              "id": "d3f43ba0917a",
+              "term": "Monism",
+              "definition": "theory that argues that there is only one fundamental intrinsic value that forms the foundation for all other values."
+            },
+            {
+              "id": "4fa968d213b2",
+              "term": "Moral relativism",
+              "definition": "the philosophical position that there are multiple moral frameworks that are equally valid because values are relative to individuals, communities, and cultures."
+            },
+            {
+              "id": "cbceb2417053",
+              "term": "Pluralism",
+              "definition": "theory that argues that there are multiple fundamental intrinsic values rather than one."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00047",
+          "title": "Metaethics",
+          "objectives": [
+            "Identify the meaning of the phrase “ontology of value.”",
+            "Identify the significance of realism and anti-realism for moral discourse.",
+            "Compare and contrast different theories regarding the foundations for moral theory.",
+            "Explain the importance of the Euthyphro problem for metaethics."
+          ],
+          "summary": "Metaethics focuses on moral reasoning and foundational questions that explore the assumptions related to our moral beliefs and practice. Realism asserts that ethical values have some basis in reality and that reasoning about ethical matters requires an objective framework or foundation to discover what is truly good. Anti-realism asserts that ethical values are not based on objective facts about the world but instead rely on subjective foundations like individuals’ desires and beliefs.",
+          "concepts": [
+            {
+              "id": "2782c3f7d223",
+              "term": "Altruism",
+              "definition": "the selfless care for others’ well-being."
+            },
+            {
+              "id": "fe175615924e",
+              "term": "Anti-realism",
+              "definition": "the philosophical position that argues that morality is subjective, not objective."
+            },
+            {
+              "id": "801b508133db",
+              "term": "Categorical imperative",
+              "definition": "Kant’s concept of moral reasoning and action. “Act only according to that maxim whereby you can, at the same time, will that it should become a universal law” (Kant [1785] 1998, 31). This means you know an action is moral if can be universal for everyone."
+            },
+            {
+              "id": "7a0055bd5592",
+              "term": "Compassion",
+              "definition": "the ability to care or share in others’ suffering."
+            },
+            {
+              "id": "004fa6c5015b",
+              "term": "Conscience",
+              "definition": "an individual’s inner sense of right and wrong."
+            },
+            {
+              "id": "3333451bdd72",
+              "term": "Divine command theory",
+              "definition": "the philosophical position that uses God as the principle for morality. What is good is determined by God’s commands."
+            },
+            {
+              "id": "0c54faa48829",
+              "term": "Empathy",
+              "definition": "the ability to share others’ feelings."
+            },
+            {
+              "id": "44a3aead4ce9",
+              "term": "Ethical naturalism",
+              "definition": "the philosophical position that argues that moral values are based on natural facts about the world, not individuals’ subjective feelings or beliefs."
+            },
+            {
+              "id": "97127e1adcf3",
+              "term": "Euthyphro problem",
+              "definition": "a challenge to theistic ethical systems. It asks whether something is good because God commands it or if God commands it because it is good."
+            },
+            {
+              "id": "403109cf2448",
+              "term": "Faith",
+              "definition": "beliefs that are not or cannot be proven."
+            },
+            {
+              "id": "7287da74578a",
+              "term": "Feminist care ethics",
+              "definition": "an ethical theory that proposes that morality is based on caring for others and that caring for others arises out of women’s experiences as caregivers."
+            },
+            {
+              "id": "df42a4d5d353",
+              "term": "Foundation",
+              "definition": "a principle, concept, or assumption on which a philosophical position is founded."
+            },
+            {
+              "id": "680274b27b43",
+              "term": "Intuition",
+              "definition": "cognition that seems completely self-evident and impossible to deny."
+            },
+            {
+              "id": "757d9e192ac4",
+              "term": "Metaethics",
+              "definition": "branch of philosophy that focuses on moral reasoning and foundational questions that explore the assumptions related to moral beliefs and practice."
+            },
+            {
+              "id": "5c1fb7efa60e",
+              "term": "Natural law theory",
+              "definition": "an ethical position that asserts that morals are objective and derived from nature."
+            },
+            {
+              "id": "32f3f44e36da",
+              "term": "Ontology of value",
+              "definition": "the study of the being of values."
+            },
+            {
+              "id": "0a1e901b880f",
+              "term": "Realism",
+              "definition": "the philosophical position that asserts that ethical values have some basis in reality and that reasoning about ethical matters requires an objective framework or foundation."
+            },
+            {
+              "id": "f81ab834de5f",
+              "term": "Reason",
+              "definition": "a methodical way of thinking that uses evidence and logic to draw conclusions, or the capacity to think this way."
+            },
+            {
+              "id": "7ca87dda3d36",
+              "term": "Virtue ethics",
+              "definition": "a philosophical approach to ethics based on the examination of different virtues."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00048",
+          "title": "Well-Being",
+          "objectives": [
+            "Describe Epicurean hedonism and utilitarianism.",
+            "Analyze arguments for and against satisfactionism as a determinant of well-being.",
+            "Identify objective goods that contribute to well-being.",
+            "Outline different approaches to eudaimonism."
+          ],
+          "summary": "Well-being focuses on what is good for a person, not simply what is good in an abstract sense.",
+          "concepts": [
+            {
+              "id": "6d68461a56ae",
+              "term": "Arête",
+              "definition": "the ancient Greek word for virtue. It can also be translated as “excellence.”"
+            },
+            {
+              "id": "98322d15e167",
+              "term": "Ataraxia",
+              "definition": "the goal of Epicurus’s hedonism: tranquility, or freedom from mental, emotional, and physical pain."
+            },
+            {
+              "id": "3e58e8b56a6e",
+              "term": "Cognitivism",
+              "definition": "the philosophical position that values are cognitive and express statements about properties of things or states of events."
+            },
+            {
+              "id": "72a71bd675c6",
+              "term": "Emotivism",
+              "definition": "a branch of non-cognitivism that argues that value judgments only express emotion."
+            },
+            {
+              "id": "276ab0cbf6bc",
+              "term": "Eudaimonia",
+              "definition": "the ancient Greek term for “happiness” or “human flourishing.” It literally means “good” (eu) “spirit” (daimon)."
+            },
+            {
+              "id": "904af10d9b7f",
+              "term": "Experience machine",
+              "definition": "a thought experiment in which the possibility is raised that a person might lead a pleasurable life by being plugged into a machine stimulating pleasurable experiences in their brain."
+            },
+            {
+              "id": "0337ce1a7462",
+              "term": "Hedonism",
+              "definition": "a philosophical approach to moral theory based on the idea that pleasure dictates what is good and pain dictates what is bad."
+            },
+            {
+              "id": "4a40bb6a487b",
+              "term": "Ikigai",
+              "definition": "reason for being; what makes life meaningful in an intuitive way."
+            },
+            {
+              "id": "79935748f72a",
+              "term": "Kingdom of ends",
+              "definition": "Kant’s hypothetical, ideal society in which every individual is treated as an end and no one is treated as a means to an end. It is an idea that can be used to judge the morality of an action."
+            },
+            {
+              "id": "95c9ee20ec51",
+              "term": "Non-cognitivism",
+              "definition": "the philosophical position that values are not cognitive because they do not necessarily make statements about properties of things or states of events and have more to do with a psychological state of mind."
+            },
+            {
+              "id": "dd82b09dd8ca",
+              "term": "Perfectionism",
+              "definition": "an approach to ethics that bases morality on the highest attainable good for an individual, human nature, or society."
+            },
+            {
+              "id": "6d0f33b2230d",
+              "term": "Satisfactionism",
+              "definition": "a philosophical position that defines well-being as satisfying desires."
+            },
+            {
+              "id": "c3778b2b7145",
+              "term": "Utilitarianism",
+              "definition": "an ethical theory that bases morality on maximizing pleasure and minimizing pain."
+            },
+            {
+              "id": "65d2119a94ac",
+              "term": "Well being",
+              "definition": "concept referring to what is good for a person, not simply what is good in an abstract sense."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00049",
+          "title": "Aesthetics",
+          "objectives": [
+            "Compare and contrast objective and subjective concepts of beauty.",
+            "Describe aesthetic judgment.",
+            "Explain the relation between aesthetics and environmentalism.",
+            "Explain the relation between aesthetics and feminism.",
+            "Describe everyday aesthetics."
+          ],
+          "summary": "Aesthetics is an area of value theory that examines how we evaluate works of art and other aesthetic experiences in nature and our everyday lives. For ancient philosophers like Plato, Aristotle, and Plotinus, beauty is a quality of an object. In contrast, Enlightenment philosophers argue that beauty is a subjective judgment. Aesthetic theory also examines how we make judgments about art. Studying aesthetics can lay bare what societies value, how they express that value, and who gets to create values.",
+          "concepts": [
+            {
+              "id": "c0aa4d379378",
+              "term": "Everyday aesthetics",
+              "definition": "an approach to aesthetic theory that focuses on aesthetically meaningful experiences in people’s ordinary day-to-day lives."
+            },
+            {
+              "id": "069bfa8824ba",
+              "term": "Intentional fallacy",
+              "definition": "the faulty argument that the intention of the artist determines the meaning of the work of art."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f59892ba0c71",
+      "title": "Normative Moral Theory",
+      "sections": [
+        {
+          "id": "m00052",
+          "title": "Requirements of a Normative Moral Theory",
+          "objectives": [
+            "Identify the meaning and purpose of normative moral theory.",
+            "Distinguish between the three areas of ethics."
+          ],
+          "summary": "Ethics is the philosophical study of morality. It is commonly divided into three main areas: metaethics, normative ethics, and applied ethics, each of which is distinguished by a different level of inquiry. A normative moral theory is a systematized account of morality that addresses important questions related to effectively guiding moral conduct. This chapter reviews three main approaches (consequentialist, deontological, and virtue) to normative ethics distinguished by the criterion (consequences, duty, or character) used for determining moral conduct.",
+          "concepts": [
+            {
+              "id": "632330d24920",
+              "term": "applied ethics",
+              "definition": "a branch of ethics that focuses on the application of moral norms to determine the permissibility of specific actions"
+            },
+            {
+              "id": "ed60b66da62a",
+              "term": "consequentialism",
+              "definition": "a moral theory that looks at an action’s outcome or consequences to determine whether it is morally right"
+            },
+            {
+              "id": "307a571785dc",
+              "term": "deontology",
+              "definition": "a moral theory that focuses on duties or rules to determine the rightness of an action"
+            },
+            {
+              "id": "eec17290366f",
+              "term": "metaethics",
+              "definition": "a branch of ethics that focuses on foundational questions and moral reasoning"
+            },
+            {
+              "id": "c6a9d2ded62c",
+              "term": "normative ethics",
+              "definition": "a branch of ethics that focuses on establishing norms and standards of moral conduct"
+            },
+            {
+              "id": "86dc1d38ede7",
+              "term": "virtue ethics",
+              "definition": "an approach to normative ethics that focuses on character"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00053",
+          "title": "Consequentialism",
+          "objectives": [
+            "Identify the meaning and purpose of the consequentialist approach.",
+            "Summarize Mohist and utilitarian interpretations of consequentialism."
+          ],
+          "summary": "Consequentialism is the view that the rightness of an action is determined by its consequences. Mohism is a consequentialist theory founded by Mozi. It was created as a response to widespread social unrest and suffering characteristic of ancient China’s Warring States period. Mohists thought ethical norms could be established by looking at what increases overall welfare. They thought everyone should be treated impartially or equally and that preference shouldn’t be given to some people’s welfare over others. A key virtue in Mohism is benevolence, or kindness (rèn). The concept of benevolence is important because it requires one to look outside one’s own interests and treat others with care (ài). Mozi realized that if people adopt the same morality, they will use the same standards to judge their own actions and the actions of others, which will improve social order and harmony.",
+          "concepts": [
+            {
+              "id": "338437d3e620",
+              "term": "act utilitarianism",
+              "definition": "a utilitarian approach that proposes that people should apply the greatest happiness principle on a case-by-case basis"
+            },
+            {
+              "id": "b0a76f823d41",
+              "term": "greatest happiness principle",
+              "definition": "a principle that holds that actions are right when they produce the greatest happiness for the greatest number of people"
+            },
+            {
+              "id": "2624111535c5",
+              "term": "higher pleasures",
+              "definition": "pleasures associated with the exercise of a person’s higher faculties (e.g., the use of higher cognitive faculties and/or participation in social/cultural life)"
+            },
+            {
+              "id": "d8976b45c41c",
+              "term": "lower pleasures",
+              "definition": "pleasures associated with the exercise of a person’s lower faculties (e.g., basic sensory pleasures)"
+            },
+            {
+              "id": "8f60b097fc02",
+              "term": "Mohism",
+              "definition": "a type of consequentialism established in ancient China by Mozi (ca. 430 BCE) during the Warring States period"
+            },
+            {
+              "id": "31047d5c9b98",
+              "term": "principle of utility",
+              "definition": "a principle that holds that actions are right in proportion as they tend to promote pleasure and diminish pain"
+            },
+            {
+              "id": "3bd956b22aca",
+              "term": "rule utilitarianism",
+              "definition": "a utilitarian approach that proposes that people should use the greatest happiness principle to test possible moral rules to determine whether a given rule would produce greater happiness if it were followed"
+            },
+            {
+              "id": "7c8d2df174e4",
+              "term": "trolley problems",
+              "definition": "classic thought experiments that use difficult ethical dilemmas to examine moral reasoning and deliberation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00054",
+          "title": "Deontology",
+          "objectives": [
+            "Identify the meaning and purpose of the deontological approach.",
+            "Articulate the role of duty and obligation within deontological reasoning.",
+            "Compare and contrast the Kantian and pluralist interpretation of deontology."
+          ],
+          "summary": "Deontological approaches focus on duties (e.g., always tell the truth) to determine whether an act is morally right. Immanuel Kant was the first philosopher to advance a deontological approach. He conceived of morality as rules that any rational being can and should accept because they are norms of rational conduct or agency. He called these rules categorical imperatives. There are two important formulations of the categorical imperative: the universal law formulation and the humanity formulation. Kant distinguished the categorical imperative from the hypothetical imperative, which is an action one takes to achieve a specific goal.",
+          "concepts": [
+            {
+              "id": "64a0915e22f1",
+              "term": "categorical imperative",
+              "definition": "a moral law that individuals have a duty to follow and that is rationally devised through Kant’s four formulations"
+            },
+            {
+              "id": "e1a447db0cd1",
+              "term": "good will",
+              "definition": "the capacity to be a good person"
+            },
+            {
+              "id": "e937f95e1ccb",
+              "term": "humanity formulation",
+              "definition": "a rational method of devising moral laws that specifies that each person be treated as an end, never merely as a means"
+            },
+            {
+              "id": "e0b94fff8f78",
+              "term": "hypothetical imperative",
+              "definition": "a rule that needs to be followed in order to achieve some (proposed) end"
+            },
+            {
+              "id": "7583caea0c43",
+              "term": "pluralism",
+              "definition": "an approach to normative ethical theory that suggests a more complex, complete account of morality that provides for conflicting rules"
+            },
+            {
+              "id": "5773b1694eec",
+              "term": "prima facie duties",
+              "definition": "duties that are obligatory, other things being equal, or so long as other factors and circumstances remain the same"
+            },
+            {
+              "id": "c74547073523",
+              "term": "universal law formulation",
+              "definition": "a rational method of devising moral laws that proposes that a moral law must be applied universally to the whole of society"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00055",
+          "title": "Virtue Ethics",
+          "objectives": [
+            "Identify the central principles of virtue ethics.",
+            "Distinguish the major features of Confucianism.",
+            "Evaluate Aristotle’s moral theory."
+          ],
+          "summary": "Virtue ethics takes a character-centered approach to morality. Right action is said to flow from right character. To do what is right requires having the right character traits or dispositions. You become a good person, then, through the cultivation of character and self-perfection.",
+          "concepts": [
+            {
+              "id": "67fcb396b230",
+              "term": "Confucianism",
+              "definition": "a normative moral theory that arose in ancient China during the Warring States period that proposes the development of individual character is key to the achievement of an ethical and harmonious society"
+            },
+            {
+              "id": "6386713deb27",
+              "term": "dao",
+              "definition": "in Confucianism, ethical principles or path by which to live life; in Daoism, the natural way of the universe and all things"
+            },
+            {
+              "id": "42259f7b0d83",
+              "term": "eudaimonia",
+              "definition": "the flourishing life, which ancient Greek philosophers (e.g., Aristotle, the Stoics, and Epicurus) set as the aim of life"
+            },
+            {
+              "id": "418449e8a999",
+              "term": "incidental friendship",
+              "definition": "casual relationships that are based on utility or pleasure"
+            },
+            {
+              "id": "af9b7e644350",
+              "term": "junzi",
+              "definition": "in Confucianism, a person who is an exemplary ethical figure and lives according to the dao"
+            },
+            {
+              "id": "3d368a0b9735",
+              "term": "Li",
+              "definition": "ritual and practice that develop a person’s ethical character as they interact with others"
+            },
+            {
+              "id": "d39d6334bc52",
+              "term": "perfect friendship",
+              "definition": "relationships that foster individual virtue as they are based on love and the wish that another flourishes rather than the expectation of personal gain"
+            },
+            {
+              "id": "db1a748b23cf",
+              "term": "ren",
+              "definition": "a central concept in Confucianism that is used to mean either someone with complete virtue or to refer to specific virtues"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00056",
+          "title": "Daoism",
+          "objectives": [
+            "Summarize the metaphysical context and ethical properties of the dao.",
+            "Analyze the relationship between wu wei and Daoist ethics.",
+            "Compare and contrast Mohist, Confucian, and Daoist ethics."
+          ],
+          "summary": "Like Mohism and Confucianism, Daoism is a response to the social unrest and suffering characteristic of ancient China’s Warring States period. Daoism aims to foster harmony in both society and the individual. Philosophical Daoism was founded by Laozi. Daoists reject the narrow Confucian view of dao as a way of behaving in society to ensure order and social harmony and instead view the dao as the natural way of the universe and all things. Daoism characterizes a fulfilling life as a calm, simple life, one that is free from desires and greed. The practice of wu wei suggests a natural way of acting that is spontaneous or immediate. When people practice wu wei, they act in harmony with the dao, are free of desire and striving, and spontaneously move with the natural flow of existence.",
+          "concepts": [
+            {
+              "id": "dea97640342a",
+              "term": "skepticism",
+              "definition": "a philosophical position that claims people do not know things they ordinarily think they know"
+            },
+            {
+              "id": "78ca035bae62",
+              "term": "wu wei",
+              "definition": "a natural way of acting—also called nonaction—that is spontaneous or immediate, one in which a person’s actions are in harmony with the flow of nature or existence"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00057",
+          "title": "Feminist Theories of Ethics",
+          "objectives": [
+            "Explain the framework of care ethics.",
+            "Summarize feminists’ historical critique of normative moral teachings concerning gender.",
+            "Evaluate the purpose and potential of intersectional moral discourse."
+          ],
+          "summary": "The ethics of care is often associated with feminism, and its approach is modeled on a woman’s moral perspective. Psychologist Carol Gilligan’s research led to the development of care ethics. It is an approach that values caring, the relationships of the individuals involved, and the interests of individuals. Gilligan’s approach asks agents to consider the specific interests of individuals and their relationships. The ethics of care values caring and moral reasoning that accounts for the unique factors of concrete situations rather than abstraction.",
+          "concepts": [
+            {
+              "id": "a1429042ba72",
+              "term": "care ethics",
+              "definition": "an approach to ethics that emphasizes the importance of subjective factors, specifics of concrete situations, and the relationships of individuals"
+            },
+            {
+              "id": "e1ef4dec23f9",
+              "term": "Daoism",
+              "definition": "a belief system developed in ancient China that encourages the practice of living in accordance with the dao, the natural way of the universe and all things"
+            },
+            {
+              "id": "09c75f3a43ce",
+              "term": "essentialism",
+              "definition": "a view that a set of characteristics makes something what it is"
+            },
+            {
+              "id": "b40a48df0d98",
+              "term": "ethics",
+              "definition": "the field of philosophy that investigates morality"
+            },
+            {
+              "id": "17a59b2acbfe",
+              "term": "femininity",
+              "definition": "a social construct that categorizes specific traits as female and establishes society’s expectation of women"
+            },
+            {
+              "id": "8b33ac7a08b6",
+              "term": "feminism",
+              "definition": "a political and philosophical movement that aims to end sexism and promote social justice for women"
+            },
+            {
+              "id": "fbd52d697c14",
+              "term": "gender binarism",
+              "definition": "the view that each person can be categorized by one of two genders (male or female)"
+            },
+            {
+              "id": "fec5e7ac3df9",
+              "term": "naturalism",
+              "definition": "a belief that ethical claims can be derived from nonethical ones"
+            },
+            {
+              "id": "b6739f981e5e",
+              "term": "utilitarianism",
+              "definition": "a type of consequentialism introduced by Jeremy Bentham and developed by John Stuart Mill"
+            },
+            {
+              "id": "149736033488",
+              "term": "Warring States period",
+              "definition": "a period of widespread conflict, suffering, and social unrest in Chinese history that gave rise to highly influential philosophical approaches, including Mohism, Confucianism, and Daoism"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8fa698821e2d",
+      "title": "Applied Ethics",
+      "sections": [
+        {
+          "id": "m00059",
+          "title": "The Challenge of Bioethics",
+          "objectives": [
+            "Summarize current scientific advances and social and political factors that contribute to our understanding of today’s bioethical controversies.",
+            "Explain the main philosophical positions in major areas of bioethical debate including abortion, euthanasia, clinical trials, and human augmentation.",
+            "Propose a position on each bioethical issue."
+          ],
+          "summary": "Bioethics studies ethical issues that emerge with advances in biology, technology, and medicine. Important contemporary ethical issues in bioethics include abortion, euthanasia, and clinical trials. Different philosophers view these issues in different ways, resulting in various ethical or moral positions, each privileging certain social obligations, individual rights, and/or ideas about personhood.",
+          "concepts": [
+            {
+              "id": "9ee8968749a8",
+              "term": "Abortion",
+              "definition": "the intentional ending of a pregnancy."
+            },
+            {
+              "id": "eb4c74b1669b",
+              "term": "Active euthanasia",
+              "definition": "a form of euthanasia in which a patient’s life is terminated using medical interventions (e.g., administering a lethal dose of medication)."
+            },
+            {
+              "id": "1b1d0e74aa3e",
+              "term": "Applied ethics",
+              "definition": "an area of ethics that focuses on the application of moral norms and principles to controversial issues to determine the rightness of specific actions."
+            },
+            {
+              "id": "bc3611ba897d",
+              "term": "Bioethics",
+              "definition": "a field that studies ethical issues that emerge with advances in biology, technology, and medicine."
+            },
+            {
+              "id": "37218f1eccf7",
+              "term": "Ensoulment",
+              "definition": "the point in time when a developing life is believed to possess a soul."
+            },
+            {
+              "id": "718ef10df6e4",
+              "term": "Euthanasia",
+              "definition": "means “good death” and refers to the ending of a human life to avoid suffering."
+            },
+            {
+              "id": "858451263b1b",
+              "term": "Forms",
+              "definition": "the means by which an invisible, unchanging creator gives rise to the material world that we live in."
+            },
+            {
+              "id": "d41e5374a99d",
+              "term": "Germ-line interventions",
+              "definition": "inheritable genetic modification."
+            },
+            {
+              "id": "3f75f0c421d8",
+              "term": "Human augmentation",
+              "definition": "refers to attempts to enhance or increase human capabilities through technological, biomedical, or other interventions."
+            },
+            {
+              "id": "84ff09ed9314",
+              "term": "Hylomorphism",
+              "definition": "the idea that being is composed of matter and form that causes the being to actualize its potential."
+            },
+            {
+              "id": "73c343853118",
+              "term": "Institutional review boards (IRBs)",
+              "definition": "committees tasked with reviewing and vetting parameters of trials to protect participants and identify potential issues."
+            },
+            {
+              "id": "6faad6ac90a0",
+              "term": "Opportunity cost",
+              "definition": "the cost incurred by not pursuing other options."
+            },
+            {
+              "id": "1be1e2fb4fdf",
+              "term": "Passive euthanasia",
+              "definition": "a form of euthanasia in which treatment is withheld or withdrawn with the expectation that a patient will die sooner than they would with continued medical intervention."
+            },
+            {
+              "id": "1f35e54399f8",
+              "term": "Personhood",
+              "definition": "the capacity humans possess that distinguish them as beings capable of morality."
+            },
+            {
+              "id": "febab7f0a84d",
+              "term": "Principle of autonomy",
+              "definition": "principle that states that patients have a right to exercise agency or self-determination when it comes to making decisions about their own health care in clinical settings."
+            },
+            {
+              "id": "9695f11c3314",
+              "term": "Principle of beneficence",
+              "definition": "principle that states that we should act in ways that benefit others or that are for the good of others."
+            },
+            {
+              "id": "680d819dd45a",
+              "term": "Principle of clinical equipoise",
+              "definition": "principle that states that randomized trials should be conducted in a way that balances the interests of participants and aims of science."
+            },
+            {
+              "id": "84a94fe76eb2",
+              "term": "Principle of justice",
+              "definition": "principle that states that the distribution and practice of health care should be equitable or fair."
+            },
+            {
+              "id": "b104ad2ba9fa",
+              "term": "Principle of nonmaleficence",
+              "definition": "principle that states that we should act in ways that do not cause harm to others."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00060",
+          "title": "Environmental Ethics",
+          "objectives": [
+            "Explain the current environmental and climate crisis.",
+            "Describe different philosophical positions pertaining to humanity’s relationships to the natural environment.",
+            "Identify the circumstances that have led to marginalized groups being especially affected by climate disasters."
+          ],
+          "summary": "Environmental ethics is an area of applied ethics that attempts to rethink our relationship to the natural world and identify right conduct in our dealings with the nonhuman world. This section explores important aspects of environmental ethics like the political and legal dimensions, the value of nature, deep ecology, social ecology, and inequalities in environmental impact globally.",
+          "concepts": [
+            {
+              "id": "a7357f17021b",
+              "term": "Anthropocentric",
+              "definition": "human-centered."
+            },
+            {
+              "id": "f80deebbb518",
+              "term": "Anthropogenic climate change",
+              "definition": "changes in Earth’s climate caused or influenced by human activity."
+            },
+            {
+              "id": "b5d9cec3bf50",
+              "term": "Deep ecology",
+              "definition": "an approach to environmental ethics that assumes all living things are valuable in their own right and not only because of their usefulness."
+            },
+            {
+              "id": "51bb1778d176",
+              "term": "Deontologist",
+              "definition": "someone who believes that ethical actions follow universal moral laws."
+            },
+            {
+              "id": "555471bb9c91",
+              "term": "Environmental ethics",
+              "definition": "an area of applied ethics that attempts to rethink our relationship to the natural world and identify right conduct in our dealings with the nonhuman world."
+            },
+            {
+              "id": "ac2b782eb42b",
+              "term": "Instrumental value",
+              "definition": "possessing value as a means to something else or for the sake of something else."
+            },
+            {
+              "id": "bb3fec84f3af",
+              "term": "Intrinsic value",
+              "definition": "possessing value in itself or for its own sake."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00061",
+          "title": "Business Ethics and Emerging Technology",
+          "objectives": [
+            "Describe the role of codes of ethics within business and technology.",
+            "Assess how much responsibility corporations should take for social, economic, and environmental problems.",
+            "Evaluate the difficulty of establishing ethical practices pertaining to emerging technologies."
+          ],
+          "summary": "Although business and information technology (IT) ethics raise broad issues such as corporate responsibility and the potential dangers of artificial intelligence, a great deal of work in these subfields serves to support the development and implementation of codes of ethics that organizations use to guide the conduct of their members. The relationships between firms and their employees and between firms and shareholders is an important area of focus in business ethics. This section also explores important issues related to equality with a discussion of the important ethical issues related to affirmative action in university admissions and the hiring process. Finally, ethical issues pertaining to emerging technologies such as artificial intelligence are considered.",
+          "concepts": [
+            {
+              "id": "d10f669ac3a3",
+              "term": "Meaningful work",
+              "definition": "work that is at the same time understood as an end and a possessor of moral status."
+            },
+            {
+              "id": "da31087015c2",
+              "term": "Shareholders",
+              "definition": "individuals who own a share of a corporation."
+            },
+            {
+              "id": "cf73f1f4666d",
+              "term": "Somatic cell interventions",
+              "definition": "genetic interventions in which genetic changes cannot be inherited or passed to a patient’s offspring."
+            },
+            {
+              "id": "193feb0918fd",
+              "term": "Stakeholders",
+              "definition": "any individual who has a stake in a business’s operations."
+            },
+            {
+              "id": "a71fa2dc50b6",
+              "term": "Strong artificial intelligence",
+              "definition": "machines that perform multiple cognitive tasks like humans but at a very rapid pace (machine speed)."
+            },
+            {
+              "id": "d5c712843d17",
+              "term": "Weak artificial intelligence",
+              "definition": "machines that perform primarily one task, such as Apple’s Siri or social media bots."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "3fff091ac346",
+      "title": "Political Philosophy",
+      "sections": [
+        {
+          "id": "m00065",
+          "title": "Historical Perspectives on Government",
+          "objectives": [
+            "Explain the connection between Aristotle’s theory of virtue and political philosophy.",
+            "Compare views of a just society across cultures."
+          ],
+          "summary": "Early political philosophers were concerned with ideas of justice and how best to ensure the most virtuous city. In Plato’s imagined city, the most just city is one in which each member of society occupies the social role they are the best equipped for based on their talents. The city is governed by guardians, who are trained from infancy to protect the needs of the society, with the wisest and most virtuous of these becoming philosopher-kings, the natural rulers. Al-Farabi borrows much from Plato but considers those best able to rule to be determined by heaven. Al-Farabi’s supreme ruler is the founder of the city—not an historical founder, but rather one who possesses both practical and theoretical knowledge and is not bound by any precedent or prior authority. The Mohists, in turn, think that we must have leaders that display virtues so that we may emulate them and become virtuous ourselves. The Mohists believed that individuals were essentially good and wanted to do what was morally right, but they often lacked an understanding of moral norms.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00066",
+          "title": "Forms of Government",
+          "objectives": [
+            "Explain the difference between absolute and constitutional monarchies.",
+            "Distinguish between representative and totalitarian forms of government.",
+            "Relate social classes and caste systems to political systems."
+          ],
+          "summary": "Whereas Plato and Al-Farabi believed that good government could be achieved by having a virtuous leader, philosophers and laypeople have advanced other structures of government that they feel might better accomplish this purpose. Monarchies placed political decisions in the hands of a ruler who was chosen by God and so must be virtuous. Ruling authority in an aristocracy is in the hands of a small number of individuals considered to be elite members of society. However, ideas of representative government arose as class systems changed and social contract theory became popular. Later, totalitarian governments emerged as the new ideologies of communism and fascism sparked revolutions in the 20th century.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00067",
+          "title": "Political Legitimacy and Duty",
+          "objectives": [
+            "Identify two key arguments for political legitimacy.",
+            "Explain how a person might have a duty to others without having an obligation to the state."
+          ],
+          "summary": "The concept of political legitimacy grounds the authority of a political system. This is important because it is difficult to defend the right to rule if a system of government is not accepted by the people. The sociologist Max Weber identifies three sources of legitimacy: traditional, charismatic, and rational-legal. If we accept the legitimacy of a political system, then one must consider what obligations exist between the state and its citizens—and what avenues exist if these obligations are not met. Dr. Martin Luther King Jr., Medgar Evers, and other members of the civil rights movement recognized the legitimacy of the United States government but felt it was not fulfilling its obligations to all of its citizens equally.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00068",
+          "title": "Political Ideologies",
+          "objectives": [
+            "Identify key ideologies or theories in political philosophy, such as conservatism, liberalism, egalitarianism, socialism, and anarchism.",
+            "Discuss distributive justice within political ideologies.",
+            "Demonstrate how alienation continues to be a problem for workers in modern industrial societies."
+          ],
+          "summary": "Political ideology refers to beliefs about the ways in which society should be governed. Generally, this includes beliefs about what rights and responsibilities individuals have as well as how goods and resources should be distributed. Often, individuals will hold similar views in some respects, and likewise, many ideologies have features in common. This can make it difficult to create sharp distinctions between them. However, because ideological beliefs influence the actions of those who hold positions of authority in a society, it is important to attempt to understand their major underlying features. Some of the most common ideologies fall under the umbrellas of egalitarianism and conservatism, including liberalism, socialism, and anarchism, among others.",
+          "concepts": [
+            {
+              "id": "cc4a81293a25",
+              "term": "Ahimsa",
+              "definition": "a foundational principle in Indian philosophy to refrain from harming oneself or others."
+            },
+            {
+              "id": "24afb1bfef50",
+              "term": "Alienation",
+              "definition": "in Marxism, the estrangement of workers from their work and from themselves due to capitalist exploitation."
+            },
+            {
+              "id": "6add43886787",
+              "term": "Anarchism",
+              "definition": "a state of no governance or political oversight."
+            },
+            {
+              "id": "86937994331e",
+              "term": "Aristocracy",
+              "definition": "a class of people considered to be elite members of society."
+            },
+            {
+              "id": "1a1cf7925799",
+              "term": "Capital",
+              "definition": "money and commodities."
+            },
+            {
+              "id": "478702a3591e",
+              "term": "Democracy",
+              "definition": "government either by elected representatives of the people or directly by the people themselves."
+            },
+            {
+              "id": "4184c398cfe7",
+              "term": "Divine rule",
+              "definition": "a doctrine of political authority in which the legitimacy of the monarch or ruler is derived from the will of the divine."
+            },
+            {
+              "id": "6cf09962d1b7",
+              "term": "Egalitarianism",
+              "definition": "the notion that all individuals enjoy equal status and moral worth and that any legitimate system of government should reflect this in its policies and procedures."
+            },
+            {
+              "id": "1aacdfdf778d",
+              "term": "Legitimacy",
+              "definition": "in governance, acceptance of one’s right to rule by the people being ruled."
+            },
+            {
+              "id": "8f60b097fc02",
+              "term": "Mohism",
+              "definition": "the philosophy of the Chinese philosopher Mozi or the teachings of the Mozi, a book thought to be a collection of writings by followers of Mozi’s teachings."
+            },
+            {
+              "id": "da9a0538c238",
+              "term": "Monarchy",
+              "definition": "a system of rule by one individual, who usually inherits their position."
+            },
+            {
+              "id": "f674c2472396",
+              "term": "Natural law",
+              "definition": "moral law naturally intuited by humankind, according to the rationality given to them by God."
+            },
+            {
+              "id": "07c537839fc8",
+              "term": "Negative liberty",
+              "definition": "a state in which one is neither constrained to act nor obligated to refrain from acting in a specific way."
+            },
+            {
+              "id": "2018ca9e08c3",
+              "term": "Political philosophy",
+              "definition": "the branch of philosophy that investigates concepts of justice and legitimacy as well as the relationships among political systems, governments, and the people."
+            },
+            {
+              "id": "535bd67e7fea",
+              "term": "Social contract",
+              "definition": "an agreement among members of society to cooperate and allow some limits of their natural rights in exchange for protection and mutual benefits provided by government."
+            },
+            {
+              "id": "4faafc7c9f10",
+              "term": "Totalitarianism",
+              "definition": "a system of government that exercises complete control over its people in terms of both their personal and their public lives."
+            },
+            {
+              "id": "5beb6b60edd9",
+              "term": "Veil of ignorance",
+              "definition": "an imagined scenario in which a person deliberately remains unaware of any personal traits and does not know what social, political, or economic group they are in."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8f446e49f5ec",
+      "title": "Contemporary Philosophies and Social Theories",
+      "sections": [
+        {
+          "id": "m00070",
+          "title": "Enlightenment Social Theory",
+          "objectives": [
+            "Evaluate Enlightenment ideas of progress.",
+            "Describe positivism.",
+            "Outline the emergence of empirical sociology as a means of solving social problems."
+          ],
+          "summary": "Enlightenment thinkers proposed that human reason, coupled with empirical study of the physical world, would lead to progress—the advancement of science and the improvement of the human condition. Kant proposed that reason alone could guide individuals to identify ethical codes. The application of reason, in this way, would usher the human race toward a moral society in which each individual could enjoy the greatest freedom. However, this work of reasoning out the moral code could not be carried out by individuals but societies over a period of generations. Comte proposed the establishment of a science of society, which he called sociology. He believed that society, like an organism in nature, could be studied empirically. In this way, social problems could be addressed, and the human race could progress.",
+          "concepts": [
+            {
+              "id": "1bf6012f01e4",
+              "term": "Positivism",
+              "definition": "the third stage for the development of societies proposed by August Comte, in which people reject religion and focus only on things that can be proven."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00071",
+          "title": "The Marxist Solution",
+          "objectives": [
+            "Explain the dialectic method.",
+            "Contrast the Hegelian and Marxian concepts of dialectic.",
+            "Outline the stages of Marx’s proletariat revolution.",
+            "Describe how Maoism reframed Marxism as an anti-imperialist revolution."
+          ],
+          "summary": "Unlike Enlightenment social theorists, Marxist theorists did not try to solve social problems that arose from industrialization and urbanization. Rather, they worked toward removing the economic system that they felt caused these problems, capitalism. Marx proposed an alternative to the Hegelian dialectic, called dialectical materialism. He looked to the contradictions within material, real-world phenomena as the driving force of change. Marx regarded alienation and the clash of economic interests between the bourgeoisie (capitalists) and the proletariat (workers) as the contradiction that would bring down capitalism and give rise to a classless society.",
+          "concepts": [
+            {
+              "id": "4886d15e238f",
+              "term": "Dialectic method",
+              "definition": "Hegel’s understanding of history as a movement created by the interaction between a thesis (an original state) and a force countering that original state (antithesis), resulting in a new and higher state (synthesis)."
+            },
+            {
+              "id": "31dda9eb2543",
+              "term": "Dialectical materialism",
+              "definition": "a revision of Hegel’s dialectic method proposed by Karl Marx, which identities the contradictions within material, real-world phenomena as the driving force of historical change."
+            },
+            {
+              "id": "87b93ab9ab1d",
+              "term": "Self-criticism",
+              "definition": "term for a method of public self-analysis proposed by Mao Tse-Tung as a means to achieve personal and societal improvement."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00072",
+          "title": "Continental Philosophy’s Challenge to Enlightenment Theories",
+          "objectives": [
+            "Explain the meaning of hermeneutics.",
+            "Contrast meaning as expressed through historicity and meaning as expressed through objective models.",
+            "Articulate phenomenology’s contributions to questions about the nature of reality.",
+            "Describe the basis for ethical action identified by phenomenology.",
+            "Articulate the undertanding of reality proposed by existentialism.",
+            "Describe Ricoeur’s narrative understanding of the self and society."
+          ],
+          "summary": "In the section dedicated to hermeneutics, or the exploration of meaning as it flows from interpreting written texts, critical theory’s stressing of context was continued. The section examined the notion of historicity or the claim that meaning is not somehow prior to reading a text (perhaps in the mind of the writer) but that meaning is somehow related to and generated from both the introduction of a text and the maintenance of that same text. Meaning may indeed by plural. Ricoeur went so far as to assert that the text does not say anything in and of itself. The text articulates what we as the interpreter generate. Thus, interpretation results in endless possibilities.",
+          "concepts": [
+            {
+              "id": "0d062e07fffe",
+              "term": "Communicative action",
+              "definition": "a term coined by Jürgen Habermas to refer to open discussion within a public forum, with the potential to change political systems and societies."
+            },
+            {
+              "id": "a81106b298ee",
+              "term": "Discourse",
+              "definition": "the process of making meaning out of texts and dialogues."
+            },
+            {
+              "id": "1e23f1d9d850",
+              "term": "Hermeneutics",
+              "definition": "the study and theory of interpretation of texts, including not only a linguistic analysis but also a background investigation into how the context that gives birth to a text affects how it can and should be interpreted."
+            },
+            {
+              "id": "cbc2ad3414ef",
+              "term": "Historicity",
+              "definition": "the process of verification of the events said to be historical."
+            },
+            {
+              "id": "7bbe41bc9380",
+              "term": "Phenomenology",
+              "definition": "the first-person study of how the “phenomena” of the world impact the consciousness, in contrast and response to philosophical schools of thought that start philosophical reflection with the realm of ideas."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00073",
+          "title": "The Frankfurt School",
+          "objectives": [
+            "Identify the main goal of critical theory as developed by the Frankfurt School.",
+            "Describe the Frankfurt School’s revision of Enlightenment and Marxist ideas.",
+            "Evaluate communicative action as a tool for liberation.",
+            "Explain how critical theory is messianic."
+          ],
+          "summary": "While critical theory encompasses multiple perspectives, the origin of the approach is traced to Frankfurt, Germany, in 1923. There were several commonalities among Frankfurt School thinkers. Most adopted tenets from Karl Marx’s philosophy. Critical theorists sought to build upon Marx’s call to free humanity from oppressive economic and cultural forces. As noted by Max Horkheimer, a plausible critical theory must explain the ills of society, identify the means by which change can occur, and give a rubric for critique and articulate reasonable goals.",
+          "concepts": [
+            {
+              "id": "6ae636ebf5a1",
+              "term": "Critical pedagogy",
+              "definition": "the application of the insights of critical theory to pedagogy; the belief that all education should be in service of disrupting oppressive systems of power in all their forms."
+            },
+            {
+              "id": "199c14c968fd",
+              "term": "Frankfurt School",
+              "definition": "another name for the Institute for Social Research at the University of Frankfurt; also refers to an amalgam of thinkers affiliated with the Institute for Social Research."
+            },
+            {
+              "id": "35dd2a2e49df",
+              "term": "Linguistic turn",
+              "definition": "a term used to signify a movement beginning in the early 20th century focusing on the philosophical value of verifiable, logically consistent statements as providing objective information about the universe; associated with analytic philosophy."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00074",
+          "title": "Postmodernism",
+          "objectives": [
+            "Outline the main tenets of postmodernism.",
+            "Analyze structuralist theories in psychology and linguistics.",
+            "Evaluate the post-structuralist response to structuralism.",
+            "Explain concepts central to the thought of Derrida, Nietzsche, and Foucault."
+          ],
+          "summary": "Within the postmodernism perspective, there is no absolute truth, and there are multiple right ways of belief. The postmodern view challenges the intellectual faith born in modernity that humanity might someday come closer to discovering universal truths.",
+          "concepts": [
+            {
+              "id": "1a63d162a79d",
+              "term": "Critical race theory",
+              "definition": "approaches the concept of race as a social construct and examines how race has been defined by the power structure."
+            },
+            {
+              "id": "abadac7e634f",
+              "term": "Deconstruction",
+              "definition": "a method of connecting the meaning of a text to the social forces at play in its creation; a strategy for analyzing the ways in which humans create objects and essential ideas where they don’t naturally exist."
+            },
+            {
+              "id": "5ece7ea5baf9",
+              "term": "Postmodernism",
+              "definition": "the philosophical perspective that there is no absolute truth to the universe, leaving no grand objective narratives to categorize and structure the world (as in modernism) but everything to individual interpretation; the idea that truth is perspective."
+            },
+            {
+              "id": "9262b490f878",
+              "term": "Post-structuralism",
+              "definition": "views supporting the idea that the world cannot be interpreted through preexisting structures because there are no such existing structures; the idea that the universe is a confluence of forces that are given different meanings by human and nonhuman agents over time."
+            },
+            {
+              "id": "acd71d3877ab",
+              "term": "Psychoanalysis",
+              "definition": "the attempt to cure mental illnesses by uncovering the unconscious elements that are said to be the foundation of human behavior."
+            },
+            {
+              "id": "ef90d9884f7e",
+              "term": "Semiotics",
+              "definition": "an analysis of how meaning is created through symbols, both linguistic and nonlinguistic."
+            },
+            {
+              "id": "529dcbdeea80",
+              "term": "Structuralism",
+              "definition": "the belief that the universe has a certain objective structure to it and that language indicates this structure; the belief that in order to understand individual parts of the universe, one must understand their place in the overarching structure of things."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

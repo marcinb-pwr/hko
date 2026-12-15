@@ -77,7 +77,10 @@
             "feedback": "Form and event time can differ."
           }
         ]
-      }
+      },
+      "readings": [
+        "writing-guide/m00054"
+      ]
     },
     {
       "id": "aspect",
@@ -201,6 +204,9 @@
       ],
       "relatedTopics": [
         "WRITING-REVISE-003B"
+      ],
+      "readings": [
+        "writing-guide/m00054"
       ]
     },
     {

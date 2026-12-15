@@ -82,7 +82,10 @@
             "feedback": "The net export depends on internal consumption."
           }
         ]
-      }
+      },
+      "readings": [
+        "astronomy-2e/m59886"
+      ]
     },
     {
       "id": "plasma-loss",
@@ -153,7 +156,10 @@
             "feedback": "The site total already includes heating."
           }
         ]
-      }
+      },
+      "readings": [
+        "physics/m54307"
+      ]
     },
     {
       "id": "availability",

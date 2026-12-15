@@ -5,6 +5,13 @@
   const data = JSON.parse($('#data').textContent);
   const base = HKO.catalog(data.packs,data.topics,data.schema);
   const search = Library.index(data.topics);
+  let bookQuery = '';
+  async function loadBooks() {
+    const bytes=Uint8Array.from(atob($('#corpus').textContent),c=>c.charCodeAt(0));
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    base.reference=Books.index(await new Response(stream).json(),base.domains);
+    if (goal && !modal.open && !$('#note')?.matches(':focus')) render();
+  }
   const key = 'hko.learner.v1';
   const esc = v => String(v ?? '').replace(/[&<>"']/g,c =>
     ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -52,6 +59,7 @@
     return Learner.curriculum(db,[{id:g.id,level:level(g)}],profile);
   }
   function home() {
+    $('#toast').hidden=true;
     goal = null;
     const paths = [...db.goals.values()].sort((a,b) => {
       const order = Object.keys(glyphs);
@@ -62,7 +70,7 @@
       <p class="sub">Start with a question. Find your next step and skip what you already know.</p>
       <form class="ask" id="ask"><input required maxlength="600" aria-label="Your question" placeholder="How do plants generate oxygen?" autocomplete="off">
       <button class="primary">Find my path →</button></form></section>
-      <div class="spread"><h2>Explore a path</h2>${button('import','Open a draft →','','plain')}</div>
+      <div class="spread"><h2>Explore a path</h2>${button('books','Browse the library →','','plain')}</div>
       <div class="collection">${paths.slice(0,12).map(g => {
         const p = study(g);
         const n = p.steps.filter(s => s.state === 'done').length;
@@ -84,6 +92,7 @@
   }
 
   function openGoal(id) {
+    $('#toast').hidden=true;
     goal = db.goals.get(id);
     focus = null;
     render();
@@ -146,6 +155,8 @@
       <details ${note?'open':''}><summary>My answer or notes</summary><textarea id="note" aria-label="My answer or notes" placeholder="What did you figure out?">${esc(note)}</textarea></details>
       ${deps.length?`<details><summary>Why these prerequisites?</summary>${deps.map(d =>
         `<p>${link(d.id)}<br>${esc(d.why)}</p>`).join('')}</details>`:''}
+      ${s.readings?.length && base.reference?'<details><summary>Read in the library</summary>'+
+        s.readings.map(id=>'<p>'+button('read',base.reference.sections.get(id).title,id,'toplink')+'</p>').join('')+'</details>':''}
       ${sources(s)}
       <hr><div class="row">${credit==='passed'?'':button('pass','I can do this ✓',s.id,'primary')}
       ${s.quiz?button('quiz','Try this check',s.id):''}
@@ -183,7 +194,69 @@
         }).join('')}</div>${sources(s)}${button('close',ok?'See my next step':'Review the skill','','primary')}`);
     };
   }
+  function resultList(query,limit=8) {
+    const matches=base.reference.search(query,limit);
+    if (!matches.length) return '';
+    return `<div class="panel"><div class="spread"><h3>From the library</h3><span class="small">Possible matches · available offline</span></div>
+      ${matches.map(r=>`<hr><button class="toplink" data-action="read" data-id="${r.id}">${esc(r.title)} →</button>
+        <p class="small">${esc(base.reference.shelves.get(r.book).title)} / ${esc(r.chapter)}</p>`).join('')}</div>`;
+  }
+  function browse() {
+    if (!base.reference) return toast('The library is still loading. Try again in a moment.');
+    goal=null;
+    const bank=base.reference;
+    el.innerHTML=`<section class="stack"><p class="eyebrow">Knowledge library · OpenStax</p>
+      <h1>Explore the subjects</h1>
+      <p class="sub">${bank.counts.chapters} chapters · ${bank.counts.sections.toLocaleString('en-US')} sections · ${bank.counts.concepts.toLocaleString('en-US')} definitions. Explore a book or search across fields.</p>
+      <form class="ask" id="lookup"><input aria-label="Search books" placeholder="Search for tides, opportunity cost, memory…" value="${esc(bookQuery)}">
+      <button class="primary">Search</button></form>
+      <div id="results"></div><div class="collection">${bank.books.map(b =>
+        `<button class="tile" data-action="book" data-id="${b.slug}"><span>${esc(b.title)}<small>${esc(base.domains.get(b.domain).label)} · ${b.chapters.length} chapters</small></span><i>→</i></button>`).join('')}</div>
+      <p class="small">Selected text adapted from OpenStax, Rice University and credited authors under <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a>. Excerpts omit figures, math markup and some material. Check the original context before relying on an answer.</p></section>`;
+    function lookup() {
+      bookQuery = $('#lookup input').value.trim();
+      try {
+        HKO.guard(bookQuery);
+        $('#results').innerHTML=bookQuery ? resultList(bookQuery,12) || '<p>No matching section. Try a different phrase.</p>' : '';
+      } catch (e) { $('#results').textContent=e.message; }
+    }
+    $('#lookup').onsubmit=e=>{e.preventDefault();lookup();};
+    lookup();
+    window.scrollTo(0,0);
+  }
+  function attribution(b) {
+    return `<p class="small">Selected text adapted from <em>${esc(b.title)}</em>, OpenStax, Rice University and
+      <a href="${Books.source(b,b.creditsModule)}" target="_blank" rel="noreferrer">credited authors</a> ·
+      <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a> · source dated ${esc(b.date)}.
+      Excerpts have been selected, reformatted and shortened. Examples and conclusions may depend on the original context.</p>`;
+  }
+  function book(slug) {
+    const b=base.reference.shelves.get(slug);
+    goal=null;
+    el.innerHTML=`<section class="narrow stack">${button('books','← Library','','plain')}
+      <h1>${esc(b.title)}</h1>${attribution(b)}
+      ${b.chapters.map(ch=>`<details class="panel"><summary>${esc(ch.title)} · ${ch.sections.length}</summary>
+        ${ch.sections.map(s=>'<p>'+button('read',s.title+' →',slug+'/'+s.id,'toplink')+'</p>').join('')}</details>`).join('')}</section>`;
+    window.scrollTo(0,0);
+  }
+  function readSection(id) {
+    const r=base.reference.sections.get(id), s=r.section, b=base.reference.shelves.get(r.book);
+    const definition=c=>`<details><summary>${esc(c.term)}</summary><p>${esc(c.definition)}</p></details>`;
+    const exercise=q=>`<div class="task stack"><p>${esc(q.question)}</p>
+      ${q.options?'<ol type="A">'+q.options.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ol>':''}
+      <details><summary>Compare with the source answer</summary>
+      <p>${esc(q.answer || String.fromCharCode(65+q.correctIndex)+'. '+q.options[q.correctIndex])}</p></details></div>`;
+    popup('Reading · '+b.title,`<h2>${esc(s.title)}</h2><p class="small">${esc(r.chapter)} · ${esc(id)}</p>
+      ${s.summary||s.excerpt?'<p>'+esc(s.summary||s.excerpt)+'</p>':''}
+      ${s.objectives.length?'<h3>Learning objectives</h3><ul>'+s.objectives.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ul>':''}
+      ${s.concepts.length?'<h3>Recall the definitions</h3><p class="small">Try to explain a term before revealing its meaning.</p>'+s.concepts.map(definition).join(''):''}
+      ${s.checks.length?'<h3>Practice questions</h3>'+s.checks.map(exercise).join(''):''}
+      <div class="row">${button('use','Build a path from this',id,'primary')}${button('book','Browse this book',r.book)}</div>
+      <a href="${r.url}" target="_blank" rel="noreferrer">Original section →</a>${attribution(b)}`);
+  }
+
   function workshop(question) {
+    $('#toast').hidden=true;
     idea = HKO.guard(question);
     context = '';
     type = Library.intent(idea);
@@ -194,6 +267,7 @@
       <h1>${esc(idea)}</h1>
       <p>This question needs a new path. Choose the outcome, then create a subject-specific draft. Read the sources and try the exercises before relying on it.</p>
       ${hits.length?'<div class="row"><small>Related paths</small>'+hits.map(h=>button('path',h.goal.title,h.goal.id)).join('')+'</div>':''}
+      ${base.reference ? resultList(idea,3) : ''}
       <div class="panel stack">
       <label class="spread"><strong>What should you be able to do?</strong>
       <select id="type">${Object.entries({explain:'Explain how it works',perform:'Perform a task',decide:'Make a decision',prove:'Follow a proof',create:'Create something'}).map(([v,l]) =>
@@ -249,6 +323,16 @@
     const {action,id} = btn.dataset;
     try {
       if (action==='home') home();
+      if (action==='books') browse();
+      if (action==='read') readSection(id);
+      if (action==='book') { modal.close();book(id); }
+      if (action==='use') {
+        modal.close();
+        const r=base.reference.sections.get(id);
+        workshop('I want to understand '+r.title);
+        context='Start from '+r.title+' in '+base.reference.shelves.get(r.book).title+' ('+id+').';
+        $('#context').value=context;
+      }
       if (action==='path') openGoal(id);
       if (action==='profile') showProfile();
       if (action==='close') modal.close();
@@ -320,4 +404,5 @@
     } catch (error) { popup('Unable to open file','<p>'+esc(error.message)+'</p>'); }
   };
   home();
+  loadBooks().catch(()=>toast('The library needs a modern browser with gzip support. The paths still work.'));
 })();

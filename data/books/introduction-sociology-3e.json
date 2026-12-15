@@ -1,0 +1,3514 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-introduction-sociology",
+  "commit": "29a2b97e9520fc9b3b1bb8744895a986ac77e99f",
+  "date": "2024-08-29",
+  "slug": "introduction-sociology-3e",
+  "domain": "community",
+  "title": "Introduction to Sociology 3e",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m90369",
+  "chapters": [
+    {
+      "id": "3d55ca4087cd",
+      "title": "An Introduction to Sociology",
+      "sections": [
+        {
+          "id": "m90142",
+          "title": "What Is Sociology?",
+          "objectives": [
+            "Explain concepts central to sociology.",
+            "Describe how different sociological perspectives have developed."
+          ],
+          "summary": "Sociology is the systematic and scientific study of society and social interaction. In order to carry out their studies, sociologists identify cultural patterns and social forces and determine how they affect individuals and groups. They also develop ways to apply their findings to the real world.",
+          "concepts": [
+            {
+              "id": "f1947f79fdfb",
+              "term": "culture",
+              "definition": "a group's shared practices, values, and beliefs"
+            },
+            {
+              "id": "3cf40dd90ceb",
+              "term": "figuration",
+              "definition": "the process of simultaneously analyzing the behavior of an individual and the society that shapes that behavior"
+            },
+            {
+              "id": "8d0ec699e4b8",
+              "term": "reification",
+              "definition": "an error of treating an abstract concept as though it has a real, material existence"
+            },
+            {
+              "id": "0f5eae21697a",
+              "term": "society",
+              "definition": "a group of people who live in a defined geographical area who interact with one another and who share a common culture"
+            },
+            {
+              "id": "bf08d57e782e",
+              "term": "sociological imagination",
+              "definition": "the ability to understand how your own past relates to that of other people, as well as to history in general and societal structures in particular"
+            },
+            {
+              "id": "1f39199d63c4",
+              "term": "sociology",
+              "definition": "the systematic study of society and social interaction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90143",
+          "title": "The History of Sociology",
+          "objectives": [
+            "Explain why sociology emerged when it did",
+            "Describe how sociology became a separate academic discipline"
+          ],
+          "summary": "Sociology was developed as an academic and scientific way to study and theorize about the changes to society brought on by the Industrial Revolution in the eighteenth and nineteenth centuries. Some of the earliest sociologists thought that societies and individuals’ roles in society could be studied using the same scientific methodologies that were used in the natural sciences, while others believed that is was impossible to predict human behavior scientifically, and still others debated the value of such predictions. Those perspectives continue to be represented within sociology today.",
+          "concepts": [
+            {
+              "id": "0db5f00bccfe",
+              "term": "antipositivism",
+              "definition": "the view that social researchers should strive for subjectivity as they worked to represent social processes, cultural norms, and societal values"
+            },
+            {
+              "id": "850d898b4db5",
+              "term": "generalized others",
+              "definition": "the organized and generalized attitude of a social group"
+            },
+            {
+              "id": "cc1014033537",
+              "term": "positivism",
+              "definition": "the scientific study of social patterns"
+            },
+            {
+              "id": "816bee78b2f8",
+              "term": "qualitative sociology",
+              "definition": "in-depth interviews, focus groups, and/or analysis of content sources as the source of its data"
+            },
+            {
+              "id": "bd5eda0e4eaf",
+              "term": "quantitative sociology",
+              "definition": "statistical methods such as surveys with large numbers of participants"
+            },
+            {
+              "id": "c3ce10efabd5",
+              "term": "significant others",
+              "definition": "specific individuals that impact a person's life"
+            },
+            {
+              "id": "bd001d4ba948",
+              "term": "verstehen",
+              "definition": "a German word that means to understand in a deep way"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90144",
+          "title": "Theoretical Perspectives in Sociology",
+          "objectives": [
+            "Describe the ways that sociological theories are used to explain social institutions.",
+            "Differentiate between functionalism, conflict theory, and symbolic interactionism."
+          ],
+          "summary": "Sociologists develop theories to explain social events, interactions, and patterns. A theory is a proposed explanation of those social interactions. Theories have different scales. Macro-level theories, such as structural functionalism and conflict theory, attempt to explain how societies operate as a whole. Micro-level theories, such as symbolic interactionism, focus on interactions between individuals.",
+          "concepts": [
+            {
+              "id": "374d16e17cf6",
+              "term": "conflict theory",
+              "definition": "a theory that looks at society as a competition for limited resources"
+            },
+            {
+              "id": "576e7e2e4a45",
+              "term": "constructivism",
+              "definition": "an extension of symbolic interaction theory which proposes that reality is what humans cognitively construct it to be"
+            },
+            {
+              "id": "6a6e488e3ed5",
+              "term": "dramaturgical analysis",
+              "definition": "a technique sociologists use in which they view society through the metaphor of theatrical performance"
+            },
+            {
+              "id": "56dcc94d3975",
+              "term": "dynamic equilibrium",
+              "definition": "a stable state in which all parts of a healthy society work together properly"
+            },
+            {
+              "id": "652db23c7f50",
+              "term": "dysfunctions",
+              "definition": "social patterns that have undesirable consequences for the operation of society"
+            },
+            {
+              "id": "78f9ac018e55",
+              "term": "function",
+              "definition": "the part a recurrent activity plays in the social life as a whole and the contribution it makes to structural continuity"
+            },
+            {
+              "id": "0e22280bf94e",
+              "term": "functionalism",
+              "definition": "a theoretical approach that sees society as a structure with interrelated parts designed to meet the biological and social needs of individuals that make up that society"
+            },
+            {
+              "id": "5e8ed92ba9e2",
+              "term": "grand theories",
+              "definition": "an attempt to explain large-scale relationships and answer fundamental questions such as why societies form and why they change"
+            },
+            {
+              "id": "7beb7f4a5725",
+              "term": "hypothesis",
+              "definition": "a testable proposition"
+            },
+            {
+              "id": "be3c2a4cbc2e",
+              "term": "latent functions",
+              "definition": "the unrecognized or unintended consequences of a social process"
+            },
+            {
+              "id": "96d46a99784b",
+              "term": "macro-level",
+              "definition": "a wide-scale view of the role of social structures within a society"
+            },
+            {
+              "id": "9486cfa7cfda",
+              "term": "manifest functions",
+              "definition": "sought consequences of a social process"
+            },
+            {
+              "id": "6da999e93f38",
+              "term": "micro-level theories",
+              "definition": "the study of specific relationships between individuals or small groups"
+            },
+            {
+              "id": "b08824a60644",
+              "term": "paradigms",
+              "definition": "philosophical and theoretical frameworks used within a discipline to formulate theories, generalizations, and the experiments performed in support of them"
+            },
+            {
+              "id": "07055a7d5b44",
+              "term": "social facts",
+              "definition": "the laws, morals, values, religious beliefs, customs, fashions, rituals, and all of the cultural rules that govern social life"
+            },
+            {
+              "id": "df2c96beb773",
+              "term": "social institutions",
+              "definition": "patterns of beliefs and behaviors focused on meeting social needs"
+            },
+            {
+              "id": "fb24f025746b",
+              "term": "social solidarity",
+              "definition": "the social ties that bind a group of people together such as kinship, shared location, and religion"
+            },
+            {
+              "id": "2c4acb45ae64",
+              "term": "symbolic interactionism",
+              "definition": "a theoretical perspective through which scholars examine the relationship of individuals within their society by studying their communication (language and symbols)"
+            },
+            {
+              "id": "f4397b4805e0",
+              "term": "theory",
+              "definition": "a proposed explanation about social interactions or society"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90145",
+          "title": "Why Study Sociology?",
+          "objectives": [
+            "Explain why it is worthwhile to study sociology.",
+            "Identify ways sociology is applied in the real world."
+          ],
+          "summary": "Studying sociology is beneficial both for the individual and for society. By studying sociology people learn how to think critically about social issues and problems that confront our society. The study of sociology enriches students’ lives and prepares them for careers in an increasingly diverse world. Society benefits because people with sociological training are better prepared to make informed decisions about social issues and take effective action to deal with them.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "db340e308817",
+      "title": "Sociological Research",
+      "sections": [
+        {
+          "id": "m90147",
+          "title": "Approaches to Sociological Research",
+          "objectives": [
+            "Define and describe the scientific method.",
+            "Explain how the scientific method is used in sociological research.",
+            "Describe the function and importance of an interpretive framework.",
+            "Describe the differences in accuracy, reliability and validity in a research study."
+          ],
+          "summary": "Using the scientific method, a researcher conducts a study in six phases: asking a question, researching existing sources, formulating a hypothesis, research design, collecting & analyzing data, and drawing conclusions. The scientific method is useful in that it provides a clear method of organizing a study. Some sociologists conduct research through an interpretive framework rather than employing the scientific method.",
+          "concepts": [
+            {
+              "id": "5879092f86c5",
+              "term": "accuracy",
+              "definition": "using a tool makes the measuring more precise."
+            },
+            {
+              "id": "d5580747d195",
+              "term": "dependent variables",
+              "definition": "a variable changed by other variables"
+            },
+            {
+              "id": "7beb7f4a5725",
+              "term": "hypothesis",
+              "definition": "a testable educated guess about predicted outcomes between two or more variables"
+            },
+            {
+              "id": "2b38321a2a7f",
+              "term": "independent variables",
+              "definition": "variables that cause changes in dependent variables"
+            },
+            {
+              "id": "805123fc0ad7",
+              "term": "interpretive framework",
+              "definition": "a sociological research approach that seeks in-depth understanding of a topic or subject through observation or interaction; this approach is not based on hypothesis testing"
+            },
+            {
+              "id": "2aeca15f5bc9",
+              "term": "literature review",
+              "definition": "a scholarly research step that entails identifying and studying all existing studies on a topic to create a basis for new research"
+            },
+            {
+              "id": "9d2070efa435",
+              "term": "operational definitions",
+              "definition": "specific explanations of abstract concepts that a researcher plans to study"
+            },
+            {
+              "id": "819bb986f419",
+              "term": "reliability",
+              "definition": "a measure of a study’s consistency that considers how likely results are to be replicated if a study is reproduced"
+            },
+            {
+              "id": "915f03836aee",
+              "term": "validity",
+              "definition": "the degree to which a sociological measure accurately reflects the topic of study"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90148",
+          "title": "Research Methods",
+          "objectives": [
+            "Recall the 6 Steps of the Scientific Method",
+            "Differentiate between four kinds of research methods: surveys, field research, experiments, and secondary data analysis.",
+            "Explain the appropriateness of specific research approaches for specific topics."
+          ],
+          "summary": "Sociological research is a fairly complex process. As you can see, a lot goes into even a simple research design. There are many steps and much to consider when collecting data on human behavior, as well as in interpreting and analyzing data in order to form conclusive results. Sociologists use the scientific methods for good reasons. The scientific method provides a system of organization to help researchers plan and conduct a study to ensure data and results are reliable, valid, and objective.",
+          "concepts": [
+            {
+              "id": "577bf0c4f4ee",
+              "term": "correlation",
+              "definition": "when a change in one variable coincides with a change in another variable, but does not necessarily indicate causation"
+            },
+            {
+              "id": "2dbbb2155262",
+              "term": "case study",
+              "definition": "in-depth analysis of a single event, situation, or individual"
+            },
+            {
+              "id": "b4fd53213524",
+              "term": "content analysis",
+              "definition": "applying a systematic approach to record and value information gleaned from secondary data as it relates to the study at hand"
+            },
+            {
+              "id": "e8a07f469eda",
+              "term": "debunking",
+              "definition": "looking beyond the obvious to expose falseness by examining merit, logic, and evidence."
+            },
+            {
+              "id": "83c2323df4ba",
+              "term": "ethnography",
+              "definition": "participating and observing thinking and behavior in a social setting"
+            },
+            {
+              "id": "a530c507fd89",
+              "term": "experiment",
+              "definition": "the testing of a hypothesis under controlled conditions"
+            },
+            {
+              "id": "5040c1380b5b",
+              "term": "field research",
+              "definition": "gathering data from a natural environment without doing a lab experiment or a survey"
+            },
+            {
+              "id": "5ed48281cdc5",
+              "term": "Hawthorne effect",
+              "definition": "when study subjects behave in a certain manner due to their awareness of being observed by a researcher"
+            },
+            {
+              "id": "02540942346f",
+              "term": "interview",
+              "definition": "a one-on-one conversation between the researcher and the subject"
+            },
+            {
+              "id": "ab9881f4ea83",
+              "term": "nonreactive research",
+              "definition": "using secondary data, does not include direct contact with research subjects and does not alter or influence people’s behaviors"
+            },
+            {
+              "id": "4f9edc4d3ed0",
+              "term": "population",
+              "definition": "a defined group serving as the subject of a study"
+            },
+            {
+              "id": "dfcdfbecd543",
+              "term": "primary data",
+              "definition": "data that are collected directly from firsthand experience"
+            },
+            {
+              "id": "c734b4bc2bb0",
+              "term": "participant observation",
+              "definition": "when a researcher immerses herself in a group or social setting in order to make observations from an “insider” perspective"
+            },
+            {
+              "id": "4cf63a5a4e68",
+              "term": "qualitative data",
+              "definition": "non-numerical, descriptive data that is often subjective and based on what is experienced in a natural setting"
+            },
+            {
+              "id": "5074bf318f12",
+              "term": "quantitative data",
+              "definition": "data collected in numerical form that can be counted and analyzed using statistics"
+            },
+            {
+              "id": "3a4f11f9b1e5",
+              "term": "random sample",
+              "definition": "a study’s participants being randomly selected to serve as a representation of a larger population"
+            },
+            {
+              "id": "fea8ea0bdb74",
+              "term": "secondary data analysis",
+              "definition": "using data collected by others and applying new interpretations"
+            },
+            {
+              "id": "79ea780cdd75",
+              "term": "surveys",
+              "definition": "collect data from subjects who respond to a series of questions about thinking, behaviors, and opinions, often in the form of a questionnaire"
+            },
+            {
+              "id": "24baa7a731ce",
+              "term": "samples",
+              "definition": "small, manageable number of subjects that represent the population"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90149",
+          "title": "Ethical Concerns",
+          "objectives": [
+            "Understand why ethical standards exist",
+            "Investigate unethical studies",
+            "Demonstrate awareness of the American Sociological Association’s Code of Ethics"
+          ],
+          "summary": "Sociologists and sociology students must take ethical responsibility for any study they conduct. They must first and foremost guarantee the safety of their participants. Whenever possible, they must ensure that participants have been fully informed consent before participating in a study.",
+          "concepts": [
+            {
+              "id": "e5bdcda7dece",
+              "term": "code of ethics",
+              "definition": "a set of guidelines that the American Sociological Association has established to foster ethical research and professionally responsible scholarship in sociology"
+            },
+            {
+              "id": "7626780ac2f6",
+              "term": "value neutrality",
+              "definition": "a practice of remaining impartial, without bias or judgment during the course of a study and in publishing results"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "51d7a2ae4335",
+      "title": "Culture",
+      "sections": [
+        {
+          "id": "m90151",
+          "title": "What Is Culture?",
+          "objectives": [
+            "Differentiate between culture and society",
+            "Explain material versus nonmaterial culture",
+            "Discuss the concept of cultural universals as it relates to society",
+            "Compare and contrast ethnocentrism and xenocentrism"
+          ],
+          "summary": "Though “society” and “culture” are often used interchangeably, they have different meanings. A society is a group of people sharing a community and culture. The term culture generally describes the shared values, beliefs, norms, language, practices, and artifacts of these people, and includes material and nonmaterial elements. Our experience of cultural difference is influenced by our ethnocentrism (judging others using your cultural standards) and Xenocentrism (belief that another culture is superior). Sociologists practice cultural relativism (assessing others using their own cultural standards) although it is quite difficult.",
+          "concepts": [
+            {
+              "id": "3012d90edd1a",
+              "term": "ethnocentrism",
+              "definition": "the evaluation and judgment of another culture based on one’s own cultural norms"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90152",
+          "title": "Elements of Culture",
+          "objectives": [
+            "Differentiate values, beliefs, and norms",
+            "Explain the significance of symbols and language to a culture",
+            "Explain the Sapir-Whorf hypothesis",
+            "Discuss the role of social control within culture"
+          ],
+          "summary": "A culture consists of many elements, such as the values and beliefs of its society. Culture is also governed by norms, including laws, mores (norms that embody moral views), and folkways (traditions without any moral underpinnings). The symbols and language of a society are key to developing and conveying culture. In a nutshell, the four main components are values, beliefs, norms, language, practices, and artifacts.",
+          "concepts": [
+            {
+              "id": "f26868afb399",
+              "term": "beliefs",
+              "definition": "tenets or convictions that people hold to be true"
+            },
+            {
+              "id": "73eb6a30af33",
+              "term": "folkways",
+              "definition": "direct, appropriate behavior in the day-to-day practices and expressions of a culture"
+            },
+            {
+              "id": "dfe03cf1bdef",
+              "term": "formal norms",
+              "definition": "established, written rules"
+            },
+            {
+              "id": "7cdbfd4917fe",
+              "term": "ideal culture",
+              "definition": "the standards a society would like to embrace and live up to"
+            },
+            {
+              "id": "9a5178e5e8ba",
+              "term": "informal norms",
+              "definition": "casual behaviors that are generally and widely conformed to"
+            },
+            {
+              "id": "a4ef304ba42a",
+              "term": "language",
+              "definition": "a symbolic system of communication"
+            },
+            {
+              "id": "fea1985d8b95",
+              "term": "mores",
+              "definition": "the moral views and principles of a group"
+            },
+            {
+              "id": "9e5e0d654783",
+              "term": "norms",
+              "definition": "the visible and invisible rules of conduct through which societies are structured"
+            },
+            {
+              "id": "ed59a13edc9c",
+              "term": "real culture",
+              "definition": "the way society really is based on what actually occurs and exists"
+            },
+            {
+              "id": "d5301e3e6da1",
+              "term": "sanctions",
+              "definition": "a way to authorize or formally disapprove of certain behaviors"
+            },
+            {
+              "id": "63e5c02c1077",
+              "term": "Sapir-Whorf hypothesis",
+              "definition": "the way that people understand the world based on their form of language"
+            },
+            {
+              "id": "a0bad53fa1c7",
+              "term": "social control",
+              "definition": "a way to encourage conformity to cultural norms"
+            },
+            {
+              "id": "1ea50a8caf60",
+              "term": "symbols",
+              "definition": "gestures or objects that have meanings associated with them that are recognized by people who share a culture"
+            },
+            {
+              "id": "89445ea08b55",
+              "term": "values",
+              "definition": "a culture’s standard for discerning what is good and just in society"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90153",
+          "title": "High, Low, Pop, Sub, Counter-culture and Cultural Change",
+          "objectives": [
+            "Discuss the roles of both high culture and pop culture within society",
+            "Differentiate between subculture and counterculture",
+            "Explain the role of innovation, invention, and discovery in culture",
+            "Describe the role of cultural lag and globalization in cultural change"
+          ],
+          "summary": "Sociologists recognize that there is a dominant culture or cultural practice that is dominant often characterized as the norm in a society as well as different types of cultures within societies. Societies also consist of many subcultures (a smaller cultural group within a larger culture). Some arise as a result of a shared identity or interest. Countercultures reject the dominant culture’s values and create their own cultural rules and norms. Cultural change can happen through invention or discovery. Cultures evolve via new ideas and new ways of thinking. In many modern cultures, the cornerstone of innovation is technology, the rapid growth of which can lead to cultural lag (time from creation or introduction to social acceptance). Technology is also responsible for the spread of both material and nonmaterial culture that contributes to globalization (the increase of movement and exchange of goods and ideas all over the planet).",
+          "concepts": [
+            {
+              "id": "f0368031255c",
+              "term": "countercultures",
+              "definition": "groups that reject and oppose society’s widely accepted cultural patterns"
+            },
+            {
+              "id": "ae5153e38ad3",
+              "term": "cultural universals",
+              "definition": "patterns or traits that are globally common to all societies"
+            },
+            {
+              "id": "3454040e9ace",
+              "term": "culture lag",
+              "definition": "the gap of time between the introduction of material culture and nonmaterial culture’s acceptance of it"
+            },
+            {
+              "id": "151014a3ae7f",
+              "term": "diffusion",
+              "definition": "the spread of material and nonmaterial culture from one culture to another"
+            },
+            {
+              "id": "81c5bf35c8fd",
+              "term": "discoveries",
+              "definition": "things and ideas found from what already exists"
+            },
+            {
+              "id": "1620c063e92e",
+              "term": "globalization",
+              "definition": "the integration of international trade and finance markets"
+            },
+            {
+              "id": "8711bb498aed",
+              "term": "high culture",
+              "definition": "the cultural patterns of a society’s elite"
+            },
+            {
+              "id": "5b4dacfba143",
+              "term": "innovations",
+              "definition": "new objects or ideas introduced to culture for the first time"
+            },
+            {
+              "id": "52fb62cec3cf",
+              "term": "inventions",
+              "definition": "a combination of pieces of existing reality into new forms"
+            },
+            {
+              "id": "8ff1f30d6bab",
+              "term": "popular culture",
+              "definition": "mainstream, widespread patterns among a society’s population"
+            },
+            {
+              "id": "18d818a80dfd",
+              "term": "subcultures",
+              "definition": "groups that share a specific identification, apart from a society’s majority, even as the members exist within a larger society"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90154",
+          "title": "Theoretical Perspectives on Culture",
+          "objectives": [
+            "Discuss the major theoretical approaches to cultural interpretation"
+          ],
+          "summary": "There are three major theoretical approaches toward the interpretation of culture. A functionalist perspective acknowledges that the many parts of culture work together as a system to fulfill society’s needs. Functionalists view culture as a reflection of society’s values. Conflict theorists see culture as inherently unequal, reinforcing inequalities in gender, class, race, and age. Symbolic interactionists are primarily interested in culture as experienced in the daily interactions, interpretations, and exchanges between individuals and the symbols that comprise a culture. Various cultural and sociological occurrences can be explained by these theories. Each theory provides a different perspective or lens to help understand culture in societies.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "82bbe29c4f6c",
+      "title": "Society and Social Interaction",
+      "sections": [
+        {
+          "id": "m90156",
+          "title": "Types of Societies",
+          "objectives": [
+            "Describe the difference between preindustrial, industrial, and postindustrial societies",
+            "Explain the role of environment on preindustrial societies",
+            "Interpret the ways that technology impacts societal development"
+          ],
+          "summary": "Societies are classified according to their development and use of technology. For most of human history, people lived in preindustrial societies characterized by limited technology and low production of goods. After the Industrial Revolution, many societies based their economies around mechanized labor, leading to greater profits and a trend toward greater social mobility. At the turn of the new millennium, a new type of society emerged. This postindustrial, or information, society is built on digital technology and nonmaterial goods.",
+          "concepts": [
+            {
+              "id": "93e21b611a76",
+              "term": "agricultural societies",
+              "definition": "societies that rely on farming as a way of life"
+            },
+            {
+              "id": "352192a0928f",
+              "term": "feudal societies",
+              "definition": "societies that operate on a strict hierarchical system of power based around land ownership and protection"
+            },
+            {
+              "id": "2fbbc0d0aa84",
+              "term": "horticultural societies",
+              "definition": "societies based around the cultivation of plants"
+            },
+            {
+              "id": "9ba1e0dd998e",
+              "term": "hunter-gatherer societies",
+              "definition": "societies that depend on hunting wild animals and gathering uncultivated plants for survival"
+            },
+            {
+              "id": "c99178001f65",
+              "term": "industrial societies",
+              "definition": "societies characterized by a reliance on mechanized labor to create material goods"
+            },
+            {
+              "id": "4fe8cc1ab5c8",
+              "term": "information societies",
+              "definition": "societies based on the production of nonmaterial goods and services"
+            },
+            {
+              "id": "0d202c44d8f3",
+              "term": "pastoral societies",
+              "definition": "societies based around the domestication of animals"
+            },
+            {
+              "id": "0f5eae21697a",
+              "term": "society",
+              "definition": "a group of people who live in a definable community and share the same cultural components"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90157",
+          "title": "Theoretical Perspectives on Society",
+          "objectives": [
+            "Describe Durkheim’s functionalist view of society",
+            "Summarize the conflict theorist view of society",
+            "Explain Marx’s concepts of class and alienation",
+            "Identify how symbolic interactionists understand society"
+          ],
+          "summary": "Émile Durkheim believed that as societies advance, they make the transition from mechanical to organic solidarity. For Karl Marx, society exists in terms of class conflict. With the rise of capitalism, workers become alienated from themselves and others in society. Sociologist Max Weber noted that the rationalization of society can be taken to unhealthy extremes.",
+          "concepts": [
+            {
+              "id": "d88ed6a0ee76",
+              "term": "alienation",
+              "definition": "an individual’s isolation from his society, his work, and his sense of self"
+            },
+            {
+              "id": "adc8cfd77ca6",
+              "term": "anomie",
+              "definition": "a situation in which society no longer has the support of a firm collective consciousness"
+            },
+            {
+              "id": "519df1087ba5",
+              "term": "bourgeoisie",
+              "definition": "the owners of the means of production in a society"
+            },
+            {
+              "id": "7139ff2290a7",
+              "term": "capitalism",
+              "definition": "a way of organizing an economy so that the things that are used to make and transport products (such as land, oil, factories, ships, etc.) are owned by individual people and companies rather than by the government"
+            },
+            {
+              "id": "2c1d185fe7bc",
+              "term": "class consciousness",
+              "definition": "the awareness of one’s rank in society"
+            },
+            {
+              "id": "d5537a6aad2f",
+              "term": "collective conscience",
+              "definition": "the communal beliefs, morals, and attitudes of a society"
+            },
+            {
+              "id": "1a761fa099dc",
+              "term": "false consciousness",
+              "definition": "a condition in which the beliefs, ideals, or ideology of a person are not in the person’s own best interest"
+            },
+            {
+              "id": "9edddaaead16",
+              "term": "iron cage",
+              "definition": "a situation in which an individual is trapped by social institutions"
+            },
+            {
+              "id": "b479f6dcfd07",
+              "term": "mechanical solidarity",
+              "definition": "a type of social order maintained by the collective consciousness of a culture"
+            },
+            {
+              "id": "bb1d05c0921c",
+              "term": "organic solidarity",
+              "definition": "a type of social order based around an acceptance of economic and social differences"
+            },
+            {
+              "id": "35d58caff76f",
+              "term": "proletariat",
+              "definition": "the laborers in a society"
+            },
+            {
+              "id": "9cc022f92638",
+              "term": "rationalization",
+              "definition": "a belief that modern society should be built around logic and efficiency rather than morality or tradition"
+            },
+            {
+              "id": "64c5c8610f09",
+              "term": "social integration",
+              "definition": "how strongly a person is connected to his or her social group"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90158",
+          "title": "Social Constructions of Reality",
+          "objectives": [
+            "Interpret the sociological concept of reality as a social construct",
+            "Define roles and describe their places in people’s daily interactions",
+            "Explain how individuals present themselves and perceive themselves in a social context"
+          ],
+          "summary": "Society is based on the social construction of reality. How we define society influences how society actually is. Likewise, how we see other people influences their actions as well as our actions toward them. We all take on various roles throughout our lives, and our social interactions depend on what types of roles we assume, who we assume them with, and the scene where interaction takes place.",
+          "concepts": [
+            {
+              "id": "4c6c135c36b3",
+              "term": "achieved status",
+              "definition": "the status a person chooses, such as a level of education or income"
+            },
+            {
+              "id": "2bc7457e3330",
+              "term": "habitualization",
+              "definition": "the idea that society is constructed by us and those before us, and it is followed like a habit"
+            },
+            {
+              "id": "54d55704f5d7",
+              "term": "institutionalization",
+              "definition": "the act of implanting a convention or norm into society"
+            },
+            {
+              "id": "1a8fdde71dc0",
+              "term": "looking-glass self",
+              "definition": "our reflection of how we think we appear to others"
+            },
+            {
+              "id": "66cf5513b374",
+              "term": "roles",
+              "definition": "patterns of behavior that are representative of a person’s social status"
+            },
+            {
+              "id": "a854000591dd",
+              "term": "role-set",
+              "definition": "an array of roles attached to a particular status"
+            },
+            {
+              "id": "ccec6396f5cd",
+              "term": "role conflict",
+              "definition": "a situation when one or more of an individual’s roles clash"
+            },
+            {
+              "id": "a250cd344bb9",
+              "term": "role performance",
+              "definition": "the expression of a role"
+            },
+            {
+              "id": "d627411bfcd8",
+              "term": "role strain",
+              "definition": "stress that occurs when too much is required of a single role"
+            },
+            {
+              "id": "aab4df48d752",
+              "term": "self-fulfilling prophecy",
+              "definition": "an idea that becomes true when acted upon"
+            },
+            {
+              "id": "073c1634c496",
+              "term": "status",
+              "definition": "the responsibilities and benefits that a person experiences according to his or her rank and role in society"
+            },
+            {
+              "id": "97d0b5533115",
+              "term": "Thomas theorem",
+              "definition": "how a subjective reality can drive events to develop in accordance with that reality, despite being originally unsupported by objective reality"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a2ecd706cead",
+      "title": "Socialization",
+      "sections": [
+        {
+          "id": "m90160",
+          "title": "Theories of Self-Development",
+          "objectives": [
+            "Differentiate psychological and sociological theories of self-development",
+            "Explain the process of moral development"
+          ],
+          "summary": "Psychological theories of self-development have been broadened by sociologists who explicitly study the role of society and social interaction in self-development. Charles Cooley and George Mead both contributed significantly to the sociological understanding of the development of self. Lawrence Kohlberg and Carol Gilligan developed their ideas further and researched how our sense of morality develops. Gilligan added the dimension of gender differences to Kohlberg’s theory.",
+          "concepts": [
+            {
+              "id": "59ae0fd05a63",
+              "term": "generalized other",
+              "definition": "the common behavioral expectations of general society"
+            },
+            {
+              "id": "2366fb0275e5",
+              "term": "moral development",
+              "definition": "the way people learn what is “good” and “bad” in society"
+            },
+            {
+              "id": "06c604b332b3",
+              "term": "self",
+              "definition": "a person’s distinct sense of identity as developed through social interaction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90161",
+          "title": "Why Socialization Matters",
+          "objectives": [
+            "Describe the importance of socialization both for individuals and society",
+            "Explain the nature versus nurture debate"
+          ],
+          "summary": "Socialization is important because it helps uphold societies and cultures; it is also a key part of individual development. Research demonstrates that who we are is affected by both nature (our genetic and hormonal makeup) and nurture (the social environment in which we are raised). Sociology is most concerned with the way that society’s influence affects our behavior patterns, made clear by the way behavior varies across class and gender.",
+          "concepts": [
+            {
+              "id": "5697abca7a31",
+              "term": "nature",
+              "definition": "the influence of our genetic makeup on self-development"
+            },
+            {
+              "id": "a47bc2990e8d",
+              "term": "nurture",
+              "definition": "the role that our social environment plays in self-development"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90162",
+          "title": "Agents of Socialization",
+          "objectives": [
+            "Evaluate the roles of families and peer groups in socialization",
+            "Describe how people are socialized through institutions like schools, workplaces, and the government"
+          ],
+          "summary": "Our direct interactions with social groups, like families and peers, teach us how others expect us to behave. Likewise, a society’s formal and informal institutions socialize its population. Schools, workplaces, and the media communicate and reinforce cultural norms and values.",
+          "concepts": [
+            {
+              "id": "5a1440db9cfa",
+              "term": "hidden curriculum",
+              "definition": "the informal teaching done in schools that socializes children to societal norms"
+            },
+            {
+              "id": "01954cb28141",
+              "term": "peer group",
+              "definition": "a group made up of people who are similar in age and social status and who share interests"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90163",
+          "title": "Socialization Across the Life Course",
+          "objectives": [
+            "Explain how socialization occurs and recurs throughout life",
+            "Apply socialization to age-related transition points",
+            "Describe when and how resocialization occurs"
+          ],
+          "summary": "Socialization is a lifelong process that reoccurs as we enter new phases of life, such as adulthood or senior age. Resocialization is a process that removes the socialization we have developed over time and replaces it with newly learned rules and roles. Because it involves removing old habits that have been built up, resocialization can be a stressful and difficult process.",
+          "concepts": [
+            {
+              "id": "7e7c51026916",
+              "term": "anticipatory socialization",
+              "definition": "the way we prepare for future life roles"
+            },
+            {
+              "id": "8ee44725ee42",
+              "term": "degradation ceremony",
+              "definition": "the process by which new members of a total institution lose aspects of their old identities and are given new ones"
+            },
+            {
+              "id": "ad46bc67eca2",
+              "term": "resocialization",
+              "definition": "the process by which old behaviors are removed and new behaviors are learned in their place"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "1519550ffa1f",
+      "title": "Groups and Organization",
+      "sections": [
+        {
+          "id": "m90165",
+          "title": "Types of Groups",
+          "objectives": [
+            "Differentiate between primary and secondary groups.",
+            "Recognize in-groups and out-groups as subtypes of primary and secondary groups",
+            "Define reference groups"
+          ],
+          "summary": "Groups largely define how we think of ourselves. There are two main types of groups: primary and secondary. As the names suggest, the primary group is the long-term, complex one. People use groups as standards of comparison to define themselves—both who they are and who they are not. Sometimes groups can be used to exclude people or as a tool that strengthens prejudice.",
+          "concepts": [
+            {
+              "id": "ee3c65b5c7f4",
+              "term": "aggregate",
+              "definition": "a collection of people who exist in the same place at the same time, but who don’t interact or share a sense of identity"
+            },
+            {
+              "id": "edb2cd3b74c9",
+              "term": "category",
+              "definition": "people who share similar characteristics but who are not connected in any way"
+            },
+            {
+              "id": "322b5f084c0d",
+              "term": "expressive function",
+              "definition": "a group function that serves an emotional need"
+            },
+            {
+              "id": "ad936fcbed63",
+              "term": "group",
+              "definition": "any collection of at least two people who interact with some frequency and who share some sense of aligned identity"
+            },
+            {
+              "id": "720e07e33ddf",
+              "term": "in-group",
+              "definition": "a group a person belongs to and feels is an integral part of his identity"
+            },
+            {
+              "id": "9f86fff08b6a",
+              "term": "instrumental function",
+              "definition": "being oriented toward a task or goal"
+            },
+            {
+              "id": "2edf4cf5c01a",
+              "term": "out-group",
+              "definition": "a group that an individual is not a member of, and may even compete with"
+            },
+            {
+              "id": "3b4912b4df59",
+              "term": "primary groups",
+              "definition": "small, informal groups of people who are closest to us"
+            },
+            {
+              "id": "2439291f483f",
+              "term": "reference groups",
+              "definition": "groups to which an individual compares herself"
+            },
+            {
+              "id": "c501c068d435",
+              "term": "secondary groups",
+              "definition": "larger and more impersonal groups that are task-focused and time limited"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90166",
+          "title": "Group Size and Structure",
+          "objectives": [
+            "Explain the ways that size influences group dynamics",
+            "Differentiate among styles of leadership",
+            "Interpret the impact of groups on individual behavior"
+          ],
+          "summary": "The size and dynamic of a group greatly affects how members act. Primary groups rarely have formal leaders, although there can be informal leadership. Groups generally are considered large when there are too many members for a simultaneous discussion. In secondary groups there are two types of leadership functions, with expressive leaders focused on emotional health and wellness, and instrumental leaders more focused on results. Further, there are different leadership styles: democratic leaders, authoritarian leaders, and laissez-faire leaders.",
+          "concepts": [
+            {
+              "id": "a5c3f3e5e17d",
+              "term": "authoritarian leader",
+              "definition": "a leader who issues orders and assigns tasks"
+            },
+            {
+              "id": "a78ef0a05a15",
+              "term": "conformity",
+              "definition": "the extent to which an individual complies with group or societal norms"
+            },
+            {
+              "id": "22b1764244a1",
+              "term": "democratic leader",
+              "definition": "a leader who encourages group participation and consensus-building before moving into action"
+            },
+            {
+              "id": "820b4bc57836",
+              "term": "dyad",
+              "definition": "a two-member group"
+            },
+            {
+              "id": "72214aeb4d4d",
+              "term": "expressive leader",
+              "definition": "a leader who is concerned with process and with ensuring everyone’s emotional wellbeing"
+            },
+            {
+              "id": "c583e04563fd",
+              "term": "instrumental leader",
+              "definition": "a leader who is goal oriented with a primary focus on accomplishing tasks"
+            },
+            {
+              "id": "9c2279b23205",
+              "term": "laissez-faire leader",
+              "definition": "a hands-off leader who allows members of the group to make their own decisions"
+            },
+            {
+              "id": "6732a69e11bf",
+              "term": "leadership function",
+              "definition": "the main focus or goal of a leader"
+            },
+            {
+              "id": "3b93d43046ab",
+              "term": "leadership style",
+              "definition": "the style a leader uses to achieve goals or elicit action from group members"
+            },
+            {
+              "id": "fb6132a111c5",
+              "term": "triad",
+              "definition": "a three-member group"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90180",
+          "title": "Formal Organizations",
+          "objectives": [
+            "Distinguish the types of formal organizations",
+            "Recognize the characteristics of bureaucracies",
+            "Identify the impact of the McDonaldization of society"
+          ],
+          "summary": "Large organizations fall into three main categories: normative/voluntary, coercive, and utilitarian. We live in a time of contradiction: while the pace of change and technology are requiring people to be more nimble and less bureaucratic in their thinking, large bureaucracies like hospitals, schools, and governments are more hampered than ever by their organizational format. At the same time, the past few decades have seen the development of a trend to bureaucratize and conventionalize local institutions. Increasingly, Main Streets across the country resemble each other; instead of a Bob’s Coffee Shop and Jane’s Hair Salon there is a Dunkin Donuts and a Supercuts. This trend has been referred to as the McDonaldization of society.",
+          "concepts": [
+            {
+              "id": "49488ead4714",
+              "term": "bureaucracies",
+              "definition": "formal organizations characterized by a hierarchy of authority, a clear division of labor, explicit rules, and impersonality."
+            },
+            {
+              "id": "d471be591503",
+              "term": "clear division of labor",
+              "definition": "the fact that each individual in a bureaucracy has a specialized task to perform"
+            },
+            {
+              "id": "2e50d4271c97",
+              "term": "coercive organizations",
+              "definition": "organizations that people do not voluntarily join, such as prison or a mental hospital"
+            },
+            {
+              "id": "4c28bcf6a7e4",
+              "term": "explicit rules",
+              "definition": "the types of rules in a bureaucracy; rules that are outlined, recorded, and standardized"
+            },
+            {
+              "id": "3e879ca02d59",
+              "term": "formal organizations",
+              "definition": "large, impersonal organizations"
+            },
+            {
+              "id": "dfdd54b8b66d",
+              "term": "hierarchy of authority",
+              "definition": "a clear chain of command found in a bureaucracy"
+            },
+            {
+              "id": "180d4764de7f",
+              "term": "impersonality",
+              "definition": "the removal of personal feelings from a professional situation"
+            },
+            {
+              "id": "55963aab5803",
+              "term": "Iron Rule of Oligarchy",
+              "definition": "the theory that an organization is ruled by a few elites rather than through collaboration"
+            },
+            {
+              "id": "e04d41f133ed",
+              "term": "McDonaldization of Society",
+              "definition": "the increasing presence of the fast food business model in common social institutions"
+            },
+            {
+              "id": "b24242513ee3",
+              "term": "meritocracy",
+              "definition": "a bureaucracy where membership and advancement is based on merit—proven and documented skills"
+            },
+            {
+              "id": "dd4fafc12d16",
+              "term": "normative or voluntary organizations",
+              "definition": "organizations that people join to pursue shared interests or because they provide some intangible rewards"
+            },
+            {
+              "id": "09cea137f432",
+              "term": "total institution",
+              "definition": "an organization in which participants live a controlled lifestyle and in which total resocialization occurs"
+            },
+            {
+              "id": "eecfaa6e7fa0",
+              "term": "utilitarian organizations",
+              "definition": "organizations that are joined to fill a specific material need"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "416b2b7aaf76",
+      "title": "Deviance, Crime, and Social Control",
+      "sections": [
+        {
+          "id": "m90168",
+          "title": "Deviance and Control",
+          "objectives": [
+            "Define deviance, and explain the nature of deviant behavior",
+            "Differentiate between methods of social control"
+          ],
+          "summary": "Deviance is a violation of norms. Whether or not something is deviant depends on contextual definitions, the situation, and people’s response to the behavior. Society seeks to limit deviance through the use of sanctions that help maintain a system of social control. Deviance is often relative, and perceptions of it can change quickly and unexpectedly.",
+          "concepts": [
+            {
+              "id": "0a01c8a2e2fa",
+              "term": "deviance",
+              "definition": "a violation of contextual, cultural, or social norms"
+            },
+            {
+              "id": "17694dac0950",
+              "term": "formal sanctions",
+              "definition": "sanctions that are officially recognized and enforced"
+            },
+            {
+              "id": "7709c62b91e6",
+              "term": "informal sanctions",
+              "definition": "sanctions that occur in face-to-face interactions"
+            },
+            {
+              "id": "04e3622659e8",
+              "term": "negative sanctions",
+              "definition": "punishments for violating norms"
+            },
+            {
+              "id": "a6835e0f5fbe",
+              "term": "positive sanctions",
+              "definition": "rewards given for conforming to norms"
+            },
+            {
+              "id": "d5301e3e6da1",
+              "term": "sanctions",
+              "definition": "the means of enforcing rules"
+            },
+            {
+              "id": "a0bad53fa1c7",
+              "term": "social control",
+              "definition": "the regulation and enforcement of norms"
+            },
+            {
+              "id": "5a96a131d979",
+              "term": "social order",
+              "definition": "an arrangement of practices and behaviors on which society’s members base their daily lives"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90169",
+          "title": "Theoretical Perspectives on Deviance and Crime",
+          "objectives": [
+            "Describe the functionalist view of deviance in society through four sociologist’s theories",
+            "Explain how conflict theory understands deviance and crime in society",
+            "Describe the symbolic interactionist approach to deviance, including labeling and other theories"
+          ],
+          "summary": "The three major sociological paradigms offer different explanations for the motivation behind deviance and crime. Functionalists point out that deviance is a social necessity since it reinforces norms by reminding people of the consequences of violating them. Violating norms can open society’s eyes to injustice in the system. Conflict theorists argue that crime stems from a system of inequality that keeps those with power at the top and those without power at the bottom. Symbolic interactionists focus attention on the socially constructed nature of the labels related to deviance. Crime and deviance are learned from the environment and enforced or discouraged by those around us.",
+          "concepts": [
+            {
+              "id": "374d16e17cf6",
+              "term": "conflict theory",
+              "definition": "a theory that examines social and economic factors as the causes of criminal deviance"
+            },
+            {
+              "id": "bd799eaeb71a",
+              "term": "control theory",
+              "definition": "a theory that states social control is directly affected by the strength of social bonds and that deviance results from a feeling of disconnection from society"
+            },
+            {
+              "id": "bb7e30d09d76",
+              "term": "differential association theory",
+              "definition": "a theory that states individuals learn deviant behavior from those close to them who provide models of and opportunities for deviance"
+            },
+            {
+              "id": "11d0999337b2",
+              "term": "labeling theory",
+              "definition": "the ascribing of a deviant behavior to another person by members of society"
+            },
+            {
+              "id": "e89345f4604b",
+              "term": "master status",
+              "definition": "a label that describes the chief characteristic of an individual"
+            },
+            {
+              "id": "0b7d716e57d5",
+              "term": "power elite",
+              "definition": "a small group of wealthy and influential people at the top of society who hold the power and resources"
+            },
+            {
+              "id": "c781faf8c64f",
+              "term": "primary deviance",
+              "definition": "a violation of norms that does not result in any long-term effects on the individual’s self-image or interactions with others"
+            },
+            {
+              "id": "f98767e285b9",
+              "term": "secondary deviance",
+              "definition": "deviance that occurs when a person’s self-concept and behavior begin to change after his or her actions are labeled as deviant by members of society"
+            },
+            {
+              "id": "4521d92e0794",
+              "term": "social disorganization theory",
+              "definition": "a theory that asserts crime occurs in communities with weak social ties and the absence of social control"
+            },
+            {
+              "id": "669d71a07d8e",
+              "term": "strain theory",
+              "definition": "a theory that addresses the relationship between having socially acceptable goals and having socially acceptable means to reach those goals"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90170",
+          "title": "Crime and the Law",
+          "objectives": [
+            "Identify and differentiate between different types of crimes",
+            "Evaluate U.S. crime statistics",
+            "Understand the three branches of the U.S. criminal justice system"
+          ],
+          "summary": "Crime is established by legal codes and upheld by the criminal justice system. In the United States, there are three branches of the justice system: police, courts, and corrections. Although crime rates and incarceration increased throughout most of the twentieth century, they are now dropping. Despite these developments, inequitable law enformcenent is a destructive reality in American communities, and efforts are underway to improve outcomes.",
+          "concepts": [
+            {
+              "id": "cc833185056c",
+              "term": "corporate crime",
+              "definition": "crime committed by white-collar workers in a business environment"
+            },
+            {
+              "id": "fdf787de0384",
+              "term": "corrections system",
+              "definition": "the system tasked with supervising individuals who have been arrested for, convicted of, or sentenced for criminal offenses"
+            },
+            {
+              "id": "a2f89e6fe92d",
+              "term": "court",
+              "definition": "a system that has the authority to make decisions based on law"
+            },
+            {
+              "id": "54bd8ea967e5",
+              "term": "crime",
+              "definition": "a behavior that violates official law and is punishable through formal sanctions"
+            },
+            {
+              "id": "54bcc60b36ae",
+              "term": "criminal justice system",
+              "definition": "an organization that exists to enforce a legal code"
+            },
+            {
+              "id": "8d8c678f10db",
+              "term": "hate crimes",
+              "definition": "attacks based on a person’s race, religion, or other characteristics"
+            },
+            {
+              "id": "bbf9bd2d2415",
+              "term": "legal codes",
+              "definition": "codes that maintain formal social control through laws"
+            },
+            {
+              "id": "2b3bdd1328e0",
+              "term": "nonviolent crimes",
+              "definition": "crimes that involve the destruction or theft of property, but do not use force or the threat of force"
+            },
+            {
+              "id": "1366fac71146",
+              "term": "police",
+              "definition": "a civil force in charge of regulating laws and public order at a federal, state, or community level"
+            },
+            {
+              "id": "fe4c300a1552",
+              "term": "self-report study",
+              "definition": "a collection of data acquired using voluntary response methods, such as questionnaires or telephone interviews"
+            },
+            {
+              "id": "bc7fbf278084",
+              "term": "street crime",
+              "definition": "crime committed by average people against other people or organizations, usually in public spaces"
+            },
+            {
+              "id": "18fa8d054c6e",
+              "term": "victimless crime",
+              "definition": "activities against the law, but that do not result in injury to any individual other than the person who engages in them"
+            },
+            {
+              "id": "b6bad254f746",
+              "term": "violent crimes",
+              "definition": "crimes based on the use of force or the threat of force"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "5f6efa33bd5a",
+      "title": "Media and Technology",
+      "sections": [
+        {
+          "id": "m90172",
+          "title": "Technology Today",
+          "objectives": [
+            "Define technology and describe its evolution",
+            "Explain technological inequality and issues related to unequal access to technology",
+            "Describe the role of planned obsolescence in technological development"
+          ],
+          "excerpt": "Just as the availability of digital technology shapes how we live today, the creation of stone tools changed how premodern humans lived and how well they ate. From the first calculator, invented in 2400 BCE Babylon in the form of an abacus, to the predecessor of the modern computer, created in 1882 by Charles Babbage, all of our technological innovations are advancements on previous iterations. And indeed, all aspects of our lives are influenced by technology. In agriculture, the introduction of machines that can till, thresh, plant, and harvest greatly reduced the need for manual labor, which in turn meant there were fewer rural jobs. This led to the urbanization of society, as well as lowered birth rates because there was less need for large families to work the farms. In the criminal justice system, the ability to ascertain innocence through DNA testing has saved the lives of people on death row. The examples are endless: technology plays a role in absolutely every aspect of our lives.",
+          "concepts": [
+            {
+              "id": "421485cee830",
+              "term": "digital divide",
+              "definition": "the uneven access to technology around race, class, and geographic lines"
+            },
+            {
+              "id": "9f6a214943e0",
+              "term": "e-readiness",
+              "definition": "the ability to sort through, interpret, and process digital knowledge"
+            },
+            {
+              "id": "50b10170f15b",
+              "term": "knowledge gap",
+              "definition": "the gap in information that builds as groups grow up without access to technology"
+            },
+            {
+              "id": "bfe8bfdd0148",
+              "term": "net neutrality",
+              "definition": "the principle that all Internet data should be treated equally by internet service providers"
+            },
+            {
+              "id": "e5715da88a21",
+              "term": "planned obsolescence",
+              "definition": "the act of a technology company planning for a product to be obsolete or unable from the time it’s created"
+            },
+            {
+              "id": "e91fadf24f78",
+              "term": "technology",
+              "definition": "the application of science to solve problems in daily life"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90173",
+          "title": "Media and Technology in Society",
+          "objectives": [
+            "Describe the evolution and current role of different media, like newspapers, television, and new media",
+            "Describe the function of product advertising in media",
+            "Demonstrate awareness of the social homogenization and social fragmentation that occur via modern society’s use of technology and media"
+          ],
+          "summary": "Media and technology have been interwoven from the earliest days of human communication. The printing press, the telegraph, and the Internet are all examples of their intersection. Mass media have allowed for more shared social experiences, but new media now create a seemingly endless amount of airtime for any and every voice that wants to be heard. Advertising has also changed with technology. New media allow consumers to bypass traditional advertising venues and cause companies to be more innovative and intrusive as they try to gain our attention.",
+          "concepts": [
+            {
+              "id": "c91d1c5d6d09",
+              "term": "design patents",
+              "definition": "patents that are granted when someone has invented a new and original design for a manufactured product"
+            },
+            {
+              "id": "a8ddf9d61f80",
+              "term": "evolutionary model of technological change",
+              "definition": "a breakthrough in one form of technology that leads to a number of variations, from which a prototype emerges, followed by a period of slight adjustments to the technology, interrupted by a breakthrough"
+            },
+            {
+              "id": "721c9525ade2",
+              "term": "media",
+              "definition": "all print, digital, and electronic means of communication"
+            },
+            {
+              "id": "415842bd8a10",
+              "term": "new media",
+              "definition": "all interactive forms of information exchange"
+            },
+            {
+              "id": "e3171189fd98",
+              "term": "plant patents",
+              "definition": "patents that recognize the discovery of new plant types that can be asexually reproduced"
+            },
+            {
+              "id": "69a76e12e6bb",
+              "term": "utility patents",
+              "definition": "patents that are granted for the invention or discovery of any new and useful process, product, or machine"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90181",
+          "title": "Global Implications of Media and Technology",
+          "objectives": [
+            "Explain the advantages and concerns of media globalization",
+            "Explain the globalization of technology"
+          ],
+          "summary": "Technology drives globalization, but what that means can be hard to decipher. While some economists see technological advances leading to a more level playing field where anyone anywhere can be a global contender, the reality is that opportunity still clusters in geographically advantaged areas. Still, technological diffusion has led to the spread of more and more technology across borders into peripheral and semi-peripheral nations. However, true technological global equality is a long way off.",
+          "concepts": [
+            {
+              "id": "d89407e92177",
+              "term": "media consolidation",
+              "definition": "a process by which fewer and fewer owners control the majority of media outlets"
+            },
+            {
+              "id": "f8583f9a9ea5",
+              "term": "media globalization",
+              "definition": "the worldwide integration of media through the cross-cultural exchange of ideas"
+            },
+            {
+              "id": "2b6039a068b1",
+              "term": "oligopoly",
+              "definition": "a situation in which a few firms dominate a marketplace"
+            },
+            {
+              "id": "25e71dbd3b58",
+              "term": "technological diffusion",
+              "definition": "the spread of technology across borders"
+            },
+            {
+              "id": "83522686f273",
+              "term": "technological globalization",
+              "definition": "the cross-cultural development and exchange of technology"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90179",
+          "title": "Theoretical Perspectives on Media and Technology",
+          "objectives": [
+            "Discuss how we analyze media and technology through various sociological perspectives"
+          ],
+          "summary": "There are myriad theories about how society, technology, and media will progress. Functionalism sees the contribution that technology and media provide to the stability of society, from facilitating leisure time to increasing productivity. Conflict theorists are more concerned with how technology reinforces inequalities among communities, both within and among countries. They also look at how media typically give voice to the most powerful, and how new media might offer tools to help those who are disenfranchised. Symbolic interactionists see the symbolic uses of technology as signs of everything from a sterile futuristic world to a successful professional life.",
+          "concepts": [
+            {
+              "id": "f966fbb60bb6",
+              "term": "cyberfeminism",
+              "definition": "the application to and promotion of feminism online"
+            },
+            {
+              "id": "c74c28207396",
+              "term": "gatekeeping",
+              "definition": "the sorting process by which thousands of possible messages are shaped into a mass media-appropriate form and reduced to a manageable amount"
+            },
+            {
+              "id": "7eeda08cdd6a",
+              "term": "neo-Luddites",
+              "definition": "those who see technology as a symbol of the coldness of modern life"
+            },
+            {
+              "id": "9ca3270289e9",
+              "term": "panoptic surveillance",
+              "definition": "a form of constant monitoring in which the observation posts are decentralized and the observed is never communicated with directly"
+            },
+            {
+              "id": "74f633c87397",
+              "term": "technophiles",
+              "definition": "those who see technology as symbolizing the potential for a brighter future"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c6a5aad217a0",
+      "title": "Social Stratification in the United States",
+      "sections": [
+        {
+          "id": "m90183",
+          "title": "What Is Social Stratification?",
+          "objectives": [
+            "Differentiate between open and closed stratification systems",
+            "Distinguish between caste and class systems",
+            "Explain why meritocracy is considered an ideal system of stratification"
+          ],
+          "summary": "Stratification systems, where people are ranked based on their wealth, power, and status within society, are either closed, meaning they allow little change in social position, or open, meaning they allow movement and interaction between the layers. A caste system is one in which social standing is based on ascribed status or birth. Class systems are open, with achievement playing a role in social position. People fall into classes based on factors like wealth, income, education, and occupation. A meritocracy is an ideal system of social stratification that confers standing based on solely on personal worth, rewarding effort. A pure meritocracy has never existed. Stratification is reinforced and shaped by cultural beliefs and values, called an ideology.",
+          "concepts": [
+            {
+              "id": "a40c74854e03",
+              "term": "caste system",
+              "definition": "a system in which people are born into a social standing that they will retain their entire lives"
+            },
+            {
+              "id": "0889113e04d3",
+              "term": "class",
+              "definition": "a group who shares a common social status based on factors like wealth, income, education, and occupation"
+            },
+            {
+              "id": "313b9c572af2",
+              "term": "class system",
+              "definition": "social standing based on social factors and individual accomplishments"
+            },
+            {
+              "id": "93d7471a9e3b",
+              "term": "endogamous marriages",
+              "definition": "unions of people within the same social category"
+            },
+            {
+              "id": "42e7dd6f8196",
+              "term": "exogamous unions",
+              "definition": "unions of spouses from different social categories"
+            },
+            {
+              "id": "00cf141f881d",
+              "term": "income",
+              "definition": "the money a person earns from work or investments"
+            },
+            {
+              "id": "b24242513ee3",
+              "term": "meritocracy",
+              "definition": "an ideal system in which personal effort—or merit—determines social standing"
+            },
+            {
+              "id": "360262c6ba3f",
+              "term": "primogeniture",
+              "definition": "a law stating that all property passes to the firstborn son"
+            },
+            {
+              "id": "75ed2844a61f",
+              "term": "social stratification",
+              "definition": "a socioeconomic system that divides society’s members into categories ranking from high to low, based on things like wealth, power, and prestige. Also called inequality."
+            },
+            {
+              "id": "580cede56b23",
+              "term": "status consistency",
+              "definition": "the consistency, or lack thereof, of an individual’s rank across social categories like wealth, power, and prestige"
+            },
+            {
+              "id": "739bf484f7f1",
+              "term": "wealth",
+              "definition": "the value of money and assets a person has from, for example, inheritance or salary."
+            },
+            {
+              "id": "9d577d0ddedc",
+              "term": "closed system",
+              "definition": "a system of stratification that accommodates little change in social position."
+            },
+            {
+              "id": "e435b8219f44",
+              "term": "ideology",
+              "definition": "the cultural belief system that justifies a society’s system of stratification"
+            },
+            {
+              "id": "dce21035286d",
+              "term": "open system",
+              "definition": "a system of stratification, based on achievement, that allows some movement and interaction between layers and classes."
+            },
+            {
+              "id": "a928dc9eced6",
+              "term": "socioeconomic status (SES)",
+              "definition": "an individual’s level of wealth, power, and prestige"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90184",
+          "title": "Social Stratification and Mobility in the United States",
+          "objectives": [
+            "Describe the U.S. class structure",
+            "Describe several types of social mobility",
+            "Recognize characteristics that define and identify class"
+          ],
+          "summary": "The United States has a high standard of living, where individuals expect to own property and have the ability to travel. Even so, the United States struggles with economic inequality, with a small number of citizens with a large amount of wealth and a larger number of people falling into relative poverty. There are three main classes in the United States: upper, middle, and lower class. Social mobility describes a shift from one social class to another. Class traits, also called class markers, are the typical behaviors, customs, and norms that define each class, but have become less definitive in assigning class to a specific individual.",
+          "concepts": [
+            {
+              "id": "e25b1cf2ed59",
+              "term": "class traits",
+              "definition": "the typical behaviors, customs, and norms that define each class (also called class markers)"
+            },
+            {
+              "id": "aee55eeca879",
+              "term": "downward mobility",
+              "definition": "a lowering of one’s social class"
+            },
+            {
+              "id": "62491ef452bf",
+              "term": "intergenerational mobility",
+              "definition": "a difference in social class between different generations of a family"
+            },
+            {
+              "id": "db7ff1dad652",
+              "term": "intragenerational mobility",
+              "definition": "changes in a person's social mobility over the course of their lifetime."
+            },
+            {
+              "id": "5958d65c2599",
+              "term": "social mobility",
+              "definition": "the ability to change positions within a social stratification system"
+            },
+            {
+              "id": "cbbe083ee558",
+              "term": "standard of living",
+              "definition": "the level of wealth available to acquire material goods and comforts to maintain a particular socioeconomic lifestyle"
+            },
+            {
+              "id": "ed0033963a62",
+              "term": "structural mobility",
+              "definition": "a societal change that enables a whole group of people to move up or down the class ladder"
+            },
+            {
+              "id": "7a63272ac126",
+              "term": "upward mobility",
+              "definition": "an increase—or upward shift—in social class"
+            },
+            {
+              "id": "fdc774ff09d0",
+              "term": "relative poverty",
+              "definition": "is not having the means to live the lifestyle of the average person in your country"
+            },
+            {
+              "id": "f44afdff4654",
+              "term": "absolute poverty",
+              "definition": "deprivation so severe that it puts day-to-day survival in jeopardy."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90185",
+          "title": "Global Stratification and Inequality",
+          "objectives": [
+            "Define global stratification",
+            "Describe different sociological models for understanding global stratification",
+            "Explain the ways that studies of global stratification enable social scientists to identify worldwide inequalities"
+          ],
+          "summary": "Global stratification compares the wealth, status, power, and economic stability, of countries and ranks the countries. By comparing income and productivity between nations, researchers can better identify global financial and econommic leaders as well as inequalities within and among nations.",
+          "concepts": [
+            {
+              "id": "3832dfc2c799",
+              "term": "global stratification",
+              "definition": "a comparison of the wealth, status, power, and economic stability of countries as a whole"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90186",
+          "title": "Theoretical Perspectives on Social Stratification",
+          "objectives": [
+            "Apply functionalist, conflict theory, and interactionist perspectives on social stratification"
+          ],
+          "summary": "Social stratification can be examined from different sociological perspectives—functionalism, conflict theory, and symbolic interactionism. The functionalist perspective states that systems exist in society for good reasons, such as incentives and rewards for those who demonstrate high skill and complete a high-level of education or training. Conflict theorists observe that stratification promotes inequality, such as different opportunities and success of rich business owners and their lower paid workers. Symbolic interactionists examine stratification from a micro-level perspective. They observe how social standing affects people’s everyday interactions and how the concept of “social class” is constructed and maintained through everyday interactions.",
+          "concepts": [
+            {
+              "id": "1a70447899fb",
+              "term": "conspicuous consumption",
+              "definition": "the act of buying and using products to make a statement about one’s social standing"
+            },
+            {
+              "id": "ad95c385df95",
+              "term": "Davis-Moore thesis",
+              "definition": "a thesis that argues some social stratification is a social necessity and is functional"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8f2d28b203fa",
+      "title": "Global Inequality",
+      "sections": [
+        {
+          "id": "m90188",
+          "title": "Global Stratification and Classification",
+          "objectives": [
+            "Describe global stratification",
+            "Differentiate the development history of various classification systems",
+            "Use terminology from Wallerstein’s world systems approach",
+            "Explain the World Bank’s classification of economies"
+          ],
+          "excerpt": "Just as the United States' wealth is increasingly concentrated among its richest citizens, global inequality concentrates resources within certain nations and among certain people.",
+          "concepts": [
+            {
+              "id": "6aa909c9a080",
+              "term": "capital flight",
+              "definition": "the movement (flight) of capital from one nation to another, via jobs and resources"
+            },
+            {
+              "id": "b4a87222eeaf",
+              "term": "core nations",
+              "definition": "dominant capitalist countries"
+            },
+            {
+              "id": "1918262bdc72",
+              "term": "debt accumulation",
+              "definition": "the buildup of external debt, wherein countries borrow money from other nations to fund their expansion or growth goals"
+            },
+            {
+              "id": "12d10f96d6cc",
+              "term": "deindustrialization",
+              "definition": "the loss of industrial production, usually to peripheral and semi-peripheral nations where the costs are lower"
+            },
+            {
+              "id": "0361dfc30a39",
+              "term": "first world",
+              "definition": "a term from the Cold War era that is used to describe industrialized capitalist democracies"
+            },
+            {
+              "id": "d68ddeab0fa8",
+              "term": "fourth world",
+              "definition": "a term that describes stigmatized minority groups who have no voice or representation on the world stage"
+            },
+            {
+              "id": "8cfc0be769a5",
+              "term": "GINI coefficient",
+              "definition": "a measure of income inequality within a country; can be used to compare one country’s inequality to another's"
+            },
+            {
+              "id": "23bd28798542",
+              "term": "global inequality",
+              "definition": "the concentration of resources in core nations and in the hands of a wealthy minority"
+            },
+            {
+              "id": "c8321a878e96",
+              "term": "global feminization of poverty",
+              "definition": "a pattern that occurs when women bear a disproportionate percentage of the burden of poverty"
+            },
+            {
+              "id": "3832dfc2c799",
+              "term": "global stratification",
+              "definition": "the unequal distribution of resources between countries"
+            },
+            {
+              "id": "6b41870846b8",
+              "term": "gross national income (GNI)",
+              "definition": "the income of a nation calculated based on goods and services produced, plus income earned by citizens and corporations headquartered in that country"
+            },
+            {
+              "id": "778fdf0c8d1f",
+              "term": "peripheral nations",
+              "definition": "nations on the fringes of the global economy, dominated by core nations, with very little industrialization"
+            },
+            {
+              "id": "82e2890f14a6",
+              "term": "second world",
+              "definition": "a term from the Cold War era that describes nations with moderate economies and standards of living"
+            },
+            {
+              "id": "63e58b8eb8a9",
+              "term": "semi-peripheral nations",
+              "definition": "in-between nations, not powerful enough to dictate policy but acting as a major source of raw materials and an expanding middle class marketplace"
+            },
+            {
+              "id": "94108b8169c7",
+              "term": "third world",
+              "definition": "a term from the Cold War era that refers to poor, unindustrialized countries"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90189",
+          "title": "Global Wealth and Poverty",
+          "objectives": [
+            "Differentiate relative, extreme, and subjective poverty",
+            "Describe the economic situation of some of the world’s most impoverished areas",
+            "Explain the cyclical impact of the consequences of poverty"
+          ],
+          "summary": "When looking at the world’s poor, we first have to define the difference between relative poverty, absolute poverty, and subjective poverty. While those in relative poverty might not have enough to live at their country’s standard of living, those in absolute poverty do not have, or barely have, basic necessities such as food. Subjective poverty has more to do with one’s perception of one’s situation. North America and Europe are home to fewer of the world’s poor than Africa, which has most poor countries, or Asia, which has the most people living in poverty. Poverty has numerous negative consequences, from increased crime rates to a detrimental impact on physical and mental health.",
+          "concepts": [
+            {
+              "id": "a271482caad0",
+              "term": "extreme poverty",
+              "definition": "the state where one is barely able, or unable, to afford basic necessities"
+            },
+            {
+              "id": "f53ce9c38927",
+              "term": "chattel slavery",
+              "definition": "a form of slavery in which one person owns another"
+            },
+            {
+              "id": "8677e73b2663",
+              "term": "debt bondage",
+              "definition": "the act of people pledging themselves as servants in exchange for money for passage, and are subsequently paid too little to regain their freedom"
+            },
+            {
+              "id": "fdc774ff09d0",
+              "term": "relative poverty",
+              "definition": "the state of poverty where one is unable to live the lifestyle of the average person in the country"
+            },
+            {
+              "id": "a1a9a8799bcb",
+              "term": "subjective poverty",
+              "definition": "a state of poverty composed of many dimensions, subjectively present when one’s actual income does not meet one’s expectations"
+            },
+            {
+              "id": "b60367419311",
+              "term": "underground economy",
+              "definition": "an unregulated economy of labor and goods that operates outside of governance, regulatory systems, or human protections"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90190",
+          "title": "Theoretical Perspectives on Global Stratification",
+          "objectives": [
+            "Describe the modernization and dependency theory perspectives on global stratification"
+          ],
+          "summary": "Modernization theory and dependency theory are two of the most common lenses sociologists use when looking at the issues of global inequality. Modernization theory posits that countries go through evolutionary stages and that industrialization and improved technology are the keys to forward movement. Dependency theory, on the other hand, sees modernization theory as Eurocentric and patronizing. With this theory, global inequality is the result of core nations creating a cycle of dependence by exploiting resources and labor in peripheral and semi-peripheral countries.",
+          "concepts": [
+            {
+              "id": "fd209fe05e8b",
+              "term": "dependency theory",
+              "definition": "a theory which states that global inequity is due to the exploitation of peripheral and semi-peripheral nations by core nations"
+            },
+            {
+              "id": "a5a3f095c537",
+              "term": "modernization theory",
+              "definition": "a theory that low-income countries can improve their global economic standing by industrialization of infrastructure and a shift in cultural attitudes towards work"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a8272d9aeca3",
+      "title": "Race and Ethnicity",
+      "sections": [
+        {
+          "id": "m90192",
+          "title": "Racial, Ethnic, and Minority Groups",
+          "objectives": [
+            "Understand the difference between race and ethnicity",
+            "Define a majority group (dominant group)",
+            "Define a minority group (subordinate group)"
+          ],
+          "summary": "Race is fundamentally a social construct. Ethnicity is a term that describes shared culture and national origin. Minority groups are defined by their lack of power.",
+          "concepts": [
+            {
+              "id": "846319811603",
+              "term": "dominant group",
+              "definition": "a group of people who have more power in a society than any of the subordinate groups"
+            },
+            {
+              "id": "78d733c8223c",
+              "term": "ethnicity",
+              "definition": "shared culture, which may include heritage, language, religion, and more"
+            },
+            {
+              "id": "e810c2a077d1",
+              "term": "minority group",
+              "definition": "any group of people who are singled out from the others for differential and unequal treatment"
+            },
+            {
+              "id": "c0be406cbc63",
+              "term": "scapegoat theory",
+              "definition": "a theory that suggests that the dominant group will displace its unfocused aggression onto a subordinate group"
+            },
+            {
+              "id": "2e6dc9eaaa94",
+              "term": "social construction of race",
+              "definition": "the school of thought that race is not biologically identifiable"
+            },
+            {
+              "id": "69500d77cfca",
+              "term": "subordinate group",
+              "definition": "a group of people who have less power than the dominant group"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90193",
+          "title": "Theoretical Perspectives on Race and Ethnicity",
+          "objectives": [
+            "Describe how major sociological perspectives view race and ethnicity",
+            "Identify examples of culture of prejudice"
+          ],
+          "summary": "Functionalist views of race study the role dominant and subordinate groups play to create a stable social structure. Conflict theorists examine power disparities and struggles between various racial and ethnic groups. Interactionists see race and ethnicity as important sources of individual identity and social symbolism. The concept of culture of prejudice recognizes that all people are subject to stereotypes that are ingrained in their culture.",
+          "concepts": [
+            {
+              "id": "f3e9eedac71e",
+              "term": "colorism",
+              "definition": "the belief that one type of skin tone is superior or inferior to another within a racial group"
+            },
+            {
+              "id": "e93ced725763",
+              "term": "discrimination",
+              "definition": "prejudiced action against a group of people"
+            },
+            {
+              "id": "14a62b33decf",
+              "term": "prejudice",
+              "definition": "biased thought based on flawed assumptions about a group of people"
+            },
+            {
+              "id": "ba17dc0d5c85",
+              "term": "racial steering",
+              "definition": "the act of real estate agents directing prospective homeowners toward or away from certain neighborhoods based on their race"
+            },
+            {
+              "id": "3d476abc838e",
+              "term": "racism",
+              "definition": "a set of attitudes, beliefs, and practices that are used to justify the belief that one racial category is somehow superior or inferior to others"
+            },
+            {
+              "id": "3fb56e37e3bb",
+              "term": "redlining",
+              "definition": "the practice of routinely refusing mortgages for households and business located in predominately minority communities"
+            },
+            {
+              "id": "9e0cf61beddd",
+              "term": "sedimentation of racial inequality",
+              "definition": "the intergenerational impact of de facto and de jure racism that limits the abilities of Black people to accumulate wealth"
+            },
+            {
+              "id": "db11a3c90857",
+              "term": "stereotypes",
+              "definition": "oversimplified ideas about groups of people"
+            },
+            {
+              "id": "e73ef8f20165",
+              "term": "systemic racism",
+              "definition": "racism embedded in social institutions; also referred to as institutional racism and structural racism"
+            },
+            {
+              "id": "861d023bf926",
+              "term": "White privilege",
+              "definition": "the societal privilege that benefits White people, or those perceived to be White, over non-White people in some societies, including the United States"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90194",
+          "title": "Prejudice, Discrimination, and Racism",
+          "objectives": [
+            "Explain the difference between stereotypes, prejudice, discrimination, and racism",
+            "Identify different types of discrimination",
+            "View racial tension through a sociological lens"
+          ],
+          "summary": "Stereotypes are oversimplified ideas about groups of people. Prejudice refers to thoughts and feelings, while discrimination refers to actions. Racism is both prejudice and discrimination due to the belief that one race is inherently superior or inferior to other races. Antiracists fight against the systems of racism by employing antiracist policies and practices in institutions and communities.",
+          "concepts": [
+            {
+              "id": "c22460190023",
+              "term": "culture of prejudice",
+              "definition": "the theory that prejudice is embedded in our culture"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90195",
+          "title": "Intergroup Relationships",
+          "objectives": [
+            "Explain different intergroup relations in terms of their relative levels of tolerance",
+            "Give historical and/or contemporary examples of each type of intergroup relation"
+          ],
+          "summary": "Intergroup relations range from a tolerant approach of pluralism to intolerance as severe as genocide. In pluralism, groups retain their own identity. In assimilation, groups conform to the identity of the dominant group. In amalgamation, groups combine to form a new group identity.",
+          "concepts": [
+            {
+              "id": "23d3206b5622",
+              "term": "amalgamation",
+              "definition": "the process by which a minority group and a majority group combine to form a new group"
+            },
+            {
+              "id": "c0b65fab1c90",
+              "term": "antiracist",
+              "definition": "a person who opposes racism and acts for racial justice"
+            },
+            {
+              "id": "2312b01419b0",
+              "term": "assimilation",
+              "definition": "the process by which a minority individual or group takes on the characteristics of the dominant culture"
+            },
+            {
+              "id": "359647569b38",
+              "term": "expulsion",
+              "definition": "the act of a dominant group forcing a subordinate group to leave a certain area or even the country"
+            },
+            {
+              "id": "a1c1a3b70c88",
+              "term": "genocide",
+              "definition": "the deliberate annihilation of a targeted (usually subordinate) group"
+            },
+            {
+              "id": "7583caea0c43",
+              "term": "pluralism",
+              "definition": "the ideal of the United States as a “salad bowl:” a mixture of different cultures where each culture retains its own identity and yet adds to the “flavor” of the whole"
+            },
+            {
+              "id": "c9299285d6a4",
+              "term": "segregation",
+              "definition": "the physical separation of two groups, particularly in residence, but also in workplace and social functions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90196",
+          "title": "Race and Ethnicity in the United States",
+          "objectives": [
+            "Compare and contrast the different experiences of various ethnic groups in the United States",
+            "Apply theories of intergroup relations, race, and ethnicity to different subordinate groups"
+          ],
+          "summary": "The history of the U.S. people contains an infinite variety of experiences that sociologist understand follow patterns. From the indigenous people who first inhabited these lands to the waves of immigrants over the past 500 years, migration is an experience with many shared characteristics. Most groups have experienced various degrees of prejudice and discrimination as they have gone through the process of assimilation.",
+          "concepts": [
+            {
+              "id": "de65c0d2c3f5",
+              "term": "model minority",
+              "definition": "the stereotype applied to a minority group that is seen as reaching higher educational, professional, and socioeconomic levels without protest against the majority establishment"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "12702224fe0f",
+      "title": "Aging and the Elderly",
+      "sections": [
+        {
+          "id": "m90202",
+          "title": "Who Are the Elderly? Aging in Society",
+          "objectives": [
+            "Differentiate between the major senior age groups (young-old, middle-old, and old-old)",
+            "Describe the “graying of the United States” as the population experiences increased life expectancies",
+            "Examine aging as a global issue"
+          ],
+          "summary": "The social study of aging uses population data and cohorts to predict social concerns related to aging populations. In the United States, the population is increasingly older (called “the graying of the United States”), especially due to the baby Boomer segment. Global studies on aging reveal a difference in life expectancy between core and peripheral nations as well as a discrepancy in nations’ preparedness for the challenges of increasing elderly populations.",
+          "concepts": [
+            {
+              "id": "ca14854344f0",
+              "term": "baby Boomers",
+              "definition": "people in the United States born between approximately 1946 and 1964"
+            },
+            {
+              "id": "c64e079677b4",
+              "term": "centenarians",
+              "definition": "people 100 years old or older"
+            },
+            {
+              "id": "16accdf4ccc0",
+              "term": "cohort",
+              "definition": "a group of people who share a statistical or demographic trait"
+            },
+            {
+              "id": "89cf5c8d2a3e",
+              "term": "dependency ratio",
+              "definition": "the number of nonproductive citizens (young, disabled, elderly) to productive working citizens"
+            },
+            {
+              "id": "57315a8c510a",
+              "term": "filial piety",
+              "definition": "deference and respect to one’s parents and ancestors in all things"
+            },
+            {
+              "id": "a4574947fc53",
+              "term": "gerontology",
+              "definition": "a field of science that seeks to understand the process of aging and the challenges encountered as seniors grow older"
+            },
+            {
+              "id": "5a1bef18cd19",
+              "term": "life expectancy",
+              "definition": "the number of years a newborn is expected to live"
+            },
+            {
+              "id": "6a2c8321c0fc",
+              "term": "social gerontology",
+              "definition": "a specialized field of gerontology that examines the social (and sociological) aspects of aging"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90203",
+          "title": "The Process of Aging",
+          "objectives": [
+            "Explain the biological, social, and psychological changes that occur in aging",
+            "Describe the birth of the field of geriatrics",
+            "Examine attitudes toward death and dying and how they affect the elderly",
+            "Name the five stages of grief developed by Dr. Elisabeth Kübler-Ross"
+          ],
+          "summary": "Old age affects every aspect of human life: biological, social, and psychological. Although medical technology has lengthened life expectancies, it cannot eradicate aging and death. Cultural attitudes shape the way our society views old age and dying, but these attitudes shift and evolve over time.",
+          "concepts": [
+            {
+              "id": "536d65a07b5d",
+              "term": "geriatrics",
+              "definition": "a medical specialty focusing on the elderly"
+            },
+            {
+              "id": "63145a8fb4f0",
+              "term": "grief",
+              "definition": "a psychological, emotional, and social response to the feelings of loss that accompanies death or a similar event"
+            },
+            {
+              "id": "685426b17b18",
+              "term": "hospice",
+              "definition": "healthcare that treats terminally ill people by providing comfort during the dying process"
+            },
+            {
+              "id": "121552335d36",
+              "term": "life course",
+              "definition": "the period from birth to death, including a sequence of predictable life events"
+            },
+            {
+              "id": "ed7236929da9",
+              "term": "primary aging",
+              "definition": "biological factors such as molecular and cellular changes"
+            },
+            {
+              "id": "d77e20fc6387",
+              "term": "secondary aging",
+              "definition": "aging that occurs due to controllable factors like exercise and diet"
+            },
+            {
+              "id": "e99a7f22968c",
+              "term": "thanatology",
+              "definition": "the systematic study of death and dying"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90204",
+          "title": "Challenges Facing the Elderly",
+          "objectives": [
+            "Interpret the historical and current trends of poverty among elderly populations",
+            "Recognize ageist thinking and ageist attitudes in individuals and institutions"
+          ],
+          "excerpt": "Aging comes with many challenges. The loss of independence is one potential part of the process, as are diminished physical ability and age discrimination. The term senescence refers to the aging process, including biological, emotional, intellectual, social, and spiritual changes. This section discusses some of the challenges we encounter during this process.",
+          "concepts": [
+            {
+              "id": "192a6db17489",
+              "term": "ageism",
+              "definition": "discrimination based on age"
+            },
+            {
+              "id": "dba65f300b1d",
+              "term": "gerontocracy",
+              "definition": "a type of social structure wherein the power is held by a society’s oldest members"
+            },
+            {
+              "id": "34bd1377922c",
+              "term": "senescence",
+              "definition": "the aging process, including biological, intellectual, emotional, social, and spiritual changes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90205",
+          "title": "Theoretical Perspectives on Aging",
+          "objectives": [
+            "Compare and contrast sociological theoretical perspectives on aging"
+          ],
+          "summary": "The three major sociological perspectives inform the theories of aging. Theories in the functionalist perspective focus on the role of elders in terms of the functioning of society as a whole. Theories in the conflict perspective concentrate on how elders, as a group, are at odds with other groups in society. And theories in the symbolic interactionist perspective focus on how elders’ identities are created through their interactions.",
+          "concepts": [
+            {
+              "id": "a4c28cd257c7",
+              "term": "activity theory",
+              "definition": "a theory which suggests that for individuals to enjoy old age and feel satisfied, they must maintain activities and find a replacement for the statuses and associated roles they have left behind as they aged"
+            },
+            {
+              "id": "6a7f30f1a269",
+              "term": "age stratification theory",
+              "definition": "a theory which states that members of society are stratified by age, just as they are stratified by race, class, and gender"
+            },
+            {
+              "id": "f44e5054dec1",
+              "term": "continuity theory",
+              "definition": "a theory which states that the elderly make specific choices to maintain consistency in internal (personality structure, beliefs) and external structures (relationships), remaining active and involved throughout their elder years"
+            },
+            {
+              "id": "022c65f4669d",
+              "term": "disengagement theory",
+              "definition": "a theory which suggests that withdrawing from society and social relationships is a natural part of growing old"
+            },
+            {
+              "id": "9a5b1e9c72db",
+              "term": "exchange theory",
+              "definition": "a theory which suggests that we experience an increased dependence as we age and must increasingly submit to the will of others, because we have fewer ways of compelling others to submit to us"
+            },
+            {
+              "id": "5342eaf85233",
+              "term": "gerotranscendence",
+              "definition": "the idea that as people age, they transcend limited views of life they held in earlier times"
+            },
+            {
+              "id": "a5a3f095c537",
+              "term": "modernization theory",
+              "definition": "a theory which suggests that the primary cause of the elderly losing power and influence in society are the parallel forces of industrialization and modernization"
+            },
+            {
+              "id": "892f747f89d2",
+              "term": "selective optimization with compensation theory",
+              "definition": "a theory based on the idea that successful personal development throughout the life course and subsequent mastery of the challenges associated with everyday life are based on the components of selection, optimization, and compensation"
+            },
+            {
+              "id": "e1ae06ad8f14",
+              "term": "subculture of aging theory",
+              "definition": "a theory that focuses on the shared community created by the elderly when they are excluded (due to age), voluntarily or involuntarily, from participating in other groups"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "20a195ed60d0",
+      "title": "Relationships, Marriage, and Family",
+      "sections": [
+        {
+          "id": "m90207",
+          "title": "What Is Marriage? What Is a Family?",
+          "objectives": [
+            "Describe society’s current understanding of family",
+            "Recognize changes in marriage and family patterns",
+            "Differentiate between lines of descent and residence"
+          ],
+          "summary": "Sociologists view marriage and families as societal institutions that help create the basic unit of social structure. Both marriage and a family may be defined differently—and practiced differently—in cultures across the world. Families and marriages, like other institutions, adapt to social change.",
+          "concepts": [
+            {
+              "id": "2e4ca30a8a9b",
+              "term": "ambilineal",
+              "definition": "a type of unilateral descent that follows either the father’s or the mother’s side exclusively"
+            },
+            {
+              "id": "3eff750276c4",
+              "term": "bilateral descent",
+              "definition": "the tracing of kinship through both parents’ ancestral lines"
+            },
+            {
+              "id": "5f1bcf2ec640",
+              "term": "bigamy",
+              "definition": "the act of entering into marriage while still married to another person"
+            },
+            {
+              "id": "1f2b8ea6862d",
+              "term": "cohabitation",
+              "definition": "the act of a couple sharing a residence while they are not married"
+            },
+            {
+              "id": "d34a569ab7aa",
+              "term": "family",
+              "definition": "socially recognized groups of individuals who may be joined by blood, marriage, or adoption and who form an emotional connection and an economic unit of society"
+            },
+            {
+              "id": "cf3bd7fe678c",
+              "term": "family life course",
+              "definition": "a sociological model of family that sees the progression of events as fluid rather than as occurring in strict stages"
+            },
+            {
+              "id": "93b7f4492074",
+              "term": "family life cycle",
+              "definition": "a set of predictable steps and patterns families experience over time"
+            },
+            {
+              "id": "b61de0f65978",
+              "term": "family of orientation",
+              "definition": "the family into which one is born"
+            },
+            {
+              "id": "48986447f20b",
+              "term": "family of procreation",
+              "definition": "a family that is formed through marriage"
+            },
+            {
+              "id": "517d44570506",
+              "term": "kinship",
+              "definition": "a person’s traceable ancestry (by blood, marriage, and/or adoption)"
+            },
+            {
+              "id": "1d3867561902",
+              "term": "matrilineal descent",
+              "definition": "a type of unilateral descent that follows the mother’s side only"
+            },
+            {
+              "id": "4e7bb507d926",
+              "term": "matrilocal residence",
+              "definition": "a system in which it is customary for a husband to live with the his wife’s family"
+            },
+            {
+              "id": "553dfe43f10b",
+              "term": "monogamy",
+              "definition": "the act of being married to only one person at a time"
+            },
+            {
+              "id": "c68e1e00fd77",
+              "term": "patrilineal descent",
+              "definition": "a type of unilateral descent that follows the father’s line only"
+            },
+            {
+              "id": "6bb58d39bd02",
+              "term": "patrilocal residence",
+              "definition": "a system in which it is customary for the a wife to live with (or near) her husband’s family"
+            },
+            {
+              "id": "3be199d77266",
+              "term": "polygamy",
+              "definition": "the state of being committed or married to more than one person at a time"
+            },
+            {
+              "id": "5b181c8ad795",
+              "term": "unilateral descent",
+              "definition": "the tracing of kinship through one parent only."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90208",
+          "title": "Variations in Family Life",
+          "objectives": [
+            "Recognize variations in family life",
+            "Discuss the social impact of changing family structures"
+          ],
+          "excerpt": "The combination of husband, wife, and children that 99.8 percent of people in the United States believe constitutes a family is not representative of 99.8 percent of U.S. families. According to 2010 census data, only 66 percent of children under seventeen years old live in a household with two married parents. This is a decrease from 77 percent in 1980 (U.S. Census 2011). This two-parent family structure is known as a nuclear family, referring to married parents and children as the nucleus, or core, of the group. Recent years have seen a rise in variations of the nuclear family with the parents not being married. Three percent of children live with two cohabiting parents (U.S. Census 2011).",
+          "concepts": [
+            {
+              "id": "0a005ad0b4e7",
+              "term": "extended family",
+              "definition": "a household that includes at least one parent and child as well as other relatives like grandparents, aunts, uncles, and cousins"
+            },
+            {
+              "id": "3037e4815021",
+              "term": "nuclear family",
+              "definition": "two parents (traditionally a married husband and wife) and children living in the same household"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90209",
+          "title": "Challenges Families Face",
+          "objectives": [
+            "Describe the social and interpersonal impact of divorce"
+          ],
+          "excerpt": "Divorce, while fairly common and accepted in modern U.S. society, was once a word that would only be whispered and was accompanied by gestures of disapproval. In 1960, divorce was generally uncommon, affecting only 9.1 out of every 1,000 married persons. That number more than doubled (to 20.3) by 1975 and peaked in 1980 at 22.6. Over the last quarter century, divorce rates have dropped steadily and are now similar to those in 1970 (Wang 2020). The dramatic increase in divorce rates after the 1960s has been associated with the liberalization of divorce laws, as well as the shift in societal makeup due to women increasingly entering the workforce (Michael 1978). The decrease in divorce rates can be attributed to three probable factors: First, an increase in the age at which people get married, and second, an increased level of education among those who marry—both of which have been found to promote greater marital stability. The third factor is that the marriage rate itself is going down, and with it the divorce rate. In 2019, there were 16.3 new marriages for every 1,000 women age 15 and over in the United States, down from 17.6 in 2009 (Anderson 2020).",
+          "concepts": [
+            {
+              "id": "4ef1b922fdee",
+              "term": "shaken-baby syndrome",
+              "definition": "a group of medical symptoms such as brain swelling and retinal hemorrhage resulting from forcefully shaking or impacting an infant’s head"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f8a52d21e659",
+      "title": "Religion",
+      "sections": [
+        {
+          "id": "m90211",
+          "title": "The Sociological Approach to Religion",
+          "objectives": [
+            "Discuss the historical view of religion from a sociological perspective",
+            "Describe how the major sociological paradigms view religion"
+          ],
+          "summary": "Religion describes the beliefs, values, and practices related to sacred or spiritual concerns. Social theorist Émile Durkheim defined religion as a “unified system of beliefs and practices relative to sacred things” (1915). Max Weber believed religion could be a force for social change. Karl Marx viewed religion as a tool used by capitalist societies to perpetuate inequality. Religion is a social institution, because it includes beliefs and practices that serve the needs of society. Religion is also an example of a cultural universal, because it is found in all societies in one form or another. Functionalism, conflict theory, and interactionism all provide valuable ways for sociologists to understand religion.",
+          "concepts": [
+            {
+              "id": "fa669438a796",
+              "term": "religious experience",
+              "definition": "the conviction or sensation that one is connected to “the divine”"
+            },
+            {
+              "id": "468cbb710aa2",
+              "term": "religious beliefs",
+              "definition": "specific ideas that members of a particular faith hold to be true"
+            },
+            {
+              "id": "9945bf2ef795",
+              "term": "religious rituals",
+              "definition": "behaviors or practices that are either required for or expected of the members of a particular group"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90212",
+          "title": "World Religions",
+          "objectives": [
+            "Explain the differences between various types of religious organizations",
+            "Classify religion, like animism, polytheism, monotheism, and atheism",
+            "Describe several major world religions"
+          ],
+          "summary": "Sociological terms for different kinds of religious organizations are, in order of decreasing influence in society, ecclesia, denomination, sect, and cult. Religions can be categorized according to what or whom its followers worship. Some of the major, and oldest, of the world’s religions and related philosophies include Hinduism, Buddhism, Confucianism, Taoism, Judaism, Islam, and Christianity. In the United States, the most widespread religions are Christianity, Judaism, and Islam.",
+          "concepts": [
+            {
+              "id": "de1339712445",
+              "term": "animism",
+              "definition": "the religion that believes in the divinity of nonhuman beings, like animals, plants, and objects of the natural world"
+            },
+            {
+              "id": "b8613ef30411",
+              "term": "atheism",
+              "definition": "the belief in no deities"
+            },
+            {
+              "id": "ed8ea6e398c0",
+              "term": "cults",
+              "definition": "religious groups that are small, secretive, and highly controlling of members and have a charismatic leader"
+            },
+            {
+              "id": "9e433280b931",
+              "term": "denomination",
+              "definition": "a large, mainstream religion that is not sponsored by the state"
+            },
+            {
+              "id": "869eedd9e594",
+              "term": "ecclesia",
+              "definition": "a religion that is considered the state religion"
+            },
+            {
+              "id": "1511abb407c4",
+              "term": "established sects",
+              "definition": "sects that last but do not become denominations"
+            },
+            {
+              "id": "1acf5fe3798a",
+              "term": "monotheism",
+              "definition": "a religion based on belief in a single deity"
+            },
+            {
+              "id": "8596ed2f7c29",
+              "term": "polytheism",
+              "definition": "a religion based on belief in multiple deities"
+            },
+            {
+              "id": "f58329919f03",
+              "term": "sect",
+              "definition": "a small, new offshoot of a denomination"
+            },
+            {
+              "id": "6e0777f5111e",
+              "term": "totemism",
+              "definition": "the belief in a divine connection between humans and other natural beings"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90213",
+          "title": "Religion in the United States",
+          "objectives": [
+            "Give examples of religion as an agent of social change",
+            "Describe current U.S. trends including megachurches, stances on LGBTQ rights, and religious identification."
+          ],
+          "summary": "Liberation theology combines Christian principles with political activism to address social injustice, discrimination, and poverty. Megachurches are those with a membership of more than 2,000 regular attendees, and they are a vibrant, growing and highly influential segment of U.S. religious life. While the numbers of people who identify as having no religious affiliation is rising in the United States, individual motivations and ways of identifying may vary significantly.",
+          "concepts": [
+            {
+              "id": "f14f20ef670c",
+              "term": "liberation theology",
+              "definition": "the use of a church to promote social change via the political arena"
+            },
+            {
+              "id": "1214a85b71ea",
+              "term": "megachurch",
+              "definition": "a Christian church that has a very large congregation averaging more than 2,000 people who attend regular weekly services"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "512ab3c6b986",
+      "title": "Education",
+      "sections": [
+        {
+          "id": "m90215",
+          "title": "Education around the World",
+          "objectives": [
+            "Identify differences in educational resources around the world",
+            "Describe the concept of universal access to education"
+          ],
+          "summary": "Educational systems around the world have many differences, though the same factors—including resources and money—affect every educational system. Educational distribution is a major issue in many nations, including in the United States, where the amount of money spent per student varies greatly by state. Education happens through both formal and informal systems; both foster cultural transmission. Universal access to education is a worldwide concern.",
+          "concepts": [
+            {
+              "id": "00163733e20a",
+              "term": "cultural transmission",
+              "definition": "the way people come to learn the values, beliefs, and social norms of their culture"
+            },
+            {
+              "id": "68bf0109c6f8",
+              "term": "education",
+              "definition": "a social institution through which a society’s children are taught basic academic knowledge, learning skills, and cultural norms"
+            },
+            {
+              "id": "1141822df6f6",
+              "term": "formal education",
+              "definition": "the learning of academic facts and concepts"
+            },
+            {
+              "id": "3f9dbffd499d",
+              "term": "informal education",
+              "definition": "education that involves learning about cultural values, norms, and expected behaviors through participation in a society"
+            },
+            {
+              "id": "3017627cdf57",
+              "term": "universal access",
+              "definition": "the equal ability of all people to participate in an education system"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90216",
+          "title": "Theoretical Perspectives on Education",
+          "objectives": [
+            "Define manifest and latent functions of education",
+            "Explain and discuss how functionalism, conflict theory, feminism, and interactionism view issues of education"
+          ],
+          "summary": "The major sociological theories offer insight into how we understand education. Functionalists view education as an important social institution that contributes both manifest and latent functions. Functionalists see education as serving the needs of society by preparing students for later roles, or functions, in society. Conflict theorists see schools as a means for perpetuating class, racial-ethnic, and gender inequalities. In the same vein, feminist theory focuses specifically on the mechanisms and roots of gender inequality in education. The theory of symbolic interactionism focuses on education as a means for labeling individuals.",
+          "concepts": [
+            {
+              "id": "ea2aa178f143",
+              "term": "credentialism",
+              "definition": "the emphasis on certificates or degrees to show that a person has a certain skill, has attained a certain level of education, or has met certain job qualifications"
+            },
+            {
+              "id": "3b28f3c00134",
+              "term": "cultural capital",
+              "definition": "cultural knowledge that serves (metaphorically) as currency to help one navigate a culture"
+            },
+            {
+              "id": "574cdfd695fa",
+              "term": "grade inflation",
+              "definition": "the idea that the achievement level associated with an A today is notably lower than the achievement level associated with A-level work a few decades ago"
+            },
+            {
+              "id": "5a1440db9cfa",
+              "term": "hidden curriculum",
+              "definition": "the type of nonacademic knowledge that people learn through informal learning and cultural transmission"
+            },
+            {
+              "id": "95734ad2185e",
+              "term": "social placement",
+              "definition": "the use of education to improve one’s social standing"
+            },
+            {
+              "id": "df7e865c6f57",
+              "term": "sorting",
+              "definition": "classifying students based on academic merit or potential"
+            },
+            {
+              "id": "5a95db2aa8e5",
+              "term": "tracking",
+              "definition": "a formalized sorting system that places students on “tracks” (advanced, low achievers) that perpetuate inequalities"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90217",
+          "title": "Issues in Education",
+          "objectives": [
+            "Identify historical and contemporary issues in education",
+            "Discuss the impacts of educational equality efforts",
+            "Explain important United States government actions and programs in education"
+          ],
+          "summary": "As schools continue to fill many roles in the lives of students, challenges arise. Historical issues include the racial desegregation of schools, marked by the 1954 Brown v. Board of Education of Topeka ruling. In today’s diverse educational landscape, socioeconomic status and diversity remain at the heart of issues in education. Students with disabilities have improved outcomes compared to previous decades, but issues with identifying and serving varied needs remain. Other educational issues that impact society include school choice and standardized testing.",
+          "concepts": [
+            {
+              "id": "d68265c9f57a",
+              "term": "Head Start program",
+              "definition": "a federal program that provides academically focused preschool to students of low socioeconomic status"
+            },
+            {
+              "id": "a4edb3482ad2",
+              "term": "No Child Left Behind Act",
+              "definition": "an act that requires states to test students in prescribed grades, with the results of those tests determining eligibility to receive federal funding"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "df9b1a85f020",
+      "title": "Government and Politics",
+      "sections": [
+        {
+          "id": "m90219",
+          "title": "Power and Authority",
+          "objectives": [
+            "Define and differentiate between power and authority",
+            "Identify and describe the three types of authority"
+          ],
+          "summary": "Sociologists examine government and politics in terms of their impact on individuals and larger social systems. Power is an entity or individual’s ability to control or direct others, while authority is influence that is predicated on perceived legitimacy. Max Weber studied power and authority, differentiating between the two concepts and formulating a system for classifying types of authority.",
+          "concepts": [
+            {
+              "id": "8f76fd501bb6",
+              "term": "authority",
+              "definition": "power that people accept because it comes from a source that is perceived as legitimate"
+            },
+            {
+              "id": "a7a48ac6db45",
+              "term": "charismatic authority",
+              "definition": "power legitimized on the basis of a leader’s exceptional personal qualities"
+            },
+            {
+              "id": "54da6632d8bf",
+              "term": "patrimonialism",
+              "definition": "a type of authority wherein military and administrative factions enforce the power of the master"
+            },
+            {
+              "id": "07d715edb696",
+              "term": "power",
+              "definition": "the ability to exercise one’s will over others"
+            },
+            {
+              "id": "82ef28ac0c22",
+              "term": "rational-legal authority",
+              "definition": "power that is legitimized by rules, regulations, and laws"
+            },
+            {
+              "id": "a777a45b2ad3",
+              "term": "traditional authority",
+              "definition": "power legitimized on the basis of long-standing customs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90220",
+          "title": "Forms of Government",
+          "objectives": [
+            "Define common forms of government, such as monarchy, oligarchy, dictatorship, and democracy",
+            "Compare common forms of government and identify real-life examples of each"
+          ],
+          "summary": "Nations are governed by different political systems, including monarchies, oligarchies, dictatorships, and democracies. Generally speaking, citizens of nations wherein power is concentrated in one leader or a small group are more likely to suffer violations of civil liberties and experience economic inequality. Many nations that are today organized around democratic ideals started out as monarchies or dictatorships but have evolved into more egalitarian systems. Democratic ideals, although hard to implement and achieve, promote basic human rights and justice for all citizens.",
+          "concepts": [
+            {
+              "id": "6e2a9aef5250",
+              "term": "absolute monarchies",
+              "definition": "governments wherein a monarch has absolute or unmitigated power"
+            },
+            {
+              "id": "505aea3bcfd1",
+              "term": "anarchy",
+              "definition": "the absence of any organized government"
+            },
+            {
+              "id": "08d7d3f48805",
+              "term": "constitutional monarchies",
+              "definition": "national governments that recognize monarchs but require these figures to abide by the laws of a greater constitution"
+            },
+            {
+              "id": "5138a960e3e1",
+              "term": "democracy",
+              "definition": "a form of government that provides all citizens with an equal voice or vote in determining state policy"
+            },
+            {
+              "id": "3a6e2c2657c0",
+              "term": "dictatorship",
+              "definition": "a form of government in which a single person (or a very small group) wields complete and absolute authority over a government or populace after the dictator rises to power, usually through economic or military might"
+            },
+            {
+              "id": "5e540bc7cbba",
+              "term": "monarchy",
+              "definition": "a form of government in which a single person (a monarch) rules until that individual dies or abdicates the throne"
+            },
+            {
+              "id": "9c12991d38e4",
+              "term": "oligarchy",
+              "definition": "a form of government in which power is held by a small, elite group"
+            },
+            {
+              "id": "72a7e8dbd3be",
+              "term": "representative democracy",
+              "definition": "a government wherein citizens elect officials to represent their interests"
+            },
+            {
+              "id": "e2bb9059e74f",
+              "term": "totalitarian dictatorship",
+              "definition": "an extremely oppressive form of dictatorship in which most aspects of citizens’ lives are controlled by the leader"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90221",
+          "title": "Politics in the United States",
+          "objectives": [
+            "Explain the significance of “one person, one vote” in determining U.S. policy",
+            "Discuss how voter participation affects politics in the United States",
+            "Explore the influence of race, gender, and class issues on the voting process"
+          ],
+          "summary": "The success and validity of U.S. democracy hinges on free, fair elections that are characterized by the support and participation of diverse citizens. In spite of their importance, elections have low participation. In the past, the voice of minority groups was nearly imperceptible in elections, but recent trends have shown increased voter turnout across many minority races and ethnicities. In the past, the creation and sustenance of a fair voting process has necessitated government intervention, particularly on the legislative level. The Reynolds v. Sims case, with its landmark “one person, one vote” ruling, is an excellent example of such action.",
+          "concepts": [
+            {
+              "id": "53deb1660d16",
+              "term": "one person, one vote",
+              "definition": "a concept holding that each person’s vote should be counted equally"
+            },
+            {
+              "id": "1a1d1484d3cb",
+              "term": "politics",
+              "definition": "a means of studying a nation’s or group’s underlying social norms as values as evidenced through its political structure and practices"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90222",
+          "title": "Theoretical Perspectives on Government and Power",
+          "objectives": [
+            "Differentiate the ways that functionalists, conflict theorists, and interactionists view government and politics"
+          ],
+          "summary": "Sociologists use frameworks to gain perspective on data and observations related to the study of power and government. Functionalism suggests that societal power and structure is predicated on cooperation, interdependence, and shared goals or values. Conflict theory, rooted in Marxism, asserts that societal structures are the result of social groups competing for wealth and influence. Symbolic interactionism examines a smaller realm of sociological interest: the individual’s perception of symbols of power and their subsequent reaction to the face-to-face interactions of the political realm.",
+          "concepts": [
+            {
+              "id": "0b7d716e57d5",
+              "term": "power elite",
+              "definition": "a small group of powerful people who control much of a society"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "1c98e15ccfff",
+      "title": "Work and the Economy",
+      "sections": [
+        {
+          "id": "m90223",
+          "title": "Introduction to Work and the Economy",
+          "objectives": [],
+          "concepts": [
+            {
+              "id": "6fda2b8252b6",
+              "term": "economy",
+              "definition": "the social institution through which a society’s resources (goods and services) are managed"
+            },
+            {
+              "id": "b479f6dcfd07",
+              "term": "mechanical solidarity",
+              "definition": "a form of social cohesion that comes from sharing similar work, education, and religion, as might be found in simpler societies"
+            },
+            {
+              "id": "bb1d05c0921c",
+              "term": "organic solidarity",
+              "definition": "a form of social cohesion that arises out of the mutual interdependence created by the specialization of work"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90224",
+          "title": "Economic Systems",
+          "objectives": [
+            "Differentiate types of economic systems and their historical development",
+            "Describe capitalism and socialism both in theory and in practice",
+            "Discuss the ways functionalists, conflict theorists, and symbolic interactionists view the economy and work"
+          ],
+          "summary": "Economy refers to the social institution through which a society’s resources (goods and services) are managed. The Agricultural Revolution led to development of the first economies that were based on trading goods. Mechanization of the manufacturing process led to the Industrial Revolution and gave rise to two major competing economic systems. Under capitalism, private owners invest their capital and that of others to produce goods and services they can sell in an open market. Prices and wages are set by supply and demand and competition. Under socialism, the means of production is commonly owned, and the economy is controlled centrally by government. Several countries’ economies exhibit a mix of both systems. Convergence theory seeks to explain the correlation between a country’s level of development and changes in its economic structure.",
+          "concepts": [
+            {
+              "id": "4be0918c1698",
+              "term": "bartering",
+              "definition": "a process where people exchange one form of goods or services for another"
+            },
+            {
+              "id": "7139ff2290a7",
+              "term": "capitalism",
+              "definition": "an economic system in which there is private ownership (as opposed to state ownership) and where there is an impetus to produce profit, and thereby wealth"
+            },
+            {
+              "id": "e6c9edf26c3c",
+              "term": "career inheritance",
+              "definition": "a practice where children tend to enter the same or similar occupation as their parents"
+            },
+            {
+              "id": "5eef3fdae8d6",
+              "term": "convergence theory",
+              "definition": "a sociological theory to explain how and why societies move toward similarity over time as their economies develop"
+            },
+            {
+              "id": "74fd2e753c4e",
+              "term": "depression",
+              "definition": "a sustained recession across several economic sectors"
+            },
+            {
+              "id": "3b17ed897f38",
+              "term": "market socialism",
+              "definition": "a subtype of socialism that adopts certain traits of capitalism, like allowing limited private ownership or consulting market demand"
+            },
+            {
+              "id": "a088802172b5",
+              "term": "mercantilism",
+              "definition": "an economic policy based on national policies of accumulating silver and gold by controlling markets with colonies and other countries through taxes and customs charges"
+            },
+            {
+              "id": "8d2ac8b58ead",
+              "term": "money",
+              "definition": "an object that a society agrees to assign a value to so it can be exchanged as payment"
+            },
+            {
+              "id": "8dfe056d7dcc",
+              "term": "mutualism",
+              "definition": "a form of socialism under which individuals and cooperative groups exchange products with one another on the basis of mutually satisfactory contracts"
+            },
+            {
+              "id": "c836905751e7",
+              "term": "recession",
+              "definition": "two or more consecutive quarters of economic decline"
+            },
+            {
+              "id": "f4c0f5d75422",
+              "term": "socialism",
+              "definition": "an economic system in which there is government ownership (often referred to as “state run”) of goods and their production, with an impetus to share work and wealth equally among the members of a society"
+            },
+            {
+              "id": "e6d6a23c0091",
+              "term": "subsistence farming",
+              "definition": "farming where farmers grow only enough to feed themselves and their families"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90225",
+          "title": "Globalization and the Economy",
+          "objectives": [
+            "Define globalization and describe its manifestation in modern society",
+            "Discuss the pros and cons of globalization from an economic standpoint"
+          ],
+          "summary": "Globalization refers to the process of integrating governments, cultures, and financial markets through international trade into a single world market. There are benefits and drawbacks to globalization. Often the countries that fare the worst are those that depend on natural resource extraction for their wealth. Many critics fear globalization gives too much power to multinational corporations and that political decisions are influenced by these major financial players.",
+          "concepts": [
+            {
+              "id": "57f891a52e7a",
+              "term": "global assembly lines",
+              "definition": "a practice where products are assembled over the course of several international transactions"
+            },
+            {
+              "id": "c14704d34d07",
+              "term": "global commodity chains",
+              "definition": "internationally integrated economic links that connect workers and corporations for the purpose of manufacture and marketing"
+            },
+            {
+              "id": "e85686ec671f",
+              "term": "xenophobia",
+              "definition": "an illogical fear and even hatred of foreigners and foreign goods"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90226",
+          "title": "Work in the United States",
+          "objectives": [
+            "Describe the current U.S. workforce and the trend of polarization",
+            "Explain how women and immigrants have changed the modern U.S. workforce",
+            "Analyze the basic elements of poverty in the United States today"
+          ],
+          "summary": "The job market in the United States is meant to be a meritocracy that creates social stratifications based on individual achievement. Economic forces, such as outsourcing and automation, are polarizing the workforce, with most job opportunities being either low-level, low-paying manual jobs or high-level, high-paying jobs based on abstract skills. Women's role in the workforce has increased, although women have not yet achieved full equality. Immigrants play an important role in the U.S. labor market. The changing economy has forced more people into poverty even if they are working. Welfare, Social Security, and other social programs exist to protect people from the worst effects of poverty.",
+          "concepts": [
+            {
+              "id": "6d65ed5c7500",
+              "term": "automation",
+              "definition": "workers being replaced by technology"
+            },
+            {
+              "id": "bbab63376fe9",
+              "term": "outsourcing",
+              "definition": "a practice where jobs are contracted to an outside source, often in another country"
+            },
+            {
+              "id": "8d671a110013",
+              "term": "polarization",
+              "definition": "a practice where the differences between low-end and high-end jobs become greater and the number of people in the middle levels decreases"
+            },
+            {
+              "id": "7d4946ab3971",
+              "term": "structural unemployment",
+              "definition": "a societal level of disjuncture between people seeking jobs and the jobs that are available"
+            },
+            {
+              "id": "7c7262c999f3",
+              "term": "underemployment",
+              "definition": "a state in which a person accepts a lower paying, lower status job than his or her education and experience qualifies him or her to perform"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "188f20ff4e5d",
+      "title": "Health and Medicine",
+      "sections": [
+        {
+          "id": "m90228",
+          "title": "The Social Construction of Health",
+          "objectives": [
+            "Define the term medical sociology",
+            "Differentiate between the cultural meaning of illness, the social construction of illness, and the social construction of medical knowledge"
+          ],
+          "summary": "Medical sociology is the systematic study of how humans manage issues of health and illness, disease and disorders, and healthcare for both the sick and the healthy. The social construction of health explains how society shapes and is shaped by medical ideas.",
+          "concepts": [
+            {
+              "id": "d51d5033a713",
+              "term": "contested illnesses",
+              "definition": "illnesses that are questioned or considered questionable by some medical professionals"
+            },
+            {
+              "id": "47088ad51273",
+              "term": "medical sociology",
+              "definition": "the systematic study of how humans manage issues of health and illness, disease and disorders, and healthcare for both the sick and the healthy"
+            },
+            {
+              "id": "f4c9c12ca51d",
+              "term": "stigmatization of illness",
+              "definition": "illnesses that are discriminated against and whose sufferers are looked down upon or even shunned by society"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90229",
+          "title": "Global Health",
+          "objectives": [
+            "Define social epidemiology",
+            "Apply theories of social epidemiology to an understanding of global health issues",
+            "Differentiate high-income and low-income nations"
+          ],
+          "summary": "Social epidemiology is the study of the causes and distribution of diseases. From a global perspective, the health issues of high-income nations tend toward diseases like cancer as well as those that are linked to obesity, like heart disease, diabetes, and musculoskeletal disorders. Low-income nations are more likely to contend with cardiovascular disease, infectious disease, high infant mortality rates, scarce medical personnel, and inadequate water and sanitation systems.",
+          "concepts": [
+            {
+              "id": "c2347c2b936d",
+              "term": "social epidemiology",
+              "definition": "the study of the causes and distribution of diseases"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90230",
+          "title": "Health in the United States",
+          "objectives": [
+            "Apply social epidemiology to health in the United States",
+            "Explain disparities of health based on gender, socioeconomic status, race, and ethnicity",
+            "Summarize mental health and disability issues in the United States",
+            "Explain the terms stigma and medicalization"
+          ],
+          "summary": "Although people in the United States are generally in good health compared to less developed countries, the United States is still facing challenging issues such as a prevalence of obesity and diabetes. Moreover, people in the United States of historically disadvantaged racial groups, ethnicities, socioeconomic status, and gender experience lower levels of healthcare. Mental health and disability are health issues that are significantly impacted by social norms.",
+          "concepts": [
+            {
+              "id": "b7274e11b7eb",
+              "term": "anxiety disorders",
+              "definition": "feelings of worry and fearfulness that last for months at a time"
+            },
+            {
+              "id": "d296add506bb",
+              "term": "disability",
+              "definition": "a reduction in one’s ability to perform everyday tasks; the World Health Organization notes that this is a social limitation"
+            },
+            {
+              "id": "e13af74b412c",
+              "term": "epidemiology",
+              "definition": "the study of the incidence, distribution, and possible control of diseases"
+            },
+            {
+              "id": "eb4f5f6b9bc3",
+              "term": "impairment",
+              "definition": "the physical limitations a less-able person faces"
+            },
+            {
+              "id": "4ad1b3bac844",
+              "term": "medicalization",
+              "definition": "the process by which aspects of life that were considered bad or deviant are redefined as sickness and needing medical attention to remedy"
+            },
+            {
+              "id": "156766df93f5",
+              "term": "mood disorders",
+              "definition": "long-term, debilitating illnesses like depression and bipolar disorder"
+            },
+            {
+              "id": "4d986fa75f96",
+              "term": "morbidity",
+              "definition": "the incidence of disease"
+            },
+            {
+              "id": "2b1833967589",
+              "term": "mortality",
+              "definition": "the number of deaths in a given time or place"
+            },
+            {
+              "id": "2f77eaf3390e",
+              "term": "personality disorders",
+              "definition": "disorders that cause people to behave in ways that are seen as abnormal to society but seem normal to them"
+            },
+            {
+              "id": "301de6ea05ea",
+              "term": "stereotype interchangeability",
+              "definition": "stereotypes that don’t change and that get recycled for application to a new subordinate group"
+            },
+            {
+              "id": "30fb9319bc80",
+              "term": "stigmatization",
+              "definition": "the act of spoiling someone's identity; they are labeled as different, discriminated against, and sometimes even shunned due to an illness or disability"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90231",
+          "title": "Comparative Health and Medicine",
+          "objectives": [
+            "Explain the different types of health care available in the United States",
+            "Compare the health care system of the United States with that of other countries"
+          ],
+          "summary": "There are broad, structural differences among the healthcare systems of different countries. In core nations, those differences include publicly funded healthcare, privately funded healthcare, and combinations of both. In peripheral and semi-peripheral countries, a lack of basic healthcare administration can be the defining feature of the system.",
+          "concepts": [
+            {
+              "id": "d8b799b758a0",
+              "term": "individual mandate",
+              "definition": "a government rule that requires everyone to have insurance coverage or they will have to pay a penalty"
+            },
+            {
+              "id": "443a8844718b",
+              "term": "private healthcare",
+              "definition": "health insurance that a person buys from a private company; private healthcare can either be employer-sponsored or direct-purchase"
+            },
+            {
+              "id": "b84f122e6151",
+              "term": "public healthcare",
+              "definition": "health insurance that is funded or provided by the government"
+            },
+            {
+              "id": "6332c232f964",
+              "term": "socialized medicine",
+              "definition": "when the government owns and runs the entire healthcare system"
+            },
+            {
+              "id": "42327a8e62ed",
+              "term": "underinsured",
+              "definition": "people who spend at least 10 percent of their income on healthcare costs that are not covered by insurance"
+            },
+            {
+              "id": "43cd5e4888ea",
+              "term": "universal healthcare",
+              "definition": "a system that guarantees healthcare coverage for everyone"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90232",
+          "title": "Theoretical Perspectives on Health and Medicine",
+          "objectives": [
+            "Apply functionalist, conflict theorist, and interactionist perspectives to health issues"
+          ],
+          "summary": "While the functionalist perspective looks at how health and illness fit into a fully functioning society, the conflict perspective is concerned with how health and illness fit into the oppositional forces in society. The interactionist perspective is concerned with how social interactions construct ideas of health and illness.",
+          "concepts": [
+            {
+              "id": "b57559d1d19e",
+              "term": "commodification",
+              "definition": "the changing of something not generally thought of as a commodity into something that can be bought and sold in a marketplace"
+            },
+            {
+              "id": "6463cffd16b1",
+              "term": "demedicalization",
+              "definition": "the social process that normalizes “sick” behavior"
+            },
+            {
+              "id": "b8c123c974d6",
+              "term": "legitimation",
+              "definition": "the act of a physician certifying that an illness is genuine"
+            },
+            {
+              "id": "45f372524848",
+              "term": "medicalization of deviance",
+              "definition": "the process that changes “bad” behavior into “sick” behavior"
+            },
+            {
+              "id": "bf32a21dc3b6",
+              "term": "sick role",
+              "definition": "the pattern of expectations that define appropriate behavior for the sick and for those who take care of them"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a80528e0805a",
+      "title": "Population, Urbanization, and the Environment",
+      "sections": [
+        {
+          "id": "m90234",
+          "title": "Demography and Population",
+          "objectives": [
+            "Explain demographic measurements like fertility and mortality rates",
+            "Describe a variety of demographic theories, such as Malthusian, cornucopian, zero population growth, and demographic transition theories",
+            "Evaluate current population trends and patterns",
+            "Differentiate between an internally displaced person, an asylum-seeker, and a refugee"
+          ],
+          "summary": "Scholars understand demography through various analyses. Malthusian, zero population growth, cornucopian theory, and demographic transition theories all help sociologists study demography. The earth’s human population is growing quickly, especially in peripheral countries. Factors that impact population include birthrates, mortality rates, and migration, including immigration and emigration. There are numerous potential outcomes of the growing population, and sociological perspectives vary on the potential effect of these increased numbers. The growth will pressure the already taxed planet and its natural resources.",
+          "concepts": [
+            {
+              "id": "037a53648aac",
+              "term": "carrying capacity",
+              "definition": "the amount of people that can live in a given area considering the amount of available resources"
+            },
+            {
+              "id": "1a98ff0c387b",
+              "term": "cornucopian theory",
+              "definition": "a theory that asserts human ingenuity will rise to the challenge of providing adequate resources for a growing population"
+            },
+            {
+              "id": "4b9c224cd9cd",
+              "term": "demographic transition theory",
+              "definition": "a theory that describes four stages of population growth, following patterns that connect birth and death rates with stages of industrial development"
+            },
+            {
+              "id": "9951aba2bce2",
+              "term": "demography",
+              "definition": "the study of population"
+            },
+            {
+              "id": "7f7b175568a2",
+              "term": "fertility rate",
+              "definition": "a measure noting the actual number of children born"
+            },
+            {
+              "id": "099a47e2aa8e",
+              "term": "Malthusian theory",
+              "definition": "a theory asserting that population is controlled through positive checks (war, famine, disease) and preventive checks (measures to reduce fertility)"
+            },
+            {
+              "id": "6b1c608b6c6a",
+              "term": "mortality rate",
+              "definition": "a measure of the number of people in a population who die"
+            },
+            {
+              "id": "0f88bf154460",
+              "term": "population composition",
+              "definition": "a snapshot of the demographic profile of a population based on fertility, mortality, and migration rates"
+            },
+            {
+              "id": "ba204a3d41e8",
+              "term": "zero population growth",
+              "definition": "a theoretical goal in which the number of people entering a population through birth or immigration is equal to the number of people leaving it via death or emigration"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90235",
+          "title": "Urbanization",
+          "objectives": [
+            "Describe the process of urbanization in the United States and the growth of urban populations worldwide",
+            "Analyze the function of suburbs, exurbs, and concentric zones",
+            "Discuss urbanization from various sociological perspectives"
+          ],
+          "summary": "Cities provide numerous opportunities for their residents and offer significant benefits including access to goods to numerous job opportunities. At the same time, high population areas can lead to tensions between demographic groups, as well as environmental strain. While the population of urban dwellers is continuing to rise, sources of social strain are rising along with it. The ultimate challenge for today’s urbanites is finding an equitable way to share the city’s resources while reducing the pollution and energy use that negatively impacts the environment.",
+          "concepts": [
+            {
+              "id": "4bcb821a6d61",
+              "term": "asylum-seekers",
+              "definition": "those whose claim to refugee status have not been validated"
+            },
+            {
+              "id": "a0f4c3ff9ec5",
+              "term": "concentric zone model",
+              "definition": "a model of human ecology that views cities as a series of circular rings or zones"
+            },
+            {
+              "id": "c26bcb2b0591",
+              "term": "exurbs",
+              "definition": "communities that arise farther out than the suburbs and are typically populated by residents of high socioeconomic status"
+            },
+            {
+              "id": "433043ee8b68",
+              "term": "gentrification",
+              "definition": "the entry of upper- and middle-class residents to city areas or communities that have been historically less affluent"
+            },
+            {
+              "id": "df994889e954",
+              "term": "human ecology",
+              "definition": "a functional perspective that looks at the relationship between people and their built and natural environment"
+            },
+            {
+              "id": "9dd90be79c63",
+              "term": "internally displaced person",
+              "definition": "someone who fled his or her home while remaining inside the country’s borders"
+            },
+            {
+              "id": "56938bb29f77",
+              "term": "megalopolis",
+              "definition": "a large urban corridor that encompasses several cities and their surrounding suburbs and exurbs"
+            },
+            {
+              "id": "58c241f97d6f",
+              "term": "metropolis",
+              "definition": "the area that includes a city and its suburbs and exurbs"
+            },
+            {
+              "id": "f0c913ecf113",
+              "term": "refugee",
+              "definition": "an individual who has been forced to leave their country in order to escape war, persecution, or natural disaster"
+            },
+            {
+              "id": "7258a1bc33ec",
+              "term": "suburbs",
+              "definition": "the communities surrounding cities, typically close enough for a daily commute"
+            },
+            {
+              "id": "2a8140554c06",
+              "term": "sustainable development",
+              "definition": "development that occurs without depleting or damaging the natural environment"
+            },
+            {
+              "id": "46891a1fdf22",
+              "term": "urban sociology",
+              "definition": "the subfield of sociology that focuses on the study of urbanization"
+            },
+            {
+              "id": "a78ed65937ad",
+              "term": "urbanization",
+              "definition": "the study of the social, political, and economic relationships of cities"
+            },
+            {
+              "id": "14161af88dc4",
+              "term": "white flight",
+              "definition": "the migration of economically secure white people from racially mixed urban areas toward the suburbs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90236",
+          "title": "The Environment and Society",
+          "objectives": [
+            "Describe climate change and its importance",
+            "Apply the concept of carrying capacity to environmental concerns",
+            "Explain the challenges presented by pollution, garbage, e-waste, and toxic hazards",
+            "Discuss real-world instances of environmental racism"
+          ],
+          "summary": "The area of environmental sociology is growing as extreme weather patterns and concerns over climate change increase. Human activity leads to pollution of soil, water, and air, compromising the health of the entire food chain. While everyone is at risk, poor and disadvantaged neighborhoods and nations bear a greater burden of the planet’s pollution, a dynamic known as environmental racism.",
+          "concepts": [
+            {
+              "id": "f28d567cf545",
+              "term": "climate change",
+              "definition": "long-term shifts in temperature and climate due to human activity"
+            },
+            {
+              "id": "efcaec29f230",
+              "term": "environmental racism",
+              "definition": "the burdening of economically and socially disadvantaged communities with a disproportionate share of environmental hazards"
+            },
+            {
+              "id": "97e687cd0164",
+              "term": "environmental sociology",
+              "definition": "the sociological subfield that addresses the relationship between humans and the environment"
+            },
+            {
+              "id": "f2d09f6b0434",
+              "term": "e-waste",
+              "definition": "the disposal of broken, obsolete, and worn-out electronics"
+            },
+            {
+              "id": "194cb71c799f",
+              "term": "NIMBY",
+              "definition": "“Not In My Back Yard,” the tendency of people to protest poor environmental practices when those practices will affect them directly"
+            },
+            {
+              "id": "de2c2dcff9ee",
+              "term": "pollution",
+              "definition": "the introduction of contaminants into an environment at levels that are damaging"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "71d337d835f8",
+      "title": "Social Movements and Social Change",
+      "sections": [
+        {
+          "id": "m90238",
+          "title": "Collective Behavior",
+          "objectives": [
+            "Describe different forms of collective behavior",
+            "Differentiate between types of crowds",
+            "Discuss emergent norm, value-added, and assembling perspective analyses of collective behavior"
+          ],
+          "summary": "Collective behavior is noninstitutionalized activity in which several people voluntarily engage. There are three different forms of collective behavior: crowd, mass, and public. There are three main theories on collective behavior. The first, the emergent-norm perspective, emphasizes the importance of social norms in crowd behavior. The next, the value-added theory, is a functionalist perspective that states that several preconditions must be in place for collective behavior to occur. Finally the assembling perspective focuses on collective action rather than collective behavior, addressing the processes associated with crowd behavior and the lifecycle and various categories of gatherings.",
+          "concepts": [
+            {
+              "id": "44561005a58a",
+              "term": "acting crowds",
+              "definition": "crowds of people who are focused on a specific action or goal"
+            },
+            {
+              "id": "9d5d3673423a",
+              "term": "assembling perspective",
+              "definition": "a theory that credits individuals in crowds as behaving as rational thinkers and views crowds as engaging in purposeful behavior and collective action"
+            },
+            {
+              "id": "862579ca7210",
+              "term": "casual crowds",
+              "definition": "people who share close proximity without really interacting"
+            },
+            {
+              "id": "9cc8549d55c9",
+              "term": "collective behavior",
+              "definition": "a noninstitutionalized activity in which several people voluntarily engage"
+            },
+            {
+              "id": "19c463e088d8",
+              "term": "conventional crowds",
+              "definition": "people who come together for a regularly scheduled event"
+            },
+            {
+              "id": "5b4535bdd79f",
+              "term": "crowd",
+              "definition": "a fairly large number of people who share close proximity"
+            },
+            {
+              "id": "13667e181c0f",
+              "term": "emergent norm theory",
+              "definition": "a perspective that emphasizes the importance of social norms in crowd behavior"
+            },
+            {
+              "id": "f8e3f60ae2e3",
+              "term": "expressive crowds",
+              "definition": "crowds who share opportunities to express emotions"
+            },
+            {
+              "id": "b968f0148fc3",
+              "term": "flash mob",
+              "definition": "a large group of people who gather together in a spontaneous activity that lasts a limited amount of time"
+            },
+            {
+              "id": "4084a32b9bba",
+              "term": "mass",
+              "definition": "a relatively large group with a common interest, even if they may not be in close proximity"
+            },
+            {
+              "id": "efa1f375d761",
+              "term": "public",
+              "definition": "an unorganized, relatively diffuse group of people who share ideas"
+            },
+            {
+              "id": "770d9283a241",
+              "term": "value-added theory",
+              "definition": "a functionalist perspective theory that posits that several preconditions must be in place for collective behavior to occur"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90239",
+          "title": "Social Movements",
+          "objectives": [
+            "Demonstrate awareness of social movements on a state, national, and global level",
+            "Distinguish between different types of social movements",
+            "Identify stages of social movements",
+            "Discuss theoretical perspectives on social movements, like resource mobilization, framing, and new social movement theory"
+          ],
+          "summary": "Social movements are purposeful, organized groups, either with the goal of pushing toward change, giving political voice to those without it, or gathering for some other common purpose. Social movements intersect with environmental changes, technological innovations, and other external factors to create social change. There are a myriad of catalysts that create social movements, and the reasons that people join are as varied as the participants themselves. Sociologists look at both the macro- and microanalytical reasons that social movements occur, take root, and ultimately succeed or fail.",
+          "concepts": [
+            {
+              "id": "67f568394a81",
+              "term": "alternative movements",
+              "definition": "social movements that limit themselves to self-improvement changes in individuals"
+            },
+            {
+              "id": "6e034fe4201e",
+              "term": "diagnostic framing",
+              "definition": "a social problem that is stated in a clear, easily understood manner"
+            },
+            {
+              "id": "4dc280d6d6ea",
+              "term": "frame alignment process",
+              "definition": "using bridging, amplification, extension, and transformation as an ongoing and intentional means of recruiting participants to a movement"
+            },
+            {
+              "id": "ec397e4ad3b3",
+              "term": "motivational framing",
+              "definition": "a call to action"
+            },
+            {
+              "id": "cc2572a6341b",
+              "term": "new social movement theory",
+              "definition": "a theory that attempts to explain the proliferation of postindustrial and postmodern movements that are difficult to understand using traditional social movement theories"
+            },
+            {
+              "id": "ea82feeb72f0",
+              "term": "NGO",
+              "definition": "nongovernmental organizations working globally for numerous humanitarian and environmental causes"
+            },
+            {
+              "id": "adf5d74f6f87",
+              "term": "prognostic framing",
+              "definition": "social movements that state a clear solution and a means of implementation"
+            },
+            {
+              "id": "2fc4fd1c3e9c",
+              "term": "reform movements",
+              "definition": "movements that seek to change something specific about the social structure"
+            },
+            {
+              "id": "22f8a51609f6",
+              "term": "religious/redemptive movements",
+              "definition": "movements that work to promote inner change or spiritual growth in individuals"
+            },
+            {
+              "id": "7a7660bd013e",
+              "term": "resistance movements",
+              "definition": "those who seek to prevent or undo change to the social structure"
+            },
+            {
+              "id": "fc01e91c1f52",
+              "term": "resource mobilization theory",
+              "definition": "a theory that explains social movements’ success in terms of their ability to acquire resources and mobilize individuals"
+            },
+            {
+              "id": "8ca4debf1ab7",
+              "term": "revolutionary movements",
+              "definition": "movements that seek to completely change every aspect of society"
+            },
+            {
+              "id": "05288c339764",
+              "term": "social movement industry",
+              "definition": "the collection of the social movement organizations that are striving toward similar goals"
+            },
+            {
+              "id": "961078bc1521",
+              "term": "social movement organization",
+              "definition": "a single social movement group"
+            },
+            {
+              "id": "3f6274ea1175",
+              "term": "social movement sector",
+              "definition": "the multiple social movement industries in a society, even if they have widely varying constituents and goals"
+            },
+            {
+              "id": "651c7657f210",
+              "term": "social movement",
+              "definition": "a purposeful organized group hoping to work toward a common social goal"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m90240",
+          "title": "Social Change",
+          "objectives": [
+            "Explain how technology, social institutions, population, and the environment can bring about social change",
+            "Discuss the importance of modernization in relation to social change"
+          ],
+          "summary": "There are numerous and varied causes of social change. Four common causes, as recognized by social scientists, are technology, social institutions, population, and the environment. All four of these areas can impact when and how society changes. And they are all interrelated: a change in one area can lead to changes throughout. Modernization is a typical result of social change. Modernization refers to the process of increased differentiation and specialization within a society, particularly around its industry and infrastructure. While this assumes that more modern societies are better, there has been significant pushback on this western-centric view that all peripheral and semi-peripheral countries should aspire to be like North America and Western Europe.",
+          "concepts": [
+            {
+              "id": "9684a5a18d1d",
+              "term": "crowdsourcing",
+              "definition": "the process of obtaining needed services, ideas, or content by soliciting contributions from a large group of people"
+            },
+            {
+              "id": "a83f8a2ed89b",
+              "term": "modernization",
+              "definition": "the process that increases the amount of specialization and differentiation of structure in societies"
+            },
+            {
+              "id": "be7aba4cf425",
+              "term": "social change",
+              "definition": "the change in a society created through social movements as well as through external factors like environmental shifts or technological innovations"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

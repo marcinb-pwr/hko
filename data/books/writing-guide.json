@@ -1,0 +1,1577 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-writing-guide",
+  "commit": "aa32f33d8a271aaca990eaaf9c28e050b0a25a67",
+  "date": "2024-02-05",
+  "slug": "writing-guide",
+  "domain": "discourse",
+  "title": "Writing Guide with Handbook",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m00200",
+  "chapters": [
+    {
+      "id": "05c9c16194ea",
+      "title": "The Digital World: Building on What You Already Know to Respond Critically",
+      "sections": [
+        {
+          "id": "m00011",
+          "title": "\"Reading\" to Understand and Respond",
+          "objectives": [
+            "Identify genre elements and determine how conventions are shaped by audience, purpose, language, culture, and expectation.",
+            "Articulate the importance of inquiry, learning, critical thinking, and communicating in varying rhetorical and cultural contexts.",
+            "Identify relationships between ideas, patterns of organization, and interplay between verbal and nonverbal elements in a diverse range of texts."
+          ],
+          "excerpt": "To read and write well means to read and write critically. What are you saying that’s new, different, insightful, or edgy? In fact, a major goal of most college curricula is to train students to be critical readers, writers, and thinkers so that they carry those habits into the real and virtual worlds beyond campus borders. What, you may ask, does it mean to be critical? How does being a critical reader, writer, and thinker differ from being an ordinary reader, writer, and thinker? Being critical in reading means knowing how to analyze distinctions, interpretations, and conclusions. Being critical in writing means making distinctions, developing interpretations, and drawing conclusions that stand up to thoughtful scrutiny by others. Becoming a critical thinker, then, means learning to exercise reason and judgment whenever you encounter the language of others or generate language yourself. Beginning with social media and then moving into the world of academia, this chapter explores strategies for helping you become a more accomplished critical reader and emphasizes the close thinking relationship between critical reading and critical writing.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00013",
+          "title": "Glance at Critical Response: Rhetoric and Critical Thinking",
+          "objectives": [
+            "Use words, images, and specific rhetorical terminology to understand, discuss, and analyze a variety of texts.",
+            "Determine how genre conventions are shaped by audience, purpose, language, culture, and expectation.",
+            "Distinguish among different types of rhetorical situations and communicate effectively within them."
+          ],
+          "excerpt": "Every day you find yourself in rhetorical situations and use rhetoric to communicate with and to persuade others, even though you might not realize you are doing it. For example, when you voice your opinion or respond to another’s opinion, you are thinking rhetorically. Your purpose is often to convince others that you have a valid opinion, and maybe even issue a call to action. Obviously, you use words to communicate and present your position. But you may communicate effectively through images as well.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00015",
+          "title": "Writing Process: Thinking Critically About a “Text”",
+          "objectives": [
+            "Develop and implement flexible strategies for reading and rereading.",
+            "Articulate how organizational features function for different audiences, creating cultural awareness within rhetorical situations.",
+            "Determine how genre conventions for structure, paragraphs, tone, and mechanics vary.",
+            "Identify common formats and design features for different kinds of text.",
+            "Read and write critically within social media platforms."
+          ],
+          "excerpt": "Thinking critically is crucial to success both in and after school. Indeed, this skill may be the foundation of all education. Most of Writing Guide with Handbook explores strategies for helping you become an accomplished critical writer, but as you have already learned, a close relationship exists between critical writing and critical reading. Reading and writing, like producing and consuming, are two sides of the same coin. When you study one, you inevitably learn more about the other at the same time. The more you attend to the language of published writers, the more you will learn about your own language. The more you attend to your own written language, the more you will learn about the texts you read.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00017",
+          "title": "Spotlight on … Academia",
+          "objectives": [
+            "Determine how various mediums address, affect, and interact with a range of audiences.",
+            "Examine the importance of your college experience and larger impact on society.",
+            "Write and post texts in different environments and in varying rhetorical situations."
+          ],
+          "excerpt": "At its best, the college experience is one of personal transformation. The student embarks on a journey of empowerment, learning to understand the world around them, then to participate in it, and finally to influence it. It is a journey from understanding to analysis and from evaluation to problem-solving. The final awarding of a degree calls a student to action. What will you do with the newly gained knowledge and practiced skill sets? How will you make an impact the world in positive ways? Will you develop the vaccine for the next health threat? Will you address centuries of racial injustice in ways never before attempted? What unique contribution can only you make at this time and in this place? The question is not really whether the college classroom has a role to play in this world, but whether it will rise above outdated traditions to the level of impactful engagement. One thing is certain, however; the answer starts with you and the publication of your ideas.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00018",
+          "title": "Portfolio: Tracing Writing Development",
+          "objectives": [
+            "Reflect on the development of composing processes.",
+            "Reflect on how those composing processes affect your work."
+          ],
+          "excerpt": "In simplest terms, a writing portfolio is a collection of your writing contained within a single binder or folder. This writing may have been done over a number of weeks, months, or even years. It may be organized chronologically, thematically, or according to quality. A private writing portfolio may contain writing that you wish to keep only for yourself. In this case, you decide what is in it and what it looks like. However, a writing portfolio assigned for a class will contain writing to be shared with an audience to demonstrate the growth of your writing and reasoning abilities. One kind of writing portfolio, accumulated during a college course, presents a record of your work over a semester, and your instructor may be use it to assign a grade. Another type of portfolio presents a condensed, edited story of your semester’s progress in a more narrative form.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "daf314472265",
+      "title": "Language, Identity, and Culture: Exploring, Employing, Embracing",
+      "sections": [
+        {
+          "id": "m00020",
+          "title": "Seeds of Self",
+          "objectives": [
+            "Explain the importance of communication in various cultural, language-related, and rhetorical situations.",
+            "Articulate how language use can promote social justice and equality."
+          ],
+          "excerpt": "Between 1870 and 1900, nearly 12 million immigrants arrived in the United States, many through Ellis Island. Many sought relief from religious and political persecution; others were skilled workers in search of jobs. Once in the United States, many immigrants faced difficulties adjusting to the demands of life in a new country, including the challenges of learning a new language and new customs. They moved into neighborhoods where others from the same country already resided. There, they lived among those who knew their language and customs, ate familiar food, and participated in cultural practices handed down by their ancestors. Living in immigrant communities reminded people of their home countries and kept their cultures alive.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00022",
+          "title": "Glance at the Issues: Oppression and Reclamation",
+          "objectives": [
+            "Articulate how language conventions shape and are shaped by readers’ and writers’ practices and purposes.",
+            "Define oppression and explain its effects.",
+            "Define inclusion and summarize ways to write inclusively."
+          ],
+          "excerpt": "Writing about identity and culture gives authors the opportunity to share personal experiences and provides a vehicle for storytelling. This storytelling can turn into a purposeful message with meaningful rhetorical impact.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00024",
+          "title": "Writing Process: Thinking Critically about How Identity Is Constructed Through Writing",
+          "objectives": [
+            "Explain the importance of communication in various cultural, language, and rhetorical situations.",
+            "Implement a variety of drafting strategies to demonstrate the connection between language and social justice.",
+            "Apply the composition processes and tools as a means to discover and reconsider ideas.",
+            "Participate in the collaborative and social aspects of writing processes.",
+            "Give and act on productive feedback to works in progress."
+          ],
+          "excerpt": "Now it’s your turn to join this cultural conversation. As you write, keep your audience in mind as well as the principles of inclusivity and anti-racism that you have learned about. Consider how you can share your personal experiences, ideas, and beliefs in a way that is inclusive of all and shows sensitivity to the culture of your readers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00025",
+          "title": "Evaluation: Antiracism and Inclusivity",
+          "objectives": [
+            "Apply or challenge measurement outcomes for anti-racist and inclusive language.",
+            "Compare your written work with evaluation criteria."
+          ],
+          "excerpt": "Inclusive writing encourages writers to think about what readers need and how they interact with the content. Inclusive writing represents culture authentically, helping readers find common threads in the writer’s words, though they may not share a particular culture.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00026",
+          "title": "Spotlight on … Variations of English",
+          "objectives": [
+            "Identify situations and contexts calling for purposeful shifts in voice, diction, tone, level of formality, and structure.",
+            "Identify linguistic structures, including American English dialects.",
+            "Write a description in an authentic voice."
+          ],
+          "excerpt": "Although English is the primary language of the United States, distinctive dialects, or forms of language specific to a particular region or social group, vary according to location, culture, ethnicity, socioeconomic status, and other factors. American dialects may have their own grammar, vocabulary, syntax, pronunciation, and common expressions. Many, mainly regional, differences in pronunciation are often marked by rhotic and non-rhotic accents. Speakers with rhotic accents pronounce the /r/ before consonants and at the end of a word. Those with non-rhotic accents do not pronounce the /r/; for example, think of the Boston accent pronunciation of park as pahk or the Coastal Southern (areas along the Gulf of Mexico) pronunciation of better as bettuh.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00027",
+          "title": "Portfolio: Decolonizing Self",
+          "objectives": [
+            "Write a reflection of your composition process and how it affects your work.",
+            "Apply the composing processes as a means to discover and reconsider ideas."
+          ],
+          "excerpt": "After each writing assignment in this course, you will reflect on and write about the composition process. Doing so makes you a more thoughtful writer as you think about the ideas, audience, purpose, and cultural considerations of your work.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "5d6a3384caac",
+      "title": "Literacy Narrative: Building Bridges, Bridging Gaps",
+      "sections": [
+        {
+          "id": "m00029",
+          "title": "Identity and Expression",
+          "objectives": [
+            "Use reading and composing for inquiry, learning, critical thinking, and communicating.",
+            "Discern the nature of identity in various rhetorical and cultural contexts."
+          ],
+          "excerpt": "You likely express your identity, or ideas about who you are, through language. The language you use also signals the ways in which you are rooted in specific culture, or groups of people who share common beliefs and lived experiences. Because the ways in which people speak and write are closely intertwined with their self-images and community affiliations, you can think, communicate, and interact most freely with others by using your personal idiolect—that is, your individual way of speaking and writing—which is based in cultural language use. This section examines a few myths about language use and explores some productive ways to think about language and communication.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00031",
+          "title": "Glance at Genre: The Literacy Narrative",
+          "objectives": [
+            "Read and compose in several genres to understand how genre conventions shape and are shaped by readers’ and writers’ practices and purposes.",
+            "Match the capacities of different environments to varying rhetorical situations."
+          ],
+          "excerpt": "Most importantly, the audience must feel that the story has some significance. While the author’s main point may only be implied, rather than stated outright as in a conventional academic essay, readers should understand the point of the story and believe that it matters.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00033",
+          "title": "Writing Process: Tracing the Beginnings of Literacy",
+          "objectives": [
+            "Develop a writing project through multiple drafts.",
+            "Use composing for inquiry, learning, critical thinking, and communicating in various rhetorical, cultural, and language situations.",
+            "Give and act on productive feedback to works in progress.",
+            "Benefit from the collaborative and social aspects of writing processes.",
+            "Use language structures, including multilingual structures, grammar, punctuation, and spelling, during the processes of composing and revising."
+          ],
+          "excerpt": "The development of your literacy experiences can take multiple paths. If you use the tools provided in this section, you will be able to effectively compose a unique literacy narrative that reflects your identities and experiences. The questions prompting your writing in this section can help you begin to develop an independent literacy narrative. The next section, on community literacy narratives, helps you consider your composition course community and ways to think about your shared experiences around literacy. The following section, on literacy narrative research, guides you to a database of literacy narratives that offer an opportunity to analyze the ways in which others in the academic community have reflected on their literacy experiences. Further sections will guide you through the development and organization of your work as you navigate this genre.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00034",
+          "title": "Editing Focus: Sentence Structure",
+          "objectives": [
+            "Use language structures, including multilingual structures, grammar, punctuation, and spelling, during the process of editing.",
+            "Develop flexible strategies for drafting, reviewing, collaborating, revising, rewriting, and editing.",
+            "Use composing processes and tools as a means to discover and reconsider ideas."
+          ],
+          "excerpt": "After writing a draft of your literacy narrative and revising it to strengthen the overall structure and content of the text, you are ready to pay closer attention to individual sentences within it. This section offers several strategies for improving your sentences to communicate meaning more effectively to your audience and to make the reading experience more engaging.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00035",
+          "title": "Evaluation: Self-Evaluating",
+          "objectives": [
+            "Gain experience negotiating variations in genre conventions.",
+            "Learn common formats and design features for different kinds of texts.",
+            "Identify how genre conventions for structure, paragraphing, tone, and mechanics vary."
+          ],
+          "excerpt": "The section below provides a rubric that your instructor will use to evaluate the aspect of your literacy experience that you have chosen to explore in a full essay. Refer to it frequently throughout the writing process to make sure that you are fulfilling the requirements of the assignment.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00037",
+          "title": "Portfolio: A Literacy Artifact",
+          "objectives": [
+            "Reflect on the development of composing processes.",
+            "Consider how those processes affect your work."
+          ],
+          "excerpt": "Your instructor may require a portfolio as a part of the composition course curriculum. A portfolio is a collection of your work, gathered in a single place for the purpose of assessing your growth and achievement as a writer. A portfolio allows you not only to include writing artifacts but also to reflect on the process of composing those artifacts. In this section, you will have an opportunity to compose a reflection on the process of writing your literacy narrative.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "783d847454e4",
+      "title": "Memoir or Personal Narrative: Learning Lessons from the Personal",
+      "sections": [
+        {
+          "id": "m00039",
+          "title": "Exploring the Past to Understand the Present",
+          "objectives": [
+            "Read for inquiry, learning, critical thinking, and communicating.",
+            "Read in several genres to understand how genre conventions shape and are shaped by readers’ and writers’ practices and purposes."
+          ],
+          "excerpt": "Personal writing is unique in that it tells your story. Because it is a form of storytelling, there may be a tendency to discount personal writing as less academic or less valuable a skill than more formal writing. Although it may allow for greater freedom in style and content, personal writing is valuable in its own right because it enables you to make sense of the world as you—not others—experience it.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00041",
+          "title": "Glance at Genre: Conflict, Detail, and Revelation",
+          "objectives": [
+            "Identify common formats and design features used to develop a personal narrative or memoir.",
+            "Show that genre conventions are shaped by purpose, culture, and expectation."
+          ],
+          "excerpt": "In personal writing genres, you share experiences of your life, centering them on a specific theme or memory. Unlike an autobiography, which typically extends across an entire lifetime or at least a number of years, memoirs and personal narratives are shaped by a narrower focus, with more specific storytelling surrounding a time period or an event. When writing in these personal genres, authors seek to make an emotional connection with their audience to relate an experience, emotion, or lesson learned.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00043",
+          "title": "Writing Process: Making the Personal Public",
+          "objectives": [
+            "Develop a writing project through multiple drafts.",
+            "Apply correct genre conventions for structure, paragraphs, tone, and mechanics.",
+            "Write with purposeful shifts in voice, diction, tone, formality, and structure appropriate to personal narratives.",
+            "Proficiently employ cultural and language variations in composition.",
+            "Experience the collaborative and social aspects of writing processes.",
+            "Give and act on productive feedback to works in progress."
+          ],
+          "excerpt": "Now it’s your turn to put pen to paper and experience the genre through action. Once you choose a moment to write about and begin the narrative process, you may want to rearrange, rewrite, or even omit some parts entirely. The goal is to create a story that not only gets your message across but also creates an emotional connection with your readers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00044",
+          "title": "Editing Focus: More on Characterization and Point of View",
+          "objectives": [
+            "Correctly identify and use conventions of the personal narrative genre, including structure, paragraphing, tone, and mechanics.",
+            "Gain experience negotiating variations in genre conventions."
+          ],
+          "excerpt": "When you began writing your story, you likely concentrated on developing the plot and placing events and ideas in an order that made sense. Now, as you edit, work toward refining characterization and point of view in your narrative.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00045",
+          "title": "Evaluation: Structure and Organization",
+          "objectives": [
+            "Develop flexible strategies for reviewing and revising.",
+            "Give and act on productive feedback for works in progress.",
+            "Correctly identify and use conventions of the personal narrative genre, including structure, paragraphing, tone, and mechanics."
+          ],
+          "excerpt": "Ask your peer reviewer to evaluate your second draft by using the rubric in this section. The rubric can help you evaluate your writing regarding the conventions and style of a personal narrative. Though you may make personal writing choices that your peer reviewer doesn’t agree with, a peer’s perspective offers you a window into a reader’s mind and can help you ensure that your story’s impact matches your intentions. After considering your peer reviewer’s feedback, revise your paper by incorporating the changes you believe will strengthen it.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00046",
+          "title": "Spotlight on … Multilingual Writers",
+          "objectives": [
+            "Respond to a variety of situations and contexts by recognizing diction, tone, formality, design, medium, or structure to meet the situation.",
+            "Read a diverse range of texts, attending especially to patterns of organization, the interplay between verbal and nonverbal elements, and how these features function for different audiences and situations."
+          ],
+          "excerpt": "Multilingual writers are those who write in both first and second (or third . . . or more!) languages, as opposed to monolingual writers, who write in a single language. In the United States, it is not uncommon that English is the second language of multilingual authors, many of whom may have extensive familiarity and literacy in both their first and second languages. Colleges and universities, too, in their quest to include a more diverse population within their ranks, have seen an increase in multilingual writers and students.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00047",
+          "title": "Portfolio: Filtered Memories",
+          "objectives": [
+            "Reflect on the composition process.",
+            "Reflect on how the composition process affects your writing.",
+            "Use composition for learning, critical thinking, and communicating in various rhetorical contexts."
+          ],
+          "excerpt": "As part of this course, you are creating a portfolio of your compositions to show your development as a writer. As you add to this portfolio, you assess your growth as a writer. The portfolio of your work allows you not only to have a record of your compositions but also to reflect on those compositions and the process involved in writing them. In this section, you will write a reflection on the process you followed in writing your turning-point story, including revision and editing. Consider your original intention when creating your essay and how close your final composition comes to fulfilling that intention.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "47451aa6ef09",
+      "title": "Profile: Telling a Rich and Compelling Story",
+      "sections": [
+        {
+          "id": "m00049",
+          "title": "Profiles as Inspiration",
+          "objectives": [
+            "Identify characteristics of profile writing.",
+            "Explain how the profile genre has developed."
+          ],
+          "excerpt": "Beginning with its first issue in 1925, The New Yorker magazine has run a regular feature called \"Profiles.\" The earliest of this series of biographical sketches combined the elements still in use for profiles today: anecdotes (brief stories), interview data, descriptions of the subject and their surroundings, and researched information to provide background and context. In the early 1950s, then senator John F. Kennedy (1917–1963) had an idea to develop a similar article about U.S. senators who had shown moral courage in the face of opposition. He asked one of his speechwriters, Ted Sorensen (1928–2010), to research examples of senators who had displayed this quality. As he researched, Sorensen found so much information that he suggested Kennedy write a book about these individuals.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00051",
+          "title": "Glance at Genre: Subject, Angle, Background, and Description",
+          "objectives": [
+            "Identify elements of the profile genre.",
+            "Identify research methods for writing profiles."
+          ],
+          "excerpt": "Profile writing are articles or essays in which the writer focuses on a specific trait or behavior that reveals something essential about the subject. Much profile material comes from interviews either with the subject or with people who know about the subject. However, interviews may not always be part of a profile, for profile writers also draw on other sources of information. In creating profiles, writers usually combine the techniques of narrative, or storytelling, and reporting, or including information that answers the questions of who, what, when, where, why, and how.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00053",
+          "title": "Writing Process: Focusing on the Angle of Your Subject",
+          "objectives": [
+            "Plan a research calendar.",
+            "Conduct primary research, including field observations and interviews.",
+            "Conduct secondary research, drawing on credible academic and popular sources.",
+            "Compose an email that meets professional standards of the genre.",
+            "Synthesize research findings using elements of the profile genre to create a written profile.",
+            "Give and receive constructive feedback in peer review exercises."
+          ],
+          "excerpt": "Now that you are familiar with the structure and content of profiles, you are ready to write one of your own. This section will show you how to apply the ideas and genre elements presented earlier in this chapter to develop your profile essay.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00054",
+          "title": "Editing Focus: Verb Tense Consistency",
+          "objectives": [
+            "Apply various editing strategies to a draft in progress.",
+            "Implement consistent use of verbs in a draft in progress."
+          ],
+          "excerpt": "When you edit, you make changes at the sentence level: phrasing, grammar, mechanics, and wording. Read your paper aloud to check for needed editing. Alternately, you could have your device read the paper to you if it has that feature. As you read or listen, if you notice that something does not sound quite right, your draft probably needs editing at that point. Additionally, if your electronic draft shows blue underlining, check whether you should accept the changes suggested by your software. Once you have thoroughly reviewed each sentence in your draft, read aloud or listen to the entire piece again to see how it flows, making any additional needed changes as you go along.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00055",
+          "title": "Evaluation: Text as Personal Introduction",
+          "objectives": [
+            "Apply profile genre conventions for structure, paragraphing, tone, and mechanics to a draft in progress.",
+            "Evaluate your text according to a given standard."
+          ],
+          "excerpt": "One way to think about a profile is this: you are personally introducing your subject to your readers. When making introductions in everyday life, people generally highlight preferences that will help the people being introduced relate more easily to one another. For example, you might mention a specific shared video game interest when introducing gamers, or you could mention an appreciation for a particular musician shared by the people being introduced. In a similar way, include information in your profile that will connect your subject to your audience.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00056",
+          "title": "Spotlight on … Profiling a Cultural Artifact",
+          "objectives": [
+            "Read in the profile genre to understand how conventions are shaped by purpose, language, culture, and expectation.",
+            "Read one of a diverse range of texts, attending to relationships among ideas, patterns of organization, and interplay between verbal and nonverbal elements.",
+            "Analyze a composition in relation to a specific historical and cultural context."
+          ],
+          "excerpt": "If you would like to profile a subject other than a person, you may be unsure of how to make such a focus work. This section features a profile of a cultural artifact and discusses how the elements of profile writing work within the piece.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00057",
+          "title": "Portfolio: Subject as a Reflection of Self",
+          "objectives": [
+            "Reflect on the development of composing processes.",
+            "Reflect on how those processes affect your final product."
+          ],
+          "excerpt": "After reflecting on your writing process and experience, organize your thoughts thematically. For example, if some parts of the process were more challenging for you and other parts were less so, you could organize your reflection around those two ideas. Or you could separate your reflection into sections according to the parts of the writing process that were familiar and the parts that were new to you in this project.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b8c7e75f7093",
+      "title": "Proposal: Writing About Problems and Solutions",
+      "sections": [
+        {
+          "id": "m00059",
+          "title": "Proposing Change: Thinking Critically About Problems and Solutions",
+          "objectives": [
+            "Ask critical-thinking questions about problems to explore an idea for a proposal.",
+            "Distinguish between fact and opinion.",
+            "Recognize and locate bias in reading and in yourself."
+          ],
+          "excerpt": "As a proposal writer, you will offer factual evidence to show a problem exists and needs to be addressed. Then you will present and recommend one or more solutions, again providing evidence to show that your solution or solutions are viable. To accomplish this task, you’ll need to think critically about problems and potential solutions, know the difference between fact and opinion, and identify bias.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00061",
+          "title": "Glance at Genre: Features of Proposals",
+          "objectives": [
+            "Discuss the roles of purpose and audience in writing a proposal.",
+            "Define key features and characteristics of proposals."
+          ],
+          "excerpt": "Your purpose is your reason for writing. The broad purpose for most academic and real-world proposals is to offer a solution to a problem. You, the writer, are tasked with identifying a problem and recommending a solution. You may need to write a proposal for a research project in a sociology class, or you may need to write a business proposal for a marketing class or a business you’ve started. Many topics are suitable for a proposal in a college writing class. For example, some problems are local and can be acted on directly, such as improving access to mental health services on your campus, offering a new food delivery option to campus buildings, designating quiet study spaces in your library, or bringing a farmer’s market to your campus. Others are large-scale, research-oriented proposals such as reducing automobile emissions, providing broadband Internet access nationwide, or reforming immigration policies in the United States. Read your assignment carefully, and be sure you know the requirements and the amount of flexibility you have.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00063",
+          "title": "Writing Process: Creating a Proposal",
+          "objectives": [
+            "Describe the elements of the rhetorical situation for your proposal.",
+            "Apply prewriting strategies to discover a problem to write about.",
+            "Gather and synthesize information from appropriate sources.",
+            "Draft a thesis statement and create an organizational plan.",
+            "Compose a proposal that develops your ideas and integrates evidence from sources.",
+            "Implement strategies for drafting, peer reviewing, and revising."
+          ],
+          "excerpt": "Write a proposal that discusses a problem you want to learn more about and that recommends a solution. The problem you choose must be a current problem, even though it may have been a problem for many years. The problem must also affect many people, and it must have an actual solution or solutions that you can learn about through research. In other words, the problem cannot be unique to you, and the solution you recommend cannot be one you only imagine; both the problem and the solution must be grounded in reality.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00064",
+          "title": "Editing Focus: Subject-Verb Agreement",
+          "objectives": [
+            "Identify subjects and verbs in sentences.",
+            "Distinguish between subjects and verbs that agree and those that do not."
+          ],
+          "excerpt": "Readers of formal documents such as proposals expect writers to be aware of the conventions of grammar and punctuation. One such convention is subject-verb agreement.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00065",
+          "title": "Evaluation: Conventions, Clarity, and Coherence",
+          "objectives": [
+            "Evaluate and implement formal feedback on all aspects of your writing.",
+            "Reflect on another reader’s response to the rhetorical choices you made as a writer."
+          ],
+          "excerpt": "When you have revised and edited your proposal, ask a friend or classmate to read and evaluate the final draft using the following rubric, which is similar to one your instructor might use. The rubric is designed to be a critical review based on the instruction and suggestions given in this chapter. At the end of the rubric is a section for your reader to offer additional comments. Read feedback closely, reflecting on suggestions and asking any questions you have. Then read your paper again, implementing the feedback you find helpful to revise.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00066",
+          "title": "Spotlight on … Technical Writing as a Career",
+          "objectives": [
+            "Describe technical writing as a career path.",
+            "Explore the field of technical writing in greater depth."
+          ],
+          "excerpt": "If you like science and technical fields and you like to write, you may want to explore technical writing as a career path. Technical writers usually have a degree in English, journalism, or communication. Often, they also have knowledge, college coursework, or a degree in a specialized field such as computer science, engineering, medicine, biology, agriculture, and other technical fields, such as manufacturing, construction, welding, and plumbing; however, companies will usually train technical writers on the subject needed and the style in which the writers they employ need to write.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00067",
+          "title": "Portfolio: Reflecting on Problems and Solutions",
+          "objectives": [
+            "Reflect in writing on the development of your writing process.",
+            "Reflect in writing on how the writing process affected your work.",
+            "Reflect in writing on your objectivity as a writer."
+          ],
+          "excerpt": "Johnson-Sheehan, Richard. Writing Proposals. Pearson, 2007.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "d185775b6850",
+      "title": "Evaluation or Review: Would You Recommend It?",
+      "sections": [
+        {
+          "id": "m00069",
+          "title": "Thumbs Up or Down?",
+          "objectives": [
+            "Explain the role of the review genre in personal, professional, and academic contexts.",
+            "Articulate what differentiates the review genre from other genres."
+          ],
+          "excerpt": "Developing evaluation skills can help you in everyday life. Just about anything you buy or use will require you to evaluate a range of choices based on criteria that are important to you. For example, writing a good paper or making a good presentation necessitates locating and evaluating sources. See Annotated Bibliography: Gathering, Evaluating, and Documenting Sources for more information. You also may be asked to evaluate the effectiveness of your courses at the end of the semester. Or you may be asked to evaluate the work of your peers to help them revise their compositions. In the professional world, you may be asked to evaluate solutions to problems, employees you supervise, and in some cases, even yourself. Evaluating effectively makes you not only a better consumer but also a better student, employee, and possible supervisor.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00071",
+          "title": "Glance at Genre: Criteria, Evidence, Evaluation",
+          "objectives": [
+            "Identify and define common characteristics, mediums, key terms, and features of the review genre.",
+            "Identify criteria and evidence to support reviews of different primary sources."
+          ],
+          "excerpt": "You will use your established evaluation criteria to gather specific evidence to support your judgment. Remember, too, that criteria are fluid; no reviewer will always use the same criteria for all works, even those in the same genre or subgenre.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00073",
+          "title": "Writing Process: Thinking Critically About Entertainment",
+          "objectives": [
+            "Compose a review based on a thesis supported by analysis and evaluation.",
+            "Demonstrate the steps of the writing process: invention, drafting, revising, and editing.",
+            "Participate in the collaborative and social aspects of writing processes.",
+            "Give and act on productive feedback to works in progress.",
+            "Adapt composing processes for a variety of technologies and modalities."
+          ],
+          "excerpt": "Throughout this chapter, you have learned about the review genre. You have learned that reviews evaluate a variety of items. In addition to books, films, and TV shows, people look to reviews to buy cars, choose restaurants, hire plumbers, and more. In this section, you will have the opportunity to demonstrate your understanding of the review genre by composing your own review.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00074",
+          "title": "Editing Focus: Quotations",
+          "objectives": [
+            "Explain the role direct quotations play in writing.",
+            "Select and integrate direct quotations into your writing."
+          ],
+          "excerpt": "While quotations are covered more extensively in Punctuation, this section will introduce you to using quotations in a review.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00075",
+          "title": "Evaluation: Effect on Audience",
+          "objectives": [
+            "Explain how your writing uses common elements of the review genre.",
+            "Evaluate reviews for thesis, evidence, rhetorical choices, clarity, and language awareness by using a rubric."
+          ],
+          "excerpt": "Essays follow a structure that includes the introduction and thesis, body paragraphs with main points supported by relevant evidence, and a conclusion. In addition, academic essays are generally written with a formal tone, use precise wording, and are carefully edited. Essays should be written with a specific audience and purpose in mind and adhere to the conventions of the discipline’s formatting guide (MLA in this case). However, as you have worked to develop your writing voice during this course, you may have elected to challenge some of these conventions for rhetorical purposes. Beyond following the typical structure of an academic essay, a good review essay will demonstrate knowledge of the elements of the review genre, as discussed in Glance at Genre: Criteria, Evidence, and Evaluation clear evaluation, specific criteria, and understanding of genre and context. The following rubric reflects the characteristics of an effective evaluation essay.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00076",
+          "title": "Spotlight on … Language and Culture",
+          "objectives": [
+            "Explain the role of sociohistorical context, including cultural and linguistic variations, in the review genre.",
+            "Identify and act on opportunities to publish a review."
+          ],
+          "excerpt": "Reviewing, and evaluation and analysis more generally, often involves showing understanding of sociohistorical context. In other words, the work you are reviewing was created at a particular time for a specific audience. The film Black Panther, for example, was released in 2018 for a primarily American audience, but viewers and reviewers can delve further into this film’s cultural context.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00077",
+          "title": "Portfolio: What the Arts Say About You",
+          "objectives": [
+            "Reflect in writing on the development of composing processes.",
+            "Explain how those processes affect your work."
+          ],
+          "excerpt": "Now write a reflection for your portfolio, adding a section about your interest in the genre of the primary source you chose. Discuss your reflection with another student, noting areas of similarities and differences.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "520ccf8a4b86",
+      "title": "Analytical Report: Writing from Facts",
+      "sections": [
+        {
+          "id": "m00079",
+          "title": "Information and Critical Thinking",
+          "objectives": [
+            "Distinguish between fact and opinion.",
+            "Recognize bias in reading and in yourself.",
+            "Ask critical thinking questions to explore an idea for a report."
+          ],
+          "excerpt": "Knowledge in the social and natural sciences and technical fields is often focused on data and ideas that can be verified by observing, measuring, and testing. Accordingly, writers in these fields place high value on neutral and objective case analysis and inferences based on the careful examination of data. Put another way, writers describe and analyze results as they understand them. Likewise, writers in these fields avoid subjectivity, including personal opinions, speculations, and bias. As the writer of an analytical report, you need to know the difference between fact and opinion, be able to identify bias, and think critically and analytically.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00081",
+          "title": "Glance at Genre: Informal and Formal Analytical Reports",
+          "objectives": [
+            "Determine purpose and audience expectations for an analytical report.",
+            "Identify key features of informal and formal reports.",
+            "Define key terms and characteristics of an analytical report."
+          ],
+          "excerpt": "Your purpose is your reason for writing. The purpose of a report is to inform; as the writer, you are tasked with providing information and explaining it to readers. Many topics are suitable for informative writing—how to find a job, the way a disease spreads within a population, or the items on which people spend the most money. Some textbooks are examples of informative writing, as is much of the reporting you find on reputable news sites.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00083",
+          "title": "Writing Process: Creating an Analytical Report",
+          "objectives": [
+            "Identify the elements of the rhetorical situation for your report.",
+            "Find and focus a topic to write about.",
+            "Gather and analyze information from appropriate sources.",
+            "Distinguish among different kinds of evidence.",
+            "Draft a thesis and create an organizational plan.",
+            "Compose a report that develops ideas and integrates evidence from sources."
+          ],
+          "excerpt": "Write an analytical report on a topic that interests you and that you want to know more about. The topic can be contemporary or historical, but it must be one that you can analyze and support with evidence from sources.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00084",
+          "title": "Editing Focus: Commas with Nonessential and Essential Information",
+          "objectives": [
+            "Distinguish between essential and nonessential information in sentences.",
+            "Use commas for clearer, more effective sentences."
+          ],
+          "excerpt": "A comma is a mark of separation. It alerts readers to a brief pause or pauses within a sentence that is part of your analytical report.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00085",
+          "title": "Evaluation: Reviewing the Final Draft",
+          "objectives": [
+            "Evaluate feedback on your report as a whole.",
+            "Apply another reader’s response to the rhetorical choices you made as a writer."
+          ],
+          "excerpt": "When you have finished revising and editing your report, have a friend or classmate evaluate it using the following rubric, which is similar to the one your instructor might use. At the end of the rubric is a section for your reader to offer additional feedback or expand on the reasoning behind their assessment. Pay attention to the feedback, and ask questions if something isn’t clear. Then, revise your paper again, using the feedback you find helpful.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00086",
+          "title": "Spotlight on … Discipline-Specific and Technical Language",
+          "objectives": [
+            "Explain the role of discipline-specific and technical language in various situations and contexts.",
+            "Implement purposeful shifts in voice, tone, level of formality, and word choice.",
+            "Pursue options for publishing your report."
+          ],
+          "excerpt": "Notice that by using the passive voice, the writer is able to avoid naming the person or group who conducted the survey. The passive voice is a technique that writers often use when they don’t want to make the name of an individual or group public. See Clear and Effective Sentences for more on passive and active voice.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00087",
+          "title": "Portfolio: Evidence and Objectivity",
+          "objectives": [
+            "Write about the development of your composing processes.",
+            "Write about how composing processes affect your work.",
+            "Write about your objectivity as a writer."
+          ],
+          "excerpt": "The following books are just a few examples of in-depth book-length reporting.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "fbeaec519b20",
+      "title": "Rhetorical Analysis: Interpreting the Art of Rhetoric",
+      "sections": [
+        {
+          "id": "m00089",
+          "title": "Breaking the Whole into Its Parts",
+          "objectives": [
+            "Identify and explain ethos, logos, pathos, and kairos.",
+            "Identify and analyze logical fallacies used in persuasion.",
+            "Explain how rhetorical strategies are used in real-life situations."
+          ],
+          "excerpt": "Communicative situations nearly always contain rhetoric, the craft of persuading through writing or speaking. Think of your earliest instances of communication with parents or caregivers. Before you were proficient in language, you learned to navigate situations with your other senses, such as sight, sound, and touch. Consider people’s facial expressions and tones of voice. How did you know when they were pleased, displeased, or confused by your actions? The emphasis is on the word how, because the how is what starts you on the path of analyzing the forms, intent, and effectiveness of communication. The point is that even facial expressions and tones of voice serve communicative functions and contain a rhetoric that one can observe, process, and analyze.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00091",
+          "title": "Glance at Genre: Rhetorical Strategies",
+          "objectives": [
+            "Identify key rhetorical strategies that authors use to persuade readers.",
+            "Analyze texts to demonstrate understanding of key rhetorical concepts.",
+            "Identify genre conventions and explain how they are shaped by purpose, culture, and expectation."
+          ],
+          "excerpt": "Rhetorical analysis is the genre, or type of writing, that examines the way writers and speakers use language to influence readers. Rather than describing or summarizing content—the what of characters or themes—rhetorical analysis focuses on the individual parts of a text to show how language works to create the effects the writer wants. In other words, in addition to content, writers use rhetorical strategies to deliver and strengthen their ideas and thus influence their readers. A rhetorical analysis should, therefore, address the rhetorical situation, or conditions of communication that surround the rhetoric. These consist of the author (who), message (what), readers (to whom), purpose (why), means (how), context (where and when), and culture (community).",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00093",
+          "title": "Writing Process: Thinking Critically about Rhetoric",
+          "objectives": [
+            "Develop a rhetorical analysis through multiple drafts.",
+            "Identify and analyze rhetorical strategies in a rhetorical analysis.",
+            "Demonstrate flexible strategies for generating ideas, drafting, reviewing, collaborating, revising, rewriting, and editing.",
+            "Give and act on productive feedback for works in progress."
+          ],
+          "excerpt": "The ability to think critically about rhetoric is a skill you will use in many of your classes, in your work, and in your life to gain insight from the way a text is written and organized. You will often be asked to explain or to express an opinion about what someone else has communicated and how that person has done so, especially if you take an active interest in politics and government. Like Eliana Evans in the previous section, you will develop similar analyses of written works to help others understand how a writer or speaker may be trying to reach them.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00094",
+          "title": "Editing Focus: Mixed Sentence Constructions",
+          "objectives": [
+            "Apply knowledge of linguistic structures, including grammar and punctuation.",
+            "Recognize and correct errors in mixed sentence construction."
+          ],
+          "excerpt": "A mixed-construction sentence contains parts that do not fit together because of grammatical structure or meaning. These sentence errors occur when writers begin a statement in one way, or one direction, and then unintentionally change grammatical paths. This kind of sentence construction can detract from an otherwise solidly analytical text.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00095",
+          "title": "Evaluation: Rhetorical Analysis",
+          "objectives": [
+            "Evaluate the elements of a rhetorical analysis.",
+            "Identify and correct errors involving mixed sentence structures.",
+            "Evaluate an essay for clarity, coherence, and language."
+          ],
+          "excerpt": "At various points in your writing, especially after you complete the first draft, check the rubric provided here. Your instructor is likely to use a similar rubric to evaluate your rhetorical analysis. Aligning your writing to applicable points in the rubric—especially to those reflecting a score of 5— will keep you focused and guide you in your work.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00096",
+          "title": "Spotlight on … Business and Law",
+          "objectives": [
+            "Identify factors that influence the ways that work is designed, documented, and disseminated.",
+            "Apply methods and technologies commonly used for communication in various fields.",
+            "Write an effective résumé and accompanying cover letter.",
+            "Interpret legal language and rewrite it in plain English."
+          ],
+          "excerpt": "In the business and legal worlds, written and spoken rhetoric is crucial to successful outcomes and the internal workings of an organization.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00097",
+          "title": "Portfolio: How Thinking Critically about Rhetoric Affects Intellectual Growth",
+          "objectives": [
+            "Demonstrate, through writing, the discovery and reconsideration of ideas.",
+            "Reflect on the development of composing practices and how those practices influence your work."
+          ],
+          "excerpt": "You also may note your writing of the rhetorical analysis and articulate any remaining questions about language use. Might the experience lead you to express yourself in a similar public forum? Which issues interest you the most?",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "2e8fa0a90c18",
+      "title": "Position Argument: Practicing the Art of Rhetoric",
+      "sections": [
+        {
+          "id": "m00099",
+          "title": "Making a Case: Defining a Position Argument",
+          "objectives": [
+            "Apply key rhetorical concepts in presenting a position argument.",
+            "Articulate how position and argument conventions are shaped by purpose, culture, and reasoning."
+          ],
+          "excerpt": "In writing, a genre is a category of literary composition. The genre for this chapter is a position arguments. In a position argument, your purpose is to present a perspective, or viewpoint, about a debatable issue and persuade readers that your perspective is correct or at least worthy of serious consideration. A debatable issue is one that is subject to uncertainty or to a difference of opinion; in college classes, a debatable issue is one that is complex and involves critical thinking. These issues are not rooted in absolutes; instead, they invite writers to explore all sides to discover the position they support. In examining and explaining their positions, writers provide reasoning and evidence about why their stance is correct.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00101",
+          "title": "Glance at Genre: Thesis, Reasoning, and Evidence",
+          "objectives": [
+            "Articulate and analyze key rhetorical concepts in presenting a position or an argument.",
+            "Demonstrate awareness of context, audience, and purpose in a position argument.",
+            "Identify the thesis and supporting evidence of a position argument.",
+            "Distinguish different types of evidence used in a position argument."
+          ],
+          "excerpt": "The purpose of a position argument is to persuade readers to adopt a viewpoint. Writers of position arguments focus on a thesis that takes a stance on a debatable issue and support that thesis with reasoning and evidence. When writing persuasively, consider your audience and use the kinds of reasoning strategies and evidentiary appeals you believe will be convincing. In addition, use language with which your audience is most comfortable. In academic environments, academic language is generally most acceptable, although you may choose to challenge this notion for rhetorical purposes. Outside academic environments, tailor your language to connect best with your audience.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00103",
+          "title": "Writing Process: Creating a Position Argument",
+          "objectives": [
+            "Demonstrate brainstorming processes and tools as means to discover topics, ideas, positions, and details.",
+            "Apply recursive strategies for organizing drafting, collaborating, peer reviewing, revising, rewriting, and editing.",
+            "Compose a position argument that integrates the writer’s ideas with those from appropriate sources.",
+            "Give and act on productive feedback to works in progress.",
+            "Apply or challenge common conventions of language or grammar in composing and revising."
+          ],
+          "excerpt": "Once you decide on a topic and begin moving through the writing process, you may need to fine-tune or even change the topic and rework your initial idea. This fine-tuning may come as you brainstorm, later when you begin drafting, or after you have completed a draft and submitted it to your peers for constructive criticism. These possibilities occur because the writing process is recursive—that is, it moves back and forth almost simultaneously and maybe even haphazardly at times, from planning to revising to editing to drafting, back to planning, and so on.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00104",
+          "title": "Editing Focus: Paragraphs and Transitions",
+          "objectives": [
+            "Implement transitional words and phrases in a position argument.",
+            "Apply genre conventions in paragraphs and transitions for general and specific situations."
+          ],
+          "excerpt": "In the initial drafts of your paper, you may have concentrated on single ideas for your body paragraphs and single thoughts within those paragraphs. Your argument will read more smoothly, however, if you use transitional words and phrases to show readers how your ideas are connected or opposed to each other.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00105",
+          "title": "Evaluation: Varied Appeals",
+          "objectives": [
+            "Evaluate feedback regarding rhetorical choices and conventions of position writing.",
+            "Demonstrate an understanding of the structure of a position argument as it relates to credibility, logic, and emotions."
+          ],
+          "excerpt": "Have a peer evaluate your final draft using the following rubric. Although you might not agree with all the feedback or evaluation, peer reviewers bring a fresh perspective. At the end of the rubric is a section for your peer to offer additional feedback or expand on the reasoning behind their assessment. Listen to or read your peer’s feedback closely, asking any questions you have. Then, revise your paper again, according to the feedback you think is helpful.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00106",
+          "title": "Spotlight on … Citation",
+          "objectives": [
+            "Apply citation conventions systematically in your work.",
+            "Demonstrate an understanding of the concepts of intellectual property that motivate documentation conventions."
+          ],
+          "excerpt": "Academic writing relies on evidence and support. When this evidence or support comes from others, you must cite it properly to give credit where credit is due. Citing information to its source will build your credibility. See Research Process: Accessing and Recording Information and MLA Documentation and Format and APA Documentation and Format for more information on citations.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00107",
+          "title": "Portfolio: Growth in the Development of Argument",
+          "objectives": [
+            "Reflect on and articulate how you used the steps of the writing process and how they affected your work.",
+            "Reflect on and write about your use of reasoning and critical-thinking skills in developing your paper."
+          ],
+          "excerpt": "The following titles are well-known examples of position speeches or papers.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b04083a74cbe",
+      "title": "Reasoning Strategies: Improving Critical Thinking",
+      "sections": [
+        {
+          "id": "m00109",
+          "title": "Developing Your Sense of Logic",
+          "objectives": [
+            "Identify key rhetorical concepts and thought patterns in a variety of texts.",
+            "Explain how patterns of thought function for different audiences, purposes, and situations."
+          ],
+          "excerpt": "Once you have formed your opinions on a particular debatable subject, you must decide on the best way to organize them to share with others. Developing your skills in six widely used reasoning strategies, or patterns for thinking and writing, can help you determine the most logical and effective means of organizing information to make your points.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00111",
+          "title": "Glance at Genre: Reasoning Strategies and Signal Words",
+          "objectives": [
+            "Identify and define reasoning strategies and signal words.",
+            "Determine how the rhetorical situation influences the content and reasoning strategies of written works."
+          ],
+          "excerpt": "The purpose, or intention, for your writing determines the reasoning strategies you use. For example, if your purpose is to explain why one restaurant is better than another, you likely would use comparison and contrast.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00113",
+          "title": "Writing Process: Reasoning Supported by Evidence",
+          "objectives": [
+            "Use organizational and reasoning strategies to compose texts that integrate the writer’s ideas with those from appropriate sources.",
+            "Implement varying language structures in the process of composing.",
+            "Develop flexible strategies for drafting and revising."
+          ],
+          "excerpt": "Using three of the strategies for reasoning (analogy, cause and effect, classification and division, comparison and contrast, definition, or problem and solution), write at least three body paragraphs for your Position Argument: Practicing the Art of Rhetoric assignment. Write at least one single paragraph for each strategy you choose. You may write additional paragraphs in which you combine strategies.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "df4e9c36ea1f",
+      "title": "Argumentative Research: Enhancing the Art of Rhetoric with Evidence",
+      "sections": [
+        {
+          "id": "m00115",
+          "title": "Introducing Research and Research Evidence",
+          "objectives": [
+            "Articulate how research evidence and sources are key rhetorical concepts in presenting a position or an argument.",
+            "Locate and distinguish between primary and secondary research materials.",
+            "Implement methods and technologies commonly used for research and communication within various fields."
+          ],
+          "excerpt": "Research evidence usually consists of data, which comes from borrowed information that you use to develop your thesis and support your organizational structure and reasoning. This evidence can take a range of forms, depending on the type of research conducted, the audience, and the genre for reporting the research.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00117",
+          "title": "Glance at Genre: Introducing Research as Evidence",
+          "objectives": [
+            "Identify key terms and characteristics of evidence-based research writing.",
+            "Participate effectively in a continuing scholarly conversation by synthesizing research and discussing it with others.",
+            "Identify and analyze genre conventions as shaped by purpose, culture, and expectation."
+          ],
+          "excerpt": "Good writing satisfies audience expectations in genre, style, and content. Similarly, careful research, conducted according to the scope and method of each discipline, is a precondition of good research writing. In the humanities, research usually focuses on texts, individual ideas, speculations, insights, and imaginative connections. On the other hand, research in the social and physical sciences tends to focus on data and ideas that can be verified through observation, measurement, and testing. However, regardless of differences in disciplines and preferences of varying audiences, certain principles of research, writing, and supporting a position hold true across the curriculum.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00119",
+          "title": "Writing Process: Integrating Research",
+          "objectives": [
+            "Identify characteristics of and formulate a strong thesis.",
+            "Evaluate sources to decide what to include in a research essay.",
+            "Synthesize information from outside sources with your own ideas in research writing while retaining a writerly voice.",
+            "Distinguish between a quotation, summary, and paraphrase and use each appropriately.",
+            "Draft an argumentative research essay.",
+            "Experience the collaborative and social aspects of writing processes."
+          ],
+          "excerpt": "With a clearer understanding of how to work with sources to support and develop your position, you are just about ready to join the conversation and begin a research writing project of your own. The rest of this chapter will guide you through the process.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00120",
+          "title": "Editing Focus: Integrating Sources and Quotations",
+          "objectives": [
+            "Apply citation conventions systematically in your work, understanding the concepts of intellectual property that motivate documentation conventions.",
+            "Compose texts that integrate the writer’s ideas with those from appropriate sources."
+          ],
+          "excerpt": "Direct quotations are most effective when you integrate them smoothly into the flow of your paper. You can do this by introducing the source and reason for the quotation in a phrase or sentence. Readers should be able to follow your meaning easily and to understand the relevance of the quotation immediately.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00121",
+          "title": "Evaluation: Effectiveness of Research Paper",
+          "objectives": [
+            "Identify common formats and design features for different kinds of texts.",
+            "Implement style and language consistent with argumentative research writing while maintaining your own voice.",
+            "Determine how genre conventions for structure, paragraphing, tone, and mechanics vary."
+          ],
+          "excerpt": "When drafting, you follow your strongest research interests and try to answer the question on which you have settled. However, sometimes what began as a paper about one thing becomes a paper about something else. Your peer review partner will have helped you identify any such issues and given you some insight regarding revision. Another strategy is to compare and contrast your draft with the grading rubric similar to one your instructor will use. It is a good idea to consult this rubric frequently throughout the drafting process.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00122",
+          "title": "Spotlight on … Bias in Language and Research",
+          "objectives": [
+            "Avoid bias and stereotyping in your writing.",
+            "Evaluate sources for language bias and stereotyping."
+          ],
+          "excerpt": "When you begin any research project, it is important to have set checks and balances to ensure you are not unknowingly imposing your own biases into your research. A bias is a personal and usually unreasoned judgment, or a prejudice. Although it may be impossible to function without any bias (good or bad), you can consider possible components of bias in your research. No document can be completely objective, for all documents are created by people who have been socialized in some way; therefore, it is helpful to think about the biases of authors of research documents. Many researchers are clear about their biases and state them in introductions to their writings, whereas others may use—or omit—evidence in a way that implies bias for or against the topic.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00123",
+          "title": "Portfolio: Why Facts Matter in Research Argumentation",
+          "objectives": [
+            "Distinguish between facts, inferences, and informed opinion and when to use each.",
+            "Analyze how facts have shaped your research and composing processes."
+          ],
+          "excerpt": "As this assignment draws to a close, you will note that facts, examples, inferences, informed opinions, and personal experiences all provided believable evidence for your argument. However, be aware that the difference between facts and other evidence is that facts are verifiable. That Alaska has the most territory of all U.S. states is not up for question or interpretation; personal belief or opinion is irrelevant. Unless their accuracy is challenged, facts are essential in any research paper. Yet they can be misleading when used in certain ways or proved incorrect by later discovery. Hopefully, you have supported your research paper with verifiable factual information.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c41d216cd06b",
+      "title": "Research Process: Accessing and Recording Information",
+      "sections": [
+        {
+          "id": "m00125",
+          "title": "The Research Process: Where to Look for Existing Sources",
+          "objectives": [
+            "Locate and evaluate primary and secondary research materials, including journal articles and essays, books, scholarly and professionally established and maintained databases or archives, and informal electronic networks and Internet sources.",
+            "Apply methods and technologies commonly used for research in various fields."
+          ],
+          "excerpt": "Once you have chosen your argumentative research topic, developed a workable research question, and devised a plan for your research as described in Argumentative Research: Enhancing the Art of Rhetoric with Evidence, you are ready to begin the task usually associated with the term research—namely, the collection of sources. One key point to remember at this stage is intentionality; that is, begin with a research plan rather than a collection of everything you find related to your topic. Without a plan, you easily may end up overwhelmed by too many unusable sources. A carefully considered research plan will save you time and energy and help make your search for sources more productive. Access to information is generally not a problem; the problem is knowing where to find the information you need and how to distinguish among types and qualities of sources. In short, finding sources is all about sorting, selecting, and evaluating.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00126",
+          "title": "The Research Process: How to Create Sources",
+          "objectives": [
+            "Locate and create primary research materials.",
+            "Apply methods and technologies used for research and communication in various fields."
+          ],
+          "excerpt": "Introducing Research as Evidence and Compiling Sources for an Annotated Bibliography explain the difference between primary and secondary sources in the research process. Almost all of the source-gathering information in this chapter thus far has focused on gathering secondary sources. However, your research assignment may require that you use primary sources—not only those you find in the library but also those you create yourself, outside the library, by doing field research, also called fieldwork.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00127",
+          "title": "Glance at the Research Process: Key Skills",
+          "objectives": [
+            "Locate and evaluate primary and secondary research materials, including journal articles and essays, books, scholarly and professionally established and maintained databases or archives, and informal electronic networks and Internet sources.",
+            "Practice and apply strategies such as interpretation, synthesis, response, and critique to compose texts that integrate the writer’s ideas with those from appropriate sources.",
+            "Apply methods and technologies commonly used for research and communication in various fields."
+          ],
+          "excerpt": "Your task in writing an argumentative research paper as outlined in Writing Process: Integrating Research is to present original thinking that is supported by researched evidence. You may wonder how a college student will think of anything new to say about a topic that already has been researched by many others. First, keep in mind that your original thinking does not necessarily have to be groundbreaking—something never considered by others in the field—though it might be. Your original thinking may be something smaller but equally important, such as offering an alternative viewpoint on some evidence, interpreting existing evidence in a new way that sheds light on current questions in the field, or pointing out a flaw in the current thinking regarding a topic.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00129",
+          "title": "Research Process: Making Notes, Synthesizing Information, and Keeping a Research Log",
+          "objectives": [
+            "Employ the methods and technologies commonly used for research and communication within various fields.",
+            "Practice and apply strategies such as interpretation, synthesis, response, and critique to compose texts that integrate the writer’s ideas with those from appropriate sources.",
+            "Analyze and make informed decisions about intellectual property based on the concepts that motivate them.",
+            "Apply citation conventions systematically."
+          ],
+          "excerpt": "A research log is essentially a journal in which you collect information, ask questions, and monitor the results. Even if you are completing the annotated bibliography for Writing Process: Informing and Analyzing, keeping a research log is an effective organizational tool. Like Lily Tran’s research log entry, most entries have three parts: a part for notes on secondary sources, a part for connections to the thesis or main points, and a part for your own notes or questions. Record source notes by date, and allow room to add cross-references to other entries.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00130",
+          "title": "Spotlight on … Ethical Research",
+          "objectives": [
+            "Participate effectively in collaborative processes involving field research in a variety of disciplines.",
+            "Develop projects using the characteristic processes of various disciplines.",
+            "Analyze and make informed decisions about intellectual property based on the concepts that motivate them.",
+            "Apply citation conventions systematically."
+          ],
+          "excerpt": "Whenever you do research, especially field research involving human participants, fair and ethical treatment of your subjects is expected. Included in this treatment are respect for privacy and, when required, anonymity. Related to fair and ethical treatment is your respect for the work of others, as demonstrated by attributing credit to sources from which you borrow information. Not doing so is one aspect of plagiarism.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "838b3ac11912",
+      "title": "Annotated Bibliography: Gathering, Evaluating, and Documenting Sources",
+      "sections": [
+        {
+          "id": "m00132",
+          "title": "Compiling Sources for an Annotated Bibliography",
+          "objectives": [
+            "Integrate your ideas with ideas from related sources.",
+            "Locate, compile, and evaluate primary, secondary, and tertiary research materials related to your topic."
+          ],
+          "excerpt": "Annotated bibliography expand on typical bibliographies by including information beyond the basic citation information and commentary on the source. Although they present each formal documentation entry as it would appear in a source list such as a works cited page, an annotated bibliography includes two types of additional information. First, following the documentation entry is a short description of the work, including information about its authors and how it was or can be used in a research project. Second is an evaluation of the work’s validity, reliability, and/or bias. The purpose of the annotation is to summarize, assess, and reflect on the source. Annotations can be both explanatory and analytical, helping readers understand the research you used to formulate your argument. An annotated bibliography can also help you demonstrate that you have read the sources you will potentially cite in your work. It is a tool to assist in the gathering of these sources and serves as a repository. You won’t necessarily use all the sources cited in your annotated bibliography in your final work, but gathering, evaluating, and documenting these sources is an integral part of the research process.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00133",
+          "title": "Glance at Form: Citation Style, Purpose, and Formatting",
+          "objectives": [
+            "Successfully apply citation conventions to your writing, understanding the ideas of intellectual property that motivate their use.",
+            "Compose texts that integrate the writer’s ideas with ideas from related sources."
+          ],
+          "excerpt": "Your instructor most often will assign a particular style for students to use. In this book, for example, the primary focus is on MLA Documentation and Format, although APA Documentation and Style is covered as well.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00135",
+          "title": "Writing Process: Informing and Analyzing",
+          "objectives": [
+            "Successfully apply citation conventions to your writing, understanding the ideas of intellectual property that motivate their use.",
+            "Evaluate research materials for credibility, sufficiency, accuracy, timeliness, and bias.",
+            "Compose to discover and reconsider ideas.",
+            "Compose an annotated bibliography that uses correct style conventions and integrates the writer’s ideas with ideas from related sources."
+          ],
+          "excerpt": "Now it is time to try your hand at creating your own annotated bibliography. As you work through identifying and writing about your sources, you may want to seek out additional ones to help support your argument or thesis. This recursive process is similar to the fine-tuning that occurs during the writing process, in which a writer moves fluidly among drafting, editing, and revising. You can return to your annotated bibliography during the course of research and writing to modify, further develop, analyze, and add to your sources. Remember, using a variety of sources can broaden your perspective about your topic by showing how different scholars and popular publications approach it.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "bfe663a0d8ef",
+      "title": "Case Study Profile: What One Person Says About All",
+      "sections": [
+        {
+          "id": "m00137",
+          "title": "Tracing a Broad Issue in the Individual",
+          "objectives": [
+            "Define the term case studies.",
+            "Explain the purpose of case studies in academic research.",
+            "Identify ethical considerations of research on human subjects."
+          ],
+          "excerpt": "To gain more knowledge of or insights into human behavior, thoughts, or emotions, researchers conduct observations of participants. Case studies are the written results of these observations. Because authors of case studies interpret results within the context of a limited setting and sample size, these authors often theorize about their findings and aim to discover opportunities for further research rather than draw hard, universal conclusions.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00139",
+          "title": "Glance at Genre: Observation, Description, and Analysis",
+          "objectives": [
+            "Identify the structural components of case studies.",
+            "Determine the objectivity of case studies.",
+            "Apply the genre conventions of case studies in your own research."
+          ],
+          "excerpt": "Case studies generally have five main parts. They begin by presenting an overview of previous case studies on the topic. Sometimes called a literature review, this part of the case study provides background and helps readers understand where the current study fits within previous research. The second component of a case study is a detailed description of the participants and the observation environment. These descriptions of the individuals being studied and the conditions under which they are being studied provide additional background and context. The third component is the methods section, in which the author explains the ways in which data will be collected, such as interviews, surveys, observations, document analysis, and so on. The fourth component, following the methods section, is an organized presentation of the data collected, or the findings of the study. Finally, an analysis of the results concludes the case study. In this section, the author provides an interpretation of the collected data. This section usually includes an explanation of the limitations of and gaps in the case study’s data, methods, or anything else the author believes is important.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00141",
+          "title": "Writing Process: Thinking Critically About How People and Language Interact",
+          "objectives": [
+            "Identify and implement genre conventions of case studies for structure, paragraphing, voice, and mechanics.",
+            "Articulate how genre conventions are shaped by purpose, culture, and expectation.",
+            "Participate successfully in the collaborative and social aspects of writing processes.",
+            "Give and act on productive feedback to works in progress."
+          ],
+          "excerpt": "Having learned about case studies and how they help advance research and knowledge, you are ready to do an informal one of your own. You will conduct an informal case study profile by selecting a topic to research, observing a setting and a participant (or participants), and using specified research methods. If applicable, see The Research Process: How to Create Sources for more information about selecting a research topic. You will then analyze the results of your study to determine its significance.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00142",
+          "title": "Editing Focus: Words Often Confused",
+          "objectives": [
+            "Define and give examples of homonyms, homographs, and homophones.",
+            "Demonstrate correct use of commonly confused words."
+          ],
+          "excerpt": "When writing about language, you don’t want to make the mistake of misusing language. Homonyms are words that sound the same and are spelled the same but have different meanings. Homographs are words that are spelled the same but may sound different and have different meanings. Homophones are words that sound the same but might have a different spelling, a different meaning, or both. Because they sound the same, they are often confused. Other words frequently confused sound slightly different and have slightly different spellings. It’s important to recognize and correct commonly confused words because spell checkers don’t always catch these errors.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00143",
+          "title": "Evaluation: Presentation and Analysis of Case Study",
+          "objectives": [
+            "Revise writing to follow the genre conventions of case studies.",
+            "Evaluate the effectiveness and quality of a case study report."
+          ],
+          "excerpt": "Case studies follow a structure of background and context, methods, findings, and analysis. Body paragraphs should have main points and concrete details. In addition, case studies are written in formal language with precise wording and with a specific purpose and audience (generally other professionals in the field) in mind. Case studies also adhere to the conventions of the discipline’s formatting guide (APA Documentation and Format in this study). Compare your case study with the following rubric as a final check.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00144",
+          "title": "Spotlight on … Applied Linguistics",
+          "objectives": [
+            "Identify cultural and linguistic variations in the English language.",
+            "Explain how case studies are used in the field of applied linguistics.",
+            "Explain how the field of applied linguistics has contributed to understanding of language."
+          ],
+          "excerpt": "Scholars engaged in the field of applied linguistics seek to identify and offer solutions to real-life problems involving language. For example, immigrants who don’t speak the primary language of their new country might have difficulty attending school, finding a job, or accessing services. One subfield of applied linguistics is language acquisition theory, which focuses on the ways in which people learn language.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00145",
+          "title": "Portfolio: Your Own Uses of Language",
+          "objectives": [
+            "Write a reflection on the development of your composing processes.",
+            "Articulate how those processes affect your work.",
+            "Participate effectively in collaborative processes."
+          ],
+          "excerpt": "Think about the different groups to which you belong. When you go to work, you are part of a group in which you and your colleagues complete specific tasks to earn money. When you are with your family, you are with a group of people who are related to you. When you are with your friends, you are with a group of people who share interests similar to yours. When you are at school, you are with a group of people who are there to teach and to learn. These groups usually have hierarchies, language terms, dress codes (official or unofficial), and rules of behavior.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "16c4d09a174f",
+      "title": "Print or Textual Analysis: What You Read",
+      "sections": [
+        {
+          "id": "m00147",
+          "title": "An Author’s Choices: What Text Says and How It Says It",
+          "objectives": [
+            "Define textual analysis and explain its place in academic and real-world contexts.",
+            "Identify the components of textual analysis and compare it to rhetorical analysis.",
+            "Demonstrate critical thinking and communicating in various rhetorical contexts."
+          ],
+          "excerpt": "What exactly, then, is textual analysis? To analyze a text is to examine its various parts to explain its meaning. Analyzing a text implies that the text can be read in more than one way. Your analysis is your reading of it: your explanation of various text elements, your understanding of the text, and how you understand it in a larger context. Others may read and understand it differently. To find out what a text—fiction or nonfiction—means, you look at its language, examine how it is put together, perhaps compare or contrast it with similar texts or other works, and notice how it affects you or how it fits into events outside it, and you keep asking why. Always keep in mind, however, that a textual analysis is not about whether you like a text; it is about the meaning of the text—how the author created it and intended it to be understood.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00149",
+          "title": "Glance at Genre: Print or Textual Analysis",
+          "objectives": [
+            "Define key terms and organizational patterns of textual analysis.",
+            "Explain how genre conventions are shaped by purpose, culture, and expectation."
+          ],
+          "excerpt": "As a genre—or literary category in which works feature similar forms, styles, or subject matter—textual analysis is less of a genre in itself and more of an exploration and interpretation of other genres. That is, textual analysis is explanatory and interpretive. When you receive an assignment to analyze a text, you focus on the elements that give it meaning. Usually your instructor will assign a specific writing task: to analyze and explain certain aspects of a text, to compare or contrast certain elements within a single text or in two or more texts, or to relate certain text elements to historical context or current events (as student writer Gwyn Garrison has done in the Annotated Student Sample). These writing tasks thus explore genre characteristics of fiction, drama, poetry, literary nonfiction, film, and other forms of literary language.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00151",
+          "title": "Writing Process: Thinking Critically About Text",
+          "objectives": [
+            "Develop a writing project focused on textual analysis.",
+            "Complete the stages of the writing process, including generating ideas, drafting, reviewing, revising, rewriting, and editing.",
+            "Integrate the writer’s ideas with ideas of others.",
+            "Collaborate in the peer review process."
+          ],
+          "excerpt": "When analyzing a text, writers usually focus on the content of the text itself and deliberately leave themselves in the background, minimizing personal presence and bias. To write this way, they avoid first-person pronouns and value judgments. In reality, of course, writers do reveal their presence by the choices they make: what they include, what they exclude, and what they emphasize. Although your own subjectivity and situation will likely affect your inferences and judgments, recognizing these potential biases will help you keep the focus on your subject and off yourself.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00152",
+          "title": "Editing Focus: Literary Works Live in the Present",
+          "objectives": [
+            "Apply methods commonly used for analysis and interpretation in writing.",
+            "Demonstrate competent use of the literary present tense in textual analysis."
+          ],
+          "excerpt": "When revising and editing your textual analysis, review it for consistency and clarity in literary present tense when you discuss the text, events within the text, and the author’s relationship to it. Use the past tense, however, when dealing with information outside the text, such as historical context or events related to the author’s life. Be sure to distinguish between past and present events by using the correct tense. For more about the literary present tense, see Verbs.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00153",
+          "title": "Evaluation: Self-Directed Assessment",
+          "objectives": [
+            "Apply formats and design features for different kinds of texts.",
+            "Assess your writing for language, clarity, coherence, and rhetorical choices, and by using a rubric."
+          ],
+          "excerpt": "Many writers find it difficult to assess their own work. Therefore, they rely on insights from someone outside of the process. While such insights may be useful in helping writers find their way, writers can review their own work either before someone else does or when outside reviewers are unavailable.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00154",
+          "title": "Spotlight on … Humanities",
+          "objectives": [
+            "Describe various disciplines in the humanities.",
+            "Evaluate employment opportunities for graduates with humanities degrees."
+          ],
+          "excerpt": "Although all college instructors value good writing, each area of study has its own set of criteria by which writing is judged. For instance, the loose informal style and speculative content of a reflective essay might be appropriate for an English class but inappropriate for an anthropology class in which the instructor would expect the more formal structures established in that subject area.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00155",
+          "title": "Portfolio: The Academic and the Personal",
+          "objectives": [
+            "Reflect on the development of composing processes and how those processes affect your work.",
+            "Identify your strengths in writing and consider how to continue to develop your writing process."
+          ],
+          "excerpt": "hooks, bell. Rapture Remembered: The Writer at Work. Holt Paperbacks, 1999.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "daf69f508fc7",
+      "title": "Image Analysis: What You See",
+      "sections": [
+        {
+          "id": "m00157",
+          "title": "“Reading” Images",
+          "objectives": [
+            "Define the key concepts and elements of visual rhetoric.",
+            "Interpret visual information using the language of visual rhetoric.",
+            "Interpret images differently based on cultural considerations.",
+            "Choose digital and visual media according to the rhetorical situation and cultural context when writing for different audiences.",
+            "Make informed decisions about intellectual property issues regarding images."
+          ],
+          "excerpt": "To compose an effective essay or a strong visual, a creator works with a number of elements that are remarkably similar from one medium to the other. Both stories and pictures contain information presented by a creator who has a particular point of view and arranges the work in two-dimensional space. The information is likely to be open to multiple interpret, which may or may not be justified by the text. Although the sharing of personal opinions and beliefs has value, the focus here is on interpreting or analyzing texts in combination with your personal experiences.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00159",
+          "title": "Glance at Genre: Relationship Between Image and Rhetoric",
+          "objectives": [
+            "Analyze and reflect on images using the language of visual rhetoric.",
+            "Articulate how genre conventions are shaped by purpose, culture, and expectation.",
+            "Determine variations in genre conventions."
+          ],
+          "excerpt": "Reflecting and analyzing are addressed below. Writing persuasively is addressed in Writing Process: Thinking Critically and Writing Persuasively about Images in connection with this chapter’s writing assignment. However, remember that all writing about images relies first on description and is persuasive in that its purpose is to convince readers to consider the ideas presented.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00161",
+          "title": "Writing Process: Thinking Critically and Writing Persuasively About Images",
+          "objectives": [
+            "Develop a writing project through multiple drafts.",
+            "Employ a variety of drafting strategies to complete an analysis of images.",
+            "Apply aspects of visual rhetoric to a writing project.",
+            "Participate in the collaborative and social aspects of writing processes.",
+            "Give and act effectively on productive feedback."
+          ],
+          "excerpt": "In persuasive writing, the purpose is usually revealed in a thesis statement, a single sentence, sometimes two, that defines the author’s position and gives one or more reasons for it. The thesis usually appears at the end of the introduction, although it can occur at the start of either the introduction or the conclusion.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00162",
+          "title": "Editing Focus: Descriptive Diction",
+          "objectives": [
+            "Apply editing strategies to highlight the features of visual rhetoric.",
+            "Edit to include concrete nouns and descriptive language when writing about images.",
+            "Identify instances of wordiness and overused modifiers and edit to eliminate them."
+          ],
+          "excerpt": "People reading about visual and digital images expect to encounter vivid, descriptive language that allows them to picture the image as they read. Particularly helpful is detailed language, such as precise names for colors (for example, aqua, teal, or navy for different shades of blue) or similes (for example, steel blue like the October sky seen through a heavy Los Angeles smog). This type of language helps readers visualize the image differently and broadens their range of experience. Such descriptive writing incorporates your personal experience with the elements of visual rhetoric discussed in this chapter.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00163",
+          "title": "Evaluation: Relationship Between Analysis and Image",
+          "objectives": [
+            "Apply or challenge measurement outcomes for written discourse in the field of visual rhetoric.",
+            "Compare your written work with evaluation criteria."
+          ],
+          "excerpt": "Below are the criteria that your instructor will use to assess your written work for this chapter. As you read them, consider how they align with the elements of visual rhetoric identified and analyzed throughout this chapter. As you plan, write, and revise, consult the following rubric carefully to ensure that you are meeting the critical cultural and rhetorical expectations for assessing images. Consider also ways you might usefully and creatively challenge such expectations—for example, by adopting a unique voice in which to write that rejects language such as “point of view” but still results in an effective piece of persuasive writing.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00164",
+          "title": "Spotlight on … Video and Film",
+          "objectives": [
+            "Examine and apply key techniques used in film and movies to personal rhetorical and cultural contexts.",
+            "Implement a variety of technologies to address a range of audiences.",
+            "Create a multimodal work that incorporates visual rhetorical techniques."
+          ],
+          "excerpt": "The field of movie and film artistry is vast, constituting an entire field of study in its own right. One notable figure in the field is the American history film documentarian Ken Burns (b. 1953), who is responsible for nearly 200 films as writer, director, producer, or all of the above. From The Civil War (1990) to The Vietnam War (2017), from Jackie Robinson (2016) to Country Music (2019), Ken Burns has documented the American experience in richer and more layered ways than can be achieved via print text alone.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00165",
+          "title": "Portfolio: Interplay Between Text and Image",
+          "objectives": [
+            "Articulate your use of images in light of their rhetorical context and elements.",
+            "Analyze images rhetorically both in and out of academic settings."
+          ],
+          "excerpt": "The consideration of visual rhetoric is not merely an academic exercise. Because visual and digital images are ever-present, thinking critically about them is a meaningful way of interacting with the world, reflecting on attitudes and behaviors, and communicating with others. You can apply what you learned in this chapter by considering the images surrounding you: those you see on advertisements in public spaces, those you view on television and other streaming services, and those you see and post on social media platforms.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "21aa0daafd30",
+      "title": "Multimodal and Online Writing: Creative Interaction between Text and Image",
+      "sections": [
+        {
+          "id": "m00002",
+          "title": "Mixing Genres and Modes",
+          "objectives": [
+            "Address a range of audiences using a variety of technologies.",
+            "Adapt composing processes for a variety of modalities, including textual and digital compositions.",
+            "Match the capacities of different print and electronic environments to varying rhetorical situations."
+          ],
+          "excerpt": "The writing genre for this chapter incorporates a variety of modalities. A genre is a type of composition that encompasses defined features, follows a style or format, and reflects your purpose as a writer. For example, given the composition types romantic comedy, poetry, or documentary, you probably can think easily of features of each of these composition types. When considering the multimodal genres, you will discover that genres create conventions (standard ways of doing things) for categorizing media according to the expectations of the audience and the way the media will be consumed. Consider film media, for example; it encompasses genres including drama, documentaries, and animated shorts, to name a few. Each genre has its own conventions, or features. When you write or analyze multimodal texts, it is important to account for genre conventions.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00004",
+          "title": "Glance at Genre: Genre, Audience, Purpose, Organization",
+          "objectives": [
+            "Identify key genre conventions, including structure, tone, and mechanics.",
+            "Implement common formats and design features for different text types.",
+            "Demonstrate how genre conventions vary and are shaped by purpose, culture, and expectation."
+          ],
+          "excerpt": "The multimodal genres of writing are based on the idea that modes work in different ways, with different outcomes, to create various vehicles for communication. By layering, or combining, modes, an author can make meaning and communicate through mixed modes what a single mode cannot on its own. Essentially, modes “cooperate” to communicate the author’s intent as they interweave meanings captured by each.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00006",
+          "title": "Writing Process: Create a Multimodal Advocacy Project",
+          "objectives": [
+            "Craft textual and digital compositions using various genres of modes and technologies.",
+            "Match different modes of communication to various rhetorical situations.",
+            "Identify various genres of multimodal and online writing."
+          ],
+          "excerpt": "Now you will experiment with using multiple modes to create an advocacy project. An advocacy project tells the story of an overarching problem—for example, world hunger—and uses multiple modalities to inform readers about that issue and to propose change. You may be familiar with similar advocacy projects; perhaps you have been involved with them in your everyday life. Think carefully about advocacy initiatives you know of or have encountered, and find out whether you can pinpoint the answers to these three questions: What problem is being addressed? Who is the intended audience? What mode or modes are being used, including what media? Then think about what works. How do the chosen media speak to the specific audience? Why might the initiative’s creators have made those choices?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00007",
+          "title": "Evaluation: Transitions",
+          "objectives": [
+            "Implement conventions from a variety of modes and media to address a range of audiences.",
+            "Match the capacities of different genres to various rhetorical situations."
+          ],
+          "excerpt": "Ask a peer to use the rubric below to read through your draft. Pay special attention to transitions in your composition. Remember that although transitions in various genres may differ, logical transitions are an important element in helping your audience “read” your text.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00008",
+          "title": "Spotlight on . . . Technology",
+          "objectives": [
+            "Implement a variety of technologies while matching them to environments used to address rhetorical situations.",
+            "Match the capacities of different modes and media to various rhetorical situations."
+          ],
+          "excerpt": "Technology is a crucial element in multimodal composition. In fact, the emergence of digital technology has vastly changed the landscape of multimodal composition in recent years. The rise of technology has resulted in new communication and composition practices in people’s social, academic, and professional lives. Technology also plays a role in the rhetorical approach to writing and composition, increasing the complexity of expression, communication, and persuasion. Indeed, technology has both challenged and transformed long-held ideas about what it means to write.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00009",
+          "title": "Portfolio: Multimodalism",
+          "objectives": [
+            "Write about the development of multimodal composition.",
+            "Compose a reflection on how the processes affect your work."
+          ],
+          "excerpt": "After creating your multimodal advocacy project, think critically about the development process, including how you chose genres, modes, and specific media to include; your process for creating transitions; and ways in which you incorporated usability and accessibility into your finished project.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "7999106eaa86",
+      "title": "Scripting for the Public Forum: Writing to Speak",
+      "sections": [
+        {
+          "id": "m00167",
+          "title": "Writing, Speaking, and Activism",
+          "objectives": [
+            "Articulate how genre conventions shape and are shaped by readers’ and writers’ practices and purposes.",
+            "Identify and apply rhetorical concepts such as shifts in voice, diction, tone, formality, design, medium, and structure appropriate to a speech.",
+            "Match the capacities of different environments to varying rhetorical situations."
+          ],
+          "excerpt": "The genre of this chapter is script writing. A genre is a type of composition that uses specific features, follows a particular style or format, and is shaped by the author’s purpose, or what the author wants to accomplish. In a script, the purpose is what the author wants to communicate to the audience and wants the audience to think about or do after the speech. Speech is often used as a vehicle to persuade audiences or move them to action.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00169",
+          "title": "Glance at Genre: Language Performance and Visuals",
+          "objectives": [
+            "Apply appropriate genre conventions for structure, tone, mechanics, format, and design in writing speech.",
+            "Demonstrate relationships between ideas, patterns of organization, and interplay of verbal and nonverbal elements.",
+            "Articulate how genre conventions are shaped and vary by purpose, culture, and expectation."
+          ],
+          "excerpt": "Oral communication skills are integral to personal and professional success. While many aspects of script writing are similar to those used in writing for print or electronic formats, speech incorporates another domain with its own considerations.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00171",
+          "title": "Writing Process: Writing to Speak",
+          "objectives": [
+            "Develop a writing project through multiple drafts.",
+            "Compose texts that use rhetorical concepts appropriately in a speech.",
+            "Apply effective shifts in voice, diction, tone, formality, design, medium, and structure.",
+            "Demonstrate orality as an aspect of culture.",
+            "Provide and act on productive feedback to works in progress through the collaborative and social aspects of the writing process.",
+            "Adapt composing processes for a variety of technologies and modalities."
+          ],
+          "excerpt": "Now it’s time to try your hand at writing a script or speaking outline for a public audience. Decide on a topic, and take that topic through the planning, drafting, and revision processes. Remember that even the informal writing you do when planning a script or speaking outline is recursive, meaning it is not linear. You will probably go back and forth between sections and processes.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00172",
+          "title": "Evaluation: Bridging Writing and Speaking",
+          "objectives": [
+            "Produce effective written and oral content based on genre conventions, including common formats and design features.",
+            "Demonstrate understanding and use of genre conventions for structure, coherence, tone, and mechanics."
+          ],
+          "excerpt": "Ask a peer to use the following rubric to evaluate your final presentation draft. The rubric covers oral fluency, rhetorical choices, and organizational principles necessary for creating a strong presentation. After going through the rubric, your peer reviewer may leave comments or other feedback to help you understand their reasoning. Although you may not agree with all of their ideas, peer reviewers offer an opportunity for you to get an outsider’s perspective on your writing. Be sure to ask questions about parts you do not understand, and listen closely to your peer reviewer’s reasoning. Then review your script again according to the feedback you think you can address.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00173",
+          "title": "Spotlight on … Delivery/Public Speaking",
+          "objectives": [
+            "Implement various technologies effectively to address an audience, matching the capacities of each to the rhetorical situation.",
+            "Apply conventions of speech delivery, such as voice control, gestures, and posture.",
+            "Identify and show awareness of cultural considerations."
+          ],
+          "excerpt": "Think of a speech you have seen or heard, either in person, on television, or online. Was the speech delivered well, or was it poorly executed? What aspects of the performance make you say that? Both good and poor delivery of a speech can affect the audience’s opinion of the speaker and the topic. Poor delivery may be so distracting that even the message of a well-organized script with strong information is lost to the audience.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00174",
+          "title": "Portfolio: Everyday Rhetoric, Rhetoric Every Day",
+          "objectives": [
+            "Write reflectively about the process of creating a script for a presentation.",
+            "Demonstrate how the composing process affects the final product."
+          ],
+          "excerpt": "Reflecting on your writing enhances the writing process by allowing you to deepen your understanding of the process of drafting, revising, and evaluating. Now that you have finished another writing project, it’s time to add another section to your portfolio. Think critically about the process you followed for this assignment, reflecting on how your writing developed over time, specifically as it relates to writing for an audience.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "440f0c3e2f2f",
+      "title": "Portfolio Reflection: Your Growth as a Writer",
+      "sections": [
+        {
+          "id": "m00176",
+          "title": "Thinking Critically about Your Semester",
+          "objectives": [
+            "Reflect on and write about the development of composing processes and how those processes affect your work.",
+            "Demonstrate honesty and objectivity in reflecting on written work."
+          ],
+          "excerpt": "You have written your way through a long semester, and the journey is nearly complete. Now is the time to step back and reflect on what you have written, what you have mastered, what skill gaps remain, and what you will do to continue growing and improving as a communicator. This reflection will be based on the work you have done and what you have learned during the semester. Because the subject of this reflection is you and your work, no further research is required. The information you need is in the work you have done in this course and in your head. Now, you will work to organize and transfer this information to an organized written text. Every assignment you have completed provides you with insight into your writing process as you think about the assignment’s purpose, its execution, and your learning along the way. The skill of reflection requires you to be critical and honest about your habits, feelings, skills, and writing. In the end, you will discover that you have made progress as a writer, perhaps in ways not yet obvious.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00178",
+          "title": "Glance at Genre: Purpose and Structure",
+          "objectives": [
+            "Identify conventions of reflection regarding structure, paragraphing, and tone.",
+            "Articulate how genre conventions are shaped by purpose, culture, and expectation.",
+            "Adapt composing processes for a variety of technologies and modalities."
+          ],
+          "excerpt": "Reflective writing is the practice of thinking about an event, an experience, a memory, or something imagined and expressing its larger meaning in written form. Reflective writing comes from the author’s specific perspective and often contemplates the way an event (or something else) has affected or even changed the author’s life.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00180",
+          "title": "Writing Process: Looking Back, Looking Forward",
+          "objectives": [
+            "Apply composing processes and tools as a means to discover and reconsider ideas.",
+            "Reflect on the development and insights of composing processes and how they affect your work.",
+            "Adapt and apply composing processes for a variety of technologies and modalities."
+          ],
+          "excerpt": "One of the best ways to reveal who you are as a writer is to show yourself becoming aware of your strengths and weakness. This awareness can help you discover not only new ways of seeing the world but also new insights into yourself. Although such awareness can occur for unexplainable reasons, it usually happens when you encounter new ideas or have experiences that change you in some way. Reflection allows you to begin this journey. To grow as a writer, look back at your previous writing. If you look back at a drawing you did in first grade, you might find it funny or cute. Additionally, and more likely than not, you could do that same drawing now with a lot more detail and skill than you did back then. Think about writing in the same way: as you add to your writing skills and abilities, you become more proficient and can take on more challenging writing tasks. In this section, as you reflect on your writing development during the course, you will find areas of strength and weakness. The weaker areas are the ones you will want to improve.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00181",
+          "title": "Editing Focus: Pronouns",
+          "objectives": [
+            "Demonstrate knowledge of linguistic structures, including grammar.",
+            "Implement appropriate pronouns in written work."
+          ],
+          "excerpt": "You likely use Pronouns —words that substitute for nouns or noun phrases—in every text that you write, including this portfolio reflection. Pronouns are one of the eight main parts of speech, the others being nouns, verbs, adverbs, adjectives, prepositions, conjunctions, and interjections.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00183",
+          "title": "Spotlight on … Pronouns in Context",
+          "objectives": [
+            "Recognize and avoid gender bias in writing and general language use.",
+            "Apply conventions of usage and current terminology to writing, including gender-neutral pronouns when applicable."
+          ],
+          "excerpt": "By now, you have a working knowledge of what pronouns are and how to use them. This section focuses on more nuanced uses of pronouns and their place in the contemporary world—an emerging field of interest as people work to develop language that best captures their multiple identities.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

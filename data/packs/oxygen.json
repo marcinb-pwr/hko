@@ -77,7 +77,10 @@
             "feedback": "Oxygenic photosynthesis obtains those O atoms by oxidizing water."
           }
         ]
-      }
+      },
+      "readings": [
+        "biology-2e/m66473"
+      ]
     },
     {
       "id": "water",
@@ -102,6 +105,9 @@
       "relatedTopics": [
         "BIO-PHOTOSYN-007-1",
         "BIO-PHOTOSYN-007-2"
+      ],
+      "readings": [
+        "biology-2e/m66474"
       ]
     },
     {
@@ -150,7 +156,10 @@
             "feedback": "Stored ATP and other metabolic pathways make this conclusion too strong."
           }
         ]
-      }
+      },
+      "readings": [
+        "biology-2e/m66474"
+      ]
     },
     {
       "id": "tracer",

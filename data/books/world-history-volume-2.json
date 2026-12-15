@@ -1,0 +1,2021 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-world-history",
+  "commit": "dbe4cb6de157b506f07fab8c52ffe80704578f69",
+  "date": "2024-07-03",
+  "slug": "world-history-volume-2",
+  "domain": "history",
+  "title": "World History Volume 2, from 1400",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m00086",
+  "chapters": [
+    {
+      "id": "847781fbf0b3",
+      "title": "Understanding the Past",
+      "sections": [
+        {
+          "id": "m00050",
+          "title": "Developing a Global Perspective",
+          "objectives": [
+            "Identify the role history plays in higher education",
+            "Discuss the ways in which the study of history can build skills for lifelong learning and success",
+            "Explain how the features of this text will optimize your learning experience"
+          ],
+          "summary": "Knowing the past, the human story, has long been considered a mark of civilization, and its study has never been more important. The study of world history provides the skills necessary to meet global workforce needs while at the same time developing a sense of self and place in our global community. You will gain critical-thinking and analysis skills that will help you fulfill the role of a global citizen in our interconnected world. This text will help you approach history with an open mind, and it will engage you in meaningful ways, often highlighting content that remains relevant in today’s society.",
+          "concepts": [
+            {
+              "id": "ee3163a48712",
+              "term": "chronological approach",
+              "definition": "an approach to history that follows a timeline from ancient to modern"
+            },
+            {
+              "id": "640c7224bd92",
+              "term": "global citizen",
+              "definition": "a person who sees themselves as responsible to a world community rather than only a national one"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00051",
+          "title": "Primary Sources",
+          "objectives": [
+            "Identify different types of primary sources",
+            "Analyze primary sources in a historical context",
+            "Interpret primary sources effectively"
+          ],
+          "summary": "Primary sources are the first-hand evidence with which historians form a foundation of knowledge of the past. Interpreting them requires attention to four key areas: the author, the audience, the intent, and the context. Secondary sources offer valuable starting points for inquiry and context, but students must be aware of any bias they contain. Despite the efforts of generations of historians, there are still people and regions we do not know much about. We must hope that new generations of historians will continue to hone our interpretation of the past.",
+          "concepts": [
+            {
+              "id": "b9f1ef5fbc4b",
+              "term": "historiography",
+              "definition": "the study of how historians have already interpreted the past"
+            },
+            {
+              "id": "b3692796de75",
+              "term": "iconography",
+              "definition": "the use of images and symbols in art"
+            },
+            {
+              "id": "4c3f03bb6251",
+              "term": "primary source",
+              "definition": "a document, object, or other source material from the time period under study"
+            },
+            {
+              "id": "3424482393d1",
+              "term": "rhetoric",
+              "definition": "the way words are used and put together in speaking or writing"
+            },
+            {
+              "id": "130ab3f910de",
+              "term": "secondary source",
+              "definition": "a document, object, or other source material written or created after the time period under study"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00052",
+          "title": "Causation and Interpretation in History",
+          "objectives": [
+            "Describe causation as it is used in the study of history",
+            "Identify the levels of causation",
+            "Analyze the role of interpretation in producing an accurate historical record"
+          ],
+          "summary": "The historian’s main job is to discover why history happened as it did. What caused the events that have shaped our shared human past? To answer this question, historians apply rigorous interpretative methodology rooted in the search for causation. They study events for both immediate causation and contributing factors, while avoiding judgment and remaining open to revision. You now have the tools you need to fully engage with the material in this text and begin your journey into the human past.",
+          "concepts": [
+            {
+              "id": "97551690e503",
+              "term": "great man theory",
+              "definition": "the view that it is enough to study the deeds and impact of important leaders to paint an accurate picture of the past"
+            },
+            {
+              "id": "d4587527808a",
+              "term": "historical empathy",
+              "definition": "the ability to see the past on its own terms, without judgment or the imposition of our own modern-day attitudes"
+            },
+            {
+              "id": "e5727a93f3fb",
+              "term": "intellectual history",
+              "definition": "the history of ideas, which looks at the philosophies that drive people to make certain choices"
+            },
+            {
+              "id": "5af8eb7a0917",
+              "term": "primary cause",
+              "definition": "the most immediate reason an event occurred"
+            },
+            {
+              "id": "077f46e64493",
+              "term": "progressive history",
+              "definition": "a school of thought that views history as a straight line to a specific and more democratic destination"
+            },
+            {
+              "id": "c4a74d6b0512",
+              "term": "revisionism",
+              "definition": "the process of altering our interpretation of historical events by adding new elements and perspectives"
+            },
+            {
+              "id": "00ab187f87ed",
+              "term": "social constructs",
+              "definition": "ideas such as class and gender created and accepted by the people in a society that influence the way they think and behave"
+            },
+            {
+              "id": "e5b2d4344e70",
+              "term": "social history",
+              "definition": "a field of history that looks at all classes and categories of people, not just elites"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a5d193d41e53",
+      "title": "Exchange in East Asia and the Indian Ocean",
+      "sections": [
+        {
+          "id": "m00008",
+          "title": "India and International Connections",
+          "objectives": [
+            "Explain the roles of Babur and Akbar in the rise of the Mughal Empire",
+            "Describe the distinctive aspects of the Mughal Empire’s hybrid culture",
+            "Analyze the effects of geography, conquest, and immigration on Gujarat’s role in Indian Ocean trade networks",
+            "Discuss the rise of the Maratha Empire",
+            "Explain how internal conflicts in India contributed to the success of European colonization"
+          ],
+          "summary": "Although Zahir al-Din Muhammad Babur, a Muslim who founded the Mughal Empire, made little effort to assimilate to Indian culture, his grandson Akbar forged a culture that incorporated Indian and Persian, Hindu and Muslim elements. Under him, the Mughal Empire grew to encompass most of northern and much of central India, including the Sultanate of Gujarat, the heart of a rich Indian Ocean trade. Under Aurangzeb, who attempted an Islamic revival and was largely intolerant of the Hindu population, the empire weakened as it battled the Maratha Empire for dominance over the states of seventeenth-century India.",
+          "concepts": [
+            {
+              "id": "05edc1647474",
+              "term": "caravel",
+              "definition": "a fifteenth-century Portuguese sailing ship"
+            },
+            {
+              "id": "06c8aaa93d80",
+              "term": "factory",
+              "definition": "in the context of the sixteenth and seventeenth centuries, a trading post with offices and warehouses"
+            },
+            {
+              "id": "f4b115036172",
+              "term": "joint stock company",
+              "definition": "a company in which numerous merchants pooled their money to fund a business venture like a trading voyage and shared both risk and profit"
+            },
+            {
+              "id": "4d94fab33727",
+              "term": "Sikhism",
+              "definition": "a monotheistic faith that combines elements of Hinduism and Islam, established in the Punjab region of northwestern India in the fifteenth century"
+            },
+            {
+              "id": "d333302590cb",
+              "term": "Sufi",
+              "definition": "an Islamic mystic; practitioner of Sufism, the mystical expression of Islamic faith"
+            },
+            {
+              "id": "41e013546eb8",
+              "term": "trade diaspora community",
+              "definition": "society established by merchants who initially traveled to a foreign country to do business and then settled there"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00009",
+          "title": "The Malacca Sultanate",
+          "objectives": [
+            "Identify the factors that led the rise of the Malacca Sultanate",
+            "Discuss the significance of Malacca as a center of trade",
+            "Analyze the Portuguese invasion of Malacca and its consequences"
+          ],
+          "summary": "The Malaccan Sultanate was established around 1400 by Parameswara, the last king of Singapura. The city’s location on both sides of the Malaccan Straits destined it for success, because the straits were the route taken by trading ships between the Indian Ocean and the Pacific. The city grew wealthy and attracted a diverse population of merchants from many countries, and the sultanate thrived under the leadership of Mansur Shah, who expanded its territory. Its prosperity was also aided by its support for Islam and the formulation of a legal code to regulate the conduct of foreign sailors.",
+          "concepts": [
+            {
+              "id": "0eb0d631364c",
+              "term": "Undang-Undang Laut Melaka",
+              "definition": "a Malaccan maritime law code, part of the Undang-Undang Melaka, governing the conduct of sailors and traveling merchants"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00010",
+          "title": "Exchange in East Asia",
+          "objectives": [
+            "Identify the factors that affected exchanges between Japan, its East Asian neighbors, and Europeans",
+            "Analyze how interactions with Europe influenced China during the Ming and Qing dynasties",
+            "Describe China’s relationship with its neighbors during the Ming and Qing dynasties",
+            "Discuss the importance of education, culture, and science to Korean national identity"
+          ],
+          "summary": "Following the expulsion of the Mongols, China also turned inward. The first Ming emperor, Hongwu, forbade foreign trade. Needing money, however, the government permitted trade with Europeans in the second half of the sixteenth century. Trade brought prosperity for Chinese farmers, artisans, and merchants, though changes in their lifestyle alarmed conservatives. However, famines, floods, and the inability of the Ming government to solve China’s problems led to the dynasty’s overthrow in 1644. The Manchu Qing dynasty attempted to reassert traditional Confucian values while still trading with Europe.",
+          "concepts": [
+            {
+              "id": "426a03b880ee",
+              "term": "hangul",
+              "definition": "the Korean alphabet, introduced by King Sejong in 1446"
+            },
+            {
+              "id": "d9a2efa7937c",
+              "term": "Silhak",
+              "definition": "a late seventeenth-century Korean reform movement that promoted the study of the physical sciences and technology in order to solve practical problems"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e883d48ab0ee",
+      "title": "Early Modern Africa and the Wider World",
+      "sections": [
+        {
+          "id": "m00040",
+          "title": "The Roots of African Trade",
+          "objectives": [
+            "Identify the main trade routes across the Sahara in the sixteenth century",
+            "Analyze the ways in which Islam facilitated the development of trans-Saharan trade",
+            "Identify the factors that contributed to the decline of the Mali Empire"
+          ],
+          "summary": "Until the sixteenth century, caravans routinely plied the sands of the Sahara, moving goods, especially gold, from distant West Africa to centers of trade in North Africa and Egypt. Towns in West Africa became cosmopolitan stopping points, and as merchants, rulers, and caravan leaders converted to Islam for both spiritual and financial reasons, Islam flourished alongside the caravan business. In the thirteenth century, Sundiata Keita gained dominance over the Malinke and Soninke people, establishing the Malian Empire. Mali’s control of the Bure goldfields enabled it to prosper, and cities such as Timbuktu and Djenné became centers of Islamic scholarship. The empire grew weaker following the death of Mansa Musa. It was unable to withstand raids by the Mossi and Tuareg nomads or revolts by some of its subject cities. Although the rulers of Mali were able to negotiate peace terms with Portuguese slave traders in the mid-fifteenth century, they were unable to retain such vital trade centers as Gao, Timbuktu, and Djenné.",
+          "concepts": [
+            {
+              "id": "c12e9234ef43",
+              "term": "Sudanic",
+              "definition": "a term describing the region of West Africa south of the Sahara Desert"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00041",
+          "title": "The Songhai Empire",
+          "objectives": [
+            "Describe the characteristics that defined imperial Songhai",
+            "Discuss the ways in which internal conflict led to the decline of the Songhai Empire"
+          ],
+          "summary": "The basis of the Songhai Empire’s wealth was much the same as for the kingdoms that preceded it: salt, cloth, and gold. Sunni Ali’s program of annexation greatly expanded Songhai. Growth continued under his successors, especially Askia the Great, who used Islam to further his control and brought Songhai into its golden age. Not only did its rulers consolidate state control over trans-Saharan trade, but they also made the empire an unparalleled center of Islamic learning and study in West Africa. The great cities of Timbuktu and Djenné drew merchants and traders engaged in the caravan trade from across Africa, while their grand mosques and schools made them magnets for pilgrims and scholars from across the Islamic world. Askia the Great’s successors could not maintain control of the empire, however, and in the sixteenth century, Songhai was defeated by Saadi forces from Morocco seeking to gain control of the trans-Saharan caravan routes.",
+          "concepts": [
+            {
+              "id": "f4c0c0c1893a",
+              "term": "caliph",
+              "definition": "an Islamic title designating a spiritual and secular leader"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00042",
+          "title": "The Swahili Coast",
+          "objectives": [
+            "Explain how geography and climate contributed to the growth of trade along the Swahili coast",
+            "Identify the major commodities traded along the Swahili coast",
+            "Analyze the role of the slave trade in city-states along the Swahili coast",
+            "Describe the significance of Kilwa and Zanzibar to Indian Ocean trade"
+          ],
+          "summary": "City-states on the east coast of Africa grew in size and prosperity as they took advantage of wind patterns to participate in Indian Ocean trade. Their people were united by a shared religion, Islam, and a shared language, Swahili. Products from the interior of the African continent were sold by the Swahili traders to merchants from Arabia, Persia, and India. In exchange, they purchased goods from India, Southeast Asia, and China. Enslaved Africans were also sold in the Swahili city-states.",
+          "concepts": [
+            {
+              "id": "cca20389375d",
+              "term": "dhow",
+              "definition": "a ship made of coconut-wood planks sewn together with coconut fiber and equipped with lateen sails"
+            },
+            {
+              "id": "f3b286fd6763",
+              "term": "lateen sail",
+              "definition": "a triangular-shaped sail that allows a boat to sail both with and into the wind"
+            },
+            {
+              "id": "ef13b74e5743",
+              "term": "Swahili",
+              "definition": "a language that combines the grammar of African Bantu languages with a Bantu and Arabic vocabulary and is spoken in East Africa"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00043",
+          "title": "The Trans-Saharan Slave Trade",
+          "objectives": [
+            "Describe the emergence of Kanem-Bornu as a major slave-trading society",
+            "Explain the effect of the arrival of Europeans on the trans-Saharan slave trade",
+            "Analyze how the slave trade affected the trans-Saharan trade network in West Africa"
+          ],
+          "summary": "Kanem-Bornu, which dominated Central Sudan and maintained an active caravan trade with the states of North Africa in the thirteenth century, was destabilized by revolts and rebellions in the fourteenth century. Although it regained preeminence in the sixteenth century, by the end of that century, its power was at an end. The collapse of both Songhai and Kanem-Bornu allowed emergent polities like Dahomey, Oyo, and Segou to flourish, but tensions soon arose among them as competition for trade escalated. As warfare became commonplace, trans-Saharan trade was severely disrupted.",
+          "concepts": [
+            {
+              "id": "707660563b60",
+              "term": "Slave Coast",
+              "definition": "a section of African coast along the Bight of Benin, centered on the port city of Whydah and a major source of African people sold into slavery"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "e2b64a90f8f6",
+      "title": "The Islamic World",
+      "sections": [
+        {
+          "id": "m00059",
+          "title": "A Connected Islamic World",
+          "objectives": [
+            "Identify the factors that characterized and often united the Muslim ummah after 1500",
+            "Explain the relationships among politics, religion, technology, and trade in the Islamic world after 1500",
+            "Analyze the impact of Islamic political and legal institutions on the larger Muslim community"
+          ],
+          "summary": "By the sixteenth century, the religion of Islam had spread far beyond its point of origin in Southwest Asia. Islamic communities, large empires, and a number of Islamic kingdoms thrived in West and East Africa, southeastern Europe, India, and Southeast Asia. But although no single powerful caliphate held all these areas together, the religion of Islam allowed for a degree of cohesiveness and unity, despite theological disagreements. As a result, trade in all types of goods unified the wider Islamic world, flowing along numerous trade routes and through markets overseen by Muslim market inspectors. Local states encouraged trade through their territories because it brought them economic benefits and access to new ideas and technologies. This trade often occurred with the cooperation of the many non-Muslim communities that lived in the Islamic world, such as Jewish people and Christians.",
+          "concepts": [
+            {
+              "id": "0b18ac83458a",
+              "term": "caliphate",
+              "definition": "an area under the control of a Muslim ruler called a caliph"
+            },
+            {
+              "id": "c86f1d8bd13a",
+              "term": "caravansary",
+              "definition": "an inn funded by the state or wealthy individuals where travelers could spend the night and store their goods securely"
+            },
+            {
+              "id": "4d316ec5bb74",
+              "term": "dhimmi",
+              "definition": "a non-Muslim living under Muslim rule"
+            },
+            {
+              "id": "3090b09f4292",
+              "term": "hajj",
+              "definition": "the Islamic pilgrimage to Mecca"
+            },
+            {
+              "id": "7d8c540d5aa3",
+              "term": "sharia",
+              "definition": "Islamic religious law"
+            },
+            {
+              "id": "ba8df123198c",
+              "term": "ulama",
+              "definition": "a class of religious clerics and scholars who act as the primary interpreters of Islamic law"
+            },
+            {
+              "id": "8362426c2747",
+              "term": "ummah",
+              "definition": "the community of Muslims"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00060",
+          "title": "The Ottoman Empire",
+          "objectives": [
+            "Analyze the significance of the reign of Suleiman the Magnificent, including the rise of the Sultanate of Women",
+            "Describe the relationship between the Ottoman Empire and the nations of Europe in the sixteenth and seventeenth centuries",
+            "Identify scientific and technological innovations of the Ottoman Empire"
+          ],
+          "summary": "The Ottoman Empire was one of the most diverse political entities of its time. Sultans such as Suleiman I encouraged people of all ethnicities to settle there, and under the millet system, each religious community had its own leader, regulated its own affairs, and educated its own children. This diversity is reflected in the languages spoken in the empire. Turkish was for interacting with the government, Arabic for scholarship and in religious settings, and Persian for literature.",
+          "concepts": [
+            {
+              "id": "7878c8a4459a",
+              "term": "devshirme",
+              "definition": "the system of recruiting Christian boys from the Balkans to be enslaved, converted to Islam, and trained to serve the Ottoman sultan"
+            },
+            {
+              "id": "38571f3b2781",
+              "term": "millet system",
+              "definition": "the system through which non-Muslim religious communities were allowed to regulate their internal affairs according to their own religious laws"
+            },
+            {
+              "id": "55dfdb21b61a",
+              "term": "Sultanate of Women",
+              "definition": "the period between the tenure of Hurrem Sultan in the mid-fifteenth century and the late seventeenth century, during which wives and mothers of the sultan were able to exert political power and influence at court"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00061",
+          "title": "The Safavid Empire",
+          "objectives": [
+            "Identify the factors that contributed to the rise of the Safavid Empire",
+            "Discuss the similarities and differences between Twelver Islam and Sunni Islam",
+            "Describe the political structure of the Safavid Empire"
+          ],
+          "summary": "The establishment of the Safavid state under Shah Ismail I in 1501 was followed by rapid territorial expansion, but conflict between factions of the Qizilbash military corps allowed the Ottoman and Uzbek empires to take advantage and capture territory. Shahs Tahmasp and Abbas I created a corps of enslaved people from the Caucasus to serve as their new elite military force and eventually replace the Qizilbash.",
+          "concepts": [
+            {
+              "id": "c22ecb7b4de0",
+              "term": "Twelvers",
+              "definition": "members of a large Shia sect who believe the twelfth imam, Muhammad al-Mahdi, will return, along with Jesus, to defeat evil on earth"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "721692759837",
+      "title": "Foundations of the Atlantic World",
+      "sections": [
+        {
+          "id": "m00063",
+          "title": "The Protestant Reformation",
+          "objectives": [
+            "Explain the causes of the Protestant Reformation",
+            "Describe differences between Protestant and Catholic beliefs",
+            "Discuss the spread of Protestantism in Europe and the wars of religion",
+            "Describe the Catholic response to the Protestant Reformation"
+          ],
+          "summary": "In the sixteenth century, many European Christians were critical of practices within the Catholic Church. Some scholars in northern Europe had turned to Christian humanism as a means of making people more pious and thus achieving religious reform. Martin Luther, a German monk, began the Protestant Reformation when he publicly objected to the church’s sale of indulgences. Luther was excommunicated, but the printing press enabled his ideas to spread throughout Europe. Luther taught that faith alone was needed for salvation and that scripture was the only source of Christian authority.",
+          "concepts": [
+            {
+              "id": "82176009dab5",
+              "term": "Christian humanism",
+              "definition": "a movement, also known as northern Renaissance humanism, that stressed the study of the works of Greece and Rome and the early Christian fathers to awaken individual piety"
+            },
+            {
+              "id": "795c31919819",
+              "term": "indulgences",
+              "definition": "a way to reduce or cancel the time after death during which people needed to suffer in purgatory to atone for their sins before reaching heaven"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00064",
+          "title": "Crossing the Atlantic",
+          "objectives": [
+            "Explain how technological innovations in the fifteenth century made transatlantic journeys possible",
+            "Discuss the motives for Spanish and Portuguese exploration in the Americas",
+            "Analyze the impact of the Treaty of Tordesillas on the Atlantic World",
+            "Describe the physical and cultural ramifications of the Columbian Exchange"
+          ],
+          "summary": "With the fall of Constantinople to the Ottomans in 1453, Europeans found themselves forced to deal with Muslim middlemen to access the prized goods of South and East Asia. European countries thus began seeking an all-water route to the eastern lands they called the Indies, aided by navigational technologies from the Middle East and motivated by religious zeal and desire for profit. The Portuguese were the first to explore the Atlantic, claiming islands off the coast of Africa and voyaging down its western shore. In 1488, the Portuguese explorer Bartolomeu Dias rounded the Cape of Good Hope at the southern tip of Africa.",
+          "concepts": [
+            {
+              "id": "52af0bfbfd0d",
+              "term": "astrolabe",
+              "definition": "a device for navigation that used constellations as a guide and enabled mariners to find their north–south position on the earth’s surface"
+            },
+            {
+              "id": "be6d1faf1a92",
+              "term": "colonialism",
+              "definition": "a practice in which one group of people attempts to establish control over another group, usually for purposes of economic exploitation"
+            },
+            {
+              "id": "6d2992eec08f",
+              "term": "Columbian Exchange",
+              "definition": "the flow of plants, animals, and diseases between the Eastern and Western Hemispheres"
+            },
+            {
+              "id": "9fa2f76506ac",
+              "term": "conquistadors",
+              "definition": "Spanish explorers in the Americas during the Age of Exploration"
+            },
+            {
+              "id": "5d2edec8d646",
+              "term": "encomienda",
+              "definition": "a system of coerced labor based on a grant by the Spanish Crown that entitled conquistadors to the labor of specified numbers of Indigenous people"
+            },
+            {
+              "id": "54e96b73cf28",
+              "term": "Treaty of Tordesillas",
+              "definition": "a 1494 agreement awarding land to Portugal and Spain by dividing the Atlantic Ocean along a line one hundred leagues west of the Cape Verde Islands off the coast of Africa"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00065",
+          "title": "The Mercantilist Economy",
+          "objectives": [
+            "Describe the theory of mercantilism",
+            "Explain the role of colonies in mercantilism",
+            "Identify the major criticisms of mercantilism"
+          ],
+          "summary": "According to mercantilist theory, to achieve power, nations must maximize their store of precious metals by importing as few goods as possible while profitably exporting products to other countries. In embracing the theory, European governments imposed tariffs, granted monopolies, and subsidized industries. They also sought to acquire colonies to supply natural resources and serve as markets for domestically manufactured goods. England, France, and the Netherlands thus joined Spain and Portugal in establishing colonies in the Americas in the sixteenth and seventeenth centuries. From these, they extracted goods such as furs, hides, tobacco, and most profitably sugar. Critics like David Hume and Adam Smith charged that mercantilism led to inflation and harmed consumers. Smith argued that wealth was not finite, that all nations could prosper, and that the economy should be regulated naturally by competition among producers rather than being managed by governments.",
+          "concepts": [
+            {
+              "id": "ac0500fe5cd0",
+              "term": "indentured servants",
+              "definition": "people bound by a contract to work for someone for an agreed-upon number of years"
+            },
+            {
+              "id": "a088802172b5",
+              "term": "mercantilism",
+              "definition": "an economic theory in which a nation’s power depended on the wealth it gained by exporting goods of greater value than it imported, and in which a gain for one nation was a loss for another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00066",
+          "title": "The Atlantic Slave Trade",
+          "objectives": [
+            "Explain the workings of the triangular trade",
+            "Compare slavery in Africa and slavery in the Americas",
+            "Discuss the way market forces influenced the development of labor-intensive agriculture in the Americas",
+            "Describe the human toll of slavery"
+          ],
+          "summary": "To extract wealth from their colonies, over the course of the late fifteenth through the early nineteenth centuries, European nations shipped approximately twelve million enslaved African people across the Atlantic Ocean on the Middle Passage. Some ten million arrived alive to satisfy the labor needs of European planters, who grew cash crops like sugar, rice, and tobacco. These agricultural goods were shipped to Europe, and finished products made from them were shipped to Africa to purchase more captives from other Africans. This three-legged exchange made up the triangular trade. The slave trade brought some areas of Africa damaging population losses, and the importation of European goods also harmed African industries.",
+          "concepts": [
+            {
+              "id": "f53ce9c38927",
+              "term": "chattel slavery",
+              "definition": "a form of slavery in which one person is owned by another as a piece of property"
+            },
+            {
+              "id": "6e35cfbfde65",
+              "term": "Middle Passage",
+              "definition": "the middle (or second) leg of the three-legged triangular trade that carried enslaved Africans across the Atlantic Ocean to the Americas"
+            },
+            {
+              "id": "939ed61b5f5e",
+              "term": "triangular trade",
+              "definition": "the trade in goods and enslaved people that took place between the Americas, Europe, and West Africa from the late fifteenth through the early nineteenth centuries"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "997c100c4599",
+      "title": "Colonization and Economic Expansion",
+      "sections": [
+        {
+          "id": "m00076",
+          "title": "European Colonization in the Americas",
+          "objectives": [
+            "Discuss the encomienda system",
+            "Explain the motivations behind European settlements in North America",
+            "Explain how climate, economics, and geography affected the founding and growth of colonial settlements",
+            "Analyze Indigenous responses to European colonization in the Americas"
+          ],
+          "summary": "European settlers in North America were a diverse group with a wide array of motives. Many Spaniards came as part of a broader search for “God, Gold, and Glory.” French settlers also hoped to find wealth, although they were more likely than other Europeans to cooperate with rather than exploit Indigenous peoples, whom they saw as economic allies. The Virginia Company of England founded Jamestown in an effort to gain wealth, while English Puritans founded communities they hoped would earn profits while also promoting their religious ideology. Native peoples responded to European colonization in a variety of ways. In Mexico, the Aztecs fought the Spanish and were destroyed, while the Tlaxcalans, who collaborated with the Spanish against the Aztecs, enjoyed greater status and economic opportunities in the Spanish Empire as a result.",
+          "concepts": [
+            {
+              "id": "0c0d6d6ce352",
+              "term": "black legend",
+              "definition": "the myth, mostly promoted by English writers, that the Spanish treated Native Americans far more harshly than other European colonizers"
+            },
+            {
+              "id": "8399e5740562",
+              "term": "charter",
+              "definition": "an official authorization to conduct a major economic activity such as the creation of a colony"
+            },
+            {
+              "id": "47117d7610d4",
+              "term": "cultural accommodation",
+              "definition": "the practice of integrating a culture into the dominant society without forcing it to fully integrate and adopt all the dominant culture’s components"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00077",
+          "title": "The Rise of a Global Economy",
+          "objectives": [
+            "Explain how the Seven Years’ War established a new balance of power in Europe",
+            "Discuss the causes and effects of Britain’s colonization of India",
+            "Analyze the ways in which the Qing dynasty developed and maintained a favorable balance of trade with Europe",
+            "Describe how colonized societies responded to the expansion of European empires"
+          ],
+          "summary": "The Seven Years’ War (1754–1763) established a new balance of power in Europe in which Britain emerged as the dominant empire. The French surrendered their imperial possessions in North America and India to Britain, while the Spanish surrendered Florida and the French gave control of the Louisiana Territory to Spain. The Peace of Hubertusburg guaranteed Prussian control of Silesia and confirmed Prussia’s status as a major force in Europe.",
+          "concepts": [
+            {
+              "id": "2d21ebc6ccc7",
+              "term": "balance of power",
+              "definition": "a situation in which competing nations have approximately equal military power"
+            },
+            {
+              "id": "e5083a7ec25f",
+              "term": "British Raj",
+              "definition": "the period from 1858 to 1947 when the British government directly ruled India through the Viceroy of India"
+            },
+            {
+              "id": "f208600d44e0",
+              "term": "Canton system",
+              "definition": "a system that allowed Europeans to trade with China only if they worked through the Chinese guilds that enjoyed monopoly rights to the tea and silk trades"
+            },
+            {
+              "id": "497f7034c972",
+              "term": "economic imperialism",
+              "definition": "the practice of dominating a foreign country economically"
+            },
+            {
+              "id": "1f93492bafe7",
+              "term": "indirect rule",
+              "definition": "a system in which colonial powers cooperated with Indigenous elites and allowed local leaders to exercise some authority"
+            },
+            {
+              "id": "6cb1304abe82",
+              "term": "sepoys",
+              "definition": "Indian soldiers who served the British in India"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00078",
+          "title": "Capitalism and the First Industrial Revolution",
+          "objectives": [
+            "Explain the evolution of economic theories from mercantilism to capitalism",
+            "Analyze the ways in which mechanization challenged existing social, economic, and political structures",
+            "Discuss the ideological responses to capitalism, including Marxism"
+          ],
+          "summary": "Mechanization and industrialization, motivated and enabled by capitalism, created tremendous wealth for eighteenth- and nineteenth-century business owners and middle-class professionals, but their profits often came at a high cost to workers. The production of goods shifted from the handiwork of highly skilled middle-class artisans to mechanized production done by low-paid unskilled laborers. Workers did enjoy access to new consumer goods made cheaper by industrialization, but to afford those goods they had to work long hours, in difficult and often dangerous conditions. Perhaps most importantly, workers lost control over their working conditions.",
+          "concepts": [
+            {
+              "id": "519df1087ba5",
+              "term": "bourgeoisie",
+              "definition": "the social class whose members owned the means of production and whose main goal was the preservation of capital"
+            },
+            {
+              "id": "7139ff2290a7",
+              "term": "capitalism",
+              "definition": "an economic system in which private individuals and companies own the means of production, and free (unregulated) markets set the value of most goods and services based on supply and demand"
+            },
+            {
+              "id": "602e95d2b42c",
+              "term": "Industrial Revolution",
+              "definition": "the period during which societies transitioned away from a focus on agriculture and handicraft production to manufacturing, primarily with machines"
+            },
+            {
+              "id": "bc27c0636ac0",
+              "term": "laissez-faire economics",
+              "definition": "the theory that market forces alone should drive the economy and that governments should refrain from direct intervention in or moderation of the economic system"
+            },
+            {
+              "id": "34365e8d19ac",
+              "term": "Luddites",
+              "definition": "British workers in the early nineteenth century who resisted industrialization"
+            },
+            {
+              "id": "4fcb9db8cd7a",
+              "term": "Marxism",
+              "definition": "the idea, espoused by Karl Marx, that recognizing class struggle is central to understanding societies"
+            },
+            {
+              "id": "c35a841e9e9d",
+              "term": "mechanization",
+              "definition": "the use of machines to replace the labor of animals and humans"
+            },
+            {
+              "id": "35d58caff76f",
+              "term": "proletariat",
+              "definition": "the landless working class"
+            },
+            {
+              "id": "f4c0f5d75422",
+              "term": "socialism",
+              "definition": "an economic system in which the public owns the means of production"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "b7240c94bb75",
+      "title": "Revolutions in Europe and North America",
+      "sections": [
+        {
+          "id": "m00017",
+          "title": "The Enlightenment",
+          "objectives": [
+            "Explain the relationship between scientific developments and the Enlightenment",
+            "Discuss major theories of natural rights",
+            "Analyze Enlightenment ideas about the social contract and the consent of the governed"
+          ],
+          "summary": "The eighteenth century marked the beginning of a new spirit of intellectual exchange in Europe known as the Enlightenment. Inspired by the Scientific Revolution’s spirit of critical thinking, the ideas of the Italian Renaissance, and the legacy of Muslim, Greek, and Indian scientific foundations, the Enlightenment centered on the role of reason and generated a newfound optimism in philosophical principles such as liberty, rights, and the rejection of tyranny. Such ideals inspired many members of the upper and middle classes in western Europe to question the legitimacy of traditional laws, political systems, and religious teachings.",
+          "concepts": [
+            {
+              "id": "58330d355339",
+              "term": "deductive reasoning",
+              "definition": "a form of logical reasoning that begins with a general statement and applies it to specific conclusions"
+            },
+            {
+              "id": "c9c04f5aa01b",
+              "term": "empiricism",
+              "definition": "a philosophical concept based on the belief that all knowledge derives from sensory experience"
+            },
+            {
+              "id": "d3a8c7e17dc9",
+              "term": "enlightened despot",
+              "definition": "an absolutist ruler influenced by the principles of the Enlightenment"
+            },
+            {
+              "id": "018fddb33866",
+              "term": "general will",
+              "definition": "a concept in political philosophy by which the state can be legitimate only if it is guided by the will of the people as a whole"
+            },
+            {
+              "id": "f4029b9a8ecb",
+              "term": "inductive reasoning",
+              "definition": "a form of logical reasoning that gathers specific examples and observations to arrive at a broad generalization"
+            },
+            {
+              "id": "c06ac01339ff",
+              "term": "natural rights",
+              "definition": "universal and inalienable rights that cannot be revoked or rescinded by human laws"
+            },
+            {
+              "id": "9fa4bdd9b957",
+              "term": "popular sovereignty",
+              "definition": "the idea that government should exist only by the consent of the governed"
+            },
+            {
+              "id": "7670b66aa73a",
+              "term": "the social contract",
+              "definition": "an implicit agreement among members of a society to surrender their natural rights to the state, which is then charged with maintaining and protecting those rights"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00018",
+          "title": "The Exchange of Ideas in the Public Sphere",
+          "objectives": [
+            "Explain the role of the public sphere as a place for debate and dissent",
+            "Identify the role of public and private forms of expression in the Enlightenment",
+            "Discuss the role of universities in fostering public debate"
+          ],
+          "summary": "Over the course of the seventeenth and eighteenth centuries, the public sphere became an increasingly important component in the spread and development of Enlightenment ideas. As networks of informal socialization and intellectual exchange, coffeehouses provided a setting in which people from all social backgrounds who had the luxury of leisure could share ideas and opinions without fear of punishment from the state or church. Salons likewise served as important centers of philosophical discussion. They also enabled the small number of women from the upper and middle classes who hosted them to play leadership roles in the Enlightenment, though guests from less privileged backgrounds were generally excluded. Along with the emergence of academies, print shops and a flourishing long-distance community of writers, salons and coffeehouses ensured the development of a public sphere that stimulated the free and open exchange of Enlightenment ideas.",
+          "concepts": [
+            {
+              "id": "bdc9ef6f00a7",
+              "term": "public sphere",
+              "definition": "shared spaces that enabled the exchange of ideas and information outside the control of state and church, like coffeehouses and salons"
+            },
+            {
+              "id": "1a26b7dee6fc",
+              "term": "salon",
+              "definition": "informal gathering in the homes of wealthy aristocrats, generally hosted by women, that served as a site for the discussion of Enlightenment ideas and philosophies"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00019",
+          "title": "Revolutions: America, France, and Haiti",
+          "objectives": [
+            "Explain the causes, ideological framing, and consequences of the American Revolution",
+            "Explain the causes, ideological framing, and consequences of the French Revolution",
+            "Explain the causes, ideological framing, and consequences of the Haitian Revolution",
+            "Analyze the similarities and differences among the American, French, and Haitian Revolutions"
+          ],
+          "summary": "Over the course of the eighteenth century, a series of famines and economic crises deepened wealth inequality and narrowed access to political power on both sides of the Atlantic. As the growing influence of the public sphere and Enlightenment ideas of equality and liberty shaped opposition to colonial and monarchical privilege, the century concluded with a series of revolutionary movements and the adoption of novel democratic systems.",
+          "concepts": [
+            {
+              "id": "6af68f179a60",
+              "term": "Committee of Public Safety",
+              "definition": "the provisional government of revolutionary France from 1793 to 1794"
+            },
+            {
+              "id": "9bdfd54d5f05",
+              "term": "Continental Congresses",
+              "definition": "two assemblies of elected colonial representatives that met in Philadelphia in 1774 and 1775, the second time to adopt the powers of government and approve the Declaration of Independence from Britain"
+            },
+            {
+              "id": "c8f84c3c5378",
+              "term": "Directory",
+              "definition": "an executive council of five men established by the Convention in France to replace the Committee of Public Safety after the decline of the Reign of Terror"
+            },
+            {
+              "id": "e6b02f42aec3",
+              "term": "Estates General",
+              "definition": "a legislative assembly of the three estates, or orders, of French society: the clergy, the nobility, and commoners"
+            },
+            {
+              "id": "f0165d5b64d9",
+              "term": "gens de couleur libres",
+              "definition": "a French term that referred to free people of color in the French colony of Saint-Domingue, now Haiti"
+            },
+            {
+              "id": "dfbcebee54be",
+              "term": "Girondins",
+              "definition": "a moderate faction of the Jacobin political club in revolutionary France"
+            },
+            {
+              "id": "0337ad419b20",
+              "term": "Jacobins",
+              "definition": "a radical political club in revolutionary France that supported overthrowing the monarchy"
+            },
+            {
+              "id": "156193387bc7",
+              "term": "Mountain",
+              "definition": "a radical faction of the Jacobin club in revolutionary France that supported executing the king"
+            },
+            {
+              "id": "55bd27684632",
+              "term": "Proclamation Line",
+              "definition": "the boundary of westward settlement that Britain marked out in its thirteen North American colonies"
+            },
+            {
+              "id": "2b6ae139f2be",
+              "term": "Reign of Terror",
+              "definition": "a period of the French Revolution during which the revolutionary government adopted repressive measures to prevent dissent"
+            },
+            {
+              "id": "37a66b0b1f53",
+              "term": "sans-culottes",
+              "definition": "a French term that referred to radicals from the lower and working classes during the French Revolution"
+            },
+            {
+              "id": "a306ea2651fe",
+              "term": "Stamp Act",
+              "definition": "an act of the British Parliament that imposed taxes on legal documents and other printed materials in its North American colonies in 1765"
+            },
+            {
+              "id": "ecf8a72817de",
+              "term": "Vodou",
+              "definition": "a mix of Roman Catholic and indigenous West African religious practices popular in Haiti"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00020",
+          "title": "Nationalism, Liberalism, Conservatism, and the Political Order",
+          "objectives": [
+            "Explain the causes, main ideologies, and values of nationalism, liberalism, and conservativism",
+            "Discuss the unification of Germany and Italy in terms of nationalism",
+            "Describe the impact of the Congress of Vienna and the career of Metternich on the balance of power in Europe"
+          ],
+          "summary": "As the revolutionary fervor of the eighteenth century faded, a desire to restore order and stability permeated the political and intellectual atmosphere of Europe. In particular, the ideologies of conservatism, nationalism, and liberalism represented different approaches to protecting the revolutionary gains of the eighteenth century and temporarily quieting the turbulence of the revolutionary era. These gains were relatively short-lived, however, as political upheaval once again irrevocably transformed Europe by the middle of the nineteenth century. In the case of Italy and Germany, the desire for unification prevailed over the desire for freedom, resulting in the birth of new states. Although the forces of nationalism and conservatism reversed some democratic gains rooted in notions of the social contract and individual liberty, liberal principles such as religious toleration and equality before the law continued to exert a powerful influence on the rise of the modern nation-state.",
+          "concepts": [
+            {
+              "id": "0f9315d1a9ae",
+              "term": "Congress of Vienna",
+              "definition": "an 1814–1815 meeting of Britain, Russia, Prussia, and Austria to restore the balance of power and assert principles of conservatism"
+            },
+            {
+              "id": "ba44daac9e2d",
+              "term": "conservatism",
+              "definition": "a political ideology that emerged in reaction to the freedoms associated with the revolutions of the eighteenth century and advocated submitting to government authority and giving religious doctrine a central role in maintaining social order and stability"
+            },
+            {
+              "id": "3a972710698b",
+              "term": "Germanic Confederation",
+              "definition": "an alliance of thirty-nine mostly German-speaking states developed to replace the Holy Roman Empire in 1815"
+            },
+            {
+              "id": "d1778697e065",
+              "term": "liberalism",
+              "definition": "a political ideology that promotes freedom of expression, popular sovereignty, the protection of civil rights and private property, and representative government"
+            },
+            {
+              "id": "d5e1d8a3f58b",
+              "term": "nationalism",
+              "definition": "a political ideology that promotes the interests of the nation over international concerns and advocates the uniqueness and inherent superiority of the individual’s own country over others"
+            },
+            {
+              "id": "b952f8adb3d9",
+              "term": "Risorgimento",
+              "definition": "an Italian term that refers to the unification of Italy"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "d42778b7ad75",
+      "title": "Revolutions in Latin America",
+      "sections": [
+        {
+          "id": "m00012",
+          "title": "Revolution for Whom?",
+          "objectives": [
+            "Analyze the social hierarchy of Spanish America",
+            "Discuss the Bourbon reforms imposed by the Spanish Crown on its American colonies",
+            "Explain how European political developments affected Haiti and the Spanish American colonies"
+          ],
+          "summary": "The revolutionary examples of the United States and France encouraged creole elites in the Spanish American colonies to dream of independence. These educated people of European ancestry had been born in the Americas and resented both the political power held by the peninsulares and Spain’s economic restrictions. The overthrow of the Spanish monarchy by the French gave creoles the opportunity to participate in local self-governing bodies called juntas, and some were delegates to meetings of the Spanish Cortes, a national parliament that produced a short-lived constitution. This not only reawakened their desire for independence and self-government, but it also showed them that it was possible.",
+          "concepts": [
+            {
+              "id": "83d4442dfb66",
+              "term": "Cádiz Cortes",
+              "definition": "the central Spanish junta established in the city of Cádiz that coordinated Spanish resistance to the French occupation"
+            },
+            {
+              "id": "f6b41de34ff5",
+              "term": "creoles",
+              "definition": "in Spanish colonies, American-born White people of European descent"
+            },
+            {
+              "id": "317b095834c4",
+              "term": "intendancy system",
+              "definition": "the centralizing administrative system in Spanish America whereby local governments were run by governors"
+            },
+            {
+              "id": "d41bd6647eb4",
+              "term": "juntas",
+              "definition": "deliberative or administrative councils in Spain and Spanish America"
+            },
+            {
+              "id": "8325b7bfd15a",
+              "term": "peninsulares",
+              "definition": "in Spanish colonies, European-born White people from Spain"
+            },
+            {
+              "id": "cd3ee88b8ba8",
+              "term": "viceroyalty",
+              "definition": "an administrative subdivision of the Spanish Empire, ruled by a direct representative of the king"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00013",
+          "title": "Spanish North America",
+          "objectives": [
+            "Identify events and factors leading to the Mexican War of Independence",
+            "Describe Agustín de Iturbide’s Plan de Iguala and the achievement of Mexican independence"
+          ],
+          "summary": "In the first few decades of the nineteenth century, two waves of revolutionary fervor swept New Spain. In 1816, Miguel Hidalgo proclaimed Mexico’s independence from Spain with the Grito de Dolores and led a largely Indigenous and mestizo army to overthrow the colony’s government. However, Hidalgo’s call for widespread social reforms and the violence of his followers led creoles to desert both his movement and the calls of his successor José Maria Morelos for social equality.",
+          "concepts": [
+            {
+              "id": "2b7646d2d1d8",
+              "term": "Grito de Dolores",
+              "definition": "the “cry” of Dolores, Miguel Hidalgo’s declaration of rebellion made in the town of Dolores on September 16, 1810"
+            },
+            {
+              "id": "3cbc127a61e2",
+              "term": "Plan de Iguala",
+              "definition": "Agustín de Iturbide’s proclamation of independence creating a constitutional monarchy and protecting both the Catholic Church and Europeans living in Mexico"
+            },
+            {
+              "id": "9153680cff3e",
+              "term": "Virgin of Guadalupe",
+              "definition": "the apparition of the Virgin Mary who is said to have appeared to the Aztec peasant Juan Diego and later became the national symbol and patron saint of Mexico"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00014",
+          "title": "Spanish South America",
+          "objectives": [
+            "Discuss the role of Simón Bolívar in the South American revolutions",
+            "Discuss the role of José de San Martín in the South American revolutions",
+            "Describe the consequences of South American liberation"
+          ],
+          "summary": "Venezuela’s junta declared its independence from Spain in 1811. In 1812, however, resistant conservative White Venezuelans were aided by mixed-race people who resented liberal creole privileges and remained loyal to the Spanish Crown. Following Fernando VII’s return to the Spanish throne, Spanish troops joined local royalist forces to fight the Venezuelan patriots being led by Simón Bolívar. By promising to abolish slavery, Bolívar won the help of Haiti’s president Alexandre Pétion. He also relied heavily on the mixed-race llaneros. Bolívar’s troops liberated the territories that became Gran Colombia (Venezuela, Colombia, Ecuador). The Congress of Cúcuta that formed to govern Gran Colombia provided for the gradual abolition of slavery and granted voting rights to property-owning men.",
+          "concepts": [
+            {
+              "id": "fc53333a2b0e",
+              "term": "llaneros",
+              "definition": "cowboys of the Venezuelan plains"
+            },
+            {
+              "id": "b5c6ac930785",
+              "term": "Monroe Doctrine",
+              "definition": "a principle of U.S. foreign policy that warned European nations to refrain from interfering with independent countries in the Western Hemisphere"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00015",
+          "title": "Portuguese South America",
+          "objectives": [
+            "Discuss the relocation of the Portuguese monarchy to Brazil",
+            "Describe Brazil’s path to independence",
+            "Explain what differentiated the Empire of Brazil from neighboring republics"
+          ],
+          "summary": "In 1807, when French forces attempted to invade Portugal, the Portuguese royal family and their court fled to Brazil. João VI, the former prince regent, ruled from Rio de Janeiro as head of the government in exile. In 1821, he returned to Portugal, leaving his son Pedro I to rule Brazil. When the Portuguese Cortes ordered Pedro I to return to Europe, he refused, and on September 7, 1822, he declared Brazil independent of Portugal. With the assistance of Thomas Cochrane, he defeated Portugal’s military forces.",
+          "concepts": [
+            {
+              "id": "97eea6a2688e",
+              "term": "Grito do Ipiranga",
+              "definition": "the “cry” of Ipiranga, Pedro I’s declaration of Brazilian independence, made at the Ipiranga River in 1822"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "3bb3ab873eef",
+      "title": "Expansion in the Industrial Age",
+      "sections": [
+        {
+          "id": "m00068",
+          "title": "The Second Industrial Revolution",
+          "objectives": [
+            "Describe the technological innovations of the Second Industrial Revolution",
+            "Describe the spread of industrialization beyond western and central Europe and the United States",
+            "Explain the obstacles to industrialization facing countries in Asia, North Africa, and Latin America in the nineteenth century"
+          ],
+          "summary": "In the second half of the nineteenth century, the world’s industrialized nations—Britain, France, Belgium, Germany, and the United States—entered the Second Industrial Revolution. They manufactured machines as well as other items to be used for industry, such as steel, rubber, and chemicals. The Second Industrial Revolution was indebted to new sources of power such as electricity and the internal combustion engine; new methods of travel and communication were also developed. As the industrialized nations grew wealthier and more powerful, other nations such as Canada, Italy, Russia, and Japan began to industrialize as well. Some areas that also possessed industrial potential did not, however. India, Egypt, the countries of Latin America, and China instead became export economies that provided raw materials and markets for the industrialized world.",
+          "concepts": [
+            {
+              "id": "12d10f96d6cc",
+              "term": "deindustrialization",
+              "definition": "a decline in a nation’s or region’s industrial activity"
+            },
+            {
+              "id": "1deba34155d4",
+              "term": "export economy",
+              "definition": "an economy that primarily provides raw materials for use by other nations"
+            },
+            {
+              "id": "a21b319f2893",
+              "term": "Meiji Restoration",
+              "definition": "the period beginning in 1868 when, under Emperor Meiji, Japan began to industrialize"
+            },
+            {
+              "id": "937b4036f0e1",
+              "term": "shogunate",
+              "definition": "a Japanese system in which a military leader, the shogun, and an aristocratic military elite, the samurai, ruled in place of the emperor"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00069",
+          "title": "Motives and Means of Imperialism",
+          "objectives": [
+            "Identify the main reasons imperialism grew during the Second Industrial Revolution",
+            "Contrast late nineteenth- and early twentieth-century imperialism with that of earlier periods",
+            "Explain how industrial development helped some countries conquer and control others in the second half of the nineteenth century"
+          ],
+          "excerpt": "Like a chain of falling dominoes, industrial development in the late nineteenth and early twentieth centuries had many consequences, short and long term. To generate profits for themselves and their investors, businesses needed to operate inexpensively and sell as many goods as possible. To keep costs and therefore prices low, they sought inexpensive raw materials. They also wanted markets in which to sell their finished goods, preferably without competing with others. The ships that transported raw materials and finished products required ports where they could refuel and resupply, as did the navies that kept them safe.",
+          "concepts": [
+            {
+              "id": "e5f7cc874883",
+              "term": "imperialism",
+              "definition": "the policy of gaining direct or indirect control over parts of the world with low-cost resources and no competing mass-produced goods"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00070",
+          "title": "Colonial Empires",
+          "objectives": [
+            "Identify the places in which the industrialized nations built empires in the late nineteenth and early twentieth centuries",
+            "Describe how the industrialized nations built their empires",
+            "Explain where and why the world’s industrialized nations came into conflict while building their empires"
+          ],
+          "summary": "In the second half of the nineteenth century and the beginning of the twentieth, the world’s industrialized nations claimed colonies in Africa, Asia, and the Pacific. The “Scramble for Africa” resulted in nearly the entire continent falling under European control. France built an empire in Indochina while Japan did so in Korea. At times, the contest for colonies led the industrial powers to fight one another, as Japan and Russia did, and Britain and Russia nearly came to blows over central Asia. These nations also claimed spheres of influence in China, as did the United States. The islands of the Pacific were also quickly seized as imperial possessions, and it was there that the United States acquired the bulk of its empire by taking possession of Hawaii, Guam, and the Philippines.",
+          "concepts": [
+            {
+              "id": "d59a39739f2a",
+              "term": "The Great Game",
+              "definition": "the contest between Britain and Russia to dominate central Asia in the late nineteenth and early twentieth centuries"
+            },
+            {
+              "id": "e30a6985cc30",
+              "term": "Scramble for Africa",
+              "definition": "the competition among European countries to establish colonies in Africa in the late nineteenth and early twentieth centuries"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00071",
+          "title": "Exploitation and Resistance",
+          "objectives": [
+            "Describe the imperial powers’ treatment of their colonies",
+            "Explain how colonized people were harmed by imperialism",
+            "Explain how colonized people resisted control by the imperial powers"
+          ],
+          "summary": "Colonization had a devastating effect on residents of African, Asian, and Pacific lands seized by imperial powers. People were exploited for their labor, made to grow cash crops, collect rubber and ivory, and transport European goods through difficult terrain. They received low wages if any, and failure to meet quotas was met with harsh punishment. Colonizers brought infectious diseases with them, causing people and livestock to sicken and die. People in Africa, Asia, and the Pacific Islands fought back in ways that cost the lives of many. In India, resistance took the form of political organization.",
+          "concepts": [
+            {
+              "id": "54febf32177b",
+              "term": "Boxers",
+              "definition": "members of the Society of the Righteous and Harmonious Fists, an anti-foreign secret society in northern China"
+            },
+            {
+              "id": "65c22e3513de",
+              "term": "Force Publique",
+              "definition": "a native army commanded by European officers to enforce brutal discipline in the Congo Free State"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "7fb6c0e2a3b8",
+      "title": "Life and Labor in the Industrial World",
+      "sections": [
+        {
+          "id": "m00002",
+          "title": "Inventions, Innovations, and Mechanization",
+          "objectives": [
+            "Describe the effects on everyday life of the major innovations of the late nineteenth and early twentieth centuries",
+            "Analyze the ways in which technology and mechanization affected the industrial work experience",
+            "Explain how the working-class family changed because of industrialization"
+          ],
+          "summary": "During the Second Industrial Revolution, life in industrialized nations changed dramatically. The electrified, mechanized workplace meant long hours and low wages for unskilled factory workers. Work was often dangerous and unemployment precarious. Nevertheless, industrialization did bring benefits. Mass-produced consumer goods were priced so that by the end of the nineteenth century, members of the working class could afford to purchase less-expensive versions of items that had once been available only to the middle and wealthy classes. The mechanization of agriculture and the development of refrigerated railroad cars made food more available and less expensive. Improved sanitation and medical advances reduced infant mortality and increased adults’ life expectancies. Important demographic changes took place at the same time. By the end of the nineteenth century, both middle-class and working-class families were having fewer children as laws restricting child labor and mandating education made it more difficult to employ children.",
+          "concepts": [
+            {
+              "id": "1a2c3a35d55a",
+              "term": "demographic transition",
+              "definition": "a reduction in family size in the late 1800s caused by falling birth rates in industrialized nations"
+            },
+            {
+              "id": "e4b726210439",
+              "term": "real wages",
+              "definition": "wages measured in terms of the amount of goods and services that can be purchased with them"
+            },
+            {
+              "id": "a56ed7d73924",
+              "term": "Taylorism",
+              "definition": "a system of management that sought to improve workers’ productivity by curbing wasteful movements"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00003",
+          "title": "Life in the Industrial City",
+          "objectives": [
+            "Describe the benefits of living in a city in the Second Industrial Revolution",
+            "Analyze the problems of city life and their relationship to industrialization",
+            "Identify cultural and artistic movements of the Second Industrial Revolution"
+          ],
+          "summary": "By the end of the nineteenth century, cities in industrialized nations were filled with people in search of work. These cities offered many benefits. For those who preferred high culture, plays, concerts, operas, and ballets were regularly staged. Music halls, arcades, and burlesque shows catered to the popular taste, as did amusement parks. Libraries and parks were open to everyone. Department stores gave people the opportunity to buy the latest fashions—or to dream about them through the window.",
+          "concepts": [
+            {
+              "id": "fec5e7ac3df9",
+              "term": "naturalism",
+              "definition": "a literary style that emphasized realistic, detached, impersonal depictions of characters whose actions were molded by their environment in ways they often had no ability to control"
+            },
+            {
+              "id": "a609d2d7f515",
+              "term": "realism",
+              "definition": "a literary and artistic style that realistically depicted everyday life in the contemporary world"
+            },
+            {
+              "id": "0b38ebc01a77",
+              "term": "romanticism",
+              "definition": "an artistic movement formed in response to the Industrial Revolution that prized emotion and imagination and took as its subjects the themes of nature, the ordinary person, the exotic, the ancient, and the supernatural"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00004",
+          "title": "Coerced and Semicoerced Labor",
+          "objectives": [
+            "Discuss the abolition of slavery and serfdom during the Second Industrial Revolution",
+            "Describe forms of coerced and semicoerced labor that existed during the Second Industrial Revolution"
+          ],
+          "summary": "Although working-class people in industrialized nations had limited choices about the place and terms of their employment, many other workers did not have even this small degree of freedom. Slavery continued into the second half of the nineteenth century in the United States and Brazil, as did serfdom in Russia. In other forms of unfree labor, contract laborers and indentured servants performed agricultural and other work on every one of the six inhabited continents. Debt bondage also trapped many people, including African American sharecroppers in the United States and female textile workers in Japan. Prisoners were also often sentenced to perform labor as part of their punishment. These systems of coerced and semicoerced labor remained intact throughout the nineteenth century in various parts of the world.",
+          "concepts": [
+            {
+              "id": "edb88aec7b9c",
+              "term": "contract labor",
+              "definition": "a system in which people sign contracts promising to perform work in exchange for a fee"
+            },
+            {
+              "id": "8677e73b2663",
+              "term": "debt bondage",
+              "definition": "a system in which a person who owes money works (or provides someone else to work) for the creditor until the debt has been repaid"
+            },
+            {
+              "id": "addb00a44131",
+              "term": "penal labor",
+              "definition": "forced labor assigned as punishment to those convicted of crimes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00005",
+          "title": "Communities in Diaspora",
+          "objectives": [
+            "Compare the experiences of European and Asian emigrants in the mid- to late-nineteenth century",
+            "Analyze the response of Africa and the Americas to the immigration of Europeans and Asians in the mid- to late-nineteenth century"
+          ],
+          "summary": "Witnessed in the second half of the nineteenth century was the migration of large numbers of people fleeing poverty, violence, and natural disaster. Europeans emigrated to North and South America, Australia, New Zealand, and South Africa. Asians traveled to western Europe, the Americas, and Africa. Immigrants performed largely low-paid, physically demanding work on plantations and railroads and in factories. Non-European immigrants also faced racism in societies dominated by Europeans. Some countries attempted to restrict the immigration of particular groups. The United States, Canada, and Australia took steps to prohibit Asian migration. The United States also sought to limit immigration from southern and eastern Europe.",
+          "concepts": [
+            {
+              "id": "88fb30e4f400",
+              "term": "pogroms",
+              "definition": "violent attacks on Jewish people in the Russian empire"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00006",
+          "title": "Regulation, Reform, and Revolutionary Ideologies",
+          "objectives": [
+            "Analyze the effectiveness of government regulation of the industrial workplace and of city life",
+            "Analyze nineteenth- and early twentieth-century labor and social reform movements",
+            "Describe the development of socialism as a means of addressing industrial workers’ needs"
+          ],
+          "excerpt": "Industrialization and urbanization offered opportunities to many people and improved their lives in many ways. However, they also brought much suffering and discontent. The period of the Second Industrial Revolution gave birth to a number of reform movements and legal efforts to eliminate the problems that urbanization and industrialization caused. Some efforts were successful; many were not. When things did not change—or did not change fast enough—people sometimes turned to violent conflict and threatened revolution.",
+          "concepts": [
+            {
+              "id": "51f2903766c1",
+              "term": "anarchism",
+              "definition": "an ideology advocating that government be abolished"
+            },
+            {
+              "id": "f5e06ce11a66",
+              "term": "labor union",
+              "definition": "an association that organizes workers of all kinds, both skilled and unskilled"
+            },
+            {
+              "id": "6969a0e56745",
+              "term": "social democrat",
+              "definition": "people who favor the creation of a socialist society through democratic means"
+            },
+            {
+              "id": "fd1eaede7387",
+              "term": "trade union",
+              "definition": "an association that organizes workers in a particular craft or industry"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "2835c88bd2e0",
+      "title": "The War to End All Wars",
+      "sections": [
+        {
+          "id": "m00028",
+          "title": "Alliances, Expansion, and Conflict",
+          "objectives": [
+            "Describe political conditions in Europe at the beginning of the twentieth century",
+            "Analyze the nature of the alliances made among European powers by 1914",
+            "Explain how the desire for colonies destabilized the balance of power in the early twentieth century",
+            "Describe the competition to build modern navies in the early twentieth century"
+          ],
+          "summary": "At the beginning of the twentieth century, Europe was controlled by a series of alliances that served to check any one power from becoming too large. These alliances had worked for a number of decades, and there had been little in the way of warfare on the continent. However, competition existed among the powers, especially in colonial development. In particular, Germany’s desire to have more colonies and a correspondingly larger navy put it in direct competition with the British Empire. Meanwhile, innovations in shipbuilding meant that early twentieth-century naval ships were both faster and possessed of more firepower than at any time in history.",
+          "concepts": [
+            {
+              "id": "19d7f09c0c1d",
+              "term": "Schlieffen Plan",
+              "definition": "a German war plan to sweep through Belgium and northern France before turning to Russia"
+            },
+            {
+              "id": "25e31c186080",
+              "term": "Triple Alliance",
+              "definition": "a treaty of alliance between Germany, Austria-Hungary, and Italy"
+            },
+            {
+              "id": "b9e5dd676cc4",
+              "term": "Triple Entente",
+              "definition": "a treaty of alliance between France, Russia, and Britain"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00029",
+          "title": "The Collapse of the Ottomans and the Coming of War",
+          "objectives": [
+            "Identify the causes of the collapse of the Ottoman Empire",
+            "Analyze the rise of nationalism among minority ethnic groups within Austria-Hungary and the Ottoman Empire",
+            "Explain how the assassination of Franz Ferdinand triggered the start of World War I",
+            "Describe the first few months of World War I"
+          ],
+          "summary": "The Ottoman Empire was disintegrating due to military losses prior to the war and the push for nationalism within its borders. The same drive toward nationalism occurred in Austria-Hungary. People of different nationalities wanted to live in their own independent nations rather than being forced into an empire that did not serve their needs. When Archduke Franz Ferdinand was assassinated by a Bosnian Serb in June 1914, it caused Austria-Hungary to undertake a war against Serbia, which it blamed for his death. This war drew in Serbia’s ally Russia, and Austria-Hungary’s ally Germany. Treaty and alliance obligations then brought more countries into the conflict.",
+          "concepts": [
+            {
+              "id": "177fd547e137",
+              "term": "Allies",
+              "definition": "the nations that united to oppose Germany and Austria-Hungary, originally, Russia, France, and Britain"
+            },
+            {
+              "id": "abb89259301f",
+              "term": "Balkan League",
+              "definition": "an alliance created in 1912 by Greece, Montenegro, Bulgaria, and Serbia against the Ottoman Empire"
+            },
+            {
+              "id": "26fe5578d1f7",
+              "term": "Central powers",
+              "definition": "a World War I coalition that included the Austro-Hungarian, German, and Ottoman Empires"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00030",
+          "title": "Total War",
+          "objectives": [
+            "Explain how new technology affected combat in World War I",
+            "Describe the experience of the average soldier on the battlefield in World War I",
+            "Discuss the role combatants’ colonies and colonial troops played in World War I",
+            "Analyze the effect of racism on the actions of the major powers in World War I"
+          ],
+          "excerpt": "Poison gas, outlawed worldwide today, was employed as an instrument of war by all sides, first by German troops fighting Russian units in 1914. Different types of gas were used. Chlorine gas with its greenish hue appeared early in the war, thick and heavy mustard gas came later, and phosgene was used throughout the combat. Mustard gas could burn the eyes, nose, and skin with injuries that took weeks to heal; for the unlucky, it could cause permanent blindness and lifelong respiratory problems, and sometimes death. Phosgene gas was colorless and could be more immediately deadly, through symptoms might not appear for many hours. Historians estimate that 85 percent of deaths from gassing were due to the effects of phosgene.",
+          "concepts": [
+            {
+              "id": "c4015cd9a585",
+              "term": "Sykes-Picot Agreement",
+              "definition": "a secret agreement reached between France and Britain in 1916 to partition areas of the Middle East after the war"
+            },
+            {
+              "id": "2d2f3c43b018",
+              "term": "U-boats",
+              "definition": "German submarines equipped with torpedoes that sank thousands of pounds of cargo over the course of World War I"
+            },
+            {
+              "id": "c1fb163f9681",
+              "term": "Zimmermann Telegram",
+              "definition": "a 1917 telegram sent by Germany’s foreign minister offering an alliance with Mexico in return for Mexico causing disturbances along its U.S. border"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00031",
+          "title": "War on the Homefront",
+          "objectives": [
+            "Explain how the combatant nations were transformed by the need to fight World War I",
+            "Analyze the role played by women in World War I",
+            "Describe life on the home front during World War I",
+            "Discuss the events that led to the Irish Rising in 1916"
+          ],
+          "summary": "The war was so all-encompassing that governments had to find new ways to manage the supplies and support for the war, usually by taking tighter control of industrial output through new legislation. Women entered new types of work such as munitions manufacture to fill the gaps left by male workers now fighting in the military. Those on the home front found themselves confronting food shortages and sometimes civil unrest as people began questioning their government’s competence to fight the war. Such questioning was often met with harsh penalties. Other political challenges also arose, such as the Irish Nationalists striking out against British rule in the 1916 Easter Rising.",
+          "concepts": [
+            {
+              "id": "0c7f92c2117b",
+              "term": "Easter Rising",
+              "definition": "the 1916 rebellion of Irish Nationalists against the British in Dublin"
+            },
+            {
+              "id": "2737ac113abc",
+              "term": "Espionage Act",
+              "definition": "a 1917 act passed in the United States that made anti-war propaganda illegal"
+            },
+            {
+              "id": "83726741b52a",
+              "term": "Sedition Act",
+              "definition": "a 1918 act passed in the United States that forbade forms of speech considered disloyal to the war effort"
+            },
+            {
+              "id": "511985d38b1a",
+              "term": "War Industries Board (WIB)",
+              "definition": "a U.S. federal agency created in 1917 to control the economic and industrial output of factories in times of war"
+            },
+            {
+              "id": "3b29040c4640",
+              "term": "Women’s Land Army",
+              "definition": "a British program to help women ensure enough foodstuffs were produced on farms while men served in the military"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00032",
+          "title": "The War Ends",
+          "objectives": [
+            "Describe tsarist autocracy and the challenges to it in pre–World War I Russia",
+            "Analyze how and why the Bolshevik Revolution began and its effect on Russian participation in World War I",
+            "Explain why World War I came to an end in November 1918"
+          ],
+          "summary": "In 1905, the Russian people rose in rebellion after the government’s killing of peaceful protesters. Tsar Nicholas II allowed the creation of a legislature called the Duma, but he was still not ready to share power with the people. The tsarist government was unable to mount a successful war effort, however, and the tsar was forced to abdicate in 1917. The Bolshevik Revolution led by Vladimir Lenin the following year brought promises of peace, land, and bread to the Russian people.",
+          "concepts": [
+            {
+              "id": "a55491c0da39",
+              "term": "armistice",
+              "definition": "a cease-fire agreement"
+            },
+            {
+              "id": "a3436d2dc265",
+              "term": "Bolsheviks",
+              "definition": "a radical majority faction of Russia’s Social Democratic Party led by Vladimir Lenin"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "0ea2f49df6a7",
+      "title": "The Interwar Period",
+      "sections": [
+        {
+          "id": "m00022",
+          "title": "Recovering from World War I",
+          "objectives": [
+            "Describe World War I’s immediate aftermath",
+            "List the provisions of the Treaty of Versailles",
+            "Describe how economic issues in Germany helped lead to the rise of the National Socialists",
+            "Analyze World War I’s effects on the economies of Europe, the United States, East Asia, and Latin America",
+            "Describe international efforts to prevent future global wars"
+          ],
+          "summary": "A period of significant change followed World War I. The 1919 Treaty of Versailles fully blamed Germany for the war and sought to punish it by assessing reparations of more than $33 billion and physically shrinking the country. New countries emerged through the redrawing of Europe’s maps. Massive physical rebuilding was necessary in former combat areas in Europe, while the United States emerged as a major player in world politics and a creditor nation on the brink of prosperity. The economic repercussions of the treaty proved devastating in Germany, where economic instability and mistrust of the new government opened the door for the rise of the Nazi Party. In Asia, Japan was growing in both political and military power, positioning itself as a force throughout the Pacific. Yet in the 1920s and 1930s, hope still prevailed that no such conflict would ever occur again, underscored by international efforts to both prevent war and intervene in aggression before it rose to the status of war.",
+          "concepts": [
+            {
+              "id": "8ac4d0888af6",
+              "term": "Beer Hall Putsch",
+              "definition": "a 1923 attempt by Adolf Hitler and his followers to take over the city of Munich"
+            },
+            {
+              "id": "50eec29d4a3c",
+              "term": "Kellogg-Briand Pact",
+              "definition": "a 1928 treaty signed by more than sixty countries to renounce war as a foreign policy tool"
+            },
+            {
+              "id": "5371b4f79b81",
+              "term": "League of Nations",
+              "definition": "a multinational organization created by the 1919 Treaty of Versailles to promote the goal of collective security"
+            },
+            {
+              "id": "6c32ac9323ce",
+              "term": "reparations",
+              "definition": "monetary payments to be made to the Allied nations by Germany to compensate for destruction they suffered in the war"
+            },
+            {
+              "id": "62e40a5f268b",
+              "term": "Treaty of Versailles",
+              "definition": "a 1919 treaty that formally ended World War I, redrew the map of Europe, and created the League of Nations"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00023",
+          "title": "The Formation of the Soviet Union",
+          "objectives": [
+            "Describe the Soviet Union’s early years and the structure of its government",
+            "Analyze the effects of Stalin’s first Five-Year Plan on the Soviet economy",
+            "Describe life in the Soviet Union under Stalin"
+          ],
+          "summary": "The Bolsheviks’ effort to wrest control of Russia did not go unchallenged, as evidenced by the civil war that unfolded after World War I. Though ultimately successful in consolidating power, throughout the 1920s the Bolsheviks continued to disagree among themselves about the proper application of communist principles. The power vacuum left after Vladimir Lenin’s death allowed Joseph Stalin to emerge as the leader of the new Soviet Union. Stalin’s Five-Year Plans brought not only more centralized economic control but a more authoritarian government that compelled obedience, no matter the resistance or the impact, including death and famine. Life in the Soviet Union became more structured and rigid as the government asserted control over all aspects of civilian life. Anyone even remotely suspected of disloyalty faced imprisonment or death.",
+          "concepts": [
+            {
+              "id": "37b5e2eb2492",
+              "term": "collectivization",
+              "definition": "the taking over of agriculture by a national government"
+            },
+            {
+              "id": "78cc9c0d0b8f",
+              "term": "Five-Year Plans",
+              "definition": "domestic plans adopted by the Soviet Union in the 1930s to target industrial and agricultural output goals that were usually unrealistic"
+            },
+            {
+              "id": "cdcab1c8add8",
+              "term": "New Economic Policy (NEP)",
+              "definition": "Lenin’s policy that introduced some aspects of capitalism in response to hardships and growing discontent among the Russian people"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00024",
+          "title": "The Great Depression",
+          "objectives": [
+            "Explain the causes of the Great Depression",
+            "Describe the immediate effects of the Great Depression on the economies of industrialized and developing nations",
+            "Describe how industrialized nations responded to citizens’ needs during the Great Depression",
+            "Explain the attractions of communism to people in industrialized nations during the Great Depression",
+            "Analyze the similarities and differences among fascist Italy, Nazi Germany, and Stalin’s Soviet Union"
+          ],
+          "summary": "The Great Depression of the 1930s was an economic downturn unparalleled in modern history. The interconnectedness of the world’s economies became clear as countries around the globe suffered the effects. While no single event caused the Great Depression, few people were left unscathed. Nations tried innovative ways to provide for their people, enacting work-relief programs, food programs, and new economic policies to bring their economies back under control. While many programs helped mitigate the pain of the Depression, none fully solved it, and some people embraced new political parties that offered different solutions. In the case of Italy and Germany, these new parties and politicians exploited the decade’s economic instability for their own ends in a grab for greater power.",
+          "concepts": [
+            {
+              "id": "07fb7efaeeed",
+              "term": "fascism",
+              "definition": "a political movement focused on transforming citizens into committed nationalists striving for unity and racial purity to remedy a perceived national decline"
+            },
+            {
+              "id": "df8d39866572",
+              "term": "gold standard",
+              "definition": "a monetary system in which the value of a country’s currency is tied directly to the value of gold"
+            },
+            {
+              "id": "ab12699f27bd",
+              "term": "gross domestic product (GDP)",
+              "definition": "the value of all the goods and services a country produces in one year"
+            },
+            {
+              "id": "e4b2f6c8d687",
+              "term": "New Deal",
+              "definition": "a U.S. program of economic reform under Franklin Roosevelt that created work-relief programs"
+            },
+            {
+              "id": "503880f979d5",
+              "term": "Schutzstaffel (SS)",
+              "definition": "German Nazi paramilitary organization designed for security and intimidation"
+            },
+            {
+              "id": "f80128f4637b",
+              "term": "socialist realism",
+              "definition": "an artistic movement in the Soviet Union that took the worker as a subject and was about patriotism as much as art"
+            },
+            {
+              "id": "9cd6dda089c6",
+              "term": "totalitarianism",
+              "definition": "a form of government in which the state controls all aspects of a person’s life"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00025",
+          "title": "Old Empires and New Colonies",
+          "objectives": [
+            "Describe the breakup of the Ottoman Empire at the end of World War I",
+            "Explain the division of Germany’s colonies among the Allied Powers",
+            "Describe resistance to colonization in Africa and Asia"
+          ],
+          "summary": "The Treaty of Versailles created new countries and new governments and encouraged many groups’ desire for independence. However, independence did not come without struggle. European powers hoped to retain their hold over resource-rich regions around the world through the colonial or mandate system. Still, many Jewish people celebrated the promise of a Jewish homeland, while rising nationalism in Africa began to reshape the politics and geography of that continent. The struggle for independence in India took both violent and nonviolent forms as leaders chafed against British rule.",
+          "concepts": [
+            {
+              "id": "5f7f1c854604",
+              "term": "Balfour Declaration",
+              "definition": "a 1917 statement by British foreign secretary Alfred Balfour publicly supporting the creation of a Jewish homeland in Palestine"
+            },
+            {
+              "id": "80f9290a6bb2",
+              "term": "mandate system",
+              "definition": "a system in which control of an area was transferred from one government to another under the oversight of the League of Nations"
+            },
+            {
+              "id": "c3c97c699f02",
+              "term": "Pan-African movement",
+              "definition": "a movement based on the idea that all people in Africa could work together to achieve greater independence"
+            },
+            {
+              "id": "0d67a0c57c2d",
+              "term": "Salt March",
+              "definition": "a two-hundred-mile march led by Mohandas (Mahatma) Gandhi in India in 1930 to protest the British prohibition on collecting salt and the heavy taxes on its purchase"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00026",
+          "title": "Resistance, Civil Rights, and Democracy",
+          "objectives": [
+            "Describe the expansion of liberty and civil rights in Western Europe and the United States during the interwar period",
+            "Analyze the development of democracies in Asia during the interwar period and the challenges they faced",
+            "Explain the rise of militarism in Japan in the 1920s and 1930s",
+            "Describe the growth of popular culture in the 1920s and 1930s"
+          ],
+          "summary": "The years following World War I left many democratic yearnings unfulfilled around the globe. African Americans in the United States were able to seize new job opportunities and greater mobility, but they still faced marked racism and limitations. Efforts toward self-rule in Ireland made substantial progress but were also tainted by violence. The promise of greater democracy in China was subsumed by civil war. In Latin America, the hope of greater equality among social classes was frustrated by political instability and the first appearance of more authoritarian leaders. Many aspects of Western society wound their way around the globe via the new technologies of mass media. Peoples around the world clearly wanted change, but implementing it sometimes proved exceedingly difficult.",
+          "concepts": [
+            {
+              "id": "54899d61f28c",
+              "term": "flapper",
+              "definition": "woman of the 1920s who embraced an independent lifestyle while wearing shorter skirts and hairstyles"
+            },
+            {
+              "id": "d1544edc74e5",
+              "term": "Guomindang",
+              "definition": "the Chinese Nationalist Party founded by Sun Yat-sen and later led by Chiang Kai-shek"
+            },
+            {
+              "id": "2460f9187a30",
+              "term": "Irish Free State",
+              "definition": "a state formed by the twenty-six southern counties in Ireland and later called Ireland"
+            },
+            {
+              "id": "e7c2a5d851d5",
+              "term": "Long March",
+              "definition": "a northward march of communist supporters led by Mao Zedong that saved them from extermination by the Guomindang"
+            },
+            {
+              "id": "517c73293f34",
+              "term": "New Negro movement",
+              "definition": "a movement that developed in the 1920s as African Americans agitated for increased civil rights"
+            },
+            {
+              "id": "1a5f4623b02b",
+              "term": "Sinn Féin",
+              "definition": "a political party organized in 1905 that argued for greater sovereignty for Ireland"
+            },
+            {
+              "id": "f6beef1f34e1",
+              "term": "suffragist",
+              "definition": "a person who protested in favor of women’s right to vote"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "5b5f70aeb733",
+      "title": "The Causes and Consequences of World War II",
+      "sections": [
+        {
+          "id": "m00045",
+          "title": "An Unstable Peace",
+          "objectives": [
+            "Analyze Japan’s efforts to expand its empire in Asia and the Pacific",
+            "Discuss Hitler’s actions in the 1930s and how they led to World War II",
+            "Explain how and why the United States was less engaged in responding to threats to peace in the 1930s",
+            "Discuss why Japan eventually decided to attack the United States"
+          ],
+          "summary": "As the 1930s unfolded, it became clear that peace would not last for long. Japan’s advances through China and its violent attack on Nanjing showed that its military-dominated government would continue to press aggressively for more territory.",
+          "concepts": [
+            {
+              "id": "5ee77e92d5ad",
+              "term": "Atlantic Charter",
+              "definition": "a statement of British and U.S. goals and objectives for the world after World War II; negotiated by British prime minister Winston Churchill and U.S. president Franklin Roosevelt"
+            },
+            {
+              "id": "8776910fa456",
+              "term": "German-Soviet Nonaggression Pact",
+              "definition": "a 1939 agreement between Germany and the USSR in which the two nations agreed not to attack one another or to assist other nations in attacking the other and to divide portions of eastern Europe between them"
+            },
+            {
+              "id": "b63ab0524a0f",
+              "term": "Lebensraum",
+              "definition": "a German term meaning “living room” and referring to lands seized from countries in eastern Europe in which Adolf Hitler envisioned settling German families to supplant the native Slavic populations"
+            },
+            {
+              "id": "ac1c3b79be47",
+              "term": "Lend-Lease Act",
+              "definition": "U.S. legislation enacted to provide military assistance to nations important to its defense"
+            },
+            {
+              "id": "d4b2447eda7f",
+              "term": "Munich Pact",
+              "definition": "an agreement reached in 1938 in which Czechoslovakia granted territorial concessions to Germany, Poland, and Hungary in the hopes that Adolf Hitler would cease his aggressions"
+            },
+            {
+              "id": "2f54fef349bd",
+              "term": "Nuremberg Laws",
+              "definition": "a series of laws promulgated in Germany in 1935, institutionalizing Nazi racial theories and discrimination against Jewish people"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00046",
+          "title": "Theaters of War",
+          "objectives": [
+            "Describe the Allied and Axis operations in Europe and Africa during World War II",
+            "Explain why the Battles of Stalingrad and Midway are considered turning points in World War II",
+            "Discuss U.S. operations in East Asia and the Pacific during World War II",
+            "Describe the evolution of the Holocaust after the German invasion of Poland"
+          ],
+          "summary": "The United States and Great Britain engaged Hitler in actions in North Africa throughout 1942. The Allied successes there and in Italy helped destabilize Mussolini’s fascist government in Rome, and he was removed from power in 1943. On the eastern front, the Soviet Union fought protracted battles against the Nazis, with significant losses of civilian and military lives.",
+          "concepts": [
+            {
+              "id": "8bb4d4eb588a",
+              "term": "Final Solution",
+              "definition": "the Nazi plan to eliminate the Jewish population of Europe; developed by senior bureaucrats at the Wannsee Conference"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00047",
+          "title": "Keeping the Home Fires Burning",
+          "objectives": [
+            "Describe life on the home fronts in World War II",
+            "Explain how the war affected women’s lives in the Axis and Allied nations",
+            "Describe how new technologies developed during World War II and affected its outcome"
+          ],
+          "excerpt": "Those left behind on the home front during the war followed the fates of their absent loved ones wherever they were. They often coped with shortages of needed items and new workloads as the conflict continued year after year. Research also continued at home as the countries engaged in the war sought to gain an advantage over one another. As a result, new technologies and scientific understandings emerged that affected not only the war and its outcome but the postwar global society as well.",
+          "concepts": [
+            {
+              "id": "f76413d40ab0",
+              "term": "ENIAC",
+              "definition": "the first programmable electronic digital computer, built by the United States during World War II"
+            },
+            {
+              "id": "d49a73e6dbcd",
+              "term": "Executive Order 9066",
+              "definition": "a presidential order that led to relocation and internment of more than 100,000 Japanese Americans during the war"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00048",
+          "title": "Out of the Ashes",
+          "objectives": [
+            "Describe the final stages of the war in Europe",
+            "Identify the components of the agreements reached at Yalta and Potsdam",
+            "Discuss the efforts to transform Japan after its surrender"
+          ],
+          "excerpt": "For more than five years after they met in Newfoundland and produced the Atlantic Charter’s plan for the end of the conflict, Roosevelt and Churchill exchanged more than 1,700 letters and messages and held many high-level meetings to closely coordinate their efforts at every level. At a specialized conference held at Bretton Woods, New Hampshire, in 1944, representatives of forty-four Allied countries together hammered out the International Bank for Reconstruction and Development and the International Monetary Fund, both intended to secure economic security and stability after the war.",
+          "concepts": [
+            {
+              "id": "2e323b616cc6",
+              "term": "Nuremberg Trials",
+              "definition": "the formal postwar prosecution of German war crimes"
+            },
+            {
+              "id": "cf4f2617fb92",
+              "term": "Percentages Agreement",
+              "definition": "the agreement between Winston Churchill and Joseph Stalin about how to divide political influence in Eastern Europe after the war"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c9091e1a2529",
+      "title": "Cold War Conflicts",
+      "sections": [
+        {
+          "id": "m00034",
+          "title": "The Cold War Begins",
+          "objectives": [
+            "Describe the origins of the Cold War",
+            "Analyze the effectiveness of the Truman Doctrine",
+            "Explain how U.S. foreign policy sought to prevent the spread of communism after World War II",
+            "Discuss the creation of the North Atlantic Treaty Organization (NATO) and the Warsaw Pact"
+          ],
+          "summary": "Following World War II, the two remaining superpowers—the United States and the Soviet Union—entered the Cold War, an ideological contest in which each side competed for supremacy through the use of economic aid, military assistance, technology, and propaganda. U.S. foreign policy was focused on containment, preventing the influence of the Soviet Union and the ideology of communism from spreading beyond Eastern Europe. A major test of each nation’s resolve to defeat the other came with the Soviet Union’s blockade of West Berlin in 1948–1949. The United States emerged victorious and with its Western Bloc allies formed the mutual defense organization known as NATO. The Soviet Union responded by forming the Warsaw Pact with the Eastern Bloc countries of Eastern Europe.",
+          "concepts": [
+            {
+              "id": "f493eaca40ae",
+              "term": "Berlin Airlift",
+              "definition": "an operation carried out by Great Britain and the United States to supply West Berlin from the air during the Soviet Union’s blockade of West Berlin"
+            },
+            {
+              "id": "e98d940a1fdd",
+              "term": "bloc",
+              "definition": "a group of countries united for a common purpose"
+            },
+            {
+              "id": "18e45484c254",
+              "term": "Cold War",
+              "definition": "a contest for ideological, social, economic, technological, and military supremacy between the United States and the Soviet Union"
+            },
+            {
+              "id": "47acb2c42ed1",
+              "term": "containment",
+              "definition": "the West’s Cold War policy goal of confining communism to the Soviet Union and the nations of Eastern Europe"
+            },
+            {
+              "id": "335d67421a0d",
+              "term": "domino theory",
+              "definition": "the belief that the neighbors of a communist country were likely to become communist themselves"
+            },
+            {
+              "id": "37b205f12cb2",
+              "term": "Marshall Plan",
+              "definition": "a plan extending financial assistance to European nations to help them rebuild after World War II"
+            },
+            {
+              "id": "0c940ec5f70e",
+              "term": "North Atlantic Treaty Organization (NATO)",
+              "definition": "a military alliance among the United States, Canada, and the countries of Western Europe"
+            },
+            {
+              "id": "1abcda32f7aa",
+              "term": "satellite state",
+              "definition": "a country controlled by another nation"
+            },
+            {
+              "id": "60981d2da9a4",
+              "term": "Truman Doctrine",
+              "definition": "the promise of U.S. assistance to any country in danger of being overthrown by communism"
+            },
+            {
+              "id": "52a1bb70d89b",
+              "term": "Warsaw Pact",
+              "definition": "a military and political alliance among the communist nations of Eastern Europe"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00035",
+          "title": "The Spread of Communism",
+          "objectives": [
+            "Explain how China became a communist nation in 1949",
+            "Describe how the Korean War began",
+            "Explain why the United States took part in the wars in Indochina",
+            "Discuss the Great Leap Forward and the Chinese Cultural Revolution"
+          ],
+          "summary": "In 1949, the Chinese Communist Party (CCP) led by Mao Zedong defeated the Guomindang (GMD, the Nationalists) led by Chiang Kai-shek (Jiang Jieshi) and founded the People’s Republic of China, which the United States refused to recognize. Communism spread elsewhere in Asia as well. In 1950, the communist leader of North Korea invaded South Korea and called on the Chinese to help him defeat South Korean and UN forces led by the United States. Communists also assumed power in North Vietnam after Vietnam was divided following a war of independence with France. The United States, in an effort to stop the further spread of communism, supported South Vietnam as it had South Korea, while China and the Soviet Union gave aid to North Vietnam. Within China itself, people struggled to industrialize the nation under Mao. Many died in the resulting famine and in the Cultural Revolution that followed.",
+          "concepts": [
+            {
+              "id": "a05c9faee695",
+              "term": "proxy wars",
+              "definition": "wars fought by allies of the Soviet Union and the United States to avoid risking a direct conflict between the two superpowers during the Cold War"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00036",
+          "title": "The Non-Aligned Movement",
+          "objectives": [
+            "Describe the relationship between Yugoslavia and the Soviet Union",
+            "Discuss the goals of the Non-Aligned Movement",
+            "Explain how Indonesia, India, and Egypt attempted to avoid joining either the Western or the Eastern Bloc",
+            "Identify the causes of the Israeli-Arab conflict in the Middle East"
+          ],
+          "summary": "Not all nations chose to align themselves with the United States or the Soviet Union during the Cold War. In Europe, Yugoslavia chose to remain outside the Soviet orbit even though it was a communist country. Many former European colonies became members of the Non-Aligned Movement, which sought to find a path to development that did not require becoming a satellite of either of the superpowers. Among the leaders of this movement were Indonesia, India, and Egypt, which still all found themselves accepting aid from the United States, the USSR, or both. Egypt, however, was drawn closer to the Soviet Union because of Western support for Israel and the belief that Western powers were thwarting its plans to become the leader of the Arab world.",
+          "concepts": [
+            {
+              "id": "bc6a445461fa",
+              "term": "Non-Aligned Movement",
+              "definition": "a movement of nations that sought to remain outside the sphere of influence of both the United States and the Soviet Union during the Cold War"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00037",
+          "title": "Global Tensions and Decolonization",
+          "objectives": [
+            "Explain the reasons for Soviet intervention in Warsaw Pact nations in the 1950s and 1960s",
+            "Describe U.S. efforts to contain the spread of communism in Latin America and Asia",
+            "Explain the cause of the Sino-Soviet split",
+            "Discuss decolonization movements in Africa"
+          ],
+          "summary": "The Cold War was marked by global tensions. In Europe in the 1950s and 1960s, Soviet satellite states in the Eastern Bloc tested Moscow’s resolve to maintain control as their citizens pushed for greater freedoms and an end to Soviet domination. Rebellions in Poland, Hungary, and Czechoslovakia were quickly crushed by the USSR. The United States attempted to stem the tide of communist expansion in both Latin America and Asia as it intervened in Guatemala, Cuba, and Vietnam. At times, as in Berlin in 1961 and Cuba in 1962, the United States came perilously close to military conflict with the Soviet Union. By the late 1960s, however, a split between the USSR and China gave the United States greater opportunities to maneuver on the world stage. As the Western and Eastern Blocs faced off against one another in Europe, Asia, and Latin America, in Africa the inhabitants of British, French, Belgian, and Portuguese colonies were fighting for their independence.",
+          "concepts": [
+            {
+              "id": "d117a2ac9ab8",
+              "term": "apartheid",
+              "definition": "a South African policy of racial segregation that ended in 1991"
+            },
+            {
+              "id": "e069638f6109",
+              "term": "détente",
+              "definition": "the relaxation of tensions between the United States and the Soviet Union in the 1970s"
+            },
+            {
+              "id": "b4b315eccfa4",
+              "term": "Gulf of Tonkin Resolution",
+              "definition": "the 1964 resolution that gave President Lyndon Johnson permission to retaliate against North Vietnamese attacks and to act first to defend U.S. lives"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00038",
+          "title": "A New World Order",
+          "objectives": [
+            "Explain why the Soviet Union and the Eastern Bloc collapsed",
+            "Discuss the effects of the collapse of communism in Eastern Europe",
+            "Describe the changes made by Deng Xiaoping in China in the 1970s and 1980s"
+          ],
+          "excerpt": "The Cold War had begun in Greece, an unlikely place. Its last shot was also fired in an unlikely place—Afghanistan, the site of the final proxy war waged between the allies of the Soviet Union and those of the United States.",
+          "concepts": [
+            {
+              "id": "a978892d1cfc",
+              "term": "glasnost",
+              "definition": "a Soviet policy encouraging openness, which allowed those who were angry to be critical of the government"
+            },
+            {
+              "id": "a684f7c2925d",
+              "term": "perestroika",
+              "definition": "the restructuring of the Soviet state and economy under Mikhail Gorbachev"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "45be18937256",
+      "title": "The Contemporary World and Ongoing Challenges",
+      "sections": [
+        {
+          "id": "m00080",
+          "title": "A Global Economy",
+          "objectives": [
+            "Explain how trade agreements and attempts to regulate world trade have shaped the global economy since the 1990s",
+            "Analyze the way multinational corporations have affected politics, workers, and the environment in developing nations",
+            "Discuss the way globalization has affected workers around the world"
+          ],
+          "summary": "In the aftermath of World War II, countries began to open trade and communications around the world. In Europe, the EEC or Common Market eventually grew into the EU. In Asia, countries worked together to create their own trading blocs like ASEAN and APEC. Canada, Mexico, and the United States signed the NAFTA treaty, later replaced by USMCA. All these trading blocs and organizations have made it easier for MNCs to operate around the world, leading to a rise in the standard of living for many developing countries.",
+          "concepts": [
+            {
+              "id": "d2ff3d747f17",
+              "term": "European Union (EU)",
+              "definition": "a single-market zone created in 1993 to allow the free movement of goods, services, money, and people among European member states"
+            },
+            {
+              "id": "acb38ed606b0",
+              "term": "General Agreement on Tariffs and Trade (GATT)",
+              "definition": "a 1947 trade agreement among twenty-three countries to reinforce postwar economic recovery, later replaced by the World Trade Organization (WTO)"
+            },
+            {
+              "id": "1620c063e92e",
+              "term": "globalization",
+              "definition": "the interconnectedness of societies and economies throughout the world as a result of trade, technology, and adoption and sharing of various aspects of culture"
+            },
+            {
+              "id": "37e51ed13047",
+              "term": "multinational corporation",
+              "definition": "a corporate business entity that controls the production of goods and services in multiple countries"
+            },
+            {
+              "id": "7d964667c5e2",
+              "term": "North American Free Trade Agreement (NAFTA)",
+              "definition": "a 1992 trade agreement between the United States, Canada, and Mexico to reduce trade barriers and allow goods to flow freely"
+            },
+            {
+              "id": "efe2d5d9d435",
+              "term": "offshoring",
+              "definition": "the process of moving some of a company’s operations overseas to access cheaper labor markets"
+            },
+            {
+              "id": "bbab63376fe9",
+              "term": "outsourcing",
+              "definition": "the process of hiring outside contractors, sometimes abroad, to perform tasks a company once performed internally"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00081",
+          "title": "Debates about the Environment",
+          "objectives": [
+            "Explain the reasons for the rise of environmentalism around the world",
+            "Identify ways in which environmental groups have faced resistance",
+            "Describe the ways in which the global community has attempted to address environmental issues like climate change"
+          ],
+          "summary": "In the 1950s and 1960s, some in developed countries began responding openly to the environmental problems they saw around them, including those caused by the Green Revolution. Scientists like Rachel Carson, author of Silent Spring, gave legitimacy to these concerns, and many people became environmental activists working to promote change. They and the environmental groups they created spoke of the need to address global warming and climate change, the dangers of nuclear energy, deforestation, the ozone hole, and many other problems. These efforts were occasionally met with resistance, not just from those who survived by exploiting natural resources in their own developing countries, but also from workers, like loggers and others, in developed countries. By the 1980s, international groups like the United Nations were also calling for action. Specific measures like the Montreal Protocol were followed by the UN’s ambitious 2015 Paris Agreement to limit warming. But achieving international agreement about how best to handle the problem of climate change remains a struggle.",
+          "concepts": [
+            {
+              "id": "f28d567cf545",
+              "term": "climate change",
+              "definition": "broad changes in temperature, weather, storm activity, wind patterns, sea levels, and other influences on the planet"
+            },
+            {
+              "id": "41a40ce559ef",
+              "term": "global warming",
+              "definition": "the general rise in Earth’s temperature that scientists have observed over approximately the past two hundred years"
+            },
+            {
+              "id": "d13ca23d0966",
+              "term": "green parties",
+              "definition": "political parties organized around environmental concerns"
+            },
+            {
+              "id": "52736f9ae660",
+              "term": "Paris Agreement",
+              "definition": "a 2015 treaty among members of the United Nations to limit global warming to less than 2°C (3.6°F) above levels from the time of industrialization"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00082",
+          "title": "Science and Technology for Today’s World",
+          "objectives": [
+            "Discuss the development of complex digital computers and their effects on human society",
+            "Analyze the effects of the internet and social media on society",
+            "Describe important medical developments of the last fifty years and current medical challenges"
+          ],
+          "summary": "By the 1990s, computers had become commonplace in developed countries, though fears about their potential impact on privacy grew with the rise of the internet and social media. Easy access to social media over smartphones helped young protestors in Tunisia and Egypt organize to challenge their governments. The movement spread across the Middle East in the form of the Arab Spring. Some nations such as China have since blocked the use of many social media platforms.",
+          "concepts": [
+            {
+              "id": "50630faf2e0d",
+              "term": "Arab Spring",
+              "definition": "a popular movement calling for government reform and democracy that spread across the Arab world in 2011"
+            },
+            {
+              "id": "7a6336bd7f74",
+              "term": "bulletin board system (BBS)",
+              "definition": "pre-internet computer networks that consisted of personal computers connected with each other via modems and phone lines"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m00083",
+          "title": "Ongoing Problems and Solutions",
+          "objectives": [
+            "Describe threats to global peace and security since the end of the Cold War",
+            "Identify some consequences of migration and refugee resettlement in Europe and the United States",
+            "Identify recent and current threats to human rights around the world",
+            "Analyze the effects on poorer nations of the increasing division between the Global North and the Global South"
+          ],
+          "summary": "When the Soviet Union collapsed in the early 1990s, it seemed possible to many in the West that the United States would lead the world into a new era of universal liberal democracy. But in 2001, the September 11 attacks by the terrorist group al-Qaeda prompted the United States to begin wars in Afghanistan and then in Iraq. The mistakes made in Iraq damaged the reputation of the United States and weakened its ability to preserve stability in the world. Its intervention in Iraq also spurred the growth of the Islamic State, responsible for violent attacks in Iraq, Syria, and Africa.",
+          "concepts": [
+            {
+              "id": "22358bf15d47",
+              "term": "al-Qaeda",
+              "definition": "an Islamic terrorist organization financed and led by militant Saudi Arabian national Osama bin Laden and responsible for the September 11 attacks on the United States in 2001"
+            },
+            {
+              "id": "383d5791e3ac",
+              "term": "Islamic State",
+              "definition": "a fundamentalist and militant Islamic group that grew in power and waged a war in Iraq and Syria following the U.S. invasion of Iraq in 2003"
+            },
+            {
+              "id": "06c0a56663cc",
+              "term": "resource curse",
+              "definition": "the problem that makes resource-rich developing countries prone to authoritarianism, high rates of conflict, and low rates of economic growth"
+            },
+            {
+              "id": "2f6c63135e38",
+              "term": "ultranationalist movements",
+              "definition": "organizations that support an extreme form of nationalism and often seek ethnically homogeneous homelands"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

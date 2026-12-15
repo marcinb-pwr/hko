@@ -2,6 +2,8 @@
 'use strict';
 
 const fs = require('node:fs');
+const {gzipSync} = require('node:zlib');
+const Books = require('./lib/books');
 const path = require('node:path');
 const {parseArgs} = require('node:util');
 const HKO = require('./lib/core');
@@ -17,6 +19,9 @@ const help = `HKO · learning paths (Node 20+)
 
 node hko.js serve --model MODEL
 node hko.js list
+node hko.js books
+node hko.js find "ocean tides"
+node hko.js read astronomy-2e/m59775
 node hko.js plan "How do plants generate oxygen?" --level 3
 node hko.js plan fusion --level 4 --also investing:2 --known ratio,ledger --json
 node hko.js outline "How can I negotiate a salary?" --type perform
@@ -34,20 +39,30 @@ node hko.js outline "Why do leaves release oxygen?" --library master.json --topi
 Only generate and the optional draft button in serve contact an API. It requires OPENAI_API_KEY and an explicit --model.
 prompt and generate include up to eight matching old records if you supply --library.`;
 
+let reference;
 function load(file, extra) {
   const packs = fs.readdirSync(here('data/packs')).filter(f => f.endsWith('.json')).sort()
     .map(f => json(here('data/packs/' + f)));
   const topics = file ? Library.project(json(file)) : [];
   const db = HKO.catalog(packs, topics, schema);
-  return extra ? HKO.preview(db, json(extra)) : db;
+  if (!reference) {
+    const books = fs.readdirSync(here('data/books')).filter(f=>f.endsWith('.json')).sort()
+      .map(f=>json(here('data/books/'+f)));
+    reference = Books.index(books,db.domains);
+  }
+  db.reference = reference;
+  for (const s of db.skills.values()) for (const id of s.readings || [])
+    HKO.assert(reference.sections.has(id),'Unknown reading '+id);
+  return extra ? HKO.preview(db,json(extra)) : db;
 }
 
 function build(db) {
   const data = JSON.stringify({schema, packs:db.packs, topics:db.topics.size ? [...db.topics.values()] : []})
     .replace(/</g, '\\u003c');
-  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'APP':'web/app.js'};
+  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'APP':'web/app.js'};
+  const corpus = gzipSync(JSON.stringify(db.reference.books),{level:9}).toString('base64');
   return read(here('web/template.html')).replace(/@@([A-Z]+)@@/g, (_,tag) =>
-    tag === 'DATA' ? data : read(here(files[tag])));
+    tag === 'DATA' ? data : tag === 'CORPUS' ? corpus : read(here(files[tag])));
 }
 
 async function generate(db, prompt, model, key, request = fetch) {
@@ -98,9 +113,13 @@ async function run(args) {
       }
     }
     return pretty({goals:db.goals.size, levels:db.goals.size*5, skills:db.skills.size,
-      domains:db.domains.size, sources:db.sources.size, legacyReferences:links.length,
+      reference:db.reference.counts, domains:db.domains.size, sources:db.sources.size, legacyReferences:links.length,
       legacyReferencesChecked:Boolean(v.library)});
   }
+  if (cmd === 'books') return pretty(db.reference.books.map(b=>({
+    id:b.slug,domain:b.domain,title:b.title,chapters:b.chapters.length,
+    sections:b.chapters.reduce((n,c)=>n+c.sections.length,0)
+  })));
   if (cmd === 'list') return [...db.goals.values()].map(g => g.id + ' · ' + g.question).join('\n');
   if (cmd === 'build') {
     const dest = query || 'HKO.html';
@@ -111,12 +130,25 @@ async function run(args) {
   }
   HKO.assert(query, 'Supply a question or goal ID. See node hko.js help.');
   HKO.guard(query);
+  if (cmd === 'find') {
+    const rows=db.reference.search(query,12).map(({section,...r})=>r);
+    return v.json ? pretty(rows) : rows.map(r=>r.id+' · '+r.chapter+' / '+r.title).join('\n') || 'No reference match';
+  }
+  if (cmd === 'read') {
+    const section=db.reference.sections.get(query);
+    HKO.assert(section,'No such book/section ID. Use find first.');
+    const book=db.reference.shelves.get(section.book);
+    return pretty({...section,attribution:book.rights,license:Books.license,sourceTitle:book.title});
+  }
   if (cmd === 'plan') {
     const goal = resolveGoal(db,query);
     if (!goal) {
       const o = Library.outline(db,query,v.topic,v.type);
-      return v.json ? pretty({status:'outline', ...o}) :
-        'No authored path matched. Use prompt for a new pack.\n\n' + Library.worksheet(o);
+      const readings=db.reference.search(query,4).map(({section,...r})=>r);
+      return v.json ? pretty({status:'outline', ...o,readings}) :
+        'No authored path matched. Use prompt for a new pack.\n\n' + Library.worksheet(o) +
+        (readings.length ? '\n## Possible reading in the local library\n\n'+readings.map(r=>
+          '- ['+r.title+']('+r.url+') · \x60node hko.js read '+r.id+'\x60').join('\n') : '');
     }
     const profile = v.profile ? Learner.validate(json(v.profile)) : Learner.empty();
     if (v['per-session']) profile.perSession = Number(v['per-session']);

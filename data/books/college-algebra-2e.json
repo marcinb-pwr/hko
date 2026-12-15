@@ -1,0 +1,1999 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-college-algebra-bundle",
+  "commit": "c6e7fd3668c2eaa46f46f554e645b186b3e9bbfd",
+  "date": "2024-12-12",
+  "slug": "college-algebra-2e",
+  "domain": "algebra",
+  "title": "College Algebra 2e",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m63490",
+  "chapters": [
+    {
+      "id": "865514682d01",
+      "title": "Prerequisites",
+      "sections": [
+        {
+          "id": "m51240",
+          "title": "Introduction to Prerequisites",
+          "objectives": [
+            "Classify a real number as a natural, whole, integer, rational, or irrational number.",
+            "Perform calculations using order of operations.",
+            "Use the following properties of real numbers: commutative, associative, distributive, inverse, and identity.",
+            "Evaluate algebraic expressions.",
+            "Simplify algebraic expressions."
+          ],
+          "excerpt": "It’s a cold day in Antarctica. In fact, it’s always a cold day in Antarctica. Earth’s southernmost continent, Antarctica experiences the coldest, driest, and windiest conditions known. The coldest temperature ever recorded, over one hundred degrees below zero on the Celsius scale, was recorded by remote satellite. It is no surprise then, that no native human population can survive the harsh conditions. Only explorers and scientists brave the environment for any length of time.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51239",
+          "title": "Real Numbers: Algebra Essentials",
+          "objectives": [
+            "Classify a real number as a natural, whole, integer, rational, or irrational number.",
+            "Perform calculations using order of operations.",
+            "Use the following properties of real numbers: commutative, associative, distributive, inverse, and identity.",
+            "Evaluate algebraic expressions.",
+            "Simplify algebraic expressions.",
+            "Identify the study skills leading to success in a college level mathematics course."
+          ],
+          "excerpt": "Three to four thousand years ago, Egyptians introduced fractions. They first used them to show reciprocals. Later, they used them to represent the amount when a quantity was divided into equal parts.",
+          "concepts": [
+            {
+              "id": "78c292e13e5a",
+              "term": "algebraic expression",
+              "definition": "constants and variables combined using addition, subtraction, multiplication, and division"
+            },
+            {
+              "id": "cae662172fd4",
+              "term": "base",
+              "definition": "in exponential notation, the expression that is being multiplied"
+            },
+            {
+              "id": "96f6549c6b97",
+              "term": "constant",
+              "definition": "a quantity that does not change value"
+            },
+            {
+              "id": "edfc47701c05",
+              "term": "equation",
+              "definition": "a mathematical statement indicating that two expressions are equal"
+            },
+            {
+              "id": "27189634949e",
+              "term": "exponent",
+              "definition": "in exponential notation, the raised number or variable that indicates how many times the base is being multiplied"
+            },
+            {
+              "id": "f8989ab8e00f",
+              "term": "exponential notation",
+              "definition": "a shorthand method of writing products of the same factor"
+            },
+            {
+              "id": "7374df08a7a6",
+              "term": "formula",
+              "definition": "an equation expressing a relationship between constant and variable quantities"
+            },
+            {
+              "id": "9d11981ea7ad",
+              "term": "irrational numbers",
+              "definition": "the set of all numbers that are not rational; they cannot be written as either a terminating or repeating decimal; they cannot be expressed as a fraction of two integers"
+            },
+            {
+              "id": "870079d611a7",
+              "term": "order of operations",
+              "definition": "a set of rules governing how mathematical expressions are to be evaluated, assigning priorities to operations"
+            },
+            {
+              "id": "b5cff5a37d74",
+              "term": "real number line",
+              "definition": "a horizontal line used to represent the real numbers. An arbitrary fixed point is chosen to represent 0; positive numbers lie to the right of 0 and negative numbers to the left."
+            },
+            {
+              "id": "07f9869efcc3",
+              "term": "real numbers",
+              "definition": "the sets of rational numbers and irrational numbers taken together"
+            },
+            {
+              "id": "3b325109deb0",
+              "term": "variable",
+              "definition": "a quantity that may change value"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51241",
+          "title": "Exponents and Scientific Notation",
+          "objectives": [
+            "Use the product rule of exponents.",
+            "Use the quotient rule of exponents.",
+            "Use the power rule of exponents.",
+            "Use the zero exponent rule of exponents.",
+            "Use the negative rule of exponents.",
+            "Find the power of a product and a quotient."
+          ],
+          "excerpt": "Notice that the exponent of the product is the sum of the exponents of the terms. In other words, when multiplying exponential expressions with the same base, we write the result with the common base and add the exponents. This is the product rule of exponents.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51242",
+          "title": "Radicals and Rational Exponents",
+          "objectives": [
+            "Evaluate square roots.",
+            "Use the product rule to simplify square roots.",
+            "Use the quotient rule to simplify square roots.",
+            "Add and subtract square roots.",
+            "Rationalize denominators.",
+            "Use rational roots."
+          ],
+          "excerpt": "Now, we need to find out the length that, when squared, is 169, to determine which ladder to choose. In other words, we need to find a square root. In this section, we will investigate methods of finding solutions to problems such as this one.",
+          "concepts": [
+            {
+              "id": "1bc04b5291c2",
+              "term": "index",
+              "definition": "the number above the radical sign indicating the nth root"
+            },
+            {
+              "id": "909c272051bb",
+              "term": "radical",
+              "definition": "the symbol used to indicate a root"
+            },
+            {
+              "id": "17c3dd507cd3",
+              "term": "radical expression",
+              "definition": "an expression containing a radical symbol"
+            },
+            {
+              "id": "c3af1563f75e",
+              "term": "radicand",
+              "definition": "the number under the radical symbol"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51246",
+          "title": "Polynomials",
+          "objectives": [
+            "Identify the degree and leading coefficient of polynomials.",
+            "Add and subtract polynomials.",
+            "Multiply polynomials.",
+            "Use FOIL to multiply binomials.",
+            "Perform operations with polynomials of several variables.",
+            "Distinguish between a fixed and a growth mindset, and how these ideas may help in learning."
+          ],
+          "excerpt": "Then find the area of the triangle in square feet.",
+          "concepts": [
+            {
+              "id": "3db0548b7d9c",
+              "term": "binomial",
+              "definition": "a polynomial containing two terms"
+            },
+            {
+              "id": "b308a7f43bba",
+              "term": "degree",
+              "definition": "the highest power of the variable that occurs in a polynomial"
+            },
+            {
+              "id": "ffb640c2b4d8",
+              "term": "difference of squares",
+              "definition": "the binomial that results when a binomial is multiplied by a binomial with the same terms, but the opposite sign"
+            },
+            {
+              "id": "e590b9f30799",
+              "term": "leading coefficient",
+              "definition": "the coefficient of the leading term"
+            },
+            {
+              "id": "c16a8a6ed8e8",
+              "term": "leading term",
+              "definition": "the term containing the highest degree"
+            },
+            {
+              "id": "c7ee2e6781bf",
+              "term": "monomial",
+              "definition": "a polynomial containing one term"
+            },
+            {
+              "id": "cabaa163c150",
+              "term": "perfect square trinomial",
+              "definition": "the trinomial that results when a binomial is squared"
+            },
+            {
+              "id": "61890d2331f4",
+              "term": "polynomial",
+              "definition": "a sum of terms each consisting of a variable raised to a nonnegative integer power"
+            },
+            {
+              "id": "619c48a7dd1f",
+              "term": "trinomial",
+              "definition": "a polynomial containing three terms"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51247",
+          "title": "Factoring Polynomials",
+          "objectives": [
+            "Factor the greatest common factor of a polynomial.",
+            "Factor a trinomial.",
+            "Factor by grouping.",
+            "Factor a perfect square trinomial.",
+            "Factor a difference of squares.",
+            "Factor the sum and difference of cubes."
+          ],
+          "excerpt": "The area of the entire region can be found using the formula for the area of a rectangle.",
+          "concepts": [
+            {
+              "id": "6be54fe92522",
+              "term": "greatest common factor",
+              "definition": "the largest polynomial that divides evenly into each polynomial"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51248",
+          "title": "Rational Expressions",
+          "objectives": [
+            "Simplify rational expressions.",
+            "Multiply rational expressions.",
+            "Divide rational expressions.",
+            "Add and subtract rational expressions.",
+            "Simplify complex rational expressions.",
+            "Identify the skills leading to successful preparation for a college level mathematics exam."
+          ],
+          "excerpt": "Notice that the result is a polynomial expression divided by a second polynomial expression. In this section, we will explore quotients of polynomial expressions.",
+          "concepts": [
+            {
+              "id": "56c7a7e75460",
+              "term": "least common denominator",
+              "definition": "the smallest multiple that two denominators have in common"
+            },
+            {
+              "id": "453fcb7d7166",
+              "term": "rational expression",
+              "definition": "the quotient of two polynomial expressions"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "eeb6dbdc28a4",
+      "title": "Equations and Inequalities",
+      "sections": [
+        {
+          "id": "m51251",
+          "title": "Introduction to Equations and Inequalities",
+          "objectives": [
+            "Plot ordered pairs in a Cartesian coordinate system.",
+            "Graph equations by plotting points.",
+            "Graph equations with a graphing utility.",
+            "Find x-intercepts and y-intercepts.",
+            "Use the distance formula.",
+            "Use the midpoint formula."
+          ],
+          "excerpt": "Irrigation is a critical aspect of agriculture, which can expand the yield of farms and enable farming in areas not naturally viable for crops. But the materials, equipment, and the water itself are expensive and complex. To be efficient and productive, farm owners and irrigation specialists must carefully lay out the network of pipes, pumps, and related equipment. The available land can be divided into regular portions (similar to a grid), and the different sizes of irrigation systems and conduits can be installed within the plotted area.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51252",
+          "title": "The Rectangular Coordinate Systems and Graphs",
+          "objectives": [
+            "Plot ordered pairs in a Cartesian coordinate system.",
+            "Graph equations by plotting points.",
+            "Graph equations with a graphing utility.",
+            "Find x-intercepts and y-intercepts.",
+            "Use the distance formula.",
+            "Use the midpoint formula."
+          ],
+          "excerpt": "An old story describes how seventeenth-century philosopher/mathematician René Descartes, while sick in bed, invented the system that has become the foundation of algebra. According to the story, Descartes was staring at a fly crawling on the ceiling when he realized that he could describe the fly’s location in relation to the perpendicular lines formed by the adjacent walls of his room. He viewed the perpendicular lines as horizontal and vertical axes. Further, by dividing each axis into equal unit lengths, Descartes saw that it was possible to locate any object in a two-dimensional plane using just two numbers—the displacement from the horizontal axis and the displacement from the vertical axis.",
+          "concepts": [
+            {
+              "id": "c1ba371176d5",
+              "term": "Cartesian coordinate system",
+              "definition": "a grid system designed with perpendicular axes invented by René Descartes"
+            },
+            {
+              "id": "270d43d0b855",
+              "term": "distance formula",
+              "definition": "a formula that can be used to find the length of a line segment if the endpoints are known"
+            },
+            {
+              "id": "7df38873b6ee",
+              "term": "equation in two variables",
+              "definition": "a mathematical statement, typically written in x and y, in which two expressions are equal"
+            },
+            {
+              "id": "3777414497a7",
+              "term": "graph in two variables",
+              "definition": "the graph of an equation in two variables, which is always shown in two variables in the two-dimensional plane"
+            },
+            {
+              "id": "1b8976937bd5",
+              "term": "intercepts",
+              "definition": "the points at which the graph of an equation crosses the x-axis and the y-axis"
+            },
+            {
+              "id": "d9bd82e03b27",
+              "term": "midpoint formula",
+              "definition": "a formula to find the point that divides a line segment into two parts of equal length"
+            },
+            {
+              "id": "55aebb54660c",
+              "term": "quadrant",
+              "definition": "one quarter of the coordinate plane, created when the axes divide the plane into four sections"
+            },
+            {
+              "id": "4a2b49d8b510",
+              "term": "x-axis",
+              "definition": "the common name of the horizontal axis on a coordinate plane; a number line increasing from left to right"
+            },
+            {
+              "id": "598ddc9bfbf9",
+              "term": "x-coordinate",
+              "definition": "the first coordinate of an ordered pair, representing the horizontal displacement and direction from the origin"
+            },
+            {
+              "id": "2aafd6eed533",
+              "term": "x-intercept",
+              "definition": "the point where a graph intersects the x-axis; an ordered pair with a y-coordinate of zero"
+            },
+            {
+              "id": "9a4ff81d56b2",
+              "term": "y-axis",
+              "definition": "the common name of the vertical axis on a coordinate plane; a number line increasing from bottom to top"
+            },
+            {
+              "id": "5210393bdb75",
+              "term": "y-coordinate",
+              "definition": "the second coordinate of an ordered pair, representing the vertical displacement and direction from the origin"
+            },
+            {
+              "id": "e24930af3a11",
+              "term": "y-intercept",
+              "definition": "a point where a graph intercepts the y-axis; an ordered pair with an x-coordinate of zero"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51253",
+          "title": "Linear Equations in One Variable",
+          "objectives": [
+            "Solve equations in one variable algebraically.",
+            "Solve a rational equation.",
+            "Find a linear equation.",
+            "Given the equations of two lines, determine whether their graphs are parallel or perpendicular.",
+            "Write the equation of a line parallel or perpendicular to a given line.",
+            "Simplify expressions using order of operations (IA 1.1.3)"
+          ],
+          "excerpt": "We begin by classifying linear equations in one variable as one of three types: identity, conditional, or inconsistent. An identity equation is true for all values of the variable. Here is an example of an identity equation.",
+          "concepts": [
+            {
+              "id": "f84df7383575",
+              "term": "conditional equation",
+              "definition": "an equation that is true for some values of the variable"
+            },
+            {
+              "id": "cb7ef2c8aac8",
+              "term": "identity equation",
+              "definition": "an equation that is true for all values of the variable"
+            },
+            {
+              "id": "13ace2310ad6",
+              "term": "inconsistent equation",
+              "definition": "an equation producing a false result"
+            },
+            {
+              "id": "9c0b85d6954b",
+              "term": "linear equation",
+              "definition": "an algebraic equation in which each term is either a constant or the product of a constant and the first power of a variable"
+            },
+            {
+              "id": "e9080d6441b7",
+              "term": "solution set",
+              "definition": "the set of all solutions to an equation"
+            },
+            {
+              "id": "fb1acd449622",
+              "term": "slope",
+              "definition": "the change in y-values over the change in x-values"
+            },
+            {
+              "id": "5cfe66cfd440",
+              "term": "rational equation",
+              "definition": "an equation consisting of a fraction of polynomials"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51254",
+          "title": "Models and Applications",
+          "objectives": [
+            "Set up a linear equation to solve a real-world application.",
+            "Use a formula to solve a real-world application.",
+            "Solve a formula for a specified variable (IA 2.3.1)",
+            "Use a problem-solving strategy for word problems (IA 2.2.1)"
+          ],
+          "excerpt": "Neka is hoping to get an A in his college algebra class. He has scores of 75, 82, 95, 91, and 94 on his first five tests. Only the final exam remains, and the maximum number of points that can be earned is 100. Is it possible for Neka to end the course with an A? A simple linear equation will give Neka his answer.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51255",
+          "title": "Complex Numbers",
+          "objectives": [
+            "Add and subtract complex numbers.",
+            "Multiply and divide complex numbers.",
+            "Use the product property to simplify radical expressions (IA 8.2.1)",
+            "Evaluate the square root of a negative number (IA 8.8.1)"
+          ],
+          "excerpt": "Discovered by Benoit Mandelbrot around 1980, the Mandelbrot Set is one of the most recognizable fractal images. The image is built on the theory of self-similarity and the operation of iteration. Zooming in on a fractal image brings many surprises, particularly in the high level of repetition of detail that appears as magnification increases. The equation that generates this image turns out to be rather simple.",
+          "concepts": [
+            {
+              "id": "b55fcf321acc",
+              "term": "complex conjugate",
+              "definition": "a complex number containing the same terms as another complex number, but with the opposite operator. Multiplying a complex number by its conjugate yields a real number."
+            },
+            {
+              "id": "3e6da67f28ce",
+              "term": "complex plane",
+              "definition": "the coordinate plane in which the horizontal axis represents the real component of a complex number, and the vertical axis represents the imaginary component, labeled i."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51256",
+          "title": "Quadratic Equations",
+          "objectives": [
+            "Solve quadratic equations by factoring.",
+            "Solve quadratic equations by the square root property.",
+            "Solve quadratic equations by completing the square.",
+            "Solve quadratic equations by using the quadratic formula.",
+            "Recognize and use the appropriate method to factor a polynomial completely (IA 6.4.1)"
+          ],
+          "excerpt": "Often the easiest method of solving a quadratic equation is factoring. Factoring means finding expressions that can be multiplied together to give the expression on one side of the equation.",
+          "concepts": [
+            {
+              "id": "332984e3acf0",
+              "term": "completing the square",
+              "definition": "a process for solving quadratic equations in which terms are added to or subtracted from both sides of the equation in order to make one side a perfect square"
+            },
+            {
+              "id": "85e1c71eade2",
+              "term": "discriminant",
+              "definition": "the expression under the radical in the quadratic formula that indicates the nature of the solutions, real or complex, rational or irrational, single or double roots."
+            },
+            {
+              "id": "37bbe12dd312",
+              "term": "Pythagorean Theorem",
+              "definition": "a theorem that states the relationship among the lengths of the sides of a right triangle, used to solve right triangle problems"
+            },
+            {
+              "id": "0172d5f04122",
+              "term": "quadratic equation",
+              "definition": "an equation containing a second-degree polynomial; can be solved using multiple methods"
+            },
+            {
+              "id": "24423c83c86e",
+              "term": "quadratic formula",
+              "definition": "a formula that will solve all quadratic equations"
+            },
+            {
+              "id": "a1d4d198144b",
+              "term": "zero-product property",
+              "definition": "the property that formally states that multiplication by zero is zero, so that each factor of a quadratic equation can be set equal to zero to solve equations"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51258",
+          "title": "Other Types of Equations",
+          "objectives": [
+            "Solve equations involving rational exponents.",
+            "Solve equations using factoring.",
+            "Solve radical equations.",
+            "Solve absolute value equations.",
+            "Solve other types of equations."
+          ],
+          "excerpt": "We have solved linear equations, rational equations, and quadratic equations using several methods. However, there are many other types of equations, and we will investigate a few more types in this section. We will look at equations involving rational exponents, polynomial equations, radical equations, absolute value equations, equations in quadratic form, and some rational equations that can be transformed into quadratics. Solving any equation, however, employs the same basic algebraic rules. We will learn some new techniques as they apply to certain equations, but the algebra never changes.",
+          "concepts": [
+            {
+              "id": "cbadd2c4ed04",
+              "term": "absolute value equation",
+              "definition": "an equation in which the variable appears in absolute value bars, typically with two solutions, one accounting for the positive expression and one for the negative expression"
+            },
+            {
+              "id": "0e774df89a42",
+              "term": "equations in quadratic form",
+              "definition": "equations with a power other than 2 but with a middle term with an exponent that is one-half the exponent of the leading term"
+            },
+            {
+              "id": "c78eca51e2c2",
+              "term": "extraneous solutions",
+              "definition": "any solutions obtained that are not valid in the original equation"
+            },
+            {
+              "id": "ee610eb9dce4",
+              "term": "polynomial equation",
+              "definition": "an equation containing a string of terms including numerical coefficients and variables raised to whole-number exponents"
+            },
+            {
+              "id": "5a96c278812d",
+              "term": "radical equation",
+              "definition": "an equation containing at least one radical term where the variable is part of the radicand"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51259",
+          "title": "Linear Inequalities and Absolute Value Inequalities",
+          "objectives": [
+            "Use interval notation",
+            "Use properties of inequalities.",
+            "Solve inequalities in one variable algebraically.",
+            "Solve absolute value inequalities."
+          ],
+          "excerpt": "When we work with inequalities, we can usually treat them similarly to but not exactly as we treat equalities. We can use the addition property and the multiplication property to help us solve them. The one exception is when we multiply or divide by a negative number; doing so reverses the inequality symbol.",
+          "concepts": [
+            {
+              "id": "a7a887fcaaad",
+              "term": "compound inequality",
+              "definition": "a problem or a statement that includes two inequalities"
+            },
+            {
+              "id": "3fe1406a8254",
+              "term": "interval",
+              "definition": "an interval describes a set of numbers within which a solution falls"
+            },
+            {
+              "id": "a1d71e429413",
+              "term": "interval notation",
+              "definition": "a mathematical statement that describes a solution set and uses parentheses or brackets to indicate where an interval begins and ends"
+            },
+            {
+              "id": "63e0267c4dd1",
+              "term": "linear inequality",
+              "definition": "similar to a linear equation except that the solutions will include sets of numbers"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "75e942e5b366",
+      "title": "Functions",
+      "sections": [
+        {
+          "id": "m51261",
+          "title": "Functions and Function Notation",
+          "objectives": [
+            "Determine whether a relation represents a function.",
+            "Find the value of a function.",
+            "Determine whether a function is one-to-one.",
+            "Use the vertical line test to identify functions.",
+            "Graph the functions listed in the library of functions.",
+            "Find the value of a function (IA 3.5.3)"
+          ],
+          "excerpt": "A jetliner changes altitude as its distance from the starting point of a flight increases. The weight of a growing child increases with time. In each case, one quantity depends on another. There is a relationship between the two quantities that we can describe, analyze, and use to make predictions. In this section, we will analyze such relationships.",
+          "concepts": [
+            {
+              "id": "66af4b6d3b53",
+              "term": "dependent variable",
+              "definition": "an output variable"
+            },
+            {
+              "id": "f2ff83860a4d",
+              "term": "domain",
+              "definition": "the set of all possible input values for a relation"
+            },
+            {
+              "id": "78f9ac018e55",
+              "term": "function",
+              "definition": "a relation in which each input value yields a unique output value"
+            },
+            {
+              "id": "dcb8f13f03ea",
+              "term": "horizontal line test",
+              "definition": "a method of testing whether a function is one-to-one by determining whether any horizontal line intersects the graph more than once"
+            },
+            {
+              "id": "af61fbb9b7e2",
+              "term": "independent variable",
+              "definition": "an input variable"
+            },
+            {
+              "id": "c96c6d5be8d0",
+              "term": "input",
+              "definition": "each object or value in a domain that relates to another object or value by a relationship known as a function"
+            },
+            {
+              "id": "015f09e091cd",
+              "term": "one-to-one function",
+              "definition": "a function for which each value of the output is associated with a unique input value"
+            },
+            {
+              "id": "e0ee8bb50685",
+              "term": "output",
+              "definition": "each object or value in the range that is produced when an input value is entered into a function"
+            },
+            {
+              "id": "2269c0be009b",
+              "term": "range",
+              "definition": "the set of output values that result from the input values in a relation"
+            },
+            {
+              "id": "fc8fbb48a3a1",
+              "term": "relation",
+              "definition": "a set of ordered pairs"
+            },
+            {
+              "id": "592616c67943",
+              "term": "vertical line test",
+              "definition": "a method of testing whether a graph represents a function by determining whether a vertical line intersects the graph no more than once"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51262",
+          "title": "Domain and Range",
+          "objectives": [
+            "Find the domain of a function defined by an equation.",
+            "Graph piecewise-defined functions.",
+            "Find the domain and range of a function (IA 3.5.1)"
+          ],
+          "excerpt": "A relation is any set of ordered pairs, (x,y). A special type of relation, called a function, is studied extensively in mathematics. A function is a relation that assigns to each element in its domain exactly one element in the range. For each ordered pair in the relation, each x-value is matched with only one y-value.",
+          "concepts": [
+            {
+              "id": "a1d71e429413",
+              "term": "interval notation",
+              "definition": "a method of describing a set that includes all numbers between a lower limit and an upper limit; the lower and upper values are listed between brackets or parentheses, a square bracket indicating inclusion in the set, and a parenthesis indicating exclusion"
+            },
+            {
+              "id": "5d2c4571714b",
+              "term": "piecewise function",
+              "definition": "a function in which more than one formula is used to define the output"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51263",
+          "title": "Rates of Change and Behavior of Graphs",
+          "objectives": [
+            "Find the average rate of change of a function.",
+            "Use a graph to determine where a function is increasing, decreasing, or constant.",
+            "Use a graph to locate local maxima and local minima.",
+            "Use a graph to locate the absolute maximum and absolute minimum.",
+            "Find the slope of a line (IA 3.2.1)"
+          ],
+          "excerpt": "If we were interested only in how the gasoline prices changed between 2005 and 2012, we could compute that the cost per gallon had increased from $2.31 to $3.68, an increase of $1.37. While this is interesting, it might be more useful to look at how much the price changed per year. In this section, we will investigate changes such as these.",
+          "concepts": [
+            {
+              "id": "7ffb454948c5",
+              "term": "absolute maximum",
+              "definition": "the greatest value of a function over an interval"
+            },
+            {
+              "id": "8084755d5975",
+              "term": "absolute minimum",
+              "definition": "the lowest value of a function over an interval"
+            },
+            {
+              "id": "57751640f8cc",
+              "term": "average rate of change",
+              "definition": "the difference in the output values of a function found for two values of the input divided by the difference between the inputs"
+            },
+            {
+              "id": "eb3181b75516",
+              "term": "local extrema",
+              "definition": "collectively, all of a function's local maxima and minima"
+            },
+            {
+              "id": "165b5dd45360",
+              "term": "local maximum",
+              "definition": "a value of the input where a function changes from increasing to decreasing as the input value increases."
+            },
+            {
+              "id": "a9a7c7281c6d",
+              "term": "local minimum",
+              "definition": "a value of the input where a function changes from decreasing to increasing as the input value increases."
+            },
+            {
+              "id": "989e22e90082",
+              "term": "rate of change",
+              "definition": "the change of an output quantity relative to the change of the input quantity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51265",
+          "title": "Composition of Functions",
+          "objectives": [
+            "Combine functions using algebraic operations.",
+            "Create a new function by composition of functions.",
+            "Evaluate composite functions.",
+            "Find the domain of a composite function.",
+            "Decompose a composite function into its component functions.",
+            "Find the value of a function (IA 3.5.3), (CA 3.1.2)"
+          ],
+          "excerpt": "By combining these two relationships into one function, we have performed function composition, which is the focus of this section.",
+          "concepts": [
+            {
+              "id": "f0a2af81bffe",
+              "term": "composite function",
+              "definition": "the new function formed by function composition, when the output of one function is used as the input of another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51266",
+          "title": "Transformation of Functions",
+          "objectives": [
+            "Graph functions using vertical and horizontal shifts.",
+            "Graph functions using reflections about the x-axis and the y-axis.",
+            "Determine whether a function is even, odd, or neither from its graph.",
+            "Graph functions using compressions and stretches.",
+            "Combine transformations.",
+            "Identify graphs of basic functions, (IA 3.6.2)"
+          ],
+          "excerpt": "We all know that a flat mirror enables us to see an accurate image of ourselves and whatever is behind us. When we tilt the mirror, the images we see may shift horizontally or vertically. But what happens when we bend a flexible mirror? Like a carnival funhouse mirror, it presents us with a distorted image of ourselves, stretched or compressed horizontally or vertically. In a similar way, we can distort or transform mathematical functions to better adapt them to describing objects or processes in the real world. In this section, we will take a look at several kinds of transformations.",
+          "concepts": [
+            {
+              "id": "24dfd0090111",
+              "term": "horizontal shift",
+              "definition": "a transformation that shifts a function’s graph left or right by adding a positive or negative constant to the input"
+            },
+            {
+              "id": "cdd25739cfac",
+              "term": "vertical shift",
+              "definition": "a transformation that shifts a function’s graph up or down by adding a positive or negative constant to the output"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51267",
+          "title": "Absolute Value Functions",
+          "objectives": [
+            "Graph an absolute value function.",
+            "Solve an absolute value equation.",
+            "Solve absolute value equations (IA 2.7.1)",
+            "Identify graphs of absolute value functions (IA 3.6.2)"
+          ],
+          "excerpt": "Until the 1920s, the so-called spiral nebulae were believed to be clouds of dust and gas in our own galaxy, some tens of thousands of light years away. Then, astronomer Edwin Hubble proved that these objects are galaxies in their own right, at distances of millions of light years. Today, astronomers can detect galaxies that are billions of light years away. Distances in the universe can be measured in all directions. As such, it is useful to consider distance as an absolute value function. In this section, we will continue our investigation of absolute value functions.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51268",
+          "title": "Inverse Functions",
+          "objectives": [
+            "Verify inverse functions.",
+            "Determine the domain and range of an inverse function, and restrict the domain of a function to make it one-to-one.",
+            "Find or evaluate the inverse of a function.",
+            "Use the graph of a one-to-one function to graph its inverse function on the same axes.",
+            "Find and evaluate composite functions (IA 10.1.1).",
+            "Determine whether a function is one-to-one (IA 10.1.2)."
+          ],
+          "excerpt": "A reversible heat pump is a climate-control system that is an air conditioner and a heater in a single device. Operated in one direction, it pumps heat out of a house to provide cooling. Operating in reverse, it pumps heat into the building from the outside, even in cool weather, to provide heating. As a heater, a heat pump is several times more efficient than conventional electrical resistance heating.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "95cfeeccde7d",
+      "title": "Linear Functions",
+      "sections": [
+        {
+          "id": "m51270",
+          "title": "Linear Functions",
+          "objectives": [
+            "Represent a linear function.",
+            "Determine whether a linear function is increasing, decreasing, or constant.",
+            "Interpret slope as a rate of change.",
+            "Write and interpret an equation for a linear function.",
+            "Graph linear functions.",
+            "Determine whether lines are parallel or perpendicular."
+          ],
+          "excerpt": "The function describing the train’s motion is a linear function, which is defined as a function with a constant rate of change. This is a polynomial of degree 1. There are several ways to represent a linear function, including word form, function notation, tabular form, and graphical form. We will describe the train’s motion as a function using each method.",
+          "concepts": [
+            {
+              "id": "2707c967d39b",
+              "term": "linear function",
+              "definition": "a function with a constant rate of change that is a polynomial of degree 1, and whose graph is a straight line"
+            },
+            {
+              "id": "53e71362f1af",
+              "term": "parallel lines",
+              "definition": "two or more lines with the same slope"
+            },
+            {
+              "id": "3562e38086ba",
+              "term": "perpendicular lines",
+              "definition": "two lines that intersect at right angles and have slopes that are negative reciprocals of each other"
+            },
+            {
+              "id": "fb1acd449622",
+              "term": "slope",
+              "definition": "the ratio of the change in output values to the change in input values; a measure of the steepness of a line"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51271",
+          "title": "Modeling with Linear Functions",
+          "objectives": [
+            "Build linear models from verbal descriptions.",
+            "Model a set of data with a linear function.",
+            "Graph and interpret applications of slope–intercept form of a linear function. (IA 3.2.5)"
+          ],
+          "excerpt": "Elan is a college student who plans to spend a summer in Seattle. Elan has saved $3,500 for their trip and anticipates spending $400 each week on rent, food, and activities. How can we write a linear model to represent this situation? What would be the x-intercept, and what can Elan learn from it? To answer these and related questions, we can create a model using a linear function. Models such as this one can be extremely useful for analyzing relationships and making predictions based on those relationships. In this section, we will explore examples of linear function models.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51272",
+          "title": "Fitting Linear Models to Data",
+          "objectives": [
+            "Draw and interpret scatter diagrams.",
+            "Use a graphing utility to find the line of best fit.",
+            "Distinguish between linear and nonlinear relations.",
+            "Fit a regression line to a set of data and use the linear model to make predictions.",
+            "Plot points in a rectangular coordinate system (IA 3.1.1).",
+            "Find an equation of the line given two points (IA 3.3.3)."
+          ],
+          "excerpt": "A professor is attempting to identify trends among final exam scores. His class has a mixture of students, so he wonders if there is any relationship between age and final exam scores. One way for him to analyze the scores is by creating a diagram that relates the age of each student to the exam score received. In this section, we will examine one such diagram known as a scatter plot.",
+          "concepts": [
+            {
+              "id": "3343a03a0dd8",
+              "term": "extrapolation",
+              "definition": "predicting a value outside the domain and range of the data"
+            },
+            {
+              "id": "31452c636593",
+              "term": "interpolation",
+              "definition": "predicting a value inside the domain and range of the data"
+            },
+            {
+              "id": "448046caf24e",
+              "term": "least squares regression",
+              "definition": "a statistical technique for fitting a line to data in a way that minimizes the differences between the line and data values"
+            },
+            {
+              "id": "50f37d087c2d",
+              "term": "model breakdown",
+              "definition": "when a model no longer applies after a certain point"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c4eb113da266",
+      "title": "Polynomial and Rational Functions",
+      "sections": [
+        {
+          "id": "m51274",
+          "title": "Quadratic Functions",
+          "objectives": [
+            "Recognize characteristics of parabolas.",
+            "Understand how the graph of a parabola is related to its quadratic function.",
+            "Determine a quadratic function’s minimum or maximum value.",
+            "Solve problems involving a quadratic function’s minimum or maximum value.",
+            "Graph quadratic functions using properties. (IA 9.6.4)"
+          ],
+          "excerpt": "The standard form and the general form are equivalent methods of describing the same function. We can see this by expanding out the general form and setting it equal to the standard form.",
+          "concepts": [
+            {
+              "id": "e1b683e26a3a",
+              "term": "vertex",
+              "definition": "the point at which a parabola changes direction, corresponding to the minimum or maximum value of the quadratic function"
+            },
+            {
+              "id": "54d9a15222ee",
+              "term": "vertex form of a quadratic function",
+              "definition": "another name for the standard form of a quadratic function"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51275",
+          "title": "Power Functions and Polynomial Functions",
+          "objectives": [
+            "Identify power functions.",
+            "Identify end behavior of power functions.",
+            "Identify polynomial functions.",
+            "Identify the degree and leading coefficient of polynomial functions.",
+            "Determine the degree of polynomials (IA 5.1.1).",
+            "Simplify expressions using properties of exponents (IA 5.2.1)."
+          ],
+          "excerpt": "Before we can understand the bird problem, it will be helpful to understand a different type of function. A power function is a function with a single term that is the product of a real number, a coefficient, and a variable raised to a fixed real number.",
+          "concepts": [
+            {
+              "id": "7ef50ace94f8",
+              "term": "coefficient",
+              "definition": "a nonzero real number multiplied by a variable raised to an exponent"
+            },
+            {
+              "id": "91e0fd34e5fc",
+              "term": "continuous function",
+              "definition": "a function whose graph can be drawn without lifting the pen from the paper because there are no breaks in the graph"
+            },
+            {
+              "id": "b308a7f43bba",
+              "term": "degree",
+              "definition": "the highest power of the variable that occurs in a polynomial"
+            },
+            {
+              "id": "7d7f6358fee1",
+              "term": "end behavior",
+              "definition": "the behavior of the graph of a function as the input decreases without bound and increases without bound"
+            },
+            {
+              "id": "e590b9f30799",
+              "term": "leading coefficient",
+              "definition": "the coefficient of the leading term"
+            },
+            {
+              "id": "c16a8a6ed8e8",
+              "term": "leading term",
+              "definition": "the term containing the highest power of the variable"
+            },
+            {
+              "id": "27e8aea7a2ee",
+              "term": "polynomial function",
+              "definition": "a function that consists of either zero or the sum of a finite number of non-zero terms, each of which is a product of a number, called the coefficient of the term, and a variable raised to a non-negative integer power."
+            },
+            {
+              "id": "5bf95e03c650",
+              "term": "smooth curve",
+              "definition": "a graph with no sharp corners"
+            },
+            {
+              "id": "9b7d5bf99339",
+              "term": "turning point",
+              "definition": "the location at which the graph of a function changes direction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51276",
+          "title": "Graphs of Polynomial Functions",
+          "objectives": [
+            "Recognize characteristics of graphs of polynomial functions.",
+            "Use factoring to ﬁnd zeros of polynomial functions.",
+            "Identify zeros and their multiplicities.",
+            "Determine end behavior.",
+            "Understand the relationship between degree and turning points.",
+            "Graph polynomial functions."
+          ],
+          "excerpt": "Graphs behave differently at various x-intercepts. Sometimes, the graph will cross over the horizontal axis at an intercept. Other times, the graph will touch the horizontal axis and \"bounce\" off.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51277",
+          "title": "Dividing Polynomials",
+          "objectives": [
+            "Use long division to divide polynomials.",
+            "Use synthetic division to divide polynomials.",
+            "Dividing polynomials using long division (IA 5.4.3)",
+            "Dividing polynomials using synthetic division (IA 5.4.4)"
+          ],
+          "excerpt": "We are familiar with the long division algorithm for ordinary arithmetic. We begin by dividing into the digits of the dividend that have the greatest place value. We divide, multiply, subtract, include the digit in the next place value position, and repeat. For example, let’s divide 178 by 3 using long division.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m51278",
+          "title": "Zeros of Polynomial Functions",
+          "objectives": [
+            "Evaluate a polynomial using the Remainder Theorem.",
+            "Use the Factor Theorem to solve a polynomial equation.",
+            "Use the Rational Zero Theorem to find rational zeros.",
+            "Find zeros of a polynomial function.",
+            "Use the Linear Factorization Theorem to find polynomials with given zeros.",
+            "Use Descartes’ Rule of Signs."
+          ],
+          "excerpt": "A new bakery offers decorated, multi-tiered cakes for display and cutting at Quinceañera and wedding celebrations, as well as sheet cakes to serve most of the guests. The bakery wants the volume of a small sheet cake to be 351 cubic inches. The cake is in the shape of a rectangular solid. They want the length of the cake to be four inches longer than the width of the cake and the height of the cake to be one-third of the width. What should the dimensions of the cake pan be?",
+          "concepts": [
+            {
+              "id": "e18f535061ef",
+              "term": "Fundamental Theorem of Algebra",
+              "definition": "a polynomial function with degree greater than 0 has at least one complex zero"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51279",
+          "title": "Rational Functions",
+          "objectives": [
+            "Use arrow notation.",
+            "Solve applied problems involving rational functions.",
+            "Find the domains of rational functions.",
+            "Identify vertical asymptotes.",
+            "Identify horizontal asymptotes.",
+            "Graph rational functions."
+          ],
+          "excerpt": "A vertical asymptote represents a value at which a rational function is undefined, so that value is not in the domain of the function. A reciprocal function cannot have values in its domain that cause the denominator to equal zero. In general, to find the domain of a rational function, we need to determine which inputs would cause division by zero.",
+          "concepts": [
+            {
+              "id": "43709076580e",
+              "term": "arrow notation",
+              "definition": "a way to represent symbolically the local and end behavior of a function by using arrows to indicate that an input or output approaches a value"
+            },
+            {
+              "id": "e8817111d006",
+              "term": "rational function",
+              "definition": "a function that can be written as the ratio of two polynomials"
+            },
+            {
+              "id": "685dd9e0ff56",
+              "term": "removable discontinuity",
+              "definition": "a single point at which a function is undefined that, if filled in, would make the function continuous; it appears as a hole on the graph of a function"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51280",
+          "title": "Inverses and Radical Functions",
+          "objectives": [
+            "Find the inverse of an invertible polynomial function.",
+            "Restrict the domain to find the inverse of a polynomial function.",
+            "Given function, find the inverse function (IA 10.1.3)",
+            "Find the domain of a radical function (IA 8.7.2)"
+          ],
+          "excerpt": "Park rangers and other trail managers may construct rock piles, stacks, or other arrangements, usually called cairns, to mark trails or other landmarks. (Rangers and environmental scientists discourage hikers from doing the same, in order to avoid confusion and preserve the habitats of plants and animals.) A cairn in the form of a mound of gravel is in the shape of a cone with the height equal to twice the radius.",
+          "concepts": [
+            {
+              "id": "b0c51a231326",
+              "term": "invertible function",
+              "definition": "any function that has an inverse function"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m51281",
+          "title": "Modeling Using Variation",
+          "objectives": [
+            "Solve direct variation problems.",
+            "Solve inverse variation problems.",
+            "Solve problems involving joint variation.",
+            "Solve a formula for a specific variable (IA 2.3.1).",
+            "Solve direct variation problems (IA 7.5.5)."
+          ],
+          "excerpt": "A pre-owned car dealer has just offered their best candidate, Nicole, a position in sales. The position offers 16% commission on her sales. Her earnings depend on the amount of her sales. For instance, if she sells a vehicle for $4,600, she will earn $736. As she considers the offer, she takes into account the typical price of the dealer's cars, the overall market, and how many she can reasonably expect to sell. In this section, we will look at relationships, such as this one, between earnings, sales, and commission rate.",
+          "concepts": [
+            {
+              "id": "57f25f9214e7",
+              "term": "direct variation",
+              "definition": "the relationship between two variables that are a constant multiple of each other; as one quantity increases, so does the other"
+            },
+            {
+              "id": "4520ba16c6f9",
+              "term": "inverse variation",
+              "definition": "the relationship between two variables in which the product of the variables is a constant"
+            },
+            {
+              "id": "2ec5ea9f3be4",
+              "term": "inversely proportional",
+              "definition": "a relationship where one quantity is a constant divided by the other quantity; as one quantity increases, the other decreases"
+            },
+            {
+              "id": "435941046b3f",
+              "term": "joint variation",
+              "definition": "a relationship where a variable varies directly or inversely with multiple variables"
+            },
+            {
+              "id": "343116680e7b",
+              "term": "varies directly",
+              "definition": "a relationship where one quantity is a constant multiplied by the other quantity"
+            },
+            {
+              "id": "fab764e3171b",
+              "term": "varies inversely",
+              "definition": "a relationship where one quantity is a constant divided by the other quantity"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "31d01797eae8",
+      "title": "Exponential and Logarithmic Functions",
+      "sections": [
+        {
+          "id": "m49361",
+          "title": "Exponential Functions",
+          "objectives": [
+            "Evaluate exponential functions.",
+            "Find the equation of an exponential function.",
+            "Use compound interest formulas.",
+            "Find the value of a function (exponential). (IA 3.5.3)",
+            "Graph exponential functions. (IA 10.2.1)"
+          ],
+          "excerpt": "Savings instruments in which earnings are continually reinvested, such as mutual funds and retirement accounts, use compound interest. The term compounding refers to interest earned not only on the original value, but on the accumulated value of the account.",
+          "concepts": [
+            {
+              "id": "232160401b5f",
+              "term": "annual percentage rate (APR)",
+              "definition": "the yearly interest rate earned by an investment account, also called nominal rate"
+            },
+            {
+              "id": "62ca5125ebd2",
+              "term": "compound interest",
+              "definition": "interest earned on the total balance, not just the principal"
+            },
+            {
+              "id": "5782248c5dfb",
+              "term": "exponential growth",
+              "definition": "a model that grows by a rate proportional to the amount present"
+            },
+            {
+              "id": "ad5c905effec",
+              "term": "nominal rate",
+              "definition": "the yearly interest rate earned by an investment account, also called annual percentage rate"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49362",
+          "title": "Graphs of Exponential Functions",
+          "objectives": [
+            "Graph exponential functions.",
+            "Graph exponential functions using transformations.",
+            "Graph exponential functions (IA 10.2.1).",
+            "Function transformations (exponential) (CA 3.5.1-3.5.5)."
+          ],
+          "excerpt": "As we discussed in the previous section, exponential functions are used for many real-world applications such as finance, forensics, computer science, and most of the life sciences. Working with an equation that describes a real-world situation gives us a method for making predictions. Most of the time, however, the equation itself is not enough. We learn a lot about things by seeing their pictorial representations, and that is exactly why graphing exponential equations is a powerful tool. It gives us another layer of insight for predicting future events.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m49364",
+          "title": "Graphs of Logarithmic Functions",
+          "objectives": [
+            "Identify the domain of a logarithmic function.",
+            "Graph logarithmic functions.",
+            "Find the domain and range of a relation and a function. (IA 3.5.1)",
+            "Graph Logarithmic functions. (IA 10.3.3)"
+          ],
+          "excerpt": "In Graphs of Exponential Functions, we saw how creating a graphical representation of an exponential model gives us another layer of insight for predicting future events. How do logarithmic graphs give us insight into situations? Because every logarithmic function is the inverse function of an exponential function, we can think of every output on a logarithmic graph as the input for the corresponding inverse exponential equation. In other words, logarithms give the cause for an effect.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m49365",
+          "title": "Logarithmic Properties",
+          "objectives": [
+            "Use the product rule for logarithms.",
+            "Use the quotient rule for logarithms.",
+            "Use the power rule for logarithms.",
+            "Expand logarithmic expressions.",
+            "Condense logarithmic expressions.",
+            "Use the change-of-base formula for logarithms."
+          ],
+          "excerpt": "Next we apply the quotient rule by subtracting the logarithm of the denominator from the logarithm of the numerator. Then we apply the product rule.",
+          "concepts": [
+            {
+              "id": "5a52c74a7bde",
+              "term": "change-of-base formula",
+              "definition": "a formula for converting a logarithm with any base to a quotient of logarithms with any other base."
+            },
+            {
+              "id": "3d20b86d843b",
+              "term": "power rule for logarithms",
+              "definition": "a rule of logarithms that states that the log of a power is equal to the product of the exponent and the log of its base"
+            },
+            {
+              "id": "80abe6f7f36d",
+              "term": "product rule for logarithms",
+              "definition": "a rule of logarithms that states that the log of a product is equal to a sum of logarithms"
+            },
+            {
+              "id": "8b35ba6e8861",
+              "term": "quotient rule for logarithms",
+              "definition": "a rule of logarithms that states that the log of a quotient is equal to a difference of logarithms"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49366",
+          "title": "Exponential and Logarithmic Equations",
+          "objectives": [
+            "Use like bases to solve exponential equations.",
+            "Use logarithms to solve exponential equations.",
+            "Use the definition of a logarithm to solve logarithmic equations.",
+            "Use the one-to-one property of logarithms to solve logarithmic equations.",
+            "Solve applied problems involving exponential and logarithmic equations.",
+            "Solve Exponential Equations. (IA 10.2.2)"
+          ],
+          "excerpt": "In 1859, an Australian landowner named Thomas Austin released 24 rabbits into the wild for hunting. Because Australia had few predators and ample food, the rabbit population exploded. In fewer than ten years, the rabbit population numbered in the millions.",
+          "concepts": [
+            {
+              "id": "c8f75786d858",
+              "term": "extraneous solution",
+              "definition": "a solution introduced while solving an equation that does not satisfy the conditions of the original equation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49367",
+          "title": "Exponential and Logarithmic Models",
+          "objectives": [
+            "Model exponential growth and decay.",
+            "Use Newton’s Law of Cooling.",
+            "Use logistic-growth models.",
+            "Choose an appropriate model for data.",
+            "Use exponential models in applications. (IA 10.2.3)",
+            "Use logarithmic models in applications. (IA 10.3.5)"
+          ],
+          "excerpt": "We have already explored some basic applications of exponential and logarithmic functions. In this section, we explore some important applications in more depth, including radioactive isotopes and Newton’s Law of Cooling.",
+          "concepts": [
+            {
+              "id": "037a53648aac",
+              "term": "carrying capacity",
+              "definition": "in a logistic model, the limiting value of the output"
+            },
+            {
+              "id": "7b64e5d527a7",
+              "term": "doubling time",
+              "definition": "the time it takes for a quantity to double"
+            },
+            {
+              "id": "02c545db4390",
+              "term": "half-life",
+              "definition": "the length of time it takes for a substance to exponentially decay to half of its original quantity"
+            },
+            {
+              "id": "5645dfacb49c",
+              "term": "Newton’s Law of Cooling",
+              "definition": "the scientific formula for temperature as a function of time as an object’s temperature is equalized with the ambient temperature"
+            },
+            {
+              "id": "43d84ded534e",
+              "term": "order of magnitude",
+              "definition": "the power of ten, when a number is expressed in scientific notation, with one non-zero digit to the left of the decimal"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49368",
+          "title": "Fitting Exponential Models to Data",
+          "objectives": [
+            "Build an exponential model from data.",
+            "Build a logarithmic model from data.",
+            "Build a logistic model from data.",
+            "Draw and interpret scatter diagrams (linear, exponential, logarithmic). (CA 4.3.1)",
+            "Fit a regression equation to a set of data and use the linear (or exponential) model to make predictions. (CA 4.3.4)"
+          ],
+          "excerpt": "In previous sections of this chapter, we were either given a function explicitly to graph or evaluate, or we were given a set of points that were guaranteed to lie on the curve. Then we used algebra to find the equation that fit the points exactly. In this section, we use a modeling technique called regression analysis to find a curve that models data collected from real-world observations. With regression analysis, we don’t expect all the points to lie perfectly on the curve. The idea is to find a model that best fits the data. Then we use the model to make predictions about future events.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "ff86193d6886",
+      "title": "Systems of Equations and Inequalities",
+      "sections": [
+        {
+          "id": "m49420",
+          "title": "Systems of Linear Equations: Two Variables",
+          "objectives": [
+            "Solve systems of equations by graphing.",
+            "Solve systems of equations by substitution.",
+            "Solve systems of equations by addition.",
+            "Identify inconsistent systems of equations containing two variables.",
+            "Express the solution of a system of dependent equations containing two variables.",
+            "Determine whether an ordered pair is a solution of a system of equations (IA 4.1.1)"
+          ],
+          "excerpt": "A skateboard manufacturer introduces a new line of boards. The manufacturer tracks its costs, which is the amount it spends to produce the boards, and its revenue, which is the amount it earns through sales of its boards. How can the company determine if it is making a profit with its new line? How many skateboards must be produced and sold before a profit is possible? In this section, we will consider linear equations with two variables to answer these and similar questions.",
+          "concepts": [
+            {
+              "id": "e7720e420acc",
+              "term": "addition method",
+              "definition": "an algebraic technique used to solve systems of linear equations in which the equations are added in a way that eliminates one variable, allowing the resulting equation to be solved for the remaining variable; substitution is then used to solve for the first variable"
+            },
+            {
+              "id": "10378c1c0c8e",
+              "term": "break-even point",
+              "definition": "the point at which a cost function intersects a revenue function; where profit is zero"
+            },
+            {
+              "id": "5696e81aa59c",
+              "term": "consistent system",
+              "definition": "a system for which there is a single solution to all equations in the system and it is an independent system, or if there are an infinite number of solutions and it is a dependent system"
+            },
+            {
+              "id": "c4abd881a866",
+              "term": "cost function",
+              "definition": "the function used to calculate the costs of doing business; it usually has two parts, fixed costs and variable costs"
+            },
+            {
+              "id": "90567dd34395",
+              "term": "dependent system",
+              "definition": "a system of linear equations in which the two equations represent the same line; there are an infinite number of solutions to a dependent system"
+            },
+            {
+              "id": "f7566729b6d4",
+              "term": "inconsistent system",
+              "definition": "a system of linear equations with no common solution because they represent parallel lines, which have no point or line in common"
+            },
+            {
+              "id": "3211418aa473",
+              "term": "substitution method",
+              "definition": "an algebraic technique used to solve systems of linear equations in which one of the two equations is solved for one variable and then substituted into the second equation to solve for the second variable"
+            },
+            {
+              "id": "48b035898c2b",
+              "term": "system of linear equations",
+              "definition": "a set of two or more equations in two or more variables that must be considered simultaneously."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49419",
+          "title": "Systems of Linear Equations: Three Variables",
+          "objectives": [
+            "Solve systems of three equations in three variables.",
+            "Identify inconsistent systems of equations containing three variables.",
+            "Express the solution of a system of dependent equations containing three variables.",
+            "Determine whether an ordered triple is a solution of a system of three linear equations with three variables (IA 4.4.1)",
+            "Solve a system of three linear equations with three variables (IA 4.4.2)"
+          ],
+          "excerpt": "Jordi received an inheritance of $12,000 that he divided into three parts and invested in three ways: in a money-market fund paying 3% annual interest; in municipal bonds paying 4% annual interest; and in mutual funds paying 7% annual interest. Jordi invested $4,000 more in mutual funds than in municipal bonds. He earned $670 in interest the first year. How much did Jordi invest in each type of fund?",
+          "concepts": [
+            {
+              "id": "e9080d6441b7",
+              "term": "solution set",
+              "definition": "the set of all ordered pairs or triples that satisfy all equations in a system of equations"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49431",
+          "title": "Systems of Nonlinear Equations and Inequalities: Two Variables",
+          "objectives": [
+            "Solve a system of nonlinear equations using substitution.",
+            "Solve a system of nonlinear equations using elimination.",
+            "Graph a nonlinear inequality.",
+            "Graph a system of nonlinear inequalities.",
+            "Graph a parabola (IA 11.2.1)",
+            "Graph a circle (IA 11.1.4)"
+          ],
+          "excerpt": "We have seen that substitution is often the preferred method when a system of equations includes a linear equation and a nonlinear equation. However, when both equations in the system have like variables of the second degree, solving them using elimination by addition is often easier than substitution. Generally, elimination is a far simpler method when the system involves only two equations in two variables (a two-by-two system), rather than a three-by-three system, as there are fewer steps. As an example, we will investigate the possible types of solutions when solving a system of equations representing a circle and an ellipse.",
+          "concepts": [
+            {
+              "id": "8746adfd9059",
+              "term": "feasible region",
+              "definition": "the solution to a system of nonlinear inequalities that is the region of the graph where the shaded regions of each inequality intersect"
+            },
+            {
+              "id": "522d6dbed196",
+              "term": "nonlinear inequality",
+              "definition": "an inequality containing a nonlinear expression"
+            },
+            {
+              "id": "23b6f8668ce4",
+              "term": "system of nonlinear equations",
+              "definition": "a system of equations containing at least one equation that is of degree larger than one"
+            },
+            {
+              "id": "759f09a35bad",
+              "term": "system of nonlinear inequalities",
+              "definition": "a system of two or more inequalities in two or more variables containing at least one inequality that is not linear"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49432",
+          "title": "Partial Fractions",
+          "objectives": [
+            "Find the least common denominator of rational expressions (IA 7.2.3)",
+            "Solve a system of equations by elimination (IA 4.1.4)"
+          ],
+          "excerpt": "Earlier in this chapter, we studied systems of two equations in two variables, systems of three equations in three variables, and nonlinear systems. Here we introduce another way that systems of equations can be utilized—the decomposition of rational expressions.",
+          "concepts": [
+            {
+              "id": "738db9827be9",
+              "term": "partial fractions",
+              "definition": "the individual fractions that make up the sum or difference of a rational expression before combining them into a simplified rational expression"
+            },
+            {
+              "id": "665354552c5e",
+              "term": "partial fraction decomposition",
+              "definition": "the process of returning a simplified rational expression to its original form, a sum or difference of simpler rational expressions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49433",
+          "title": "Matrices and Matrix Operations",
+          "objectives": [
+            "Find the sum and difference of two matrices.",
+            "Find scalar multiples of a matrix.",
+            "Find the product of two matrices.",
+            "Write the augmented matrix for a system of equations (IA 4.5.1)",
+            "Add, subtract matrices and multiply a matrix by a scalar"
+          ],
+          "excerpt": "A goal costs $300; a ball costs $10; and a jersey costs $30. How can we find the total cost for the equipment needed for each team? In this section, we discover a method in which the data in the soccer equipment table can be displayed and used for calculating other information. Then, we will be able to calculate the cost of the equipment.",
+          "concepts": [
+            {
+              "id": "881d5fb60090",
+              "term": "column",
+              "definition": "a set of numbers aligned vertically in a matrix"
+            },
+            {
+              "id": "923fe53966c6",
+              "term": "entry",
+              "definition": "an element, coefficient, or constant in a matrix"
+            },
+            {
+              "id": "6e00cd562cc2",
+              "term": "matrix",
+              "definition": "a rectangular array of numbers"
+            },
+            {
+              "id": "634768dae147",
+              "term": "row",
+              "definition": "a set of numbers aligned horizontally in a matrix"
+            },
+            {
+              "id": "0000280ff6fc",
+              "term": "scalar multiple",
+              "definition": "an entry of a matrix that has been multiplied by a scalar"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49434",
+          "title": "Solving Systems with Gaussian Elimination",
+          "objectives": [
+            "Write the augmented matrix of a system of equations.",
+            "Write the system of equations from an augmented matrix.",
+            "Perform row operations on a matrix.",
+            "Solve a system of linear equations using matrices.",
+            "Use row operations on a matrix (IA 4.5.2)",
+            "Solve systems of equations using matrices (IA 4.5.3)"
+          ],
+          "excerpt": "Carl Friedrich Gauss lived during the late 18th century and early 19th century, but he is still considered one of the most prolific mathematicians in history. His contributions to the science of mathematics and physics span fields such as algebra, number theory, analysis, differential geometry, astronomy, and optics, among others. His discoveries regarding matrix theory changed the way mathematicians have worked for the last two centuries.",
+          "concepts": [
+            {
+              "id": "819a7f75ae4c",
+              "term": "augmented matrix",
+              "definition": "a coefficient matrix adjoined with the constant column separated by a vertical line within the matrix brackets"
+            },
+            {
+              "id": "59baac23963f",
+              "term": "coefficient matrix",
+              "definition": "a matrix that contains only the coefficients from a system of equations"
+            },
+            {
+              "id": "c33be52bb76a",
+              "term": "Gaussian elimination",
+              "definition": "using elementary row operations to obtain a matrix in row-echelon form"
+            },
+            {
+              "id": "03ec6d81f068",
+              "term": "main diagonal",
+              "definition": "entries from the upper left corner diagonally to the lower right corner of a square matrix"
+            },
+            {
+              "id": "b8a826912a66",
+              "term": "row-echelon form",
+              "definition": "after performing row operations, the matrix form that contains ones down the main diagonal and zeros at every space below the diagonal"
+            },
+            {
+              "id": "4f0d0365a66e",
+              "term": "row operations",
+              "definition": "adding one row to another row, multiplying a row by a constant, interchanging rows, and so on, with the goal of achieving row-echelon form"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49435",
+          "title": "Solving Systems with Inverses",
+          "objectives": [
+            "Find the inverse of a matrix.",
+            "Solve a system of linear equations using an inverse matrix.",
+            "Evaluate the determinant of a 2×2 matrix (IA 4.6.1)",
+            "Evaluate the determinant of a 3x3 matrix (IA 4.6.2)"
+          ],
+          "excerpt": "Soriya plans to invest $10,500 into two different bonds to spread out her risk. The first bond has an annual return of 10%, and the second bond has an annual return of 6%. In order to receive an 8.5% return from the two bonds, how much should Soriya invest in each bond? What is the best method to solve this problem?",
+          "concepts": [
+            {
+              "id": "b716512d1aff",
+              "term": "identity matrix",
+              "definition": "a square matrix containing ones down the main diagonal and zeros everywhere else; it acts as a 1 in matrix algebra"
+            },
+            {
+              "id": "8c93b2dd6167",
+              "term": "multiplicative inverse of a matrix",
+              "definition": "a matrix that, when multiplied by the original, equals the identity matrix"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49436",
+          "title": "Solving Systems with Cramer's Rule",
+          "objectives": [
+            "Evaluate 2 × 2 determinants.",
+            "Use Cramer’s Rule to solve a system of equations in two variables.",
+            "Evaluate 3 × 3 determinants.",
+            "Use Cramer’s Rule to solve a system of three equations in three variables.",
+            "Know the properties of determinants.",
+            "Use Cramer’s Rule to solve systems of equations (IA 4.6.3)"
+          ],
+          "excerpt": "We have learned how to solve systems of equations in two variables and three variables, and by multiple methods: substitution, addition, Gaussian elimination, using the inverse of a matrix, and graphing. Some of these methods are easier to apply than others and are more appropriate in certain situations. In this section, we will study two more strategies for solving systems of equations.",
+          "concepts": [
+            {
+              "id": "aa0925d25ac4",
+              "term": "Cramer’s Rule",
+              "definition": "a method for solving systems of equations that have the same number of equations as variables using determinants"
+            },
+            {
+              "id": "ed6cea7c96d0",
+              "term": "determinant",
+              "definition": "a number calculated using the entries of a square matrix that determines such information as whether there is a solution to a system of equations"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "da6b5d51fa22",
+      "title": "Analytic Geometry",
+      "sections": [
+        {
+          "id": "m49438",
+          "title": "The Ellipse",
+          "objectives": [
+            "Write equations of ellipses in standard form.",
+            "Graph ellipses centered at the origin.",
+            "Graph ellipses not centered at the origin.",
+            "Solve applied problems involving ellipses.",
+            "Complete the square of a binomial expression. (IA 9.2.1)",
+            "Graph a circle. (IA 11.1.4)"
+          ],
+          "excerpt": "To work with horizontal and vertical ellipses in the coordinate plane, we consider two cases: those that are centered at the origin and those that are centered at a point other than the origin. First we will learn to derive the equations of ellipses, and then we will learn how to write the equations of ellipses in standard form. Later we will use what we learn to draw the graphs.",
+          "concepts": [
+            {
+              "id": "26c37e53a76a",
+              "term": "center of an ellipse",
+              "definition": "the midpoint of both the major and minor axes"
+            },
+            {
+              "id": "2f5289377fb4",
+              "term": "conic section",
+              "definition": "any shape resulting from the intersection of a right circular cone with a plane"
+            },
+            {
+              "id": "f3806d83295c",
+              "term": "foci",
+              "definition": "plural of focus"
+            },
+            {
+              "id": "c301fb6e3842",
+              "term": "major axis",
+              "definition": "the longer of the two axes of an ellipse"
+            },
+            {
+              "id": "4986c7edec13",
+              "term": "minor axis",
+              "definition": "the shorter of the two axes of an ellipse"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49439",
+          "title": "The Hyperbola",
+          "objectives": [
+            "Locate a hyperbola’s vertices and foci.",
+            "Write equations of hyperbolas in standard form.",
+            "Graph hyperbolas centered at the origin.",
+            "Graph hyperbolas not centered at the origin.",
+            "Solve applied problems involving hyperbolas.",
+            "Use the Distance Formula. (IA 11.1.1)"
+          ],
+          "excerpt": "Notice that the definition of a hyperbola is very similar to that of an ellipse. The distinction is that the hyperbola is defined in terms of the difference of two distances, whereas the ellipse is defined in terms of the sum of two distances.",
+          "concepts": [
+            {
+              "id": "01b7205c479e",
+              "term": "center of a hyperbola",
+              "definition": "the midpoint of both the transverse and conjugate axes of a hyperbola"
+            },
+            {
+              "id": "03da60f78a04",
+              "term": "conjugate axis",
+              "definition": "the axis of a hyperbola that is perpendicular to the transverse axis and has the co-vertices as its endpoints"
+            },
+            {
+              "id": "3f05b5b8cf6d",
+              "term": "transverse axis",
+              "definition": "the axis of a hyperbola that includes the foci and has the vertices as its endpoints"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49440",
+          "title": "The Parabola",
+          "objectives": [
+            "Graph parabolas with vertices at the origin.",
+            "Write equations of parabolas in standard form.",
+            "Graph parabolas with vertices not at the origin.",
+            "Solve applied problems involving parabolas.",
+            "Graph vertical parabolas. (IA 11.2.1)",
+            "Graph horizontal parabolas. (IA 11.2.2)"
+          ],
+          "excerpt": "Johnson's work on parabolic orbits and other complex mathematics resulted in successful orbits, Moon landings, and the development of the Space Shuttle program. Applications of parabolas are also critical to other areas of science. Parabolic mirrors (or reflectors) are able to capture energy and focus it to a single point. The advantages of this property are evidenced by the vast list of parabolic objects we use every day: satellite dishes, suspension bridges, telescopes, microphones, spotlights, and car headlights, to name a few. Parabolic reflectors are also used in alternative energy devices, such as solar cookers and water heaters, because they are inexpensive to manufacture and need little maintenance. In this section we will explore the parabola and its uses, including low-cost, energy-efficient solar designs.",
+          "concepts": [
+            {
+              "id": "55d0a26b09c0",
+              "term": "directrix",
+              "definition": "a line perpendicular to the axis of symmetry of a parabola; a line such that the ratio of the distance between the points on the conic and the focus to the distance to the directrix is constant"
+            },
+            {
+              "id": "3371c30412ce",
+              "term": "focus (of a parabola)",
+              "definition": "a fixed point in the interior of a parabola that lies on the axis of symmetry"
+            },
+            {
+              "id": "637670ede383",
+              "term": "latus rectum",
+              "definition": "the line segment that passes through the focus of a parabola parallel to the directrix, with endpoints on the parabola"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49441",
+          "title": "Rotation of Axes",
+          "objectives": [
+            "Identify nondegenerate conic sections given their general form equations.",
+            "Use rotation of axes formulas.",
+            "Write equations of rotated conics in standard form.",
+            "Identify conics without rotating axes.",
+            "Using rotation of axes formulas.",
+            "Identify conic sections by their equations. (IA 11.4.3)"
+          ],
+          "excerpt": "In previous sections of this chapter, we have focused on the standard form equations for nondegenerate conic sections. In this section, we will shift our focus to the general form equation, which can be used for any conic. The general form is set equal to zero, and the terms and coefficients are given in a particular order, as shown below.",
+          "concepts": [
+            {
+              "id": "a816dc8927b2",
+              "term": "degenerate conic sections",
+              "definition": "any of the possible shapes formed when a plane intersects a double cone through the apex. Types of degenerate conic sections include a point, a line, and intersecting lines."
+            },
+            {
+              "id": "f16e5980e641",
+              "term": "nondegenerate conic section",
+              "definition": "a shape formed by the intersection of a plane with a double right cone such that the plane does not pass through the apex; nondegenerate conics include circles, ellipses, hyperbolas, and parabolas"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49442",
+          "title": "Conic Sections in Polar Coordinates",
+          "objectives": [
+            "Identify a conic in polar form.",
+            "Graph the polar equations of conics.",
+            "Deﬁne conics in terms of a focus and a directrix."
+          ],
+          "excerpt": "Most of us are familiar with orbital motion, such as the motion of a planet around the sun or an electron around an atomic nucleus. Within the planetary system, orbits of planets, asteroids, and comets around a larger celestial body are often elliptical. Comets, however, may take on a parabolic or hyperbolic orbit instead. And, in reality, the characteristics of the planets’ orbits may vary over time. Each orbit is tied to the location of the celestial body being orbited and the distance and direction of the planet or other object from that body. As a result, we tend to use polar coordinates to represent these orbits.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "632032c38300",
+      "title": "Sequences, Probability, and Counting Theory",
+      "sections": [
+        {
+          "id": "m49444",
+          "title": "Sequences and Their Notations",
+          "objectives": [
+            "Write the terms of a sequence defined by an explicit formula.",
+            "Write the terms of a sequence defined by a recursive formula.",
+            "Use factorial notation.",
+            "Write the first few terms of a sequence (IA 12.1.1)",
+            "Find a formula for the general term (nth term) of a sequence (IA 12.1.2)"
+          ],
+          "excerpt": "If their model continues, how many hits will there be at the end of the month? To answer this question, we’ll first need to know how to determine a list of numbers written in a specific order. In this section, we will explore these kinds of ordered lists.",
+          "concepts": [
+            {
+              "id": "1cbaefef38bd",
+              "term": "explicit formula",
+              "definition": "a formula that defines each term of a sequence in terms of its position in the sequence"
+            },
+            {
+              "id": "7882ed6faefa",
+              "term": "infinite sequence",
+              "definition": "a function whose domain is the set of positive integers"
+            },
+            {
+              "id": "219ed523aac1",
+              "term": "nth term of a sequence",
+              "definition": "a formula for the general term of a sequence"
+            },
+            {
+              "id": "8c4edb2ad219",
+              "term": "recursive formula",
+              "definition": "a formula that defines each term of a sequence using previous term(s)"
+            },
+            {
+              "id": "bf37c7c20871",
+              "term": "sequence",
+              "definition": "a function whose domain is a subset of the positive integers"
+            },
+            {
+              "id": "599f7703547e",
+              "term": "term",
+              "definition": "a number in a sequence"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49445",
+          "title": "Arithmetic Sequences",
+          "objectives": [
+            "Find the common difference for an arithmetic sequence.",
+            "Write terms of an arithmetic sequence.",
+            "Use a recursive formula for an arithmetic sequence.",
+            "Use an explicit formula for an arithmetic sequence.",
+            "Determine if a sequence is arithmetic (IA 12.2.1)",
+            "Find the general term (nth term) of an arithmetic sequence (IA 12.2.2)"
+          ],
+          "excerpt": "Companies often make large purchases, such as computers and vehicles, for business use. The book-value of these supplies decreases each year for tax purposes. This decrease in value is called depreciation. One method of calculating depreciation is straight-line depreciation, in which the value of the asset decreases by the same amount each year.",
+          "concepts": [
+            {
+              "id": "0481c32925b2",
+              "term": "arithmetic sequence",
+              "definition": "a sequence in which the difference between any two consecutive terms is a constant"
+            },
+            {
+              "id": "915e4ccf950f",
+              "term": "common difference",
+              "definition": "the difference between any two consecutive terms in an arithmetic sequence"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49446",
+          "title": "Geometric Sequences",
+          "objectives": [
+            "Find the common ratio for a geometric sequence.",
+            "List the terms of a geometric sequence.",
+            "Use a recursive formula for a geometric sequence.",
+            "Use an explicit formula for a geometric sequence.",
+            "Determine if a sequence is geometric (IA 12.3.1).",
+            "Find the general term (nth term) of a geometric sequence (IA 12.3.2)."
+          ],
+          "excerpt": "Many jobs offer an annual cost-of-living increase to keep salaries consistent with inflation. Suppose, for example, a recent college graduate finds a position as a sales manager earning an annual salary of $26,000. He is promised a 2% cost of living increase each year. His annual salary in any given year can be found by multiplying his salary from the previous year by 102%. His salary will be $26,520 after one year; $27,050.40 after two years; $27,591.41 after three years; and so on. When a salary increases by a constant rate each year, the salary grows by a constant factor. In this section, we will review sequences that grow in this way.",
+          "concepts": [
+            {
+              "id": "17070a999e36",
+              "term": "common ratio",
+              "definition": "the ratio between any two consecutive terms in a geometric sequence"
+            },
+            {
+              "id": "242bedbedfec",
+              "term": "geometric sequence",
+              "definition": "a sequence in which the ratio of a term to a previous term is a constant"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49447",
+          "title": "Series and Their Notations",
+          "objectives": [
+            "Use summation notation.",
+            "Use the formula for the sum of the ﬁrst n terms of an arithmetic series.",
+            "Use the formula for the sum of the ﬁrst n terms of a geometric series.",
+            "Use the formula for the sum of an inﬁnite geometric series.",
+            "Solve annuity problems.",
+            "Use summation notation to write a sum. (IA 12.1.5)"
+          ],
+          "excerpt": "A parent decides to start a college fund for their daughter. They plan to invest $50 in the fund each month. The fund pays 6% annual interest, compounded monthly. How much money will they have saved when their daughter is ready to start college in 6 years? In this section, we will learn how to answer this question. To do so, we need to consider the amount of money invested and the amount of interest earned.",
+          "concepts": [
+            {
+              "id": "964e2e95e588",
+              "term": "annuity",
+              "definition": "an investment in which the purchaser makes a sequence of periodic, equal payments"
+            },
+            {
+              "id": "c604e7c4894f",
+              "term": "arithmetic series",
+              "definition": "the sum of the terms in an arithmetic sequence"
+            },
+            {
+              "id": "d626e0984dc0",
+              "term": "diverge",
+              "definition": "a series is said to diverge if the sum is not a real number"
+            },
+            {
+              "id": "a62405579533",
+              "term": "geometric series",
+              "definition": "the sum of the terms in a geometric sequence"
+            },
+            {
+              "id": "8a2f4cb84b7d",
+              "term": "index of summation",
+              "definition": "in summation notation, the variable used in the explicit formula for the terms of a series and written below the sigma with the lower limit of summation"
+            },
+            {
+              "id": "84491b6a2e2c",
+              "term": "infinite series",
+              "definition": "the sum of the terms in an infinite sequence"
+            },
+            {
+              "id": "7f93b6bddd04",
+              "term": "lower limit of summation",
+              "definition": "the number used in the explicit formula to find the first term in a series"
+            },
+            {
+              "id": "9cda38ea3a2b",
+              "term": "series",
+              "definition": "the sum of the terms in a sequence"
+            },
+            {
+              "id": "b251e18f39f9",
+              "term": "summation notation",
+              "definition": "a notation for series using the Greek letter sigma; it includes an explicit formula and specifies the first and last terms in the series"
+            },
+            {
+              "id": "2c6ffd65adea",
+              "term": "upper limit of summation",
+              "definition": "the number used in the explicit formula to find the last term in a series"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49448",
+          "title": "Counting Principles",
+          "objectives": [
+            "Solve counting problems using the Addition Principle.",
+            "Solve counting problems using the Multiplication Principle.",
+            "Solve counting problems using permutations involving n distinct objects.",
+            "Solve counting problems using combinations.",
+            "Find the number of subsets of a given set.",
+            "Solve counting problems using permutations involving n non-distinct objects."
+          ],
+          "excerpt": "A new company sells customizable cases for tablets and smartphones. Each case comes in a variety of colors and can be personalized for an additional fee with images or a monogram. A customer can choose not to personalize or could choose to have one, two, or three images or a monogram. The customer can choose the order of the images and the letters in the monogram. The company is working with an agency to develop a marketing campaign with a focus on the huge number of options they offer. Counting the possibilities is challenging!",
+          "concepts": [
+            {
+              "id": "5f3258eaa197",
+              "term": "combination",
+              "definition": "a selection of objects in which order does not matter"
+            },
+            {
+              "id": "57ff191665aa",
+              "term": "permutation",
+              "definition": "a selection of objects in which order matters"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49449",
+          "title": "Binomial Theorem",
+          "objectives": [
+            "Apply the Binomial Theorem.",
+            "Use Pascal’s Triangle to expand a binomial. (IA 12.4.1)"
+          ],
+          "excerpt": "To see the connection between Pascal’s Triangle and binomial coefficients, let us revisit the expansion of the binomials in general form.",
+          "concepts": [
+            {
+              "id": "537b8d1983bc",
+              "term": "Binomial Theorem",
+              "definition": "a formula that can be used to expand any binomial"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m49450",
+          "title": "Probability",
+          "objectives": [
+            "Construct probability models.",
+            "Compute probabilities of equally likely outcomes.",
+            "Compute probabilities of the union of two events.",
+            "Use the complement rule to find probabilities.",
+            "Compute probability using counting theory.",
+            "Introduction to Sample Spaces and Computing Basic Probabilities."
+          ],
+          "excerpt": "The sum of the probabilities listed in a probability model must equal 1, or 100%.",
+          "concepts": [
+            {
+              "id": "b8e1f80bd70a",
+              "term": "event",
+              "definition": "any subset of a sample space"
+            },
+            {
+              "id": "a530c507fd89",
+              "term": "experiment",
+              "definition": "an activity with an observable result"
+            },
+            {
+              "id": "6a36dfccfd54",
+              "term": "mutually exclusive events",
+              "definition": "events that have no outcomes in common"
+            },
+            {
+              "id": "b8b142fa994e",
+              "term": "outcomes",
+              "definition": "the possible results of an experiment"
+            },
+            {
+              "id": "3955f8fd92cd",
+              "term": "probability",
+              "definition": "a number from 0 to 1 indicating the likelihood of an event"
+            },
+            {
+              "id": "dc33ac491ad9",
+              "term": "probability model",
+              "definition": "a mathematical description of an experiment listing all possible outcomes and their associated probabilities"
+            },
+            {
+              "id": "6475fefaf43c",
+              "term": "sample space",
+              "definition": "the set of all possible outcomes of an experiment"
+            },
+            {
+              "id": "030134199e6b",
+              "term": "union of two events",
+              "definition": "the event that occurs if either or both events occur"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-introduction-python-programming",
+  "commit": "4e7fc958aaf4e2ad5bc7b0b1644861d6c75f461d",
+  "date": "2024-07-30",
+  "slug": "introduction-python-programming",
+  "domain": "software",
+  "title": "Introduction to Python Programming",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m00116",
+  "chapters": [
+    {
+      "id": "85f86d38c4d6",
+      "title": "Statements",
+      "sections": [
+        {
+          "id": "m00002",
+          "title": "Background",
+          "objectives": [
+            "Name two examples of computer programs in everyday life.",
+            "Explain why Python is a good programming language to learn."
+          ],
+          "excerpt": "A computer is an electronic device that stores and processes information. Examples of computers include smartphones, tablets, laptops, desktops, and servers. Technically, a program is a sequence of instructions that a computer can run. Programs help people accomplish everyday tasks, create new technology, and have fun.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00004",
+          "title": "Variables",
+          "objectives": [
+            "Assign variables and print variables.",
+            "Explain rules for naming variables."
+          ],
+          "excerpt": "Variables allow programs to refer to values using names rather than memory locations. Ex: age refers to a person's age, and birth refers to a person's date of birth.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00005",
+          "title": "String basics",
+          "objectives": [
+            "Concatenate string literals and variables using the + operator."
+          ],
+          "excerpt": "A string is a sequence of characters enclosed by matching single (') or double (\") quotes. Ex: \"Happy birthday!\" and '21' are both strings.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00006",
+          "title": "Number basics",
+          "objectives": [
+            "Use arithmetic operators to perform calculations.",
+            "Explain the precedence of arithmetic operators."
+          ],
+          "excerpt": "Python supports two basic number formats, integer and floating-point. An integer represents a whole number, and a floating-point format represents a decimal number. The format a language uses to represent data is called a data type. In addition to integer and floating-point types, programming languages typically have a string type for representing text.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00007",
+          "title": "Error messages",
+          "objectives": [
+            "Identify the error type and line number in error messages.",
+            "Correct syntax errors, name errors, and indentation errors."
+          ],
+          "excerpt": "A natural part of programming is making mistakes. Even experienced programmers make mistakes when writing code. Errors may result when mistakes are made when writing code. The computer requires very specific instructions telling the computer what to do. If the instructions are not clear, then the computer does not know what to do and gives back an error.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00008",
+          "title": "Comments",
+          "objectives": [
+            "Write concise, meaningful comments that explain intended functionality of the code.",
+            "Write a docstring (more verbose comment) that describes the program functionality."
+          ],
+          "excerpt": "Comments are short phrases that explain what the code is doing. Ex: Lines 1, 8, and 10 in the following program contain comments. Each comment begins with a hash character (#). All text from the hash character to the end of the line is ignored when running the program. In contrast, hash characters inside of strings are treated as regular text. Ex: The string \"Item #1: \" does not contain a comment.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00009",
+          "title": "Why Python?",
+          "objectives": [
+            "Name two historical facts about how Python was first created.",
+            "Describe two ways Python is considered a popular language."
+          ],
+          "excerpt": "Python has an interesting history. In 1982, Guido van Rossum, the creator of Python, started working at CWI, a Dutch national research institute. He joined a team that was designing a new programming language, named ABC, for teaching and prototyping. ABC's simplicity was ideal for beginners, but the language lacked features required to write advanced programs.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "643731776ff2",
+      "title": "Expressions",
+      "sections": [
+        {
+          "id": "m00011",
+          "title": "The Python shell",
+          "objectives": [
+            "Use a Python shell to run statements and expressions interactively.",
+            "Explain the function of the up and down arrow keyboard shortcuts."
+          ],
+          "excerpt": "Python is a high-level language, meaning that the source code is intended for humans to understand. Computers, on the other hand, understand only low-level machine code made up of 1's and 0's. Programs written in high-level languages must be translated into machine code to run. This translation process can happen all at once, or a little at a time, depending on the language.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00012",
+          "title": "Type conversion",
+          "objectives": [
+            "Explain how the interpreter uses implicit type conversion."
+          ],
+          "excerpt": "Common operations update a variable such that the variable's data type needs to be changed. Ex: A GPS first assigns distance with 250, an integer. After a wrong turn, the GPS assigns distance with 252.5, a float. The Python interpreter uses implicit type conversion to automatically convert one data type to another. Once distance is assigned with 252.5, the interpreter will convert distance from an integer to a float without the programmer needing to specify the conversion.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00013",
+          "title": "Mixed data types",
+          "objectives": [
+            "Identify the data types produced by operations with integers, floats, and strings.",
+            "Use operators and type conversions to combine integers, floats, and strings."
+          ],
+          "excerpt": "quantity is an integer, and price is a float. So what is the data type of total? For input 3 and 5.0, total is a float, and the program prints 15.0.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00014",
+          "title": "Floating-point errors",
+          "objectives": [
+            "Explain numerical inaccuracies related to floating-point representation."
+          ],
+          "excerpt": "Computers store information using 0's and 1's. All information must be converted to a string of 0's and 1's. Ex: 5 is converted to 101. Since only two values, 0 or 1, are allowed the format is called binary.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00015",
+          "title": "Dividing integers",
+          "objectives": [
+            "Evaluate expressions that involve floor division and modulo.",
+            "Use the modulo operator to convert between units of measure."
+          ],
+          "excerpt": "Division is useful for converting one unit of measure to another. To convert centimeters to meters, a variable is divided by 100. Ex: 300 centimeters divided by 100 is 3 meters.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00016",
+          "title": "The math module",
+          "objectives": [
+            "Distinguish between built-in functions and math functions.",
+            "Use functions and constants defined in the math module."
+          ],
+          "excerpt": "Python comes with an extensive standard library of modules. A module is previously written code that can be imported in a program. The import statement defines a variable for accessing code in a module. Import statements often appear at the beginning of a program.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00017",
+          "title": "Formatting code",
+          "objectives": [
+            "Identify good spacing for expressions and statements.",
+            "Write multi-line statements using implicit line joining."
+          ],
+          "excerpt": "One might argue that missing or extra spaces do not matter. After all, the two programs above run exactly the same way. However, the \"poor spacing\" version is more difficult to read. Code like name=input and place+ might lead to confusion.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "de5236ee1561",
+      "title": "Objects",
+      "sections": [
+        {
+          "id": "m00021",
+          "title": "Strings revisited",
+          "objectives": [
+            "Extract a specific character from a string using an index.",
+            "Use escape sequences to represent special characters."
+          ],
+          "excerpt": "A string is a sequence of zero or more characters. Each character has an index that refers to the character's position. Indexes are numbered from left to right, starting at 0. Indexes are also numbered from right to left, starting at -1.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00022",
+          "title": "Formatted strings",
+          "objectives": [
+            "Use f-strings to simplify output with multiple values.",
+            "Format numbers with leading zeros and fixed precision."
+          ],
+          "excerpt": "A formatted string literal (or f-string) is a string literal that is prefixed with \"f\" or \"F\". A replacement field is an expression in curly braces ({}) inside an f-string. Ex: The string f\"Good morning, {first} {last}!\" has two replacement fields: one for a first name, and one for a last name. F-strings provide a convenient way to combine multiple values into one string.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00023",
+          "title": "Variables revisited",
+          "objectives": [
+            "Distinguish between variables, objects, and references.",
+            "Draw memory diagrams with integers, floats, and strings."
+          ],
+          "excerpt": "In Python, every variable refers to an object. The assignment statement message = \"Hello\" makes the variable message refer to the object \"Hello\". Multiple variables may refer to the same object. Ex: greeting = message makes greeting refer to the same object as message. A memory diagram shows the relationship between variables and objects.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00024",
+          "title": "List basics",
+          "objectives": [
+            "Use indexes to access individual elements in a list.",
+            "Use indexes to modify individual elements in a list.",
+            "Demonstrate that lists can be changed after creation."
+          ],
+          "excerpt": "Lists can be made of elements of any type. Lists can contain integers, strings, floats, or any other type. Lists can also contain a combination of types. Ex: [2, \"Hello\", 2.5] is a valid list.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00025",
+          "title": "Tuple basics",
+          "objectives": [
+            "Describe the features and benefits of a tuple.",
+            "Develop a program that creates and uses a tuple successfully.",
+            "Identify and discuss the mutability of a tuple."
+          ],
+          "excerpt": "A tuple is a sequence of comma separated values that can contain elements of different types. A tuple must be created with commas between values, and conventionally the sequence is surrounded by parentheses. Each element is accessed by index, starting with the first element at index 0.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "cfa6a08af3ed",
+      "title": "Decisions",
+      "sections": [
+        {
+          "id": "m00028",
+          "title": "Boolean values",
+          "objectives": [
+            "Explain a Boolean value.",
+            "Use bool variables to store Boolean values.",
+            "Demonstrate converting integers, floats, and strings to Booleans.",
+            "Demonstrate converting Booleans to integers, floats, and strings.",
+            "Use comparison operators to compare integers, floats, and strings."
+          ],
+          "excerpt": "People often ask binary questions such as yes/no or true/false questions. Ex: Do you like pineapple on pizza? Ex: True or false: I like pineapple on pizza. The response is a Boolean value, meaning the value is either true or false. The bool data type, standing for Boolean, represents a binary value of either true or false. true and false are keywords, and capitalization is required.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00029",
+          "title": "If-else statements",
+          "objectives": [
+            "Identify which operations are performed when a program with if and if-else statements is run.",
+            "Identify the components of an if and if-else statement and the necessary formatting.",
+            "Create an if-else statement to perform an operation when a condition is true and another operation otherwise."
+          ],
+          "excerpt": "If the weather is rainy, grab an umbrella! People make decisions based on conditions like if the weather is rainy, and programs perform operations based on conditions like a variable's value. Ex: A program adds two numbers. If the result is negative, the program prints an error.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00030",
+          "title": "Boolean operations",
+          "objectives": [
+            "Explain the purpose of logical operators.",
+            "Describe the truth tables for and, or, and not.",
+            "Create expressions with logical operators.",
+            "Interpret if-else statements with conditions using logical operators."
+          ],
+          "excerpt": "Decisions are often based on multiple conditions. Ex: A program printing if a business is open may check that hour >= 9 and hour < 17. A logical operator takes condition operand(s) and produces True or False.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00031",
+          "title": "Operator precedence",
+          "objectives": [
+            "Describe how precedence impacts order of operations.",
+            "Describe how associativity impacts order of operations.",
+            "Explain the purpose of using parentheses in expressions with multiple operators."
+          ],
+          "excerpt": "When an expression has multiple operators, which operator is evaluated first? Precedence rules provide the priority level of operators. Operators with the highest precedence execute first. Ex: 1 + 2 * 3 is 7 because multiplication takes precedence over addition. However, (1 + 2) * 3 is 9 because parentheses take precedence over multiplication.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00032",
+          "title": "Chained decisions",
+          "objectives": [
+            "Identify the branches taken in an if-elif and if-elif-else statement.",
+            "Create a chained decision statement to evaluate multiple conditions."
+          ],
+          "excerpt": "Sometimes, a complicated decision is based on more than a single condition. Ex: A travel planning site reviews the layovers on an itinerary. If a layover is greater than 24 hours, the site should suggest accommodations. Else if the layover is less than one hour, the site should alert for a possible missed connection.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00033",
+          "title": "Nested decisions",
+          "objectives": [
+            "Describe the execution paths of programs with nested if-else statements.",
+            "Implement a program with nested if-else statements."
+          ],
+          "excerpt": "The programmer realizes the code is redundant. What if the programmer could decide the game ID first and then make a decision about players? Nesting allows a decision statement to be inside another decision statement, and is indicated by an indentation level.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00034",
+          "title": "Conditional expressions",
+          "objectives": [
+            "Identify the components of a conditional expression.",
+            "Create a conditional expression."
+          ],
+          "excerpt": "A conditional expression (also known as a \"ternary operator\") is a simplified, single-line version of an if-else statement.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c08f99e3947d",
+      "title": "Loops",
+      "sections": [
+        {
+          "id": "m00037",
+          "title": "While loop",
+          "objectives": [
+            "Explain the loop construct in Python.",
+            "Use a while loop to implement repeating tasks."
+          ],
+          "excerpt": "A while loop is a code construct that runs a set of statements, known as the loop body, while a given condition, known as the loop expression, is true. At each iteration, once the loop statement is executed, the loop expression is evaluated again.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00038",
+          "title": "For loop",
+          "objectives": [
+            "Explain the for loop construct.",
+            "Use a for loop to implement repeating tasks."
+          ],
+          "excerpt": "In Python, a container can be a range of numbers, a string of characters, or a list of values. To access objects within a container, an iterative loop can be designed to retrieve objects one at a time. A for loop iterates over all elements in a container. Ex: Iterating over a class roster and printing students' names.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00039",
+          "title": "Nested loops",
+          "objectives": [
+            "Implement nested while loops.",
+            "Implement nested for loops."
+          ],
+          "excerpt": "A nested loop has one or more loops within the body of another loop. The two loops are referred to as outer loop and inner loop. The outer loop controls the number of the inner loop's full execution. More than one inner loop can exist in a nested loop.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00040",
+          "title": "Break and continue",
+          "objectives": [
+            "Analyze a loop's execution with break and continue statements.",
+            "Use break and continue control statements in while and for loops."
+          ],
+          "excerpt": "A break statement is used within a for or a while loop to allow the program execution to exit the loop once a given condition is triggered. A break statement can be used to improve runtime efficiency when further loop execution is not required.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00041",
+          "title": "Loop else",
+          "objectives": [
+            "Use loop else statement to identify when the loop execution is interrupted using a break statement.",
+            "Implement a loop else statement with a for or a while loop."
+          ],
+          "excerpt": "A loop else statement runs after the loop's execution is completed without being interrupted by a break statement. A loop else is used to identify if the loop is terminated normally or the execution is interrupted by a break statement.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "75e942e5b366",
+      "title": "Functions",
+      "sections": [
+        {
+          "id": "m00044",
+          "title": "Defining functions",
+          "objectives": [
+            "Identify function calls in a program.",
+            "Define a parameterless function that outputs strings.",
+            "Describe benefits of using functions."
+          ],
+          "excerpt": "A function is defined using the def keyword. The first line contains def followed by the function name (in snake case), parentheses (with any parameters—discussed later), and a colon. The indented body begins with a documentation string describing the function's task and contains the function statements. A function must be defined before the function is called.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00045",
+          "title": "Control flow",
+          "objectives": [
+            "Identify the control flow of a program.",
+            "Describe how control flow moves between statements and function calls."
+          ],
+          "excerpt": "Control flow is the sequence of program execution. A program's control flow begins at the main program but rarely follows a strict sequence. Ex: Control flow skips over lines when a conditional statement isn't executed.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00046",
+          "title": "Variable scope",
+          "objectives": [
+            "Identify the scope of a program's variables.",
+            "Discuss the impact of a variable's scope."
+          ],
+          "excerpt": "A variable's scope is the part of a program where the variable can be accessed. A variable created outside of a function has global scope and can be accessed anywhere in the program. A Python program begins in global scope, and the global scope lasts for the entire program execution.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00047",
+          "title": "Parameters",
+          "objectives": [
+            "Identify a function's arguments and parameters.",
+            "Describe how mutability affects how a function can modify arguments."
+          ],
+          "excerpt": "What if a programmer wants to write a function that prints the contents of a list? Good practice is to pass values directly to a function rather than relying on global variables. A function argument is a value passed as input during a function call. A function parameter is a variable representing the input in the function definition. Note: The terms \"argument\" and \"parameter\" are sometimes used interchangeably in conversation and documentation.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00048",
+          "title": "Return values",
+          "objectives": [
+            "Identify a function's return value.",
+            "Employ return statements in functions to return values."
+          ],
+          "excerpt": "When a function finishes, the function returns and provides a result to the calling code. A return statement finishes the function execution and can specify a value to return to the function's caller. Functions introduced so far have not had a return statement, which is the same as returning None, representing no value.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00049",
+          "title": "Keyword arguments",
+          "objectives": [
+            "Describe the difference between positional and keyword arguments.",
+            "Create functions that use positional and keyword arguments and default parameter values."
+          ],
+          "excerpt": "So far, functions have been called using positional arguments, which are arguments that are assigned to parameters in order. Python also allows keyword arguments, which are arguments that use parameter names to assign values rather than order. When mixing positional and keyword arguments, positional arguments must come first in the correct order, before any keyword arguments.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "76c86c4c3243",
+      "title": "Modules",
+      "sections": [
+        {
+          "id": "m00052",
+          "title": "Module basics",
+          "objectives": [
+            "Write a module that consists only of function definitions.",
+            "Import the module and use the functions in a program."
+          ],
+          "excerpt": "Modules are defined by putting code in a .py file. The area module below is in a file named area.py. This module provides functions for calculating area.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00053",
+          "title": "Importing names",
+          "objectives": [
+            "Import functions from a module using the from keyword.",
+            "Explain how to avoid a name collision when importing a module."
+          ],
+          "excerpt": "A programmer might not realize the cube function is defined twice because no error occurs when running the program. Name collisions are not considered errors and often lead to unexpected behavior.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00054",
+          "title": "Top-level code",
+          "objectives": [
+            "Identify code that will run as a side effect of importing.",
+            "Explain the purpose of if __name__ == \"__main__\"."
+          ],
+          "excerpt": "Modules define functions and constants to be used in other programs. When importing a module, all code in the module is run from top to bottom. If a module is not designed carefully, unintended code might run as a side effect. The unintended code is generally at the top level, outside of function definitions.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00055",
+          "title": "The help function",
+          "objectives": [
+            "Identify portions of code included in the documentation."
+          ],
+          "excerpt": "HTML defines 140 standard color names. Additional colors can be specified using a hexadecimal format: #RRGGBB. The digits RR, GG, and BB represent the red, green, and blue components of the color. Ex: #DC143C is 220 red + 20 green + 60 blue, which is the color Crimson.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00056",
+          "title": "Finding modules",
+          "objectives": [
+            "Explain differences between the standard library and PyPI.",
+            "Search python.org and pypi.org for modules of interest."
+          ],
+          "excerpt": "For decades, Python has maintained a \"batteries included\" philosophy. This philosophy means that the standard library should come with everything most programmers need. In fact, the standard library includes over 200 built-in modules!",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "31058086b35a",
+      "title": "Strings",
+      "sections": [
+        {
+          "id": "m00059",
+          "title": "String operations",
+          "objectives": [
+            "Compare strings using logical and membership operators."
+          ],
+          "excerpt": "String values can be compared using logical operators (<, <=, >, >=, ==, !=) and membership operators (in and not in). When comparing two string values, the matching characters in two string values are compared sequentially until a decision is reached. For comparing two characters, ASCII values are used to apply logical operators.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00060",
+          "title": "String slicing",
+          "objectives": [
+            "Use string indexing to access characters in the string.",
+            "Use string slicing to get a substring from a string.",
+            "Identify immutability characteristics of strings."
+          ],
+          "excerpt": "A string is a type of sequence. A string is made up of a sequence of characters indexed from left to right, starting at 0. For a string variable s, the left-most character is indexed 0 and the right-most character is indexed len(s) - 1. Ex: The length of the string \"Cloud\" is 5, so the last index is 4.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00061",
+          "title": "Searching/testing strings",
+          "objectives": [
+            "Use the in operator to identify whether a given string contains a substring.",
+            "Write a for loop on strings using in operator."
+          ],
+          "excerpt": "The in Boolean operator can be used to check if a string contains another string. in returns True if the first string exists in the second string, False otherwise.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00062",
+          "title": "String formatting",
+          "objectives": [
+            "Format a string template using input arguments."
+          ],
+          "excerpt": "Python provides string substitutions syntax for formatting strings with input arguments. Formatting string includes specifying string pattern rules and modifying the string according to the formatting specification. Examples of formatting strings include using patterns for building different string values and specifying modification rules for the string's length and alignment.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "308d5a0903f2",
+      "title": "Lists",
+      "sections": [
+        {
+          "id": "m00066",
+          "title": "Modifying and iterating lists",
+          "objectives": [
+            "Search a list using a for loop."
+          ],
+          "excerpt": "An iterative for loop can be used to iterate through a list. Alternatively, lists can be iterated using list indexes with a counting for loop. The animation below shows both ways of iterating a list.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00068",
+          "title": "Sorting and reversing lists",
+          "objectives": [
+            "Understand the concept of sorting."
+          ],
+          "excerpt": "Ordering elements in a sequence is often useful. Sorting is the task of arranging elements in a sequence in ascending or descending order.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00070",
+          "title": "Nested lists",
+          "objectives": [
+            "Demonstrate the use of a list-of-lists to structure data.",
+            "Demonstrate individual element addressing using multi-dimensional indexing.",
+            "Use nested loops to iterate a list-of-lists."
+          ],
+          "excerpt": "Lists can be made of any type of element. A list element can also be a list. Ex: [2, [3, 5], 17] is a valid list with the list [3, 5] being the element at index 1.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00071",
+          "title": "List comprehensions",
+          "objectives": [
+            "Identify the different components of a list comprehension statement.",
+            "Implement filtering using list comprehension."
+          ],
+          "excerpt": "A list comprehension is a Python statement to compactly create a new list using a pattern.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8b442368d786",
+      "title": "Dictionaries",
+      "sections": [
+        {
+          "id": "m00074",
+          "title": "Dictionary basics",
+          "objectives": [
+            "Describe the structure of a dictionary object.",
+            "Explain why a dictionary object does not have duplicate key values."
+          ],
+          "excerpt": "A dictionary in Python is a container object including key-value pairs. An example of a key-value item is a word in an English dictionary with its corresponding definition.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00075",
+          "title": "Dictionary creation",
+          "objectives": [
+            "Create a dictionary object with given key/value pairs."
+          ],
+          "excerpt": "A dictionary object can also be created with initial key-value pairs enclosed in curly braces. Ex: my_dict = {\"pizza\": 2, \"pasta\": 3, \"drink\": 4} creates a dictionary object my_dict. A key and associated value are separated by a colon, and key-value pairs are separated by commas.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00076",
+          "title": "Dictionary operations",
+          "objectives": [
+            "Recognize that a dictionary object is mutable.",
+            "Evaluate dictionary items, keys, and values.",
+            "Demonstrate the ability to access, evaluate, and modify dictionary items.",
+            "Modify a dictionary by adding items.",
+            "Modify a dictionary by removing items."
+          ],
+          "excerpt": "In Python, a dictionary is a mutable data type, which means that a dictionary's content can be modified after creation. Dictionary items can be added, updated, or deleted from a dictionary after a dictionary object is created.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00077",
+          "title": "Conditionals and looping in dictionaries",
+          "objectives": [
+            "Write a conditional statement to check for a key/value.",
+            "Write a for loop to iterate over elements of a dictionary."
+          ],
+          "excerpt": "Conditional statements can be used with dictionaries to check if certain keys, values, or dictionary items exist in the dictionary or if a value satisfies a particular condition.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00078",
+          "title": "Nested dictionaries and dictionary comprehension",
+          "objectives": [
+            "Explain the structure of nested dictionaries.",
+            "Use dictionary comprehension to create a dictionary object."
+          ],
+          "excerpt": "As described before, Python dictionaries are a type of data structure that allows for storing data in key-value pairs. Nested dictionaries are dictionaries that are stored as values within another dictionary. Ex: An organizational chart with keys being different departments and values being dictionaries of employees in a given department. For storing employee information in a department, a dictionary can be used with keys being employee IDs and values being employee names. The tables below outline the structure of such nested dictionaries and how nested values can be accessed.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "84637286c5b7",
+      "title": "Classes",
+      "sections": [
+        {
+          "id": "m00081",
+          "title": "Object-oriented programming basics",
+          "objectives": [
+            "Describe the paradigm of object-oriented programming (OOP).",
+            "Describe the concepts of encapsulation and abstraction as they relate to OOP, and identify the value of each concept."
+          ],
+          "excerpt": "Object-oriented programming (OOP) is a style of programming that groups related fields, or data members, and procedures into objects. Real-world entities are modeled as individual objects that interact with each other. Ex: A social media account can follow other accounts, and accounts can send messages to each other. An account can be modeled as an object in a program.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00082",
+          "title": "Classes and instances",
+          "objectives": [
+            "Use a class definition to create class instances to represent objects."
+          ],
+          "excerpt": "In the previous section, a real-world entity, like a person's social media profile, was modeled as a single object. How could a programmer develop a software system that manages millions of profiles? A blueprint that defines the fields and procedures of a profile would be crucial.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00083",
+          "title": "Instance methods",
+          "objectives": [
+            "Describe what information an instance method has access to and can modify."
+          ],
+          "excerpt": "An instance method is used to access and modify instance attributes as well as class attributes. All methods shown so far, and most methods defined in a class definition, are instance methods.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00084",
+          "title": "Overloading operators",
+          "objectives": [
+            "Identify magic methods and describe their purpose.",
+            "Develop overloaded arithmetic and comparison operators for user-defined classes."
+          ],
+          "excerpt": "Operator overloading refers to customizing the function of a built-in operator. Arithmetic operators are commonly overloaded to allow for easy changes to instances of user-defined classes.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00085",
+          "title": "Using modules with classes",
+          "objectives": [
+            "Construct an import statement that selectively imports classes.",
+            "Create an alias to import a module."
+          ],
+          "excerpt": "Import statements, as discussed in the Modules chapter, allow code from other files, including classes, to be imported into a program. Accessing an imported class depends on whether the whole module is imported or only selected parts.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "37476e82bdae",
+      "title": "Recursion",
+      "sections": [
+        {
+          "id": "m00088",
+          "title": "Recursion basics",
+          "objectives": [
+            "Describe the concept of recursion.",
+            "Demonstrate how recursion uses simple solutions to build a better solution."
+          ],
+          "excerpt": "Recursion is a problem solving technique that uses the solution to a simpler version of the problem to solve the bigger problem. In turn, the same technique can be applied to the simpler version.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00089",
+          "title": "Simple math recursion",
+          "objectives": [
+            "Identify a recursive case and a base case in a recursive algorithm.",
+            "Demonstrate how to compute a recursive solution for the factorial function."
+          ],
+          "excerpt": "The factorial of a positive integer is defined as the product of the integer and the positive integers less than the integer.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00090",
+          "title": "Recursion with strings and lists",
+          "objectives": [
+            "Demonstrate the use of recursion to solve a string problem.",
+            "Demonstrate the use of recursion to solve a list problem."
+          ],
+          "excerpt": "A word that is spelled the same forward and backward is called a palindrome. Ex: racecar.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00091",
+          "title": "More math recursion",
+          "objectives": [
+            "Define a recursive function to generate Fibonacci numbers."
+          ],
+          "excerpt": "The Fibonacci sequence is a sequence in which each number in the sequence is the sum of the previous two numbers in the sequence. The first two numbers are 0 and 1. Thus, starting from 0 and 1, the third number is 0 + 1 = 1, and the next number is 1 + 1 = 2. The sequence of numbers is 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, ... .",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00092",
+          "title": "Using recursion to solve problems",
+          "objectives": [
+            "Use recursion to efficiently search a list.",
+            "Demonstrate a solution to the Three Towers problem."
+          ],
+          "excerpt": "Searching a sorted list usually involves looking at each item. If the item being searched is not found, then the search can take a long time.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9f0c392fa611",
+      "title": "Inheritance",
+      "sections": [
+        {
+          "id": "m00095",
+          "title": "Inheritance basics",
+          "objectives": [
+            "Identify is-a and has-a relationships between classes.",
+            "Differentiate between a subclass and a superclass.",
+            "Create a superclass, subclass, and instances of each."
+          ],
+          "excerpt": "Classes are related to each other. An is-a relationship exists between a subclass and a superclass. Ex: A daffodil is a plant. A Daffodil class inherits from a superclass, Plant.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00097",
+          "title": "Methods",
+          "objectives": [
+            "Write overridden methods to change behavior of inherited methods.",
+            "Identify applications of polymorphism in method and function use."
+          ],
+          "excerpt": "Sometimes a programmer wants to change the functions a subclass inherits. Mint is a subclass that has the same functionality as Plant, except for one function. A subclass can override a superclass method by defining a method with the same name as the superclass method.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00098",
+          "title": "Hierarchical inheritance",
+          "objectives": [
+            "Label relationships between classes as types of inheritance.",
+            "Construct classes that form hierarchical inheritance."
+          ],
+          "excerpt": "Hierarchical inheritance is a type of inheritance in which multiple classes inherit from a single superclass. Multilevel inheritance is a type of inheritance in which a subclass becomes the superclass for another class. Combining hierarchical and multilevel inheritance creates a tree-like organization of classes.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00099",
+          "title": "Multiple inheritance and mixin classes",
+          "objectives": [
+            "Construct a class that inherits from multiple superclasses.",
+            "Identify the diamond problem within multiple inheritance.",
+            "Construct a mixin class to add functionality to a subclass."
+          ],
+          "excerpt": "Multiple inheritance is a type of inheritance in which one class inherits from multiple classes. A class inherited from multiple classes has all superclasses listed in the class definition inheritance list. Ex: class SubClass(SuperClass_1, SuperClass_2).",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "abc7e9892806",
+      "title": "Files",
+      "sections": [
+        {
+          "id": "m00103",
+          "title": "Writing to files",
+          "objectives": [
+            "Understand how to open a file for writing.",
+            "Explain different modes for opening a file in Python.",
+            "Understand the importance of closing a file."
+          ],
+          "excerpt": "Ex: open(\"output.txt\", 'w') opens the output.txt file in writing mode. The following table lists common modes.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00104",
+          "title": "Files in different locations and working with CSV files",
+          "objectives": [
+            "Demonstrate how to access files within a file system.",
+            "Demonstrate how to process a CSV file."
+          ],
+          "excerpt": "In Python, files are read from and written to as Unicode by default. Many common file formats use Unicode such as text files (.txt), Python code files (.py), and other code files (.c,.java).",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00105",
+          "title": "Handling exceptions",
+          "objectives": [
+            "Describe two exceptions that may occur when reading files.",
+            "Write try/except statements that handle built-in exceptions."
+          ],
+          "excerpt": "When an error occurs, the program terminates with an error message.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00106",
+          "title": "Raising exceptions",
+          "objectives": [
+            "Use a raise statement to indicate that user input is invalid.",
+            "Explain the flow of execution when an exception is raised."
+          ],
+          "excerpt": "A program can raise an exception when an error is detected. Raising an exception forces a program to deal with the error. If the exception is not handled using try and except, the program displays an error message and terminates.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f25168f39ae8",
+      "title": "Data Science",
+      "sections": [
+        {
+          "id": "m00109",
+          "title": "Introduction to data science",
+          "objectives": [
+            "Describe data science.",
+            "Identify different stages of the data science life cycle.",
+            "Name data science tools and software.",
+            "Use Google Colaboratory to run code."
+          ],
+          "excerpt": "Data science is a multidisciplinary field that combines collecting, processing, and analyzing large volumes of data to extract insights and drive informed decision-making. The data science life cycle is the framework followed by data scientists to complete a data science project. The data science life cycle is an iterative process that starts with data acquisition, followed by data exploration. The data acquisition stage may involve obtaining data from a source or collecting data through surveys and other means of data collection that are domain-specific. During the data exploration stage, data scientists will ensure that the data are in the right format for the data analysis stage through data cleanup and they may also visualize the data for further inspection. Once the data are cleaned, data scientists can perform data analysis, which is shared with stakeholders using reports and presentations. The data analysis stage involves using data to generate insights or make a predictive model. Data science is increasingly being adopted in many different fields, such as healthcare, economics, education, and social sciences, to name a few. The animation below demonstrates different stages of the data science life cycle.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00110",
+          "title": "NumPy",
+          "objectives": [
+            "Describe the NumPy library.",
+            "Create a NumPy array object.",
+            "Choose appropriate NumPy functions to process arrays of numerical data."
+          ],
+          "excerpt": "Use the Google Colaboratory document below to practice NumPy functionalities to extract statistical insights from a dataset.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00111",
+          "title": "Pandas",
+          "objectives": [
+            "Describe the Pandas library.",
+            "Create a DataFrame and a Series object.",
+            "Choose appropriate Pandas functions to gain insight from heterogeneous data."
+          ],
+          "excerpt": "The conventional alias for importing Pandas is pd. In other words, Pandas is imported as import pandas as pd. Examples of DataFrame and Series objects are shown below.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00112",
+          "title": "Exploratory data analysis",
+          "objectives": [
+            "Describe exploratory data analysis.",
+            "Inspect DataFrame entries through appropriate indexing.",
+            "Use filtering and slicing to obtain a subset of a DataFrame.",
+            "Identify Null values in a DataFrame.",
+            "Remove or replace Null values in a DataFrame."
+          ],
+          "excerpt": "Exploratory Data Analysis (EDA) is the task of analyzing data to gain insights, identify patterns, and understand the underlying structure of the data. During EDA, data scientists visually and statistically examine data to uncover relationships, anomalies, and trends, and to generate hypotheses for further analysis. The main goal of EDA is to become familiar with the data and assess the quality of the data. Once data are understood and cleaned, data scientists may perform feature creation and hypothesis formation. A feature is an individual variable or attribute that is calculated from the raw data in the dataset.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m00113",
+          "title": "Data visualization",
+          "objectives": [
+            "Explain why visualization has an important role in data science.",
+            "Choose appropriate visualization for a given task.",
+            "Use Python visualization libraries to create data visualization."
+          ],
+          "excerpt": "Many Python data visualization libraries exist that offer a range of capabilities and features to create different plot types. Some of the most commonly used frameworks are Matplotlib, Plotly, and Seaborn. Here, some useful functionalities of Matplotlib are summarized.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

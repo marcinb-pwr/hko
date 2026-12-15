@@ -1,0 +1,142 @@
+[
+  {
+    "repository": "openstax/osbooks-astronomy",
+    "commit": "9d7e69a2e0c9a651ad42254b9a93b701a6b08c10",
+    "date": "2024-10-17",
+    "slug": "astronomy-2e",
+    "domain": "space"
+  },
+  {
+    "repository": "openstax/osbooks-principles-economics-bundle",
+    "commit": "d0e5fcf6df9363727b71970378671fb7a804fce3",
+    "date": "2024-07-18",
+    "slug": "principles-economics-3e",
+    "domain": "economics"
+  },
+  {
+    "repository": "openstax/osbooks-writing-guide",
+    "commit": "aa32f33d8a271aaca990eaaf9c28e050b0a25a67",
+    "date": "2024-02-05",
+    "slug": "writing-guide",
+    "domain": "discourse"
+  },
+  {
+    "repository": "openstax/osbooks-introduction-philosophy",
+    "commit": "ec2804507cf93609bcdd72cc2f2f5aea054a8ae5",
+    "date": "2024-03-01",
+    "slug": "introduction-philosophy",
+    "domain": "philosophy"
+  },
+  {
+    "repository": "openstax/osbooks-psychology",
+    "commit": "2fbf5482e97a4919d55c27dce99b5c47c84b2e66",
+    "date": "2024-10-03",
+    "slug": "psychology-2e",
+    "domain": "psychology"
+  },
+  {
+    "repository": "openstax/osbooks-principles-finance",
+    "commit": "e1283a2ffc060e7eef593151de3642ed79e12466",
+    "date": "2024-12-18",
+    "slug": "principles-finance",
+    "domain": "personal-finance"
+  },
+  {
+    "repository": "openstax/osbooks-introductory-statistics-bundle",
+    "commit": "fc004a462a69bb1b64ac327c6dd1847899476e06",
+    "date": "2024-12-16",
+    "slug": "introductory-statistics-2e",
+    "domain": "statistics"
+  },
+  {
+    "repository": "openstax/osbooks-introduction-python-programming",
+    "commit": "4e7fc958aaf4e2ad5bc7b0b1644861d6c75f461d",
+    "date": "2024-07-30",
+    "slug": "introduction-python-programming",
+    "domain": "software"
+  },
+  {
+    "repository": "openstax/osbooks-business-ethics",
+    "commit": "21122d7c873e27ef0f2f1bf0c395bd175b32d7be",
+    "date": "2024-02-05",
+    "slug": "business-ethics",
+    "domain": "business"
+  },
+  {
+    "repository": "openstax/osbooks-physics",
+    "commit": "dfb731c737e5056750e792643fe6377425b0a067",
+    "date": "2024-12-20",
+    "slug": "physics",
+    "domain": "physics"
+  },
+  {
+    "repository": "openstax/osbooks-college-success-bundle",
+    "commit": "964da1b4e0343a4607b8af1b49470a35faf55f96",
+    "date": "2024-10-16",
+    "slug": "college-success",
+    "domain": "education"
+  },
+  {
+    "repository": "openstax/osbooks-introduction-sociology",
+    "commit": "29a2b97e9520fc9b3b1bb8744895a986ac77e99f",
+    "date": "2024-08-29",
+    "slug": "introduction-sociology-3e",
+    "domain": "community"
+  },
+  {
+    "repository": "openstax/osbooks-biology-bundle",
+    "commit": "4460012626ee747bdb9db8c4418317798fbc67ce",
+    "date": "2024-12-20",
+    "slug": "biology-2e",
+    "domain": "biology"
+  },
+  {
+    "repository": "openstax/osbooks-world-history",
+    "commit": "dbe4cb6de157b506f07fab8c52ffe80704578f69",
+    "date": "2024-07-03",
+    "slug": "world-history-volume-1",
+    "domain": "history"
+  },
+  {
+    "repository": "openstax/osbooks-world-history",
+    "commit": "dbe4cb6de157b506f07fab8c52ffe80704578f69",
+    "date": "2024-07-03",
+    "slug": "world-history-volume-2",
+    "domain": "history"
+  },
+  {
+    "repository": "openstax/osbooks-principles-of-management-bundle",
+    "commit": "54660e7c5d6b4495a796032457a70a94708f3eeb",
+    "date": "2024-12-18",
+    "slug": "principles-management",
+    "domain": "business"
+  },
+  {
+    "repository": "openstax/osbooks-college-algebra-bundle",
+    "commit": "c6e7fd3668c2eaa46f46f554e645b186b3e9bbfd",
+    "date": "2024-12-12",
+    "slug": "college-algebra-2e",
+    "domain": "algebra"
+  },
+  {
+    "repository": "openstax/osbooks-introduction-political-science",
+    "commit": "91f18d9248993ae0bcd44e08562acb61f24a08e8",
+    "date": "2024-04-26",
+    "slug": "introduction-political-science",
+    "domain": "law"
+  },
+  {
+    "repository": "openstax/osbooks-principles-marketing",
+    "commit": "deb6e19777dc40f3c8861fad1a3fa319d91a940a",
+    "date": "2024-07-16",
+    "slug": "principles-marketing",
+    "domain": "business"
+  },
+  {
+    "repository": "openstax/osbooks-entrepreneurship",
+    "commit": "9c67d18c5faaa4cdb4cd087ce684c742e14f4005",
+    "date": "2024-09-19",
+    "slug": "entrepreneurship",
+    "domain": "business"
+  }
+]

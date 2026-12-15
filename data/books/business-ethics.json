@@ -1,0 +1,2354 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-business-ethics",
+  "commit": "21122d7c873e27ef0f2f1bf0c395bd175b32d7be",
+  "date": "2024-02-05",
+  "slug": "business-ethics",
+  "domain": "business",
+  "title": "Business Ethics",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m68349",
+  "chapters": [
+    {
+      "id": "6a14e4e7c665",
+      "title": "Why Ethics Matter",
+      "sections": [
+        {
+          "id": "m66941",
+          "title": "Being a Professional of Integrity",
+          "objectives": [
+            "Describe the role of ethics in a business environment",
+            "Explain what it means to be a professional of integrity",
+            "Distinguish between ethical and legal responsibilities",
+            "Describe three approaches for examining the ethical nature of a decision"
+          ],
+          "summary": "Ethics sets the standards that govern our personal and professional behavior. To conduct business ethically, we must choose to be a professional of integrity. The first steps are to ask ourselves how we define success and to understand that integrity calls on us to act in a way that is consistent with our words. There is a distinct difference between legal compliance and ethical responsibility, and the law does not fully address all ethical dilemmas that businesses face. Sound ethical practice meets the company’s culture, mission, or policies above and beyond legal responsibilities. The three normative theories of ethical behavior allow us to apply reason to business decisions as we examine the result (utilitarianism), the means of achieving it (deontology), and whether our choice will help us develop a virtuous character (virtue ethics).",
+          "concepts": [
+            {
+              "id": "86cced7c1d3e",
+              "term": "business ethics",
+              "definition": "the conduct by which companies and their agents abide by the law and respect the rights of their stakeholders, particularly their customers, clients, employees, and the surrounding community and environment"
+            },
+            {
+              "id": "29a3e14798aa",
+              "term": "compliance",
+              "definition": "the extent to which a company conducts its business operations in accordance with applicable regulation and statutes"
+            },
+            {
+              "id": "307a571785dc",
+              "term": "deontology",
+              "definition": "a normative ethical theory suggesting that an ethical decision requires us to observe only the rights and duties we owe to others, and, in the context of business, act on the basis of a primary motive to do what is right by all stakeholders"
+            },
+            {
+              "id": "b40a48df0d98",
+              "term": "ethics",
+              "definition": "the standards of behavior to which we hold ourselves in our personal and professional lives"
+            },
+            {
+              "id": "78587c41ed99",
+              "term": "integrity",
+              "definition": "the adherence to a code of moral values implying trustworthiness and incorruptibility because there is unity between what we say and what we do"
+            },
+            {
+              "id": "0c816aa18d7d",
+              "term": "normative ethical theories",
+              "definition": "a group of philosophical theories that describe how people ought to behave on the basis of reason"
+            },
+            {
+              "id": "bcd52b8126ec",
+              "term": "stakeholders",
+              "definition": "individuals and entities affected by a business’s decisions, including customers, suppliers, investors, employees, the community, and the environment, among others"
+            },
+            {
+              "id": "b6739f981e5e",
+              "term": "utilitarianism",
+              "definition": "a normative theory of ethics suggesting that an ethical act is the one whose consequences create the greatest good for the greatest number of people"
+            },
+            {
+              "id": "2f26edeb5cf2",
+              "term": "virtue theory",
+              "definition": "a normative theory that focuses on proper conduct guided by the training we received growing up"
+            }
+          ],
+          "checks": [
+            {
+              "id": "36259fd79f6c",
+              "question": "Which of these concepts relates to utilitarianism?",
+              "options": [
+                "consequences",
+                "actions",
+                "character",
+                "duty"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "bc50a570f649",
+              "question": "Explain why ethical responsibilities go beyond legal compliance.",
+              "answer": "Behaving ethically requires that we meet the mandatory standards of the law and then go above and beyond them to recognize that an action may be legal but we personally may consider it unacceptable. Ethical reasoning often is more topical than law and reflects the changes in consciousness that individuals and society undergo. Often, ethical thought precedes and sets the stage for changes in the law."
+            },
+            {
+              "id": "523e2f92641c",
+              "question": "Describe the difference between normative and descriptive ethical theories.",
+              "answer": "Normative ethical theories are philosophical theories based on reason that tell individuals how they ought to behave. Descriptive ethical theories are based on scientific evidence describing how people tend to behave in a particular context. The theories discussed in this book are normative."
+            }
+          ]
+        },
+        {
+          "id": "m66942",
+          "title": "Ethics and Profitability",
+          "objectives": [
+            "Differentiate between short-term and long-term perspectives",
+            "Differentiate between stockholder and stakeholder",
+            "Discuss the relationship among ethical behavior, goodwill, and profit",
+            "Explain the concept of corporate social responsibility"
+          ],
+          "summary": "A long-term view of business success is critical for accurately measuring profitability. All the company’s stakeholders benefit from managers’ ethical conduct, which also increases a business’s goodwill and, in turn, supports profitability. Customers and clients tend to trust a business that gives evidence of its commitment to a positive long-term impact. By exercising corporate social responsibility, or CSR, a business views itself within a broader context, as a member of society with certain implicit social obligations and responsibility for its own effects on environmental and social well-being.",
+          "concepts": [
+            {
+              "id": "ac3d4a340dd7",
+              "term": "corporate culture",
+              "definition": "the shared beliefs, values, and behaviors that create the organizational context within which employees and managers interact"
+            },
+            {
+              "id": "f11561ccae60",
+              "term": "corporate social responsibility (CSR)",
+              "definition": "the practice in which a business views itself within a broader context, as a member of society with certain implicit social obligations and responsibility for its own effects on environmental and social well-being"
+            },
+            {
+              "id": "47b2d9943b23",
+              "term": "goodwill",
+              "definition": "the value of a business beyond its tangible assets, usually including its reputation, the value of its brand, the attitude of its workforce, and customer relations"
+            },
+            {
+              "id": "e76e33587527",
+              "term": "long-term perspective",
+              "definition": "a broad view of profit maximization that recognizes the fact that the impact of a business decision may not manifest for a long time"
+            },
+            {
+              "id": "51a9a6137b1d",
+              "term": "shareholder",
+              "definition": "an individual or institution that owns stock or shares in a corporation, by definition a type of stakeholder; also called stockholder"
+            },
+            {
+              "id": "0e4930c9cd92",
+              "term": "short-term perspective",
+              "definition": "a focus on the goal of maximizing periodic (i.e., quarterly and annual) profits"
+            },
+            {
+              "id": "6901fad4a7c0",
+              "term": "social contract",
+              "definition": "an implicit agreement among societal members to cooperate for social benefit; when applied specifically to a business, it suggests a company that responsibly gives back to the society that permits it to incorporate, benefiting the community at the same time that it enriches itself"
+            },
+            {
+              "id": "81f4827876d4",
+              "term": "stockholder",
+              "definition": "an individual or institution that owns stock or shares in a corporation, by definition a type of stakeholder; also called shareholder"
+            }
+          ],
+          "checks": [
+            {
+              "id": "868bb0e0b4fa",
+              "question": "Which of the following is not a stakeholder?",
+              "options": [
+                "the media",
+                "corporate culture",
+                "the environment",
+                "customers"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "cb7c27d5bef3",
+              "question": "True or false? According to Milton Friedman, a company’s social responsibility consists solely of bettering the welfare of society.",
+              "answer": "False. In Friedman’s view, a company’s social responsibility consists of enhancing stockholder value."
+            },
+            {
+              "id": "47a41ba31969",
+              "question": "What is corporate social responsibility (CSR)?",
+              "answer": "CSR is the practice of viewing a business within a broader context, as a member of society with certain implicit social obligations, rather than considering the maximization of shareholder wealth as a company’s sole purpose and objective."
+            },
+            {
+              "id": "fb85047b47c1",
+              "question": "Describe a practical way to prioritize the claims of stakeholders.",
+              "answer": "In three columns, list stakeholders in order of perceived priority, their perceived interests, and the likely impact of the business decision on them. This will aid comprehension of the decision’s impacts as well as provide justification for the course of conduct ultimately chosen."
+            }
+          ]
+        },
+        {
+          "id": "m66943",
+          "title": "Multiple versus Single Ethical Standards",
+          "objectives": [
+            "Analyze ethical norms and values as they relate to business standards",
+            "Explain the doctrine of ethical relativism and why it is problematic",
+            "Evaluate the claim that having a single ethical standard makes behaving consistently easier"
+          ],
+          "summary": "The adoption of a single ethical code is the mark of a professional of integrity and is supported by the reasoned approach of each of the normative theories of business ethics. When we consistently maintain the same values regardless of the context, we are more likely to engender trust among those with whom we interact.",
+          "concepts": [
+            {
+              "id": "52ff5701c0da",
+              "term": "ethical relativism",
+              "definition": "a view that ethics depends entirely upon context"
+            }
+          ],
+          "checks": [
+            {
+              "id": "2044ee2f60eb",
+              "question": "Which normative ethical theory supports the idea of holding multiple ethical standards?",
+              "options": [
+                "deontology",
+                "utilitarianism",
+                "virtue ethics",
+                "none of the above"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "bbd4a036f910",
+              "question": "Describe the benefits of having a single ethical standard.",
+              "answer": "Having a single ethical standard maximizes ethical behavior no matter who the other party is and supports an internally consistent rule of behavior toward all family, friends, customers, clients, and others with whom we interact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79016f809875",
+      "title": "Ethics from Antiquity to the Present",
+      "sections": [
+        {
+          "id": "m66944",
+          "title": "The Concept of Ethical Business in Ancient Athens",
+          "objectives": [
+            "Identify the role of ethics in ancient Athens",
+            "Explain how Aristotelian virtue ethics affected business practices"
+          ],
+          "summary": "The role of ethics in Athens during Greece’s Golden Age (fifth century BCE) was substantial. Aristotle focused on the role of virtue in developing individual character and social stability. He believed a person’s actions determined whether he or she was virtuous, and the point of the virtuous life was happiness, or eudaimonia.",
+          "concepts": [
+            {
+              "id": "42259f7b0d83",
+              "term": "eudaimonia",
+              "definition": "the happiness or human flourishing that results from virtuous activity; it is more than contentment or satisfaction"
+            },
+            {
+              "id": "0eeb5ce87348",
+              "term": "golden mean",
+              "definition": "in Aristotelian virtue ethics, the aim of ethical behavior, a value between excess and deficiency"
+            },
+            {
+              "id": "596b9bac02b1",
+              "term": "phrónēsis",
+              "definition": "prudence or practical wisdom; the intellectual virtue Aristotle considered most important"
+            },
+            {
+              "id": "86dc1d38ede7",
+              "term": "virtue ethics",
+              "definition": "an ethical system based on the exercise of certain virtues (loyalty, honor, courage) emphasizing the formation of character"
+            }
+          ],
+          "checks": [
+            {
+              "id": "fe03ad34475a",
+              "question": "Which of the following is not an intellectual virtue according to Aristotle?",
+              "options": [
+                "the basic order of life",
+                "knowledge",
+                "wisdom",
+                "prudence"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "e67c05dee894",
+              "question": "Deliberative prudence does all the following except ________.",
+              "options": [
+                "align ends and means",
+                "encourage prodigality",
+                "avoid conflict",
+                "prevent rash behavior"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "dd489d2465fa",
+              "question": "How might virtue ethics apply to contemporary business?",
+              "answer": "Because virtue ethics emphasizes individual character and conscience, it can have a tremendous influence on organizational culture by encouraging individuals to stand up for sound, ethical, and responsible business practices."
+            }
+          ]
+        },
+        {
+          "id": "m66945",
+          "title": "Ethical Advice for Nobles and Civil Servants in Ancient China",
+          "objectives": [
+            "Identify the key features of Confucian virtue ethics",
+            "Explain how Confucian virtue ethics can be applied to contemporary business"
+          ],
+          "summary": "Confucius (551–479 BCE) attempted to revise ancient Chinese traditions and mores to counter the social chaos of his times. His system of virtue ethics emphasized relationships and, when followed faithfully, led to the dao of humanity, that is, true harmonious living. There were three ways to achieve dao: “whole-hearted sincerity and truthfulness,” the “constant mean,” and “expediency” (quan). Someone who lived virtuously became more humane, which resulted in a flourishing individual and an ordered nation.",
+          "concepts": [
+            {
+              "id": "af9b7e644350",
+              "term": "junzi",
+              "definition": "a person who is gracious, magnanimous, and cultured; a flourishing human being"
+            },
+            {
+              "id": "00a9e4255a5b",
+              "term": "li",
+              "definition": "the proper order of the universe and the customs and rituals that support order and harmony on Earth"
+            },
+            {
+              "id": "7b6e2287c7ed",
+              "term": "quan",
+              "definition": "expediency; a practical consideration of the relative rightness of options when considering a moral dilemma"
+            }
+          ],
+          "checks": [
+            {
+              "id": "ac346cc59d8c",
+              "question": "Quan means which of the following?",
+              "options": [
+                "adherence to the past",
+                "philosophic tradition",
+                "practicality",
+                "insistence on protocol"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "577465458628",
+              "question": "The Analects of Confucius ________.",
+              "options": [
+                "are similar to Aristotle’s Nicomachean Ethics",
+                "represent an oral tradition",
+                "reflect Buddhist ideals",
+                "codify a system of virtue ethics"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "50d000253b58",
+              "question": "How can wholeheartedness and sincerity serve as models of risk assessment?",
+              "answer": "Wholeheartedness and sincerity require not just competence but compassion when dealing with stakeholders and making executive decisions. Reflecting the overall Confucian concern for balance, they temper initiative and boldness with self-regulation."
+            }
+          ]
+        },
+        {
+          "id": "m66946",
+          "title": "Comparing the Virtue Ethics of East and West",
+          "objectives": [
+            "Compare the origins and goals of virtue ethics in the East and the West",
+            "Describe how these systems each aimed to establish a social order for family and business",
+            "Identify potential elements of a universally applied business ethic"
+          ],
+          "summary": "Aristotle and Confucius each constructed an ethical system based on virtue, with Aristotle’s anticipated result being happiness and Confucius’s being harmony. For Aristotle, happiness consisted of the search for truth. Confucius looked to create a system that put an end to civil chaos. Although both systems relied on reason and control to achieve their ends, Aristotle placed the locus of ethical behavior on individuals, but he held that a moral upbringing and good political governance also contributed to the formation of moral character. Confucius saw this locus in the family, which provided the basic pattern of relationships for personal and professional life. Reason prevailed throughout, as in the cultivation of a more just and humane person.",
+          "concepts": [
+            {
+              "id": "680f4a04fce0",
+              "term": "managerial ethics",
+              "definition": "a way of relating to self, employees, and the organization that balances individual and collective responsibility"
+            }
+          ],
+          "checks": [
+            {
+              "id": "2e3603f51ebf",
+              "question": "Managerial ethics is related to which of the following?",
+              "options": [
+                "shareholder wealth",
+                "righteousness",
+                "bureaucracy",
+                "honor"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "627e9382a8b8",
+              "question": "True or false? Individualism was the greatest value in Confucian ethics.",
+              "answer": "False. In Confucian ethics, the locus of ethics and moral decision making was the family rather than the individual. The most important value was the development of humanity and putting an end to anarchy, and this was done best in the context of the family."
+            }
+          ]
+        },
+        {
+          "id": "m66947",
+          "title": "Utilitarianism: The Greatest Good for the Greatest Number",
+          "objectives": [
+            "Identify the principle elements of Jeremy Bentham’s utilitarianism",
+            "Distinguish John Stuart Mill’s modification of utilitarianism from Bentham’s original formulation of it",
+            "Evaluate the role of utilitarianism in contemporary business"
+          ],
+          "summary": "Jeremy Bentham developed a quantifiable method for determining what was beneficial and what was detrimental. He called this method utilitarianism, because its basic unit, the “util,” acted like a monetary unit. Bentham’s protégé, John Stuart Mill, refined this system to include human rights. His “harm principle” is an outstanding element in his version of utilitarianism.",
+          "concepts": [
+            {
+              "id": "ed60b66da62a",
+              "term": "consequentialism",
+              "definition": "an ethical theory in which actions are judged solely by their consequences without regard to character, motivation, or absolute principles of good and evil and separate from their capacity to produce happiness and pleasure"
+            },
+            {
+              "id": "6a6f0265081f",
+              "term": "harm principle",
+              "definition": "the idea that the only purpose for which the power of the state can rightly be used is to prevent harm to others"
+            },
+            {
+              "id": "01598c810930",
+              "term": "utility function",
+              "definition": "a measure, in “utils,” of the value of a good, service, or proposed action relative to the utilitarian principle of the greater good, that is, increasing happiness or decreasing pain"
+            }
+          ],
+          "checks": [
+            {
+              "id": "a8562d6a9e64",
+              "question": "Utilitarianism is a system that ________.",
+              "options": [
+                "considers historical conditions",
+                "approaches Aristotelian deliberation",
+                "builds on natural law theory",
+                "attempts to quantify the good"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "c358f6e5b2bd",
+              "question": "In On Liberty, John Stuart Mill ________.",
+              "options": [
+                "proposes a harm principle",
+                "exalts libertarianism",
+                "prescribes a consequentialist answer to ethical crises",
+                "rejects rights"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "65eae91108b5",
+              "question": "How does utilitarianism affect contemporary business practice?",
+              "answer": "Utilitarianism is pervasive in contemporary business practice, management theory, and decision-making through cost-benefit analysis. Decisions are often made based on the “bottom line” of profit, numbers of stakeholders affected, or overall utility to the organization. Utilitarianism is reflected in this abiding emphasis on efficiency, often to the neglect of other factors."
+            },
+            {
+              "id": "877d23299475",
+              "question": "Does the value that John Stuart Mill placed on the deliberative process and individual expression as the main ways of arriving at truth have any relevance for political debate today?",
+              "answer": "Certainly there exists a need today to engage in political debate that includes all sides of an issue in respectful ways. Mill’s teaching on the role of free speech in society can be a starting point and a reminder of the importance of civil debate and freedom."
+            }
+          ]
+        },
+        {
+          "id": "m66948",
+          "title": "Deontology: Ethics as Duty",
+          "objectives": [
+            "Explain Immanuel Kant’s concept of duty and the categorical imperative",
+            "Differentiate between utilitarianism and deontology",
+            "Apply a model of Kantian business ethics"
+          ],
+          "summary": "Rejecting dogmatic thinking of all kinds, Kant believed people were not the sum total of reactions to stimuli but complex beings with innate structures of understanding and inborn moral sensitivity. In his view, everyone had a duty to obey a categorical imperative to do the just and moral thing, regardless of the consequences. The outcome of an act was not as important as the intent of the actor and whether the act treated others as ends or means. Here, Kant reflected Aristotelian virtue ethics in seeing people as ends in themselves and not as “living tools” or human resources.",
+          "concepts": [
+            {
+              "id": "64a0915e22f1",
+              "term": "categorical imperative",
+              "definition": "Kant’s unconditional precept that we must “act only according to that maxim whereby you can, at the same time, will that it should become a universal law”; to act on the basis of good will rather than purely self-interested motives and never treat others as means toward an end without consideration of them as ends in themselves"
+            }
+          ],
+          "checks": [
+            {
+              "id": "90f583403744",
+              "question": "Immanuel Kant objected to dogmatism in ________.",
+              "options": [
+                "religion",
+                "science",
+                "both A and B",
+                "neither A nor B"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "84bd9f06f20d",
+              "question": "What are the essential differences between John Stuart Mill’s version of utilitarianism and Immanuel Kant’s deontology?",
+              "answer": "Utilitarianism is a consequentialist philosophy dependent solely on outcomes. Although focused on rights, Mill’s utilitarianism also depends on results. Deontology is concerned with motive, duty, and one’s obligation to act regardless of circumstances or outcomes."
+            },
+            {
+              "id": "3185f8fa7186",
+              "question": "How does Kantian ethics work in a business setting?",
+              "answer": "Because Kantian ethics is about treating people not as means but as ends, this philosophy can influence nearly every aspect of business, from research and development to production, manufacturing, marketing, and consumption. It may be difficult to implement, however, because many businesses are focused on efficiency and production to the near-exclusion of other factors."
+            }
+          ]
+        },
+        {
+          "id": "m66949",
+          "title": "A Theory of Justice",
+          "objectives": [
+            "Evaluate John Rawls’s answer to utilitarianism",
+            "Analyze the problem of redistribution",
+            "Apply justice theory in a business context"
+          ],
+          "summary": "Rawls developed a theory of justice based on social contract theory, holding that the natural state of human beings is freedom, not subjugation to a monarch, no matter how benign or well intentioned. Rawls’s theory views human beings as inherently good and, echoing Kant, inclined toward moral rectitude and action. In his theory, Rawls included the “veil of ignorance,” which ensures objectivity in our choices and the avoidance of bias. Criticism of Rawls’s theory focuses primarily on the issue of distribution, because decisions made in ignorance can neither reward innovation and enterprise nor encourage risk.",
+          "concepts": [
+            {
+              "id": "84d447267491",
+              "term": "justice as fairness",
+              "definition": "Rawls’s summary of the essence of his theory of justice"
+            },
+            {
+              "id": "5860aa315280",
+              "term": "justice theory",
+              "definition": "the idea of fairness applied beyond the individual to include the community as well as analysis of social injustice with remedies to correct it"
+            },
+            {
+              "id": "6c503ce06bd2",
+              "term": "original position",
+              "definition": "in Rawls’s justice theory, a hypothetical situation in which rational people can arrive at a contractual agreement about how resources are to be distributed in accordance with the principles of justice as fairness"
+            },
+            {
+              "id": "890ef2b3d2d1",
+              "term": "social contract theory",
+              "definition": "a theory that holds the natural state of human beings is freedom, but that human beings will rationally submit to some restrictions on their freedom to secure their mutual safety and benefit"
+            },
+            {
+              "id": "43fb2139daeb",
+              "term": "unanimity of acceptance",
+              "definition": "in Rawls’s theory, the requirement that all agree to the contract before it goes into effect"
+            }
+          ],
+          "checks": [
+            {
+              "id": "67a166b4ab3b",
+              "question": "John Rawls’s theory of justice is based on which of the following?",
+              "options": [
+                "cognitive structures",
+                "moral duty",
+                "social contract theory",
+                "survival of the fittest"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "eb7a573af51d",
+              "question": "The “veil of ignorance” ensures which of the following?",
+              "options": [
+                "mass delusion",
+                "objectivity",
+                "self-reliance",
+                "Enlightenment reason"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "de8b726d4914",
+              "question": "What challenges does Rawlsian justice theory present when it comes to the redistribution of goods and services in society?",
+              "answer": "Rawls’s theory has been called radical because it redistributes goods and services without regard for extenuating circumstances or historical context. It also has been accused of stifling enterprise, innovation, and investment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ef4e4980550",
+      "title": "Defining and Prioritizing Stakeholders",
+      "sections": [
+        {
+          "id": "m66950",
+          "title": "Adopting a Stakeholder Orientation",
+          "objectives": [
+            "Identify key types of business-stakeholder relationships",
+            "Explain why laws do not dictate every ethical responsibility a company may owe key stakeholders",
+            "Discuss why stakeholders’ welfare must be at the heart of ethical business decisions"
+          ],
+          "summary": "An organization has duties and responsibilities with regard to each stakeholder; however, the implicit social contract between business and society means that meeting legal requirements might support only minimal ethical standards. Society on the whole and in the long run requires that business consider a broader range of duties in its relationships with key stakeholders.",
+          "concepts": [
+            {
+              "id": "51436225a4e2",
+              "term": "amenities",
+              "definition": "resources made available to employees in addition to wages, salary, and other standard benefits"
+            },
+            {
+              "id": "f1366dfc2e0b",
+              "term": "ethical maximum",
+              "definition": "the strongest action a company can choose to behave ethically in a given situation"
+            },
+            {
+              "id": "fd7492fd10ba",
+              "term": "ethical minimum",
+              "definition": "the least a company might do to claim it holds an ethically positive position"
+            },
+            {
+              "id": "7182a00cd899",
+              "term": "social responsibility of business",
+              "definition": "the view that stakeholders are not the means to the end (profit) but are ends in and of themselves as human beings"
+            }
+          ],
+          "checks": [
+            {
+              "id": "0780cfac86bc",
+              "question": "Maintaining trust between stakeholders and organizations is ________.",
+              "options": [
+                "the stakeholder’s responsibility",
+                "an ethical minimum",
+                "an ethical maximum",
+                "a social contract"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "402db42d3808",
+              "question": "True or false? Companies are required to provide amenities to their employees to fulfill the social contract between management and employees as stakeholders.",
+              "answer": "False. Amenities are additional resources made available to employees above and beyond wages, salary, or other standard benefits or obligations."
+            },
+            {
+              "id": "d65e9cb3f64f",
+              "question": "Choose your favorite brand. List at least five of its key stakeholder groups.",
+              "answer": "Regardless of the company or brand selected, responses should include some of the following: customers, clients, employees, shareholders, communities, government, media, and possibly the environment and other abstract concepts that represent resources or concerns of many people."
+            }
+          ]
+        },
+        {
+          "id": "m66951",
+          "title": "Weighing Stakeholder Claims",
+          "objectives": [
+            "Explain why stakeholders’ claims vary in importance",
+            "Categorize stakeholders to better understand their claims"
+          ],
+          "summary": "There are three approaches to stakeholder theory: the descriptive approach, the instrumental approach, and the normative approach. The normative approach takes the most comprehensive view of the organization and its stakeholders and is the fundamental basis of stakeholder theory. Organizations can analyze stakeholder claims by classifying them on the basis of their intensity and impact on the firm, as well as on the basis of their relationship to the firm. Such classifications may include enabling stakeholders, normative stakeholders, functional stakeholders, and diffused stakeholders. Using the lens of the four “publics” (the nonpublic, the latent, the aware, and the active), we can also understand a stakeholder claim on the basis of the public’s degree of awareness of a problem and ability to do something about it.",
+          "concepts": [
+            {
+              "id": "136fdae74570",
+              "term": "descriptive approach",
+              "definition": "a theory that views the company as composed of various stakeholders, each with its own interests"
+            },
+            {
+              "id": "82246f0325d7",
+              "term": "diffused stakeholder",
+              "definition": "a stakeholder with an interest in a company’s decisions and whose impacts on a firm can be large even if the relationship is generally weaker than other types"
+            },
+            {
+              "id": "cd4e65ccd769",
+              "term": "enabling stakeholder",
+              "definition": "a stakeholder who permits an organization to function within the economic and legal system"
+            },
+            {
+              "id": "e61f4623aef1",
+              "term": "functional stakeholder",
+              "definition": "a stakeholder whose relationships influence or govern an organization’s inputs and outputs"
+            },
+            {
+              "id": "0b7e72e90267",
+              "term": "instrumental approach",
+              "definition": "a theory proposing that good management of stakeholders is important because it can help the bottom line"
+            },
+            {
+              "id": "034f1d78ef2f",
+              "term": "normative approach",
+              "definition": "a theory that considers stakeholders as ends unto themselves rather than means to achieve a better bottom line"
+            },
+            {
+              "id": "a66b1d26b7d4",
+              "term": "normative stakeholder",
+              "definition": "a stakeholder in the organization’s industry who influences its norms or informal rules"
+            },
+            {
+              "id": "3937183e8760",
+              "term": "stakeholder claim",
+              "definition": "a particular stakeholder’s interest in a business decision"
+            }
+          ],
+          "checks": [
+            {
+              "id": "89f299283a17",
+              "question": "A shareholder is a stakeholder who ________.",
+              "options": [
+                "holds stock for investment",
+                "has a general interest in the fate of all publicly traded companies",
+                "focuses on the means by which firms get their products to market",
+                "always purchases the product or service of a particular company"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "8022cf43f1e2",
+              "question": "A stakeholder claim ________.",
+              "options": [
+                "is usually a complaint",
+                "is always financial",
+                "is any matter of concern for the corporation or company",
+                "is the same as a lawsuit"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "4e0a16e29729",
+              "question": "Explain how the normative approach to stakeholder theory informs the instrumental aspect and the descriptive approach.",
+              "answer": "The normative approach is the fundamental basis of stakeholder theory and argues that stakeholders are ends unto themselves rather than means to an end. Thus, they have inherent value and cannot be looked at merely as instruments or as functional parts in an economic engine intended solely to generate profit for stockowners. That said, the instrumental and descriptive approaches also have their role in helping us to understand stakeholders and are mutually supportive of the normative approach."
+            }
+          ]
+        },
+        {
+          "id": "m66952",
+          "title": "Ethical Decision-Making and Prioritizing Stakeholders",
+          "objectives": [
+            "Identify the factors that affect stakeholder prioritization",
+            "Explain why priorities will vary based upon the interest and power of the stakeholder",
+            "Describe how to prioritize stakeholder claims, particularly when they conflict"
+          ],
+          "summary": "Business leaders prioritize those stakeholders who have immediate needs or high urgency or great significance to the organization, and the identity of these groups may shift over time. Stakeholders can also be prioritized on the basis of their relationship to the organization using a matrix of their power and interest. Steps in the MITRE stakeholder management process are to establish trust, identify stakeholders, gather and analyze appropriate data, present information to management, and let stakeholders know they matter. Because customers are often considered high-priority stakeholders, it can be essential for corporations and nonprofit organizations to manage any expectations that customers (or donors) may have.",
+          "concepts": [
+            {
+              "id": "beade27658a8",
+              "term": "exigency",
+              "definition": "the level of urgency of a stakeholder claim"
+            },
+            {
+              "id": "0e7e59863b4d",
+              "term": "stakeholder management",
+              "definition": "the process of accurately assessing stakeholder claims so an organization can manage them effectively"
+            },
+            {
+              "id": "9f9de5e174dc",
+              "term": "stakeholder prioritization",
+              "definition": "the process of deciding which stakeholders to focus on and in what sequence"
+            }
+          ],
+          "checks": [
+            {
+              "id": "217d899b7012",
+              "question": "What is the most important quadrant in the influence/interest matrix, and why?",
+              "answer": "The high-power, high-interest quadrant is most important because it represents stakeholders who both are highly interested in their relationship with the firm and have a high level of power or influence in the relationship."
+            },
+            {
+              "id": "da943e774b86",
+              "question": "In correct order, the stakeholder management steps adapted from the approach of the MITRE consulting firm are to ________.",
+              "options": [
+                "build trust, identify stakeholders, prioritize claims, visualize changes, and perform triage",
+                "build trust, identify stakeholders, gather and analyze data, present results, make changes, and prepare a communication strategy",
+                "build trust, identify stakeholders, gather and analyze data, present findings to management, and communicate key messages to stakeholders conveying the company’s appreciation of them",
+                "identify stakeholders, gather and analyze data, make changes, and present results"
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m66953",
+          "title": "Corporate Social Responsibility (CSR)",
+          "objectives": [
+            "Define corporate social responsibility and the triple bottom line approach",
+            "Compare the sincere application of CSR and its use as merely a public relations tool",
+            "Explain why CSR ultimately benefits both companies and their stakeholders"
+          ],
+          "summary": "Most organizations must practice genuine corporate social responsibility to be successful in the modern marketplace. The triple bottom line places people and the planet on equal standing with profit in the mission of an organization. The genuine practice of CSR, unlike greenwashing, requires a commitment to an additional stakeholder, the planet, whose continued healthy existence is essential for any organization to operate.",
+          "concepts": [
+            {
+              "id": "6f783c367120",
+              "term": "greenwashing",
+              "definition": "carrying out superficial CSR efforts that merely cover up systemic ethics problems for the sake of public relations"
+            },
+            {
+              "id": "5cd7e6a5d7f6",
+              "term": "triple bottom line (TBL)",
+              "definition": "a measure that accounts for an organization’s results in terms of its effects on people, planet, and profits"
+            }
+          ],
+          "checks": [
+            {
+              "id": "3a1d9638634c",
+              "question": "Name the three components of the triple bottom line.",
+              "answer": "The three components are people, profit, and planet."
+            },
+            {
+              "id": "33d0a39cd1b2",
+              "question": "What does the California Transparency in Supply Chains Act require of businesses that operate in California?",
+              "answer": "The California Act requires businesses that operate in California to describe for consumers all components and activities of their supply chains."
+            },
+            {
+              "id": "d1944ccce48b",
+              "question": "The Dow Jones Sustainability Indices provides information for ________.",
+              "options": [
+                "investors who seek quick profit",
+                "investors who seek long-term returns",
+                "investors who value CSR in companies",
+                "marketing promotions of each of its members"
+              ],
+              "correctIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2613511f034e",
+      "title": "Three Special Stakeholders: Society, the Environment, and Government",
+      "sections": [
+        {
+          "id": "m66954",
+          "title": "Corporate Law and Corporate Responsibility",
+          "objectives": [
+            "Explain how investors and owners benefit from doing business as a corporate entity",
+            "Define the concept of shareholder primacy",
+            "Discuss the conflict between shareholder primacy and corporate social responsibility"
+          ],
+          "summary": "While some argue that corporations have a primary duty to maximize profits for the benefit of shareholders, others assert that businesses have a duty to the society in which they operate, a duty that serves as the basis of the CSR philosophy. Many court cases have addressed the issue, but it has not been conclusively resolved.",
+          "concepts": [
+            {
+              "id": "d5c909a76d84",
+              "term": "business judgment rule",
+              "definition": "the principle that officers, directors, and managers of a corporation are not liable for losses incurred when the evidence demonstrates that decisions were reasonable and made in good faith"
+            },
+            {
+              "id": "c3a633816adc",
+              "term": "fiduciary duty",
+              "definition": "a very high level of legal responsibility owed by those who manage someone else’s money, which includes the duties of care and loyalty"
+            },
+            {
+              "id": "25a45ebcb7ed",
+              "term": "limited liability",
+              "definition": "a business owner’s protection against loss of personal assets, granted with corporate status"
+            },
+            {
+              "id": "4a02089551fb",
+              "term": "moral minimum",
+              "definition": "the minimal actions or practices a business must undertake to satisfy the base threshold for acting ethically"
+            },
+            {
+              "id": "7def55125694",
+              "term": "quid pro quo",
+              "definition": "the tradeoff someone makes in return for getting something of value; from the Latin meaning this for that"
+            },
+            {
+              "id": "749f68a3e0a8",
+              "term": "shareholder primacy",
+              "definition": "a company’s duty to maximize profits for stockholders"
+            }
+          ],
+          "checks": [
+            {
+              "id": "ed88f04efde0",
+              "question": "True or false? Corporations that embrace CSR policies consistently produce a lower rate of return on investment for shareholders.",
+              "answer": "False. Social responsibility does not mean lower profitability, as the returns on social index funds have shown."
+            },
+            {
+              "id": "3ca705c55828",
+              "question": "True or false? Milton Friedman’s economic philosophy advocates increased government regulation to ensure that corporations are socially responsible.",
+              "answer": "False. Milton Friedman argued that shareholders should be able decide for themselves what social initiatives to donate to or to take part in, rather than having a business executive or government decide for them."
+            },
+            {
+              "id": "1a7fa092fdfa",
+              "question": "Which of the following is not true?",
+              "options": [
+                "Shareholder primacy is the clear legal precedent in the United States.",
+                "Maximizing shareholder profits is a legitimate goal of management.",
+                "Dividends are paid out of corporate profits.",
+                "Companies that pursue CSR policies can also be profitable."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "9ac7000a1928",
+              "question": "Industries like to be in control of their own destiny and as a result prefer self-regulation to laws imposed by governments. Self-regulation is often ________.",
+              "options": [
+                "based on external codes of conduct",
+                "enforced by the courts",
+                "in conflict with common law",
+                "less costly for firms than government regulation"
+              ],
+              "correctIndex": 3
+            }
+          ]
+        },
+        {
+          "id": "m66955",
+          "title": "Sustainability: Business and the Environment",
+          "objectives": [
+            "Explain the concept of earth jurisprudence",
+            "Evaluate the claim that sustainability benefits both business and the environment",
+            "Identify and describe initiatives that attempt to regulate pollution or encourage businesses to adopt clean energy sources"
+          ],
+          "summary": "Adopting sustainability as a strategy means protecting the environment. Society has an interest in the long-term survival, indeed the flourishing, of ecological habitats and natural resources, and we ask and expect companies to respect this societal goal in their business activities.",
+          "concepts": [
+            {
+              "id": "d69baf2683f1",
+              "term": "cap and trade",
+              "definition": "a system that limits greenhouse gas emissions by companies while allowing them to buy and sell pollution allowances"
+            },
+            {
+              "id": "38cc3d8dfb51",
+              "term": "carbon footprint",
+              "definition": "the amount of carbon dioxide and other carbon compounds released by the consumption of fossil fuels"
+            },
+            {
+              "id": "504adf10c8ba",
+              "term": "carbon tax",
+              "definition": "a pay-to-pollute system in which those who discharge carbon into the air pay a fee or tax"
+            },
+            {
+              "id": "0955360de52b",
+              "term": "corporate personhood",
+              "definition": "the legal doctrine holding that a corporation, separate and apart from the people who are its owners and managers, has some of the same legal rights and responsibilities enjoyed by natural persons"
+            },
+            {
+              "id": "43029a964b51",
+              "term": "sustainability",
+              "definition": "a long-term approach to the interaction between business activity and societal impact on the environment and other stakeholders"
+            },
+            {
+              "id": "67b45c94e920",
+              "term": "tragedy of the commons",
+              "definition": "an economy theory highlighting the human tendency to use as much of a free natural resource as wanted without regard for others’ needs or for long-term environmental effects or issues"
+            }
+          ],
+          "checks": [
+            {
+              "id": "40f2d8473323",
+              "question": "What is earth jurisprudence?",
+              "answer": "Earth jurisprudence is an interpretation of law and governance based on the belief that society will be sustainable only if we recognize the legal rights of Earth as if it were a person."
+            },
+            {
+              "id": "941fbf1dbebe",
+              "question": "Which of the following best describes the tragedy of the commons?",
+              "options": [
+                "People are always willing to sacrifice for the good of society.",
+                "People are likely to use all the natural resources they want without regard to others.",
+                "The common good of the people is a popular corporate goal.",
+                "Tragedies occur when there is too much government regulation."
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "97276a8b8720",
+              "question": "ISOs are sustainability standards for businesses ________.",
+              "options": [
+                "promulgated by the state government",
+                "promulgated by the federal government",
+                "promulgated by the World Trade Organization",
+                "none of the above"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "ae2635362aeb",
+              "question": "Which of the following is a potentially effective way to reduce global warming?",
+              "options": [
+                "build more coal-burning power plants",
+                "build more diesel-burning cars",
+                "implement a carbon tax",
+                "implement tax-free gasoline"
+              ],
+              "correctIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "m66956",
+          "title": "Government and the Private Sector",
+          "objectives": [
+            "Identify three public health issues that might warrant government regulation",
+            "Explain what is meant by “revolving door” in a political context",
+            "Compare constitutional arguments for and against government regulation of industry"
+          ],
+          "summary": "One challenge in a free enterprise system is balancing the need for government regulation and private-sector corporate managers’ need for independence in running their businesses. The Sarbanes-Oxley Act tries to strike this balance by mandating transparency in corporate governance. This debate also includes the question whether businesses operating in the private sector ought to do public good on their own, regardless of whether the government mandates it. For example, many companies make a commitment to keep the environment clean, and to do so by going above and beyond what the law requires.",
+          "concepts": [
+            {
+              "id": "92eddf4a524d",
+              "term": "Citizens United",
+              "definition": "a 2010 Supreme Court ruling in favor of unlimited spending by individuals and corporations on political campaigns"
+            },
+            {
+              "id": "0bc44b8a9b38",
+              "term": "Commerce Clause",
+              "definition": "an enumerated power listed in the Constitution giving the federal government the right to regulate commerce between states"
+            },
+            {
+              "id": "a1a9d373e472",
+              "term": "Sarbanes-Oxley",
+              "definition": "legislation passed in 2002 that mandates reporting transparency by businesses in areas ranging from finance to accounting to supply chain activities"
+            },
+            {
+              "id": "9f208a470a9f",
+              "term": "states’ rights",
+              "definition": "a view that states should have more governing authority than the federal government, based on the Tenth Amendment, which reserves to the states any right not specifically delegated to the federal government"
+            }
+          ],
+          "checks": [
+            {
+              "id": "b2f4fc7384b7",
+              "question": "True or false? The law prohibits all executives from serving in senior government posts and then leaving to go back to work for the same company in the private sector.",
+              "answer": "False. Legal restrictions exist to limit the revolving door effect, but most relate only to direct government contracting and/or lobbying."
+            },
+            {
+              "id": "395e7d6ee538",
+              "question": "Which of the following is true?",
+              "options": [
+                "Very few business executives have ever left private jobs to go into government service.",
+                "Most government regulatory agencies are funded by donations.",
+                "Numerous executives have left Goldman Sachs to go to work for the government.",
+                "Few people leave government service to go into the private sector."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "51a0fa4bed15",
+              "question": "Which of the following constitutional provisions gives regulatory power to the federal government?",
+              "options": [
+                "First Amendment",
+                "Tenth Amendment",
+                "Commerce Clause",
+                "Supremacy Clause"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "1ab61c038187",
+              "question": "The Citizens United case ________.",
+              "options": [
+                "upheld existing law limiting spending on behalf of political candidates",
+                "overturned existing law",
+                "sent the case back to the lower court to be re-tried",
+                "created more restrictive limits on political spending"
+              ],
+              "correctIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43b47899bb64",
+      "title": "The Impact of Culture and Time on Business Ethics",
+      "sections": [
+        {
+          "id": "m66957",
+          "title": "The Relationship between Business Ethics and Culture",
+          "objectives": [
+            "Describe the processes of acculturation and enculturation",
+            "Explain the interaction of business and culture from an ethical perspective",
+            "Analyze how consumerism and the global marketplace might challenge the belief system of an organization"
+          ],
+          "summary": "Culture has a tremendous influence on ethics and its application in a business setting. In fact, we can argue that culture and ethics cannot be separated, because ethical norms have been established over time by and make sense to people who share the same background, language, and customs. For its part, business operates within at least two cultures: its organizational culture and the wider culture in which it was founded. When a business attempts to establish itself in a new environment, a third culture comes into play. With increasingly diverse domestic and global markets and the spread of consumerism, companies must consider the ethical implications of outsourcing production and resist the temptation to look the other way when their values are challenged by the reality of overseas supply or distribution chains.",
+          "concepts": [
+            {
+              "id": "c5c0b97b59f6",
+              "term": "acculturation",
+              "definition": "the cultural transmission and socialization process that stems from cultural exchange"
+            },
+            {
+              "id": "ee5573faa942",
+              "term": "consumerism",
+              "definition": "a lifestyle characterized by the acquisition of goods and services"
+            },
+            {
+              "id": "e0e2d45cb9bc",
+              "term": "enculturation",
+              "definition": "the process by which humans learn the rules, customs, skills, and values to participate in a society"
+            }
+          ],
+          "checks": [
+            {
+              "id": "fc0f883b6460",
+              "question": "The fact that a McDonald’s in Indonesia might provide sambal chili sauce to its customers rather than ketchup is as an example of ________.",
+              "options": [
+                "acculturation",
+                "consumerism",
+                "enculturation",
+                "globalization"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "07cd85955a8d",
+              "question": "What is the major difference between enculturation and acculturation?",
+              "answer": "Enculturation is the process by which humans learn the characteristics, values, and rules to participate in a society more generally, whereas acculturation is the introduction of the values, worldview, philosophy, or practice of one culture into another."
+            },
+            {
+              "id": "83bc20eef7ce",
+              "question": "How might consumerism be at odds with the growing concern for business ethics?",
+              "answer": "As an extreme preoccupation with buying and owning, consumerism runs counter to the new sensitivity to ethics and human flourishing in business, because it defines people not by their humanity but by their purchasing power."
+            },
+            {
+              "id": "eaf15e4bd4b7",
+              "question": "True or False? Globalization is evidence that business is culturally neutral.",
+              "answer": "False. Cultures often adapt to business rather than the other way around. As an example, U.S.-style jeans and baseball caps can now be found globally."
+            }
+          ]
+        },
+        {
+          "id": "m66958",
+          "title": "Business Ethics over Time",
+          "objectives": [
+            "Describe the ways ethical standards change over time",
+            "Identify major shifts in technology and ethical thinking over the last five hundred years",
+            "Explain the impact of government and self-imposed regulation on ethical standards and practices in the United States"
+          ],
+          "summary": "As a function of culture, ethics is not static but changes in each new era. Technology is a driving force in ethical shifts, as we can see in tracing changes from the age of mercantilism to the Industrial Revolution to the postindustrial era and the Information Age. Some of the most successful recent efforts to advance ethical practices have come from influences outside industry, including government regulation and consumer pressure.",
+          "concepts": [
+            {
+              "id": "a088802172b5",
+              "term": "mercantilism",
+              "definition": "the economic theory that global wealth is static and prosperity comes from the accumulation of wealth through extraction of resources or trade"
+            }
+          ],
+          "checks": [
+            {
+              "id": "a1944d551259",
+              "question": "Protecting owners’ interests was a common feature of ________.",
+              "options": [
+                "the Industrial Revolution",
+                "the Information Age",
+                "the Dodd-Frank Act",
+                "muckraking"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "14992e1e8289",
+              "question": "True or false? All ethical standards are relative and should be treated as such.",
+              "answer": "False. Certain core ethics exist throughout cultures and time, although they may manifest in different ways."
+            },
+            {
+              "id": "b71089586bc1",
+              "question": "True or false? The United Nations Global Compact is a set of standards that is binding worldwide.",
+              "answer": "False. The UN Global Compact is a voluntary set of standards; it is not legally binding on countries or corporations."
+            },
+            {
+              "id": "91052d5e9d97",
+              "question": "What did the decision in Shlensky v. Wrigley (1968) establish in ethical terms? How does it compare to the decision in Dodge v. Ford Motor Company (1919)?",
+              "answer": "Shlensky v. Wrigley gave boards of directors and management more latitude in determining how to balance the interests of stakeholders. This was in contrast to Dodge v. Ford Motor Company, which validated the rule of shareholder primacy."
+            }
+          ]
+        },
+        {
+          "id": "m66959",
+          "title": "The Influence of Geography and Religion",
+          "objectives": [
+            "Describe the impact of geography on global relationships and business ethics",
+            "Explain how religion informs ethical business practice around the world"
+          ],
+          "summary": "Business is primarily about relationships—with employees, business partners, and customers and clients. Ethical standards and practices governing these relationships depend on the environment they exist in, an environment that, in turn, depends on additional factors such as geography and religion. Religion’s role in business is less certain today; we are perhaps more likely to see a universal, secular code of ethics develop than to see religion serve as common ground for different cultures to come together.",
+          "concepts": [
+            {
+              "id": "a3cacb75505c",
+              "term": "localization",
+              "definition": "the process of adapting a product for non-native environments and languages, especially in other nations and cultures"
+            }
+          ],
+          "checks": [
+            {
+              "id": "20de1a67cc47",
+              "question": "Values of Protestant Christianity were often used to justify ________.",
+              "options": [
+                "mercantilism",
+                "Standard Oil’s overseas investments",
+                "business success during the Industrial Revolution",
+                "secular humanism"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "82ae0e474dc6",
+              "question": "Define localization and name at least three items that might be included as part of a localization effort.",
+              "answer": "Localization is the process of adapting a product for use or sale in other nations and cultures. This might include language translation, adapting content to the tastes and consumption habits of the local market, and converting measurements."
+            },
+            {
+              "id": "f634a73d94d8",
+              "question": "How would you reconcile cultural differences between so-called contact and noncontact cultures in the context of business negotiations?",
+              "answer": "This can be a matter of managing expectations. Managers must do the work required for any business deal but deliver it in a way that is culturally sensitive, even if that means negotiating details like project deadlines and the conduct of meetings and agreeing to have different expectations of those in a different cultural context."
+            }
+          ]
+        },
+        {
+          "id": "m66960",
+          "title": "Are the Values Central to Business Ethics Universal?",
+          "objectives": [
+            "Explain the difference between relative and absolute ethical values",
+            "Discuss the degree to which compliance is linked with organizational responsibility and personal values",
+            "Identify the criteria for a system of normative business ethics",
+            "Evaluate the humanistic business model"
+          ],
+          "excerpt": "At the individual level, when corruption takes place, it is a matter of conscience. Corruption can be defeated only by individuals acting in accordance with their conscience and being supported by systems and corporate culture that encourage such action. Transparency, whistleblower programs, ethics training, and modeling of appropriate behavior by upper management can create the conditions for employees to act ethically, but conscience is a personal phenomenon. So, although the work of national, regional, and international organizations can limit corruption through enforcement and the prosecution of cases (as was the case with the revelation of the so-called Panama Papers), corruption will not be reduced in any significant way unless efforts have been made to form individual conscience and teach practical ways to act on it.",
+          "concepts": [
+            {
+              "id": "79c3330f5b8d",
+              "term": "humanistic business model",
+              "definition": "a business model for balancing profitability and responsibility fairly, especially with regard to stakeholders"
+            },
+            {
+              "id": "f39d925c1f07",
+              "term": "moral agency",
+              "definition": "the self-awareness, freedom, and ability to make choices based on one’s perception of right and wrong"
+            },
+            {
+              "id": "a4c679e08112",
+              "term": "universal values",
+              "definition": "ethical principles that apply everywhere despite differences in time, geography, and culture"
+            }
+          ],
+          "checks": [
+            {
+              "id": "74fd7cb00299",
+              "question": "Businesses today are concerned with balancing profitability with responsibility. Therefore, they should ________.",
+              "options": [
+                "pay attention to culture",
+                "go beyond compliance",
+                "hire moral people",
+                "hire outside consultants to monitor their supply chain."
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "2cc8b1e2473c",
+              "question": "What are the levels upon which business ethics exists?",
+              "options": [
+                "compliance and governance",
+                "federal, state, and local",
+                "normative and descriptive",
+                "individual, organizational, and societal"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "2abcaf512978",
+              "question": "Why is conscience the locus or center of ethical behavior in business?",
+              "answer": "Conscience is the locus of ethical behavior in business because individuals acting in free association make up the business or organization. They are motivated by their inner voice to act responsibly toward each other and their stakeholders—or not."
+            },
+            {
+              "id": "f13b8efd78bc",
+              "question": "Describe the challenge of identifying a universal set of ethics.",
+              "answer": "Although many agree on the importance of goals like acting with honesty and fairness and treating people as ends rather than means, their implementation is extremely complex, because people have different understandings of what is honest, fair, or an end in itself. The result may be a series of diverse rules rather than one set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c585162189a9",
+      "title": "What Employers Owe Employees",
+      "sections": [
+        {
+          "id": "m66962",
+          "title": "The Workplace Environment and Working Conditions",
+          "objectives": [
+            "Identify specific ethical duties managers owe employees",
+            "Describe the provisions of the Occupational Safety and Health Act",
+            "Describe how employees’ expectations of work have changed"
+          ],
+          "summary": "A company and its managers need to provide a workplace at which employees want to work, free of safety hazards and all types of harassment. Perks and benefits also make the company an attractive place to work. Yet another factor is managers who make employees feel valued and respected. A company can use all these tools to attract and retain top talent, helping to reach the goals of having a well-run company with a satisfied workforce. Philosophers Aristotle and Immanuel Kant said taking ethical action is the right thing to do. The decision to create an environment in which employees want to come to work each day is, in large part, an ethical choice, because it creates a healthy environment for all to encounter. However, the bonus comes when a satisfied workforce fosters increased quality and productivity, which leads to appreciative customers or clients and increased profitability. There is a financial payoff in that a well-treated workforce is also a productive one.",
+          "concepts": [
+            {
+              "id": "a27fd6bbea34",
+              "term": "EEOC",
+              "definition": "the Equal Employment Opportunity Commission, created by the U.S. Civil Rights Act of 1964 and which attempts to eliminate discrimination in the workplace based on race, gender, or creed"
+            },
+            {
+              "id": "7fde3b94d739",
+              "term": "OSHA",
+              "definition": "the Occupational Safety and Health Act, which governs workplace safety, and the Occupational Safety and Health Administration, which administers the act at the federal level"
+            }
+          ],
+          "checks": [
+            {
+              "id": "f0fa6d9e4cd4",
+              "question": "How often should managers in a workplace anticipate an inspection from the Occupational Safety and Health Administration?",
+              "options": [
+                "every day",
+                "once a month",
+                "upon request or complaint",
+                "never"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "eb51f3d7afad",
+              "question": "What are examples of benefits or perks that women usually value more than men?",
+              "answer": "Surveys show that women value benefits related to childcare and health care more highly than do men, although the benefit mix any employee values most is an individual one."
+            }
+          ]
+        },
+        {
+          "id": "m66963",
+          "title": "What Constitutes a Fair Wage?",
+          "objectives": [
+            "Explain why compensation is a controversial issue in the United States",
+            "Discuss statistics about the gender pay gap",
+            "Identify possible ways to achieve equal pay for equal work",
+            "Discuss the ethics of some innovative compensation methods"
+          ],
+          "summary": "The concept of paying people fairly can become complicated. It includes trying to allocate and compensate workers in the most effective manner for the company, but it takes judgement, wisdom, and a moral imperative to do it fairly. Managers must balance issues of compensation equity, employee morale, motivation, and profits—all of which may have legal, ethical, and business elements. The issue of a fair wage is particularly salient for those earning the minimum wage, which, in real terms, has declined by 23 percent since 1960, and for women, who continue to experience a significant pay gap as compared with their male counterparts.",
+          "concepts": [
+            {
+              "id": "883b481d2c09",
+              "term": "comparable worth",
+              "definition": "the idea that pay should be based upon a job holder’s worth to the organization rather than on salary history"
+            }
+          ],
+          "checks": [
+            {
+              "id": "f4a176b63493",
+              "question": "According to data presented in the chapter, about how much do women earn in comparison with men doing the same job?",
+              "options": [
+                "a lot less (about 40%–50%)",
+                "somewhat less (about 70%–80%)",
+                "almost the same (95%)",
+                "about the same (100%)"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "cdaddf161206",
+              "question": "True or false? Minimum wages are established by federal law only.",
+              "answer": "False. Minimum wage can be set by city (municipal), state, or federal governments."
+            },
+            {
+              "id": "61d748f4739d",
+              "question": "True or false? Minimum wages have at least kept pace with the cost of living, because of the automatic cost-of-living adjustment clause in the law.",
+              "answer": "False. Minimum wages have not kept up with inflation; in fact, they have fallen far behind."
+            },
+            {
+              "id": "3450ded12afe",
+              "question": "Why have some states raised minimum wages above the federal minimum?",
+              "answer": "Cost of living variations and concern about a shrinking middle class are possible motives for a state to enact its own above-federal minimum wage."
+            }
+          ]
+        },
+        {
+          "id": "m66964",
+          "title": "An Organized Workforce",
+          "objectives": [
+            "Discuss trends in U.S. labor union membership",
+            "Define codetermination",
+            "Compare labor union membership in the United States with that in other nations",
+            "Explain the relationship between labor productivity gains and the pay ratio in the United States"
+          ],
+          "summary": "Employees seek fair treatment in the workplace and sometimes gain a negotiating advantage with management by choosing to be represented by a labor union. Union membership in the United States has fallen in recent years as federal and state law have expanded to include worker protections unions fought for, and as the nation has shifted from a manufacturing to a service economy. Public-sector employee groups such as teachers, professors, first responders, and nurses are unionized in some cities and states. U.S. workers have contributed to a long rise in productivity over the last forty years but have not generally shared in wage gains.",
+          "concepts": [
+            {
+              "id": "a8384f7245ce",
+              "term": "closed shop",
+              "definition": "a union environment that requires new hires to be automatically enrolled in the labor union and union dues to be automatically deducted from their pay"
+            },
+            {
+              "id": "fba3c2d6ebba",
+              "term": "codetermination",
+              "definition": "a concept popular in Europe that gives workers the right to participate on the board of directors of their company"
+            },
+            {
+              "id": "eb8120c19168",
+              "term": "collective bargaining",
+              "definition": "union negotiations with an employer on behalf of employees"
+            },
+            {
+              "id": "9ab9d4a5db82",
+              "term": "pay ratio",
+              "definition": "the number of times greater the average executive’s salary is than the average worker’s"
+            },
+            {
+              "id": "3bbc30f6f6b1",
+              "term": "right-to-work law",
+              "definition": "a state law that says a worker cannot be forced to join a union"
+            }
+          ],
+          "checks": [
+            {
+              "id": "6422dde25110",
+              "question": "In the United States, CEO pay is on average ________ times as high as the pay of the average worker in the same company.",
+              "options": [
+                "30",
+                "50",
+                "100",
+                "300"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "44a111e296c9",
+              "question": "True or false: The right to work without joining a union is controlled by federal law.",
+              "answer": "False. Right-to-work laws are state laws."
+            },
+            {
+              "id": "05c9684d4ceb",
+              "question": "Why is union membership at an all-time low?",
+              "answer": "Union membership is low due to two primary reasons: the United States has switched from a manufacturing economy to a service economy, and the law now affords workers many of the protections they once got only through a collective bargaining agreement."
+            },
+            {
+              "id": "3fd29f85c7ca",
+              "question": "How does executive pay in the United States compare to that in other countries?",
+              "answer": "Most studies indicate that U.S. executives are paid much more highly than executives in other countries, including those that are very competitive with the United States. The pay ratio is approximately three hundred in the United States as compared with twenty-two in the United Kingdom and twelve in Germany."
+            }
+          ]
+        },
+        {
+          "id": "m66965",
+          "title": "Privacy in the Workplace",
+          "objectives": [
+            "Explain what constitutes a reasonable right to privacy on the job",
+            "Identify management’s responsibilities when monitoring employee behavior at work"
+          ],
+          "excerpt": "In general, it is legal for a company to monitor the use of its own property, including but not limited to computers, laptops, and cell phones. According to the ECPA, an employer-provided computer system is the property of the employer, and when the employer provides employees with a laptop they can take home, it likely violates no laws when it monitors everything employees do with that computer, whether business-related or personal. The same is true of an employer-provided cell phone or tablet, and always true when an employer gives employees notice of a written policy regarding electronic monitoring of equipment supplied by the company. Generally, the same is not true of equipment owned by the employee, such as a personal cell phone.",
+          "concepts": [
+            {
+              "id": "de66cb12c0cb",
+              "term": "business purpose exception",
+              "definition": "an exception to the Electronic Communications Privacy Act of 1986 that permits employers to monitor all oral and electronic communications, assuming they can show a legitimate business purpose for doing so"
+            },
+            {
+              "id": "bd055c7a600a",
+              "term": "consent exception",
+              "definition": "an exception to the Electronic Communications Privacy Act of 1986 that allows employers to monitor employee communications provided employees have given their consent"
+            },
+            {
+              "id": "780a8d995a40",
+              "term": "employment at will",
+              "definition": "a legal philosophy that holds that either the employee or the employer may dissolve the employment arrangement at will (i.e., without cause and at any time unless an employment contract is in effect that stipulates differently)"
+            }
+          ],
+          "checks": [
+            {
+              "id": "8fe97e39be11",
+              "question": "True or false? Advance permission from employees is required before they can be electronically monitored under federal law.",
+              "answer": "False. If an employer is monitoring any device owned by the company, such as a telephone or computer, no advance notice is required."
+            },
+            {
+              "id": "bd96124067fb",
+              "question": "Why would a company want to monitor Internet use at work?",
+              "answer": "There are at least two reasons a company might want to monitor Internet use at work: productivity and electronic security. Managers do not want employees wasting time or exposing the company to breaches of data security, identity theft, or the legal ramifications of inappropriate or offensive behavior."
+            },
+            {
+              "id": "5080083d30f1",
+              "question": "What are the two major exceptions to the Electronic Communications Privacy Act that weaken its protections of employee privacy rights?",
+              "answer": "The two exceptions to the ECPA that weaken its protection are the business purpose exception, which allows monitoring if an employer can demonstrate a legitimate business purpose for doing so, and the consent exception, which allows employers to monitor employee communications provided employees have given their consent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d6baac01a7e",
+      "title": "What Employees Owe Employers",
+      "sections": [
+        {
+          "id": "m66966",
+          "title": "Loyalty to the Company",
+          "objectives": [
+            "Define employees’ responsibilities to the company for which they work",
+            "Describe a non-compete agreement",
+            "Explain how confidentiality applies to trade secrets, intellectual property, and customer data"
+          ],
+          "summary": "Although employees’ and employers’ concepts of loyalty have changed, it is reasonable to expect workers to have a basic sense of responsibility to their company and willingness to protect a variety of important assets such as intellectual property and trade secrets. Current employees should not compete with their employer in a way that would violate conflict-of-interest rules, and former employees should not solicit previous customers or employees upon leaving employment.",
+          "concepts": [
+            {
+              "id": "24005d09c627",
+              "term": "duty of confidentiality",
+              "definition": "a common-law rule giving an employee responsibility to protect the secrecy of the employer’s proprietary information, such as trade secrets, material covered by patents and copyrights, employee records and salary information, and customer data"
+            },
+            {
+              "id": "e6241fda3da4",
+              "term": "duty of loyalty",
+              "definition": "a common-law rule that requires an employee to refrain from acting in a manner contrary to the employer’s interest"
+            },
+            {
+              "id": "6e15fdcb4bdd",
+              "term": "intellectual property",
+              "definition": "the manifestation of original ideas, protected by legal means such as patent, copyright, or trademark"
+            },
+            {
+              "id": "d627bb8139a1",
+              "term": "non-compete agreement",
+              "definition": "a contract clause ensuring that employees will not compete with the company during or after employment there"
+            },
+            {
+              "id": "f865a9b270fe",
+              "term": "nondisclosure agreement",
+              "definition": "an agreement to prevent the theft of trade secrets, most of which are protected only by a duty of secrecy and not by federal intellectual property law"
+            },
+            {
+              "id": "eab74cfd319e",
+              "term": "nonsolicitation clause",
+              "definition": "an agreement that protects a business from an employee who leaves for another job and then attempts to lure customers or former colleagues away"
+            },
+            {
+              "id": "55594b7c3bc5",
+              "term": "trade secret",
+              "definition": "a company’s technical or design information, advertising and marketing plans, and research and development data that would be useful to competitors"
+            }
+          ],
+          "checks": [
+            {
+              "id": "43c4a1f0ebc1",
+              "question": "The common law concept that requires an employee to render loyal and faithful service to the employer is ________.",
+              "options": [
+                "the duty of confidentiality",
+                "a non-compete agreement",
+                "the duty of loyalty",
+                "trade secret protection"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "0a3453eb34b4",
+              "question": "An employee who works in the graphic design department of a large advertising agency most likely cannot moonlight after business hours for a friend’s ________.",
+              "options": [
+                "bakery business",
+                "web design business",
+                "construction business",
+                "landscaping design business"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "d08c308fd09c",
+              "question": "Based on a non-compete agreement, what should the employee avoid creating with the employer?",
+              "answer": "Conflict of interest: The employee must not act in a way that would result in a conflict of interest with the employer."
+            },
+            {
+              "id": "e7c76593812a",
+              "question": "What duty requires an employee to maintain the secrecy of proprietary material, such as trade secrets, intellectual property, and customer data?",
+              "answer": "Duty of confidentiality: Employers are well within their rights to expect employees to honor their duty of confidentiality and maintain the secrecy of such proprietary material as trade secrets, intellectual property, and customer data."
+            }
+          ]
+        },
+        {
+          "id": "m66967",
+          "title": "Loyalty to the Brand and to Customers",
+          "objectives": [
+            "Describe how employees help build and sustain a brand",
+            "Discuss how employees’ customer service can help or hurt a business"
+          ],
+          "summary": "Employees have a duty to be loyal to the brand and treat customers well. Internal marketing is one process by which a company instills employee commitment to the brand and builds loyalty in its workforce. This loyalty should be a two-way street, however. If the company wants its employees to treat customers with respect, it must treat them with respect as well.",
+          "concepts": [
+            {
+              "id": "04a9fba2f0c4",
+              "term": "brand",
+              "definition": "a type of product or service marketed by a particular company under a particular name"
+            },
+            {
+              "id": "9f0b8b04fe0e",
+              "term": "branding",
+              "definition": "the process of creating, differentiating, and maintaining a particular image and/or reputation for a company, product, or service"
+            },
+            {
+              "id": "231bdadce555",
+              "term": "internal marketing",
+              "definition": "the process of getting employees to believe in the company’s product and even to buy it"
+            }
+          ],
+          "checks": [
+            {
+              "id": "25ba16014d85",
+              "question": "Efforts to get employees to believe in the product, to commit to the idea that the company is selling something worth buying, and even to think about buying it are part of ________.",
+              "options": [
+                "brand loyalty",
+                "internal marketing",
+                "employee engagement",
+                "company identity"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "bac4d2cb3836",
+              "question": "Why should employees care about the way they treat customers?",
+              "answer": "Customers’ perceptions are formed by the employees with whom they have contact, and these perceptions affect not only the company but all the employees who depend on its success for their livelihood."
+            }
+          ]
+        },
+        {
+          "id": "m66968",
+          "title": "Contributing to a Positive Work Atmosphere",
+          "objectives": [
+            "Explain employees’ responsibility to treat their peers with respect",
+            "Describe employees’ duty to follow company policy and the code of conduct",
+            "Discuss types of workplace violence"
+          ],
+          "excerpt": "An employee who gets along with coworkers can help the company perform better. What can employees do to help create a more harmonious workplace with a positive atmosphere?",
+          "concepts": [
+            {
+              "id": "3368a30eebe9",
+              "term": "work style",
+              "definition": "the way and order in which we are most comfortable accomplishing our tasks at work"
+            },
+            {
+              "id": "8eaeedab7515",
+              "term": "workplace personality",
+              "definition": "the manner in which we think and act on the job"
+            }
+          ],
+          "checks": [
+            {
+              "id": "8c9c1e948b74",
+              "question": "Understanding the various personalities at work can be a complex task, but it is an important one for developing which of the following?",
+              "options": [
+                "collegiality",
+                "emotional intelligence",
+                "empathy",
+                "personality harmony"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "c6c7ff5b919f",
+              "question": "Regardless of their working style, preferences, or quirks, what do employees owe one another?",
+              "answer": "Employees owe each other courtesy and respect."
+            }
+          ]
+        },
+        {
+          "id": "m66969",
+          "title": "Financial Integrity",
+          "objectives": [
+            "Describe an employee’s responsibilities to the employer in financial matters",
+            "Define insider trading",
+            "Discuss bribery and its legal and ethical consequences"
+          ],
+          "summary": "Legal and cultural differences may allow bribes in other countries, but bribery and insider trading (which allows someone with private information about securities to profit from that knowledge at the public’s expense) are illegal in the United States, as well as unethical. A clear gift policy should be in place to help employees understand when it is acceptable to accept a gift from another employee or an outsider (such as a vendor), and to distinguish gifts from bribes.",
+          "concepts": [
+            {
+              "id": "fce07324e0e7",
+              "term": "bribe",
+              "definition": "a payment in some form (cash or noncash) for an act that runs counter to the legal and ethical culture of the work environment"
+            },
+            {
+              "id": "99782bb71648",
+              "term": "Foreign Corrupt Practices Act",
+              "definition": "an amendment to the Securities and Exchange Act of 1934; its main purpose is to make it illegal for companies and their managers to influence or bribe foreign officials with monetary payments or rewards of any kind in an attempt to get or keep business opportunities outside the United States"
+            },
+            {
+              "id": "174d2a92f4b5",
+              "term": "insider trading",
+              "definition": "the buying or selling of stocks, bonds, or other investments based on nonpublic information that is likely to favorably affect the price of the security being traded"
+            }
+          ],
+          "checks": [
+            {
+              "id": "8ef4e4f51d6e",
+              "question": "The buying or selling of stocks, bonds, or other investments based on nonpublic information that is likely to favorably affect the price of the security being traded is which of the following?",
+              "options": [
+                "insider trading",
+                "bribery",
+                "illegal transaction",
+                "manipulation"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "eaa8c4c913eb",
+              "question": "A payment in some form (cash or noncash) for an act that runs counter to the legal or ethical culture of the work environment is called ________.",
+              "options": [
+                "insider trading",
+                "bribery",
+                "illegal transaction",
+                "manipulation"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "ba52f486afc4",
+              "question": "True or false? Because legal and cultural differences allow bribes in some other countries, U.S. firms and their employees are permitted to pay them.",
+              "answer": "False. Despite legal and cultural differences that may allow bribes in other countries, U.S. firms and their employees are prohibited from paying them."
+            },
+            {
+              "id": "b14cfa375e2d",
+              "question": "Bribery generally injures individuals and which other entities?",
+              "answer": "In addition to individuals, bribery injures competitors, the government, and the free-market system as a whole."
+            }
+          ]
+        },
+        {
+          "id": "m66970",
+          "title": "Criticism of the Company and Whistleblowing",
+          "objectives": [
+            "Outline the rules and laws that govern employees’ criticism of the employer",
+            "Identify situations in which an employee becomes a whistleblower"
+          ],
+          "summary": "Employees should understand that there are limits to what can be posted about their employer online, just as there are limits to what they can say in the workplace, and that the First Amendment generally does not protect such speech. Whistleblowers are protected, and sometimes rewarded, for their willingness to come forward, but they can still face a hostile environment in some situations. Employees should not use whistleblowing as an attempt to get back at a boss or employer they do not like; rather, they should use it as a means to stop serious wrongdoing.",
+          "concepts": [
+            {
+              "id": "8563c2c4ce96",
+              "term": "pay secrecy",
+              "definition": "a policy of some companies to prevent employees from discussing their salary with other workers"
+            },
+            {
+              "id": "34811f138420",
+              "term": "qui tam provision",
+              "definition": "the section of the False Claims Act of 1863 that allows private persons to file lawsuits for violations of the act on behalf of the government as well as for themselves and so receive part of any penalty imposed"
+            },
+            {
+              "id": "b5b3ec2eb74c",
+              "term": "whistleblowing",
+              "definition": "the act of reporting an employer to a governmental entity for violating the law"
+            }
+          ],
+          "checks": [
+            {
+              "id": "8dd15000f7a5",
+              "question": "Going to an official government agency and disclosing an employer’s violation of the law is ________.",
+              "options": [
+                "insider trading",
+                "whistleblowing",
+                "free speech expression",
+                "tattle telling"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "ea11e1f2475a",
+              "question": "True or false? Most U.S. companies prohibit employees from disclosing or discussing salaries among themselves.",
+              "answer": "False. Generally speaking, labor law gives workers the right to discuss among themselves the specifics of their individual employment agreements, including matters of salary."
+            },
+            {
+              "id": "9d32bfbc4986",
+              "question": "What kind of information can employees post online under the protection of federal statute?",
+              "answer": "Employees can post information online about wages, hours, and working conditions, and that speech is protected by federal statute."
+            },
+            {
+              "id": "b79f94c0e29f",
+              "question": "What is typically not an appropriate motive for reporting the employer to authorities, unless the company is breaking the law?",
+              "answer": "Employees should not seek revenge on a boss with whom they are angry. Of course, even if an employee has a personal revenge motive, if the company is actively breaking the law, it is still important that the wrongdoing be reported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3677e347ea3e",
+      "title": "Recognizing and Respecting the Rights of All",
+      "sections": [
+        {
+          "id": "m66971",
+          "title": "Diversity and Inclusion in the Workforce",
+          "objectives": [
+            "Explain the benefits of employee diversity in the workplace",
+            "Discuss the challenges presented by workplace diversity"
+          ],
+          "summary": "A diverse workforce yields many positive outcomes for a company. Access to a deep pool of talent, positive customer experiences, and strong performance are all documented positives. Diversity may also bring some initial challenges, and some employees can be reluctant to see its advantages, but committed managers can deal with these obstacles effectively and make diversity a success through inclusion.",
+          "concepts": [
+            {
+              "id": "d32e5d1ecfa4",
+              "term": "diversity dividend",
+              "definition": "the financial benefit of improved performance resulting from a diverse workforce"
+            },
+            {
+              "id": "e18ba6a80493",
+              "term": "inclusion",
+              "definition": "the engagement of all employees in the corporate culture"
+            }
+          ],
+          "checks": [
+            {
+              "id": "068e8d97ebda",
+              "question": "Diversity and inclusion at all levels of a private-sector company is ________.",
+              "options": [
+                "mandated by federal law",
+                "the approach preferred by many companies",
+                "required by state law in thirty states",
+                "contrary to the company’s fiduciary duty to stockholders"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "4968f92a9db5",
+              "question": "Google ________.",
+              "options": [
+                "has the most diverse workforce of any major U.S. company",
+                "uses a strict quota system in its hiring practices",
+                "is similar to other technology companies, most of which lag on diversity",
+                "promotes women at higher rates than men"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "9a7157a6d77e",
+              "question": "Studies have been conducted on the financial performance of companies with high levels of diversity. Briefly discuss the results of such studies.",
+              "answer": "Studies indicate that the financial performance of companies with a diverse workforce is above average for their industries. The McKinsey and Company study noted in the chapter found that companies featuring great diversity in their workforces typically enjoyed earnings between 15 and 35 percent greater than their respective US industry medians."
+            }
+          ]
+        },
+        {
+          "id": "m66972",
+          "title": "Accommodating Different Abilities and Faiths",
+          "objectives": [
+            "Identify workplace accommodations often provided for persons with differing abilities",
+            "Describe workplace accommodations made for religious reasons"
+          ],
+          "summary": "To accommodate religious beliefs, the absence of formal religious faith, or disabilities, businesses should make every reasonable accommodation they can to allow workers to contribute to the company. This may require scheduling flexibility, the use of special devices, or simply an understanding manager.",
+          "concepts": [
+            {
+              "id": "58f833fd5430",
+              "term": "reasonable accommodation",
+              "definition": "a change or adjustment to a job or other aspect of the work environment that permits an employee with a disability or other need to perform that job"
+            },
+            {
+              "id": "9d247ebab207",
+              "term": "undue hardship",
+              "definition": "a difficulty or expense to the firm significant enough that reasonable accommodation may not be required"
+            }
+          ],
+          "checks": [
+            {
+              "id": "258a6194f45f",
+              "question": "The primary law prohibiting religious discrimination in the private sector workplace is ________.",
+              "options": [
+                "the First Amendment of the Constitution",
+                "state law",
+                "Title VII of the Civil Rights Act",
+                "the Declaration of Independence"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "8168913f7d8e",
+              "question": "If an ADA accommodation is significantly expensive, ________.",
+              "options": [
+                "the courts may rule that it is not reasonable",
+                "the courts may rule that it must be provided anyway",
+                "the EEOC guidelines do not apply",
+                "the federal government must subsidize the expense"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "05d676230a2d",
+              "question": "True or false? There are no similarities between legal protections in the workplace for religion and disability.",
+              "answer": "False. In both cases, employers must be willing to make a reasonable accommodation for the employee."
+            },
+            {
+              "id": "a7d250054720",
+              "question": "The primary law prohibiting discrimination against disabled workers is the ADA. What is its main requirement?",
+              "answer": "The ADA’s main requirement is that employers make reasonable accommodations for applicants and workers with disabilities to allow them to perform the essential functions of the job."
+            }
+          ]
+        },
+        {
+          "id": "m66974",
+          "title": "Income Inequalities",
+          "objectives": [
+            "Explain why income inequality is a problem for the United States and the world",
+            "Analyze the effects of income inequality on the middle class",
+            "Describe possible solutions to the problem of income inequality"
+          ],
+          "summary": "Income inequality has grown sharply while the U.S. middle class, though vital to economic growth, has continued to shrink. Currently, the federal minimum wage is $7.25 per hour, and many states simply follow the federal lead in establishing their own minimums. Though some economists dispute the existence of a simple, direct link between a shrinking middle class and governmental failure to raise the minimum wage at a sufficiently rapid pace, no one denies that businesses themselves could take the lead here by paying a higher minimum wage. Companies also can commit to hire workers as employees rather than as independent contractors and pay the cost of their benefits, and to pay women the same as men for similar work.",
+          "concepts": [
+            {
+              "id": "bb27bd4704ce",
+              "term": "income inequality",
+              "definition": "the unequal distribution of income among the participants of an economy"
+            }
+          ],
+          "checks": [
+            {
+              "id": "64f8c756e2fa",
+              "question": "As of 2018, the current federal minimum wage is ________.",
+              "options": [
+                "$7.25 per hour",
+                "$10 per hour",
+                "$12.50 per hour",
+                "$15 per hour"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "6f21ee95e72f",
+              "question": "The middle class in the United States ________.",
+              "options": [
+                "has steadily increased every year since World War II",
+                "has steadily declined every year since 1990",
+                "shows a significant decline since 2000",
+                "has grown since the recession of 2008"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "2fa9161bfbfa",
+              "question": "Hiring a worker as an independent contractor saves an employer about 30 percent of the cost of an employee in benefits. Identify one or two of these benefits.",
+              "answer": "Independent contractors are not covered by workers’ compensation or unemployment insurance or health insurance coverage."
+            },
+            {
+              "id": "ab2e8c2416a3",
+              "question": "Do some states have laws mandating a higher wage than the federal minimum?",
+              "answer": "Yes. A state can set its own minimum wage higher than the federal level. Currently, twenty-nine states do so."
+            }
+          ]
+        },
+        {
+          "id": "m66977",
+          "title": "Animal Rights and the Implications for Business",
+          "objectives": [
+            "Explain rising concerns about corporate treatment of animals",
+            "Explain the concept of agribusiness ethics",
+            "Describe the financial implications of animal ethics for business"
+          ],
+          "summary": "Mainstream businesses from pharmaceutical and medical companies to grocers and restaurants must all consider the growing public awareness of the ethical treatment of nonhuman animals. This evolving concern has particular consequences for agribusiness in terms of what creatures we consider appropriate to cultivate and eat. Cosmetic companies are increasingly subject to legislative mandates in the global marketplace and to consumer pressure at home to adopt ethical policies with regard to animal testing. An aware consuming public can continue to force improvements in our treatment of animals.",
+          "concepts": [
+            {
+              "id": "f4cfcdbb7b6b",
+              "term": "animal rights",
+              "definition": "the entitlement of nonhuman animals to ethical treatment"
+            }
+          ],
+          "checks": [
+            {
+              "id": "065052bae97f",
+              "question": "Laws protecting animal rights in cosmetic testing are ________.",
+              "options": [
+                "more advanced in the United States than in the European Union",
+                "more advanced in the European Union than in the United States",
+                "more advanced in Asia than in the United States",
+                "more advanced in Asia than in the European Union"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "a64aa5366868",
+              "question": "Generally, Europe has more restrictions on animal testing than does the United States. How does this affect U.S. companies?",
+              "answer": "U.S. companies lose sales abroad because they cannot sell products that were tested on animals in the European Union markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b2926582a55",
+      "title": "Professions under the Microscope",
+      "sections": [
+        {
+          "id": "m66978",
+          "title": "Entrepreneurship and Start-Up Culture",
+          "objectives": [
+            "Identify ethical challenges relating to entrepreneurial start-ups",
+            "Describe positive and negative effects of growth in a start-up",
+            "Discuss the role of the founder in instilling an ethical culture"
+          ],
+          "summary": "The atmosphere surrounding entrepreneurs and their start-ups can provide a dizzying rush. The opportunities to create a company, be your own boss, make a dramatic impact on business, establish an entrepreneurial culture that will be adopted by others, and possibly become rich in the process certainly all appeal to our human nature. Still, the entrepreneurial lifestyle is challenging, and the success rate for start-ups is exceptionally low. Interpersonal conflicts are prevalent in start-up environments, and entrepreneurs who seek to stay true to their vision and ethical values face a difficult road. At many points, start-up founders have to choose how they most wish to be remembered: for the sake of their business success alone or also for the ethical fashion in which they attained that success and the humane culture they have embedded in their new firm. Sometimes these are mutually exclusive goals, but the most ethical entrepreneurs do their best to ensure that both objectives mesh for themselves and their firms. This lies at the heart of any definition of ethical leadership.",
+          "concepts": [
+            {
+              "id": "4594a1dfbd0c",
+              "term": "entrepreneur",
+              "definition": "a business leader willing to take on the risk of starting a new company and offering a product or service in the hope of a profit"
+            },
+            {
+              "id": "81e1ca3f1c23",
+              "term": "entrepreneurial culture",
+              "definition": "the combination of personality and management style with which entrepreneurs shape the initial business practices and ethical environment of their firm"
+            }
+          ],
+          "checks": [
+            {
+              "id": "4b876f835f54",
+              "question": "What characteristic is common to most entrepreneurs?",
+              "options": [
+                "an advanced degree",
+                "deep management experience",
+                "a driven, highly competitive nature",
+                "a large network of business contacts"
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "8cc59ff62e26",
+              "question": "True or false? Entrepreneurs are usually motivated by the teamwork spirit.",
+              "answer": "False. Entrepreneurs are usually motivated by the hope of profit."
+            },
+            {
+              "id": "75fa7766ee02",
+              "question": "Corporate culture comes from ________.",
+              "options": [
+                "the commitment of the company’s employees",
+                "the founder’s idea of what the work environment should be like",
+                "government regulations about labor relations",
+                "the nature of the company’s product or service"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "73b8ee9825ef",
+              "question": "One danger a growing start-up can face is ________.",
+              "options": [
+                "encroaching bureaucracy",
+                "lack of good employees",
+                "legal issues",
+                "venture capitalists"
+              ],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "m66979",
+          "title": "The Influence of Advertising",
+          "objectives": [
+            "Discuss how social media has altered the advertising landscape",
+            "Explain the influence of advertising on consumers",
+            "Analyze the potential for subliminal advertising"
+          ],
+          "summary": "The Internet and social media present new canvasses for marketing that possess great power and for which rules and ethical norms are being developed. Psychological appeals and subliminal messaging present their own ethical issues. Discerning consumers currently must rely on their own sensibility to ferret out factual claims for advertised products and bear the burden of shielding those under their charge from the worst manipulative effects of marketing.",
+          "concepts": [
+            {
+              "id": "d27a4a108065",
+              "term": "advertising",
+              "definition": "commercial messages urging the purchase of new or improved products or services that reach us in every medium: print, online, digital, television, radio, and outdoor"
+            },
+            {
+              "id": "51478f1b3138",
+              "term": "psychological appeal",
+              "definition": "advertising intended to bolster consumers’ self-esteem if certain products or services are purchased"
+            },
+            {
+              "id": "94b02aad6af5",
+              "term": "subliminal advertising",
+              "definition": "appeals including words and images that reach us at a level below our consciousness"
+            }
+          ],
+          "checks": [
+            {
+              "id": "776580463e58",
+              "question": "True or false? The phrase caveat emptor means the seller is principally responsible for purchase decisions, not the buyer.",
+              "answer": "False. Caveat emptor means the buyer is principally responsible for purchase decisions, not the seller."
+            },
+            {
+              "id": "281f73c2ffab",
+              "question": "True or false? Children are discerning viewers of television advertising.",
+              "answer": "False. Research studies indicate that children are the least-discerning audience for much advertising content."
+            },
+            {
+              "id": "af720cf94aa8",
+              "question": "Psychological appeals succeed when they ________.",
+              "options": [
+                "make consumers feel better about themselves",
+                "let consumers compare themselves to their peers",
+                "show consumers how to save money",
+                "introduce new products"
+              ],
+              "correctIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "m66981",
+          "title": "The Insurance Industry",
+          "objectives": [
+            "Discuss whether the underlying business model of the insurance industry is an ethical one",
+            "Identify the reasons why the government offers certain kinds of insurance",
+            "Discuss the ethical issues in insurers’ decisions whether to offer disaster insurance",
+            "Explain the concept of redlining"
+          ],
+          "summary": "Business owners and individuals are willing to pay insurance premiums in the hope that they will never have to be file a claim for reimbursement on their policy. Because the insurance industry profits only when claims are few and small, there may be a bigger role for government to play in managing disaster insurance through a private/public partnership, such as FEMA currently does to provide flood insurance and the California Earthquake Authority does where potentially disastrous earthquakes may occur. Ethical issues such whether to expand the use of public tax revenues to subsidize these partnerships need to be resolved.",
+          "concepts": [
+            {
+              "id": "dd1b3c312cf7",
+              "term": "claim",
+              "definition": "a request to an insurance carrier for monetary compensation for a loss sustained by a customer"
+            },
+            {
+              "id": "0aab52b4dbcc",
+              "term": "premiums",
+              "definition": "the fees customers pay for different forms of coverage"
+            },
+            {
+              "id": "3fb56e37e3bb",
+              "term": "redlining",
+              "definition": "a discriminatory (and usually illegal) insurance practice of denying certain coverages in specific neighborhoods or selling them there at a higher price"
+            }
+          ],
+          "checks": [
+            {
+              "id": "bd454f0cfe82",
+              "question": "Should insurance coverage be mandatory for in some U.S. areas, such as hurricane coverage in the Southeast, tornado coverage in the Midwest, earthquake coverage on the Pacific Coast? Why or why not? Should government subsidies help underwrite the cost of this coverage? Why or why not?",
+              "answer": "Arguably, yes. Residences and businesses in these catastrophe-prone areas certainly would benefit from coverage. The difficulty comes in paying for it; it can be very expensive given the potential for cataclysmic loss. So an apparatus that would combine payment on the part of the insured but supplemented with tax subsidies might be most fair."
+            },
+            {
+              "id": "484d9c92410b",
+              "question": "How prevalent has redlining been in the United States?",
+              "answer": "Very. Though it is essentially illegal everywhere, traces of it remain."
+            },
+            {
+              "id": "cae18a955af9",
+              "question": "True or false? Business insurance is a relatively recent offering.",
+              "answer": "False. British merchant shippers began insuring themselves against loss of their cargos in the seventeenth century."
+            }
+          ]
+        },
+        {
+          "id": "m66980",
+          "title": "Ethical Issues in the Provision of Health Care",
+          "objectives": [
+            "Identify ethical problems related to the availability and cost of health care in the United States and elsewhere",
+            "Discuss recent developments in insuring or otherwise providing for health care in the United States"
+          ],
+          "summary": "The United States, unlike countries in Europe, has little tradition of merging the efforts of the state or federal government with that of private employers in the provision of health care. Although the quality of U.S. health care has rarely been challenged, its limited accessibility has posed ethical quandaries for business because many employees necessarily look to their employers for this benefit. The 2010 Affordable Care Act is an ambitious effort to meet the need for health care for all. Individual states have considered, and sometimes enacted, programs of their own to supply universal health care.",
+          "concepts": [
+            {
+              "id": "270d994e7432",
+              "term": "Affordable Care Act (ACA)",
+              "definition": "the Patient Protection and Affordable Care Act of 2010, often known as the Affordable Care Act or simply “Obamacare,” a comprehensive federal health care management system"
+            },
+            {
+              "id": "d8b20a38fc84",
+              "term": "copayment",
+              "definition": "a partial charge for covered care negotiated by the provider and the employer and paid by the employee"
+            },
+            {
+              "id": "c53ae40fd4fa",
+              "term": "deductible",
+              "definition": "the annual portion of health care costs the patient must assume before full insurance coverage applies"
+            },
+            {
+              "id": "3bf434621b7b",
+              "term": "multipayer health care system",
+              "definition": "a means of providing health care in which the patient and others such as an employer and a private health insurance company all pay for the patient’s care"
+            },
+            {
+              "id": "53d6949e8281",
+              "term": "single-payer health care system",
+              "definition": "a means of providing health care in which state or national tax revenues would pay for citizens’ medical care, with the government being the sole payer"
+            },
+            {
+              "id": "280f20384aee",
+              "term": "universal health care system",
+              "definition": "a means of providing health care to all, funded through taxes and overseen by the central or federal government"
+            },
+            {
+              "id": "b6dfcc9cb7d9",
+              "term": "wellness programs",
+              "definition": "employer initiatives that stress healthy eating, exercise, weight management, smoking cessation, and other efforts, to sustain employees’ health and reduce health care costs"
+            }
+          ],
+          "checks": [
+            {
+              "id": "94bc622e1ab2",
+              "question": "True or false? Employer-sponsored wellness programs have no downsides for employees.",
+              "answer": "False. Employer-sponsored wellness programs carry some risk of invasion of worker privacy."
+            },
+            {
+              "id": "4f1bedde487e",
+              "question": "True or false? Most European countries have multipayer health care systems like the United States.",
+              "answer": "False. Most European countries have single-payer health care systems."
+            },
+            {
+              "id": "92c3d4afe3ac",
+              "question": "In the European tradition, the main responsibility for supplying workers with health care lies with which of these groups?",
+              "options": [
+                "the government and labor unions",
+                "labor unions",
+                "nonprofit agencies and private companies",
+                "individual workers"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "c59faa9d2b27",
+              "question": "A job setting in which an employee gym and a snack bar featuring healthy foods and beverages were perks would benefit which of these groups?",
+              "options": [
+                "the owners/managers",
+                "the customers or clients of the firm",
+                "the employees",
+                "all the above"
+              ],
+              "correctIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ed9062f4059",
+      "title": "Changing Work Environments and Future Trends",
+      "sections": [
+        {
+          "id": "m66984",
+          "title": "More Telecommuting or Less?",
+          "objectives": [
+            "Identify the benefits of permitting employees to work from home",
+            "Explain the drawbacks of telecommuting for the business and for employees",
+            "Discuss the ethical dilemmas related to telecommuting and some of the solutions"
+          ],
+          "excerpt": "The biggest drawback of telecommuting for the individual employee is the bias that studies reveal in employer attitudes. Most managers, after all, attained their status in a traditional job. When some employees telecommute and others do not, those who are in the physical presence of the employer every day can more easily make an impression (good or bad) simply by interacting with their manager. There is also some indication that employees who opt for a nontraditional work arrangement may be penalized if they are perceived as lazy or less dedicated than those who maintain traditional work hours. Employers might have a stronger recollection of the work produced by the employee they see regularly than they do of the work a remote employee is submitting online. Therefore, promotions and important projects may go to employees who are more visible. The remote employee might eventually be left without equal footing in the push for increased pay and status.",
+          "concepts": [
+            {
+              "id": "d039ace8d831",
+              "term": "telecommuting",
+              "definition": "working from a remote location (home or other space) by means of electronic connections"
+            }
+          ],
+          "checks": [
+            {
+              "id": "7a2c8bbc9f47",
+              "question": "Which of the following is not a prospective benefit to the firm of implementing a telecommuting program?",
+              "options": [
+                "higher productivity of telecommuting workers",
+                "greater connectivity and collaboration among employees",
+                "lower operating costs",
+                "more satisfied workers"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "1fbe07f43b8a",
+              "question": "A successful telecommuting program would include which of the following?",
+              "options": [
+                "a written policy that spells out expectations",
+                "an oral policy the manager can change at will",
+                "subjective criteria for each individual worker",
+                "preference for some people to telecommute over others"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "480abe68df6f",
+              "question": "How can an employer develop trust in a telecommuting employee?",
+              "answer": "An employer can communicate clear expectations and then regularly check the employee’s successful completion of tasks according to specifications."
+            },
+            {
+              "id": "cd388a27212b",
+              "question": "In what ways does telecommuting help companies recruit and retain employees?",
+              "answer": "Companies can use telecommuting to recruit and retain employees who wish to facilitate work-life balance, or employees from locations that are not within daily travel distance to the facility."
+            }
+          ]
+        },
+        {
+          "id": "m66985",
+          "title": "Workplace Campuses",
+          "objectives": [
+            "Compare the workplaces of yesterday, today, and the future",
+            "Describe the benefits and potential drawbacks of workplace campuses",
+            "Identify ethical challenges in the development of workplace campuses"
+          ],
+          "summary": "Traditional office buildings with separate workspaces for each worker are giving way to multifunctional worksites where employees are encouraged to actively collaborate. Some companies have expanded the workplace to include restaurants, recreation facilities, and convenient amenities to attract and retain employees. Other companies are building villages around their campuses to assist employees seeking to balance work and home life. These all-encompassing work environments have some potential downsides for employees, however, including a risk of tethering them to their workplaces. Their effects on local communities are being questioned as well.",
+          "concepts": [],
+          "checks": [
+            {
+              "id": "ac843c8979a4",
+              "question": "When considering the issue of work-life balance, which of the following points does not apply?",
+              "options": [
+                "Each employee probably assesses this differently.",
+                "Managers and workers as cohorts often have different perspectives on it.",
+                "Workers with families at home should be entitled to a “better” balance.",
+                "All employees have a right to pursue this."
+              ],
+              "correctIndex": 2
+            },
+            {
+              "id": "6c2a4495ade6",
+              "question": "Which of the following is not a potential downside of a corporate campus?",
+              "options": [
+                "Impaired productivity",
+                "Reduced ability of labor markets to adjust to changing conditions",
+                "Adverse impact on local businesses",
+                "Increased fiscal burden on local government"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "5436dc81d60e",
+              "question": "Why do some companies provide free or inexpensive meals for their employees? Are they behaving ethically by doing so?",
+              "answer": "Making free or inexpensive food available in the workplace is a recruiting and retention tool. The employer may also hope that if food is available on the premises, employees will spend less time getting meals and more time working. It might be considered unethical to try to control employees’ time and limit social interactions away from work."
+            }
+          ]
+        },
+        {
+          "id": "m66986",
+          "title": "Alternatives to Traditional Patterns of Work",
+          "objectives": [
+            "Explain the benefits, drawbacks, and ethical issues of job sharing and flextime",
+            "Describe the business models that have emerged in the new millennium",
+            "Discuss the ethical challenges businesses face in the gig economy"
+          ],
+          "summary": "When undertaken with equity and fairness, job sharing and flextime can create flexibility for workers who need or want to limit their hours. These practices allow employers to recruit more diverse employees, help them meet employees’ need for work-life balance, and, in the case of job sharing, bring more than one person’s perspective to problem solving. However, employers must clearly spell out expectations and procedures for each employee to ensure success.",
+          "concepts": [
+            {
+              "id": "07a2b77a8e35",
+              "term": "access economy",
+              "definition": "a nontraditional business model in which consumers participate on both sides of a transaction, sometimes facilitated by a third party"
+            },
+            {
+              "id": "fd6e4d271ad7",
+              "term": "flextime",
+              "definition": "a work schedule in which employees can select their own start and finish time"
+            },
+            {
+              "id": "3aa11a5ccf7c",
+              "term": "gig economy",
+              "definition": "an environment in which individuals and businesses contract with independent workers for the completion of short-term assignments, engagements, or projects, offering few or no benefits beyond compensation"
+            },
+            {
+              "id": "b2e9aff24eb1",
+              "term": "job sharing",
+              "definition": "the use of two or more employees to perform the work of one full-time position"
+            }
+          ],
+          "checks": [
+            {
+              "id": "551c78076cdb",
+              "question": "Some employers allow workers a compressed work week as long as ________.",
+              "options": [
+                "the work can be put off until the next week",
+                "the workplace is a store",
+                "it is a week in which a holiday falls on Monday",
+                "the employee can completely finish the work in a shorter time"
+              ],
+              "correctIndex": 3
+            },
+            {
+              "id": "669225bd5d71",
+              "question": "The primary reason small-business entrepreneurs might want to hire mostly contract labor is that ________.",
+              "options": [
+                "the cost of fringe benefits is reduced",
+                "only contract workers can be part-time but employees must be full-time",
+                "only employees can file workers compensation claims",
+                "it improves the company’s stock price"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "ed2b5e8962cd",
+              "question": "How could offering a shared job help an employer recruit more employees?",
+              "answer": "Applicants who are interested in working fewer hours will be encouraged to apply for a job they would have to pass up if it were full-time."
+            },
+            {
+              "id": "fae6e30a863f",
+              "question": "Participating in the gig economy often means working for a company as a part-time worker with no guarantee the job will last. Why would someone do it?",
+              "answer": "Gig work allows flexible scheduling, the ability to work for more than one company at a time, and the ability to work more or fewer hours each week, as desired."
+            }
+          ]
+        },
+        {
+          "id": "m66987",
+          "title": "Robotics, Artificial Intelligence, and the Workplace of the Future",
+          "objectives": [
+            "Discuss the application of robotics and the workplace changes it will bring",
+            "Identify artificial intelligence applications in the workplace",
+            "Explain the ethical challenges presented by the use of artificial intelligence"
+          ],
+          "summary": "Initially, robots and AI inspire both intrigue and fear in most of us. Fear of losing jobs is a reality, but so too is intrigue about what the future holds. A key for companies is to help workers retrain to become part of that future.",
+          "concepts": [
+            {
+              "id": "64e9e97afffa",
+              "term": "artificial intelligence (AI)",
+              "definition": "the branch of science that uses computer algorithms to replicate human intelligent behavior by machines with minimal human intervention"
+            },
+            {
+              "id": "7793ba1ad02f",
+              "term": "robotics",
+              "definition": "a field of research that includes computer science, mechanical and electronics engineering, and science process with the objective to produce robots, or related forms of automation, to replicate human tasks"
+            }
+          ],
+          "checks": [
+            {
+              "id": "495d19ac36fd",
+              "question": "Robots have usually been operated by a human at the controls but now are becoming more independent. How?",
+              "answer": "The development of artificial intelligence allows robots to act on their own much more often, meaning humans do not always control them."
+            },
+            {
+              "id": "868158e52be6",
+              "question": "Artificial intelligence and robotics in the United States are thus far largely unregulated. Do you see more regulations coming? Why or why not?",
+              "answer": "Likely yes, for example in the area of self-driving cars, where we have already (in 2018) experienced a pedestrian’s death caused by a self-driving car."
+            },
+            {
+              "id": "969a2a99980f",
+              "question": "The use of robots at work ________.",
+              "options": [
+                "can reduce the exposure of humans to dangerous working conditions",
+                "costs more than human labor",
+                "must first be approved by the Occupational Safety and Health Administration",
+                "is unlikely to affect the number of people in the overall workforce"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "561f2d187639",
+              "question": "True or false? Worker displacement is a problem that companies have a legal duty to address when implementing the use of robots.",
+              "answer": "False. Companies have no such duty."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

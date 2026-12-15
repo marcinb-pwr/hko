@@ -70,7 +70,10 @@
             "feedback": "The example may omit other commitments."
           }
         ]
-      }
+      },
+      "readings": [
+        "principles-economics-3e/m63594"
+      ]
     },
     {
       "id": "horizon",
@@ -88,6 +91,9 @@
           "id": "cash",
           "why": "The spending schedule determines the risk budget."
         }
+      ],
+      "readings": [
+        "principles-economics-3e/m63863"
       ]
     },
     {
@@ -131,7 +137,11 @@
             "feedback": "The fee changes the result."
           }
         ]
-      }
+      },
+      "readings": [
+        "principles-finance/m00048",
+        "principles-economics-3e/m64146"
+      ]
     },
     {
       "id": "mix",
@@ -155,6 +165,9 @@
       ],
       "relatedTopics": [
         "ECON-BUDGET-008-004"
+      ],
+      "readings": [
+        "principles-finance/m00094"
       ]
     },
     {

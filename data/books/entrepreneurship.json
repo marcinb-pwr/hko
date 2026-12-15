@@ -1,0 +1,2949 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-entrepreneurship",
+  "commit": "9c67d18c5faaa4cdb4cd087ce684c742e14f4005",
+  "date": "2024-09-19",
+  "slug": "entrepreneurship",
+  "domain": "business",
+  "title": "Entrepreneurship",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m71112",
+  "chapters": [
+    {
+      "id": "8088924907c1",
+      "title": "The Entrepreneurial Perspective",
+      "sections": [
+        {
+          "id": "m71114",
+          "title": "Entrepreneurship Today",
+          "objectives": [
+            "Define entrepreneur and entrepreneurship",
+            "Describe types of entrepreneurial careers and lifestyles",
+            "Understand entrepreneurs as problem solvers",
+            "Explain current factors driving the growth of entrepreneurship",
+            "Compare differences in entrepreneurial opportunities around the globe"
+          ],
+          "summary": "An entrepreneur is someone who takes on an entrepreneurial venture to create something new that solves a problem; small business ownership and franchising are also entrepreneurial options. The venture could be for profit or not for profit, depending on the problem it intends to solve. Entrepreneurs can remain in a full-time job while pursuing their ideas on the side, in order to mitigate risk. On the opposite end of the spectrum, entrepreneurs can take on lifestyle ventures and become serial entrepreneurs. There are many factors driving the growth of entrepreneurship, including employment instability, motivation to create something new, financial factors and free time associated with retirement, and the greater acceptance of entrepreneurship as a career choice. The cultures of nations around the world affect the ability for entrepreneurs to start a venture, making the United States a leader in entrepreneurial innovation. Entrepreneurs often find inspiration in social, environmental, and economic issues.",
+          "concepts": [
+            {
+              "id": "8fb0d3d61140",
+              "term": "due diligence",
+              "definition": "conducting the necessary research and investigation to make informed decisions that minimize risk"
+            },
+            {
+              "id": "4594a1dfbd0c",
+              "term": "entrepreneur",
+              "definition": "someone who identifies an idea that no one else has acted on or identified; small business ownership and franchising are also entrepreneurial options"
+            },
+            {
+              "id": "d0ebaf271c69",
+              "term": "entrepreneurial venture",
+              "definition": "any business, organization, project, or operation of interest that includes a level of risk in acting on an opportunity that has not previously been established"
+            },
+            {
+              "id": "db5aae318b96",
+              "term": "lifestyle venture",
+              "definition": "business whose founders’ primary focus is the lifestyle they will attain through becoming entrepreneurs, rather than a primary interest in financial rewards"
+            },
+            {
+              "id": "d087ee8196af",
+              "term": "harvest",
+              "definition": "point at which the venture is sold, at which time the investors receive a return on their investment"
+            },
+            {
+              "id": "8efce3d79ab8",
+              "term": "opportunity-identifying perspective",
+              "definition": "method for identifying a problem and determining how it could be translated into an opportunity to create a new venture"
+            },
+            {
+              "id": "d9c75c512c81",
+              "term": "serial entrepreneur",
+              "definition": "entrepreneur who becomes involved in starting multiple entrepreneurial ventures"
+            },
+            {
+              "id": "572b7d023284",
+              "term": "social entrepreneur",
+              "definition": "entrepreneur who has an interest in solving a social, environmental, or economic problem"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71115",
+          "title": "Entrepreneurial Vision and Goals",
+          "objectives": [
+            "Define an entrepreneurial vision",
+            "Develop a vision statement"
+          ],
+          "summary": "Establishing an entrepreneurial vision helps you describe what you want your venture to become in the future. For most entrepreneurial ventures, the vision also includes the harvesting or selling of the venture. There are creative ways, such as brainstorming and divergent thinking, as well as investigative ways to define an entrepreneurial vision. Once you have established your vision, it is important to write goals to help you realize the steps toward making your vision a reality.",
+          "concepts": [
+            {
+              "id": "a36185d74da0",
+              "term": "career entrepreneur",
+              "definition": "someone who takes on the daily management as the owner of the venture, accepting, and perhaps enjoying, the daily risks and rewards of managing and building the venture"
+            },
+            {
+              "id": "15a2b4fa6cf4",
+              "term": "divergent thinking",
+              "definition": "process of generating as many ideas as possible, even when those ideas do not seem logical; the list of ideas can be conflicting, diverse, and disparate"
+            },
+            {
+              "id": "4fe33c30214e",
+              "term": "entrepreneurial vision",
+              "definition": "idea of what an entrepreneur wants a venture to become, what it will look like, what the driving forces are, and what values and culture should surround it"
+            },
+            {
+              "id": "0548a1aa62a8",
+              "term": "mission statement",
+              "definition": "statement of an organization’s reason for being that defines its primary long-term goal, explains what the venture will do, what value it will provide to the end customer, and how it will accomplish that action"
+            },
+            {
+              "id": "5d4d56e47ec2",
+              "term": "quantifiable manner",
+              "definition": "method to determine if a goal has been met or not"
+            },
+            {
+              "id": "5cf10a4c2239",
+              "term": "SMART goals",
+              "definition": "well-structured and defined goals that are specific, measurable, achievable, relevant, and timely"
+            },
+            {
+              "id": "902f50798913",
+              "term": "value proposition",
+              "definition": "summary describing the benefits (value) customers can expect from a particular product or service"
+            },
+            {
+              "id": "de041d2b95c4",
+              "term": "vision statement",
+              "definition": "picture of what the venture will become in the future or what the venture will grow into"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71125",
+          "title": "The Entrepreneurial Mindset",
+          "objectives": [
+            "Explain what it means to have an entrepreneurial mindset",
+            "Describe what is meant by entrepreneurial spirit or passion"
+          ],
+          "summary": "Identifying new possibilities, solving problems, and improving the quality of life on our planet are all important aspects of entrepreneurship. The entrepreneurial mindset allows an entrepreneur to view the world as full of possibilities. Entrepreneurial passion and spirit help entrepreneurs overcome obstacles to achieve their goals. Disruptive technologies involve using existing technology in new ways and can provide new opportunities as well as new challenges. Entrepreneurship is transforming some industries and potentially creating others, though many entrepreneurs create value by starting small businesses, buying franchises, or introducing new services in mature industries. The key thing to remember is that anyone can be an entrepreneur and that new technologies are making the cost of starting a new business less costly, but still risky at some level.",
+          "concepts": [
+            {
+              "id": "a7e4a55ae024",
+              "term": "disruptive technology",
+              "definition": "technology that once introduced, displaces established patterns, processes, and systems previously accepted as normal or accepted methods"
+            },
+            {
+              "id": "81d88b8d8564",
+              "term": "entrepreneurial mindset",
+              "definition": "awareness and focus on identifying an opportunity through solving a problem, and a willingness to move forward to advance that idea"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "efec3951d5d0",
+      "title": "The Entrepreneurial Journey and Pathways",
+      "sections": [
+        {
+          "id": "m71121",
+          "title": "Overview of the Entrepreneurial Journey",
+          "objectives": [
+            "Explain the entrepreneurial journey to explore and discover entrepreneurship as a career choice",
+            "Identify the steps, decisions, and actions involved in the entrepreneurial journey",
+            "Recognize the rewards and risks of the steps in the entrepreneurial journey"
+          ],
+          "summary": "As you prepare for your journey into entrepreneurship, it is critical to consider the multiple aspects associated with preparing for, experiencing, and completing a journey unique to you. The key is an honest and introspective assessment of how you can make a journey that brings your desired outcomes and results. The seven steps outlined in this section will provide you with a perspective of what you might encounter on your entrepreneurial venture.",
+          "concepts": [
+            {
+              "id": "3d119f794292",
+              "term": "benchmarking",
+              "definition": "comparing one’s own company’s performance with an industry average, a leader within the industry, or a market segment"
+            },
+            {
+              "id": "d7441943d4d7",
+              "term": "bootstrapping",
+              "definition": "funding strategy that seeks to optimize use of personal funds and other creative strategies (such as bartering) to minimize cash outflows"
+            },
+            {
+              "id": "89ba078dab96",
+              "term": "breakeven point",
+              "definition": "level of operations that results in exactly enough revenue to cover costs"
+            },
+            {
+              "id": "707733f942df",
+              "term": "cash management",
+              "definition": "management of cash inflows and outflows to support cash needs of the venture"
+            },
+            {
+              "id": "4966145eb116",
+              "term": "entrepreneurial journey",
+              "definition": "your exploration to discover if entrepreneurship is right for you"
+            },
+            {
+              "id": "d0ebaf271c69",
+              "term": "entrepreneurial venture",
+              "definition": "any business, organization, project, or operation of interest that includes a level of risk in acting on an opportunity that has not previously been established"
+            },
+            {
+              "id": "1ab66dcb0973",
+              "term": "independent contractor",
+              "definition": "(also, freelancer) people or businesses that provide work similar to an employee without being part of the payroll for the contracting business, and who pay their own taxes and pay for their own benefits"
+            },
+            {
+              "id": "7f7f85b1e7d5",
+              "term": "milestone",
+              "definition": "significant decision point or significant accomplishment"
+            },
+            {
+              "id": "a0aee1e2f3bc",
+              "term": "target market",
+              "definition": "specific group of consumers for which a company seeks to provide a good or service"
+            },
+            {
+              "id": "352c00e4c686",
+              "term": "venture",
+              "definition": "startup company or organization that conducts business or is created to satisfy a need"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71122",
+          "title": "The Process of Becoming an Entrepreneur",
+          "objectives": [
+            "Describe the evolution of entrepreneurship through American historical periods",
+            "Understand the nine stages of the entrepreneurial life cycle"
+          ],
+          "summary": "The entrepreneurial process provides a flexible guideline for launching a venture with an individualized approach. This process should be a fluid, not static, exercise that adjusts to market needs and demands until you achieve an appropriate fit to reap the rewards of your investment. The material in this section will be covered in greater depth as you progress through the rest of the chapters. For now, gaining a perspective on the entire process provides you with a background understanding of what an entrepreneurial venture involves, from ideation through creating the venture to harvesting the venture with the potential to begin the process all over again with a new idea.",
+          "concepts": [
+            {
+              "id": "77c06581eb8a",
+              "term": "business model",
+              "definition": "plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process"
+            },
+            {
+              "id": "7139ff2290a7",
+              "term": "capitalism",
+              "definition": "system in which individuals, people, and companies have the freedom to make decisions and own property as well as benefit from their own efforts, with government playing a secondary role in oversight"
+            },
+            {
+              "id": "9ee613f105d2",
+              "term": "cash flow",
+              "definition": "money collected by the business through revenue and funding versus money disbursed by the business through expenses"
+            },
+            {
+              "id": "2c1ca50450cc",
+              "term": "corporate entrepreneurship",
+              "definition": "development of new ideas, opportunities, or ventures through formal research and development processes that focused on the corporation’s strategy and goals"
+            },
+            {
+              "id": "1e7c8d699695",
+              "term": "creative destruction",
+              "definition": "theory developed by Joseph Schumpeter stating that entrepreneurial innovation is the disruptive force that creates and sustains economic growth, though in the process, it destroys established companies and disrupts employment"
+            },
+            {
+              "id": "8fb0d3d61140",
+              "term": "due diligence",
+              "definition": "conducting the necessary research and investigation to make informed decisions that minimize risk"
+            },
+            {
+              "id": "b5f322733744",
+              "term": "e-commerce",
+              "definition": "electronic transactions, particularly over the Internet, for the exchange of goods and services"
+            },
+            {
+              "id": "2f97725f381c",
+              "term": "entrepreneurial process",
+              "definition": "set of decisions or actions that can be outlined and followed as a guide to developing or adjusting a venture"
+            },
+            {
+              "id": "5fbe7cc4f5d1",
+              "term": "entrepreneurial spirit",
+              "definition": "describes a quality of those individuals who are productive self-starters focused on making changes happen"
+            },
+            {
+              "id": "6611032577e5",
+              "term": "innovation",
+              "definition": "new idea, process, or product, or a change to an existing product or process"
+            },
+            {
+              "id": "6deb2f1855a2",
+              "term": "intrapreneur",
+              "definition": "employee who acts as an entrepreneur within an organization, rather than going solo"
+            },
+            {
+              "id": "4cd6b391db6a",
+              "term": "patent",
+              "definition": "legal grant of protection for an inventor over the rights, usage, and commercialization of an invention for a set time period"
+            },
+            {
+              "id": "d9c75c512c81",
+              "term": "serial entrepreneur",
+              "definition": "entrepreneur who becomes involved in starting multiple entrepreneurial ventures"
+            },
+            {
+              "id": "e51a6e5a3004",
+              "term": "vertical integration",
+              "definition": "strategy of gaining control over suppliers of raw materials and distributors of finished products to expand or control the relevant supply chain"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71123",
+          "title": "Entrepreneurial Pathways",
+          "objectives": [
+            "Understand how venture opportunities present different pathways to entrepreneurship",
+            "Describe methods for finding your personal path to entrepreneurship"
+          ],
+          "summary": "Your pathway to entrepreneurship might arise out of necessity, opportunity, or a combination of situations. Being open to the idea of becoming an entrepreneur provides you with the potential to identify a unique opportunity that fits your interests and goals. Entrepreneurs learn to recognize when an opportunity presents itself and how and when it fits with their goals and dreams.",
+          "concepts": [
+            {
+              "id": "ab144d6fd66c",
+              "term": "franchising",
+              "definition": "form of licensing that allows the business (franchisor) to share its business model to expand through various distributors (franchisees) for a fee"
+            },
+            {
+              "id": "fa01105b5bba",
+              "term": "situational opportunity",
+              "definition": "one that becomes available, depending on factors such as where you work, your family obligations, your idea or invention, your unique creative expression, or a recent career search or job change"
+            },
+            {
+              "id": "abc0a3e8b2e8",
+              "term": "soft launch",
+              "definition": "(also, soft open) launching a venture for a limited time frame or audience to gain experience, insights, and feedback about the target market or consumer"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71124",
+          "title": "Frameworks to Inform Your Entrepreneurial Path",
+          "objectives": [
+            "Identify common frameworks used to shape an entrepreneurial venture",
+            "Compare how some frameworks better fit certain venture types",
+            "Define an action plan and identify tools available for creating an action plan",
+            "Describe some common types of entrepreneurs"
+          ],
+          "summary": "You can connect your background, training, and discipline with your entrepreneurial pathway by using frameworks that capture your developmental activities. To achieve your goals, you need some type of plan that outlines the steps you need to take to reach them. Just as there are many types of ventures, there are many versions and types of plans and tools that can assist you in developing the plan that best fits you. As more global issues and opportunities continue to arise, many different types of entrepreneurs have emerged, offering innovative solutions. The diversity of entrepreneurial types provides unique niches for opportunities that might not fit the mainstream or traditional route to entrepreneurial success.",
+          "concepts": [
+            {
+              "id": "94eaf1e2de01",
+              "term": "action plan",
+              "definition": "organized, step-by-step outline or guide that pulls together the ideas, thoughts, and key steps necessary to help set the stage for entrepreneurial success"
+            },
+            {
+              "id": "06a61df042ad",
+              "term": "framework",
+              "definition": "structure or outlined process that can be used to accomplish entrepreneurial goals through problem solving, idea generation and validation, and brainstorming"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4861bfe12e3d",
+      "title": "The Ethical and Social Responsibilities of Entrepreneurs",
+      "sections": [
+        {
+          "id": "m71127",
+          "title": "Ethical and Legal Issues in Entrepreneurship",
+          "objectives": [
+            "Develop the ability to identify ethical and legal issues",
+            "Develop an approach to resolve ethical/legal dilemmas once identified"
+          ],
+          "summary": "The first section of this chapter explores the relationship between entrepreneurship, ethics, social responsibility, and the law. At times, ethical conduct and legal conduct may seem intertwined; in other circumstances, they are quite different. This section discusses how ethical considerations can provide a moral compass for entrepreneurs seeking to find a balance between making money and doing the right thing. Keep in mind, however, that unlike legal mandates, following ethical business practices is more often a voluntary matter for business owners and operators. On the other hand, laws are important to follow, or you and your business might well be held legally liable (civilly or criminally). Sometimes, making a mistake is only an ethical lapse; other times, the mistake also constitutes a violation of the law (e.g., the Equifax case discussed).",
+          "concepts": [
+            {
+              "id": "6f154f1af5c7",
+              "term": "antitrust laws",
+              "definition": "prevent companies from abusing position or power in the market through exclusion or limitation of competitor access to the market"
+            },
+            {
+              "id": "86cced7c1d3e",
+              "term": "business ethics",
+              "definition": "conduct by which companies and their agents abide by the law and respect the rights of their stakeholders, particularly their customers, clients, employees, and the surrounding community and environment"
+            },
+            {
+              "id": "1f885ad4a6de",
+              "term": "conflict of interest",
+              "definition": "when an individual or organization has interests in multiple areas that come into conflict with each other"
+            },
+            {
+              "id": "c2fca2aa3a97",
+              "term": "copyright",
+              "definition": "grants the creator of a work the exclusive right to reproduce the work, typically for a specified period of time"
+            },
+            {
+              "id": "fb2bbeef0d37",
+              "term": "design patent",
+              "definition": "protects product design"
+            },
+            {
+              "id": "8187135faead",
+              "term": "disclosure",
+              "definition": "sharing the needed facts and details about a subject in a transparent and truthful way"
+            },
+            {
+              "id": "b40a48df0d98",
+              "term": "ethics",
+              "definition": "standards of behavior to which we hold ourselves in our personal and professional lives"
+            },
+            {
+              "id": "f12fd56ea99e",
+              "term": "fairness",
+              "definition": "impartial, unbiased compliance with rules and standards of what is right, just, and equitable"
+            },
+            {
+              "id": "78587c41ed99",
+              "term": "integrity",
+              "definition": "adherence to a code of moral values implying trustworthiness and incorruptibility because there is unity between what we say and what we do"
+            },
+            {
+              "id": "6e15fdcb4bdd",
+              "term": "intellectual property",
+              "definition": "legally protected result of creative work to turn a unique idea into a product or service"
+            },
+            {
+              "id": "40f41af6e6a8",
+              "term": "trademark",
+              "definition": "registration that provides the owner the ability to use a name, symbol, jingle, or character in conjunction with a specific product or service, and prevents others from using those same symbols to sell their products"
+            },
+            {
+              "id": "55594b7c3bc5",
+              "term": "trade secret",
+              "definition": "proprietary information, processes, or other internal knowledge that contribute to an organization’s competitive edge in a market"
+            },
+            {
+              "id": "85ba6b99db80",
+              "term": "truthfulness",
+              "definition": "underlying facts, reality, and evidence on a matter"
+            },
+            {
+              "id": "0d2623337a42",
+              "term": "utility patent",
+              "definition": "protects product ideas"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71128",
+          "title": "Corporate Social Responsibility and Social Entrepreneurship",
+          "objectives": [
+            "Define and describe corporate social responsibility (CSR) and social entrepreneurship",
+            "Identify types of social entrepreneurship ventures, and the key values accompanying them"
+          ],
+          "summary": "This section explored examples of entrepreneurship in which social responsibility plays a key role in the organization. Causes such as sustainability/environmental awareness are often important to an entrepreneur and their workforce. Most startup businesses want to make money, and in fact, as this section demonstrates, it’s quite possible to make money and carry out a social responsibility goal simultaneously. Some social entrepreneurship companies go the extra mile and become certified B-corporations, as opposed to C-corps or S-corps, which are tax distinctions. If an entrepreneur elects to become a B-corporation, it means that it has satisfied an outside organization’s audit, proving that they truly act in a socially responsible manner.",
+          "concepts": [
+            {
+              "id": "f11561ccae60",
+              "term": "corporate social responsibility (CSR)",
+              "definition": "practice in which a business views itself within a broader context, as a member of society with certain implicit social obligations and responsibility for its own effects on environmental and social well-being"
+            },
+            {
+              "id": "c6e22a51bb64",
+              "term": "environmental entrepreneurship",
+              "definition": "entrepreneurial ventures focused on identifying an environmental problem and creating a product or process to solve that problem"
+            },
+            {
+              "id": "6e5eb00dd353",
+              "term": "social entrepreneurship",
+              "definition": "entrepreneurial ventures focused on identifying a societal problem and creating a product or process to solve that problem"
+            },
+            {
+              "id": "43029a964b51",
+              "term": "sustainability",
+              "definition": "practice of preserving resources and operating in a way that is ecologically responsible in the long term"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71129",
+          "title": "Developing a Workplace Culture of Ethical Excellence and Accountability",
+          "objectives": [
+            "Describe workplace challenges in an entrepreneurial culture",
+            "Distinguish between reactive and proactive approaches to managing ethics",
+            "Describe the foundations and framework of an organizational culture of ethical excellence",
+            "Define the components of an ethical workplace"
+          ],
+          "summary": "This section of the chapter covers the area of employment. We explored how entrepreneurs can make their company one for which people want to work: where being ethical is a highly regarded trait. This type of approach to employment includes both ethical and legal considerations, such as no discrimination, fair pay, encouraging/rewarding ethical behavior, and creating an atmosphere of collegial teamwork. This approach to creating a socially responsible workplace requires a long-term commitment to being an ethical employer, which is not always easy. For example, it may mean, even though you are the boss or owner, admitting you made a mistake, accepting responsibility for it, and correcting it. You do not want to be the type of boss who can never say I got that wrong, and I’ll do better next time.",
+          "concepts": [
+            {
+              "id": "adad7adef4e0",
+              "term": "anchoring strategies",
+              "definition": "in the ethical context, the process of making ethics a foundation (anchor) of your business so that decision makers act keeping in mind key ethical considerations"
+            },
+            {
+              "id": "f277b1934a3b",
+              "term": "diversity",
+              "definition": "inclusion of many types of employees, regardless of differences (race, religion, gender, disability, LGTBQ, socioeconomic, cultural)"
+            },
+            {
+              "id": "14a62b33decf",
+              "term": "prejudice",
+              "definition": "way of thinking about or treating employees in a manner that favors or hinders one person or group over another, usually in a way considered to be unfair"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "387029cec8e7",
+      "title": "Creativity, Innovation, and Invention",
+      "sections": [
+        {
+          "id": "m71132",
+          "title": "Tools for Creativity and Innovation",
+          "objectives": [
+            "Describe popular, well-supported, creative problem-solving methods",
+            "Understand which innovation or problem-solving methods apply best in different settings",
+            "Know where to look for emerging innovation practices, research, and tools"
+          ],
+          "summary": "There are many practical approaches to being creative and developing innovations. Many programs and models encourage creative thinking. Some of the best encourage entrepreneurs to think like the stakeholders they hope their products and services will help. Human-centered design begins with empathizing with the people experiencing a problem or pain point. It continues through steps meant to clearly define problems and examine solutions through careful testing. Returning to empathy is essential in the human-centric design protocol. The Six Thinking Hats method of ideation can open up deep avenues of creative thought directed at solving problems by limiting the roles individuals in a group play. This reinforces the idea that creative thinking is a practice, that it can be guided, and that sometimes a combination of open thinking and rule following is ideal for collaborative creativity. The statement starter method of creative thinking frames every problem as though there must be a solution. This type of open thinking is an effective way to begin a creative journey that can lead to innovation and invention of products or services for social benefit.",
+          "concepts": [
+            {
+              "id": "1bb41bab9678",
+              "term": "empathy",
+              "definition": "human ability to feel what other humans are feeling, which in the context of creativity, innovation, and invention is essential to beginning a process of human-centric design"
+            },
+            {
+              "id": "914059046121",
+              "term": "open innovation",
+              "definition": "searching for and finding solutions outside of the organizational structure"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71133",
+          "title": "Creativity, Innovation, and Invention: How They Differ",
+          "objectives": [
+            "Distinguish between creativity, innovation, and invention",
+            "Explain the difference between pioneering and incremental innovation, and which processes are best suited to each"
+          ],
+          "summary": "Creativity is defined as the ability to develop something original, particularly an idea or an artistic representation of an idea. Innovation occurs when an individual or a firm applies something new to an existing product or service that adds value. Innovation can be planned or spontaneous, incremental or pioneering. Some pioneering innovations rise to the level of being unique inventions—truly novel products, services, or processes that, though based on ideas and products that have come before, represent a leap.",
+          "concepts": [
+            {
+              "id": "bf4851838b32",
+              "term": "brainstorming",
+              "definition": "generation of ideas in an environment free of judgment or dissension with the goal of creating solutions"
+            },
+            {
+              "id": "5a59225b5aa6",
+              "term": "creativity",
+              "definition": "development of original ideas"
+            },
+            {
+              "id": "1ca5deb77ac9",
+              "term": "design thinking",
+              "definition": "method to focus the design and development decisions of a product on the needs of the customer, typically involving an empathy-driven process to define complex problems and create solutions that address those problems"
+            },
+            {
+              "id": "2dacc1d1a760",
+              "term": "diffusion chasm",
+              "definition": "most critical point of adoption, which often occurs at the end of the early adoption phase, before the early majority steps in and truly confirms (or not) the diffusion of an invention"
+            },
+            {
+              "id": "fc93062e3ab8",
+              "term": "disruptive innovation",
+              "definition": "process that significantly impacts the market by making a product or service more affordable and/or accessible often by smaller companies in an industry"
+            },
+            {
+              "id": "c75766c44feb",
+              "term": "ideation",
+              "definition": "purposeful process of opening up one’s mind to new trains of thought that branch out in many directions from a stated purpose or problem"
+            },
+            {
+              "id": "ca7f4e81ff6f",
+              "term": "incremental innovation",
+              "definition": "innovation that modifies an existing product or service"
+            },
+            {
+              "id": "6611032577e5",
+              "term": "innovation",
+              "definition": "new idea, process, or product, or a change to an existing product or process"
+            },
+            {
+              "id": "5bebe4b94868",
+              "term": "invention",
+              "definition": "truly novel product, service, or process that, though based on ideas and products that have come before, represents a leap, a creation truly novel and different"
+            },
+            {
+              "id": "c3c57667f4e8",
+              "term": "iterative development",
+              "definition": "process in which inventors and innovators continuously engage with potential customers in order to develop their products and their consumer bases at the same time"
+            },
+            {
+              "id": "154d13e5354c",
+              "term": "lateral thinking",
+              "definition": "free and open thinking in which established patterns of logical thought are purposefully ignored or even challenged"
+            },
+            {
+              "id": "0d17b726abc1",
+              "term": "linear thinking",
+              "definition": "logical, step-by-step process"
+            },
+            {
+              "id": "725a4d68d50a",
+              "term": "pain point",
+              "definition": "problem that people have with a product or service that might be addressed by creating a modified version that solves the problem"
+            },
+            {
+              "id": "227fc5e520d3",
+              "term": "pioneering innovation",
+              "definition": "one based on a new technology, a new advancement in the field, and/or an advancement in a related field that leads to the development of a new product"
+            },
+            {
+              "id": "4bfc1da6fc16",
+              "term": "scientific method",
+              "definition": "most often associated with the natural sciences, outlines the process to discover an answer to a question or a problem"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71134",
+          "title": "Developing Ideas, Innovations, and Inventions",
+          "objectives": [
+            "Describe and apply the five stages of creativity",
+            "Discuss innovation as a system for problem solving and much more",
+            "Outline the sequence of steps in developing an invention"
+          ],
+          "summary": "Whether an entrepreneur has innate creativity or not, practice can help improve creative efforts. One practice model includes preparation, incubation, insight, evaluation, and elaboration. Entrepreneurs can use their creativity to solve problems and innovate. However, innovators strive to anticipate and prevent problems, rather than react to them. The innovation pyramid begins with problem solving at the base, moving up to prevention, then continuous improvement, and finally directing the future of an industry. Innovative products are DICEE: They are deep, indulgent, complete, elegant, and emotive.",
+          "concepts": [
+            {
+              "id": "74f9c8d4e994",
+              "term": "minimum viable product (MVP)",
+              "definition": "early version or prototype of a product that may not be polished or complete but that functions well enough that you can begin to market it or test it with potential users"
+            },
+            {
+              "id": "5db972413f3c",
+              "term": "user interface",
+              "definition": "what the user sees and interacts with"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "33a55ed616e4",
+      "title": "Identifying Entrepreneurial Opportunity",
+      "sections": [
+        {
+          "id": "m71136",
+          "title": "Entrepreneurial Opportunity",
+          "objectives": [
+            "Define entrepreneurial opportunity",
+            "Discuss Joseph Schumpeter’s theories of opportunity",
+            "Identify key drivers of opportunity"
+          ],
+          "summary": "Entrepreneurial opportunity exists when consumer demand meets the feasibility of bringing the product or service to market. Joseph Schumpeter, an early scholar of entrepreneurship, identified creative destruction—when innovation is disruptive and creates potential entrepreneurial opportunities. Schumpeter’s focus on economics led him to categorize potential opportunities based on supply, demand, or changes in how technology is used.",
+          "concepts": [
+            {
+              "id": "1e7c8d699695",
+              "term": "creative destruction",
+              "definition": "theory developed by Joseph Schumpeter stating that entrepreneurial innovation is the disruptive force that creates and sustains economic growth, though in the process, it destroys established companies and disrupts employment"
+            },
+            {
+              "id": "dffc177fd0bb",
+              "term": "demand",
+              "definition": "need or desire for the outputs, the product or services"
+            },
+            {
+              "id": "c3c03b9aa65b",
+              "term": "entrepreneurial opportunity",
+              "definition": "point at which identifiable consumer demand meets the feasibility of satisfying the requested product or service and meets the following conditions: significant market demand, significant market structure and size, significant margins, and resources to support the venture’s success"
+            },
+            {
+              "id": "f30dfe1cfb6d",
+              "term": "supply",
+              "definition": "amount of a product or service produced"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71137",
+          "title": "Researching Potential Business Opportunities",
+          "objectives": [
+            "Describe opportunity screening",
+            "Identify common sources of research data",
+            "Explain how to research and verify business opportunities",
+            "Identify industry and consumer sources of opportunities"
+          ],
+          "summary": "Researching the viability of your entrepreneurial idea will help you determine whether the venture is currently worth pursuing. Use primary and secondary research to determine whether there is adequate demand, market structure and size, and the needed margins and resources to launch and sustain the enterprise. Entrepreneurs researching options should also be aware of industry and consumer sources of opportunities.",
+          "concepts": [
+            {
+              "id": "122c16fb143d",
+              "term": "demographics",
+              "definition": "statistical factors of a population or group, such as information about age, gender, income, race, or ethnicity"
+            },
+            {
+              "id": "3aa11a5ccf7c",
+              "term": "gig economy",
+              "definition": "market system in which independent contractors fill a variety of positions"
+            },
+            {
+              "id": "183f95654fbb",
+              "term": "opportunity screening",
+              "definition": "process used to evaluate innovative product ideas, strategies, and marketing trends, focusing on financial resources, skills of the entrepreneurial team, and competition"
+            },
+            {
+              "id": "009f1a94adda",
+              "term": "primary research",
+              "definition": "research that involves gathering new data"
+            },
+            {
+              "id": "f0290b25e740",
+              "term": "secondary research",
+              "definition": "research that uses existing data"
+            },
+            {
+              "id": "d181d244ce59",
+              "term": "shared economy",
+              "definition": "economy in which some assets are not in use, which may present an entrepreneurial opportunity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71169",
+          "title": "Competitive Analysis",
+          "objectives": [
+            "Understand the elements of a competitive analysis",
+            "Describe tools you can use to refine and focus your planning (three circles, SWOT, PEST)",
+            "Recognize social media’s role in saving time and money on research",
+            "Understand how a business model helps determine the feasibility of an opportunity"
+          ],
+          "summary": "A competitive analysis helps determine the viability of your idea by considering how feasible it is within a specific competitive landscape. Tools such as a competitive analysis grid, a SWOT analysis, a PEST analysis, and the three circles approach can help you further examine issues and refine your plans.",
+          "concepts": [
+            {
+              "id": "77c06581eb8a",
+              "term": "business model",
+              "definition": "plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process"
+            },
+            {
+              "id": "626828a55c6d",
+              "term": "competitive advantage",
+              "definition": "describes your venture’s unique benefits that poise it for growth"
+            },
+            {
+              "id": "21eb2153dd14",
+              "term": "customers",
+              "definition": "people the business will be serving, including potential customers from one or more market segments"
+            },
+            {
+              "id": "15290bfedc8c",
+              "term": "financial viability",
+              "definition": "long-term financial sustainability of an organization to fulfill its mission"
+            },
+            {
+              "id": "9fec08e4574b",
+              "term": "infrastructure",
+              "definition": "all resources the entrepreneur will need in order to launch and sustain a business venture"
+            },
+            {
+              "id": "5691093abe2d",
+              "term": "offering",
+              "definition": "actual product or service, its value proposition, and how you will reach and communicate with your target customers"
+            },
+            {
+              "id": "4fd6ddffb08c",
+              "term": "SWOT analysis",
+              "definition": "strategic analytical tool used to help a potential venture or existing company identify its strengths, weaknesses, opportunities, and threats related to business competition"
+            },
+            {
+              "id": "412371c69d2d",
+              "term": "unique selling proposition",
+              "definition": "marketer’s rationale as to why a product or service is different/better than the competitor’s products"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "582d44d25ced",
+      "title": "Problem Solving and Need Recognition Techniques",
+      "sections": [
+        {
+          "id": "m71139",
+          "title": "Problem Solving to Find Entrepreneurial Solutions",
+          "objectives": [
+            "Define problem solving in the context of entrepreneurship",
+            "Describe and compare the adaptive model and the innovative model of problem solving",
+            "Identify the skills entrepreneurs need for effective problem solving",
+            "Identify types of problem solvers"
+          ],
+          "summary": "Problem solving involves more than making decisions. Problem solving is a necessary component of entrepreneurial genesis, used to manage your business and helpful in addressing everyday personal situations. Entrepreneurs must know their personal strengths and capitalize on applicable problem-solving methods to create innovative products. Moving a startup ahead of the competition requires the entrepreneur to use all problem-solving sources and skills in the entrepreneur’s tool box. Problem-solving models can be adaptive or innovative, the latter being more common among entrepreneurs. Problem-solving skills include critical thinking, communication, decisiveness, resourcefulness, business and industry awareness, and an ability to analyze data. There are various types of problem solvers, including self-regulating, theorist, and petitioner problem solvers.",
+          "concepts": [
+            {
+              "id": "2e27b0531bda",
+              "term": "adaptive model",
+              "definition": "method of entrepreneurial problem solving that seeks solutions in ways that are tested and known to be effective"
+            },
+            {
+              "id": "cf95421898a6",
+              "term": "communication skills",
+              "definition": "skills entrepreneurs use to pool resources for the purposes of investigating solutions leading to innovative problem solving and competitive advantage"
+            },
+            {
+              "id": "39fdf844a55f",
+              "term": "critical thinking",
+              "definition": "complex analysis of a problem or issue with the goal of solving the problem or making a decision"
+            },
+            {
+              "id": "467119c2e02e",
+              "term": "data analysis",
+              "definition": "process of analyzing data and modeling the data into a structure that leads to innovative conclusions"
+            },
+            {
+              "id": "d0069f39eb41",
+              "term": "decisiveness",
+              "definition": "ability to make a quick, effective decision, not letting too much time go by in the process"
+            },
+            {
+              "id": "37074166dcec",
+              "term": "entrepreneurial problem solving",
+              "definition": "process of using innovation and creative solutions to close the opportunity gap by resolving complex societal, business, or technological problems"
+            },
+            {
+              "id": "a56f3dbc3053",
+              "term": "hackathon",
+              "definition": "event, usually hosted by a tech company or organization, which brings together programmers and workers with other degrees of specialization within the company, community, or organization to collaborate on a project over a short period of time"
+            },
+            {
+              "id": "43267625c6d7",
+              "term": "innovative model",
+              "definition": "method of entrepreneurial problem solving that uses techniques unknown to the market and that bring competitive advantage to an organization"
+            },
+            {
+              "id": "cd39f54e09e6",
+              "term": "petitioner problem solvers",
+              "definition": "problem solvers who see a problem and ask others for solution ideas"
+            },
+            {
+              "id": "42e722238607",
+              "term": "resourcefulness",
+              "definition": "ability to discover clever solutions to obstacles"
+            },
+            {
+              "id": "b53cd70dd104",
+              "term": "self-regulating problem solvers",
+              "definition": "problem solvers who are autonomous and work on their own, without external influence; they have the ability to see a problem, immediately visualize a possible solution to the problem, and seek to devise a solution"
+            },
+            {
+              "id": "348f8f7934b3",
+              "term": "theorist problem solvers",
+              "definition": "problem solvers who see a problem and begin to consider a path toward solving the problem using a theory"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71140",
+          "title": "Creative Problem-Solving Process",
+          "objectives": [
+            "Describe the five steps in the creative problem-solving process",
+            "Identify and describe common creative problem-solving tools"
+          ],
+          "summary": "The creative problem-solving process is a logical process. The steps to the creative problem-solving process are clarify, ideate, develop, implement, and evaluate. Each step is an aid to creating a solution. The steps are repeated cyclically until the entrepreneur develops an innovative solution. When entrepreneurs experience creativity block, tools to alleviate the block are available. These tools include crowdsourcing, brainstorming, and storyboarding. Each of these tools assist the entrepreneur in innovative thinking.",
+          "concepts": [
+            {
+              "id": "bf4851838b32",
+              "term": "brainstorming",
+              "definition": "generation of ideas in an environment free of judgment or dissension with the goal of creating solutions"
+            },
+            {
+              "id": "c010d5892545",
+              "term": "clarify",
+              "definition": "first step of the creative process, which involves recognizing the existence of a gap between the current state and a desired state"
+            },
+            {
+              "id": "5a59225b5aa6",
+              "term": "creativity",
+              "definition": "development of original ideas"
+            },
+            {
+              "id": "9684a5a18d1d",
+              "term": "crowdsourcing",
+              "definition": "teams of amateurs and non-experts working together to form a solution to a problem"
+            },
+            {
+              "id": "947726dd6318",
+              "term": "develop",
+              "definition": "stage in which the entrepreneur takes the list of ideas generated and tests each solution for feasibility"
+            },
+            {
+              "id": "10aca1d8b724",
+              "term": "evaluate",
+              "definition": "stage in which the final solution is assessed"
+            },
+            {
+              "id": "503f97dee2ed",
+              "term": "ideate",
+              "definition": "stage of the creative problem-solving process leading to the detailing and formation of idea generation by the entrepreneur"
+            },
+            {
+              "id": "f9bb818d8483",
+              "term": "implement",
+              "definition": "means to enact the plan and test for success"
+            },
+            {
+              "id": "a978fd418136",
+              "term": "need awareness",
+              "definition": "occurs when the entrepreneur notes a gap between societal or customer needs and actual circumstances"
+            },
+            {
+              "id": "a03f680a018a",
+              "term": "storyboarding",
+              "definition": "process of presenting an idea in a step-by-step graphic format"
+            },
+            {
+              "id": "8718ceb302c6",
+              "term": "team creativity",
+              "definition": "process of a team creating an unexpected solution for an issue or challenge"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71141",
+          "title": "Design Thinking",
+          "objectives": [
+            "Explain the design thinking process",
+            "Discuss some design thinking tools"
+          ],
+          "summary": "Design thinking in business and entrepreneurship was made prevalent by David Kelley, founder of Stanford University’s Design School and cofounder of design company IDEO. Design thinking, which espouses an HCD approach, can be applied beyond product and graphic design to include the design of social policy, business strategy, services, and digital interactions. The five stages as espoused in Stanford’s design thinking model are empathizing, defining, ideating, prototyping, and testing. There are numerous design thinking tools that help develop and carry out these processes from various organizations and companies, ranging from IDEO to Google.",
+          "concepts": [
+            {
+              "id": "1ca5deb77ac9",
+              "term": "design thinking",
+              "definition": "method to focus the design and development decisions of a product on the needs of the customer, typically involving an empathy-driven process to define complex problems and create solutions that address those problems"
+            },
+            {
+              "id": "021f38b289d2",
+              "term": "human-centered design",
+              "definition": "focuses on people during design and development"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m80329",
+          "title": "Lean Processes",
+          "objectives": [
+            "Discuss the lean process methodology",
+            "Understand the phases of the lean problem-solving process."
+          ],
+          "summary": "Lean process is a systematic process for maximizing continuous improvement through minimizing surplus or unused material in the production of a current process. With origins in manufacturing, the lean process can be applied to internal organizational processes as well as external product development. Lean process uses observation, assessment and evaluation, and whiteboarding techniques to solve problems.",
+          "concepts": [
+            {
+              "id": "89c08f7a0298",
+              "term": "assessment",
+              "definition": "lean problem-solving process phase in which the entrepreneur experiments and analyzes the potential process and its capabilities"
+            },
+            {
+              "id": "efe77b201dc2",
+              "term": "evaluation",
+              "definition": "lean problem-solving process phase in which behaviors are analyzed to assess success"
+            },
+            {
+              "id": "50deb0f88712",
+              "term": "external environment",
+              "definition": "outside the enterprise and encompasses customers, industry trends, and competition"
+            },
+            {
+              "id": "e454dd367dca",
+              "term": "internal environment",
+              "definition": "comprises the factors inside the enterprise, such as employees, and internal practices and processes"
+            },
+            {
+              "id": "4c4d2355d11e",
+              "term": "lean process",
+              "definition": "systematic process for the maximizing of continuous improvement and the minimization of surplus or unused material in the production of a process"
+            },
+            {
+              "id": "772c6953848b",
+              "term": "observation",
+              "definition": "lean problem-solving process phase in which the entrepreneur studies the challenge and notes all facets of the challenge requiring solution"
+            },
+            {
+              "id": "11de2015f4a7",
+              "term": "whiteboarding",
+              "definition": "type of graphing that permits the entrepreneur to plot each step in a process to build comprehension and detailing of the process"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "22bd5ec78ed5",
+      "title": "Telling Your Entrepreneurial Story and Pitching the Idea",
+      "sections": [
+        {
+          "id": "m71143",
+          "title": "Clarifying Your Vision, Mission, and Goals",
+          "objectives": [
+            "Clarify the vision statement, mission statement, and goals for your enterprise",
+            "Define and develop a problem-solution narrative that is compelling",
+            "Define and develop a value proposition that is credible and appealing to customers and investors"
+          ],
+          "summary": "The most basic formula for telling the story of your innovation is the problem-solution narrative. Entrepreneurs are problem solvers, but they need to strategize to battle competitors and to weather the risks inherent in starting a new venture. Vision and mission statements are crucial to planning a venture. Vision statements are broader than mission statements. Entrepreneurs can set attainable goals with the help of the SMART goals framework. All of these tools—vision statements, missions, and SMART goal formulation—help build on the venture’s origin story and serve as a general and specific organizing narrative.",
+          "concepts": [
+            {
+              "id": "c75766c44feb",
+              "term": "ideation",
+              "definition": "purposeful process of opening up one’s mind to new trains of thought that branch out in many directions from a stated purpose or problem"
+            },
+            {
+              "id": "0548a1aa62a8",
+              "term": "mission statement",
+              "definition": "statement of an organization’s reason for being that defines its primary long-term goal, explains what the venture will do, what value it will provide to the end customer, and how it will accomplish that action"
+            },
+            {
+              "id": "4502846f2b07",
+              "term": "pitch",
+              "definition": "formal presentation in which you ask for something and that is delivered (usually) to potential investors in a startup"
+            },
+            {
+              "id": "2430204313d1",
+              "term": "problem-solution narrative",
+              "definition": "brief story of a sentence or two that states a problem affecting many people and offering a solution that is innovative, unique, insightful, or all of these"
+            },
+            {
+              "id": "902f50798913",
+              "term": "value proposition",
+              "definition": "summary describing the benefits (value) customers can expect from a particular product or service"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71174",
+          "title": "Sharing Your Entrepreneurial Story",
+          "objectives": [
+            "Identify the importance of telling your own story",
+            "Describe the advantages and disadvantages of using stories to build a startup"
+          ],
+          "summary": "This section outlined the importance of conceptualizing and communicating your venture in narrative form. Not every startup venture is a fairy tale, but if you can recognize and apply trusted story formats, you can help establish prominence for your brand, your products, and their specific features. Eventually, your story might be the genesis of a corporate narrative if the startup grows to become one. There are advantages and disadvantages to crafting stories. The advantages are that stories help you communicate the problem your innovation addresses, the solution it offers, and its market need. The disadvantages are that a story can create the fear of missing out in consumers and can set unattainable, rigid goals that can cause you to miss key factors in the venture’s development.",
+          "concepts": [
+            {
+              "id": "b98cb1596236",
+              "term": "corporate narrative",
+              "definition": "story about how a successful company grew from something small into something broad and powerful, serving thousands or even millions of people; it may have marketing purposes, and it may serve as an inspirational story for leaders and employees"
+            },
+            {
+              "id": "ba51e6389315",
+              "term": "fear of missing out (FOMO)",
+              "definition": "need to keep up with peers and the personas they represent in social settings, particularly on social media"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71144",
+          "title": "Developing Pitches for Various Audiences and Goals",
+          "objectives": [
+            "Understand the various audiences an entrepreneur may pitch to and how the pitch goals vary for each",
+            "Define and develop the key elements of a pitch",
+            "Describe a pitch deck and pitfalls to avoid",
+            "Create and create an elevator pitch"
+          ],
+          "summary": "A pitch is a request for support, either financial investment or some kind of support. A great pitch takes into account the intended audience and the goal of the talk, and prioritizes information accordingly. In other words, it answers the questions Who? (Who are we pitching?), What? (What are we pitching to them?), and Why? (Why are we pitching: What is the “ask”?). Once you establish these elements, you need to develop a professional pitch deck and include engaging materials that share your passion and communicate your vision. Your pitch should paint a picture of a successful product or service delivering strong returns for investors or for those who choose to work for you or do business with you.",
+          "concepts": [
+            {
+              "id": "2f2fc7f2e9ce",
+              "term": "ask",
+              "definition": "specific amount of money or type of assistance requested in a pitch"
+            },
+            {
+              "id": "d82436f7fca0",
+              "term": "elevator pitch",
+              "definition": "abbreviated pitch, a memorized talk that can get you into the door to put your full pitch deck on display"
+            },
+            {
+              "id": "02db3b285345",
+              "term": "pitch deck",
+              "definition": "slide presentation that you create that gives a quick overview of your product and what you’re asking for"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71145",
+          "title": "Protecting Your Idea and Polishing the Pitch through Feedback",
+          "objectives": [
+            "Understand why you need to protect your idea",
+            "Describe both legal and unconventional tools to keep your ideas safe",
+            "Understand the importance of feedback and how to manage and use it"
+          ],
+          "summary": "Protecting your intellectual property is something you must plan for as an entrepreneur. In crowded marketplaces, small innovations or variations on a theme might be difficult to patent, and the process takes time; thus, not every product or iteration needs to be patented. Investors are often more interested in the potential of a leader and team than the potential of an idea. With that in mind, the protection of an idea shouldn’t supersede building a great team or pitching your idea widely enough to tap into appropriate funding channels.",
+          "concepts": [
+            {
+              "id": "49ef2be7d6df",
+              "term": "noncompete agreement",
+              "definition": "formal agreement that the person signing the document will not work for another organization that is a direct competitor of their current employer during employment and usually for a specified length of time after employment ends"
+            },
+            {
+              "id": "6ff38eb0a9ab",
+              "term": "nondisclosure agreement (NDA)",
+              "definition": "contract that carries harsh financial penalties should one party to the agreement disclose what they know of the proprietary information"
+            },
+            {
+              "id": "6ecadeb9f369",
+              "term": "user interface (UI)",
+              "definition": "what a customer sees when they use your product; having a variant of a UI is not necessarily grounds for establishing a patent, but having unique design in the broader sense may help you to secure patent protection"
+            },
+            {
+              "id": "d426aa04209c",
+              "term": "work-for-hire agreement",
+              "definition": "agreement between an individual employee and a company states that ownership of innovations belongs to the company, even if an individual makes substantial contributions to the product"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71147",
+          "title": "Reality Check: Contests and Competitions",
+          "objectives": [
+            "Identify resources for locating contests and competitions",
+            "Understand the opportunities and realities of contests and competitions"
+          ],
+          "summary": "Pitch competitions may be global, national, or regional in scale. There is no single model for a pitch competition, but teams can prepare based on the terms that organizers set forth, and they can anticipate the need to demonstrate key core elements including value proposition, marketplace and competition, funding strategy, brand, and team. Winners of pitch competitions would do well to examine any contracts they must sign before accepting cash awards or investments; some deals are structured unfavorably for the entrepreneur.",
+          "concepts": [
+            {
+              "id": "bf8d0681d6dd",
+              "term": "entrepreneurial contest",
+              "definition": "any entrepreneurial competition other than a pitch competition; contests may entail submitting business models, long-form prospectuses, or forms tailored to contest specifications"
+            },
+            {
+              "id": "293b9c43c992",
+              "term": "iceberg principle",
+              "definition": "writing principle useful for preparing contest documents and pitch decks; following this principle, each word or sentence in the submission or presentation should be backed up with a wealth of supporting information and details that go unspoken in the pitch or proposal, but which you have at the ready should an investor take interest in the details and your knowledge of them"
+            },
+            {
+              "id": "c74ad0fff229",
+              "term": "pitch competition",
+              "definition": "competition that may have cash prizes or mentorship opportunities for winners; you are expected to present your business idea in the form of a presentation, usually with a pitch deck"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "694a755e856e",
+      "title": "Entrepreneurial Marketing and Sales",
+      "sections": [
+        {
+          "id": "m71149",
+          "title": "Entrepreneurial Marketing and the Marketing Mix",
+          "objectives": [
+            "Distinguish between traditional marketing and entrepreneurial marketing",
+            "Describe the seven elements of the marketing mix"
+          ],
+          "summary": "Marketing refers to those activities companies use to identify consumers and convert them into buyers. Entrepreneurial marketing is a set of unconventional practices that can help start-ups and younger firms survive in competitive markets. One way to think of the marketing mix is to break it into the 7Ps: product, promotion, price, place, people, physical environment, and process. Entrepreneurs often don’t have deep enough resources to use all of these marketing tools, so they need to be strategic in which ones they choose and how they execute them.",
+          "concepts": [
+            {
+              "id": "d27a4a108065",
+              "term": "advertising",
+              "definition": "mass communication that allows companies to reach a broad audience through TV, radio, newspaper, Internet, magazines, and outdoor ads"
+            },
+            {
+              "id": "3797d3d963dd",
+              "term": "bundling",
+              "definition": "bundle of products that is discounted to encourage customers to buy in bulk"
+            },
+            {
+              "id": "c3bb0c4c7959",
+              "term": "entrepreneurial marketing",
+              "definition": "set of unconventional practices that can help start-ups and younger firms survive in competitive markets"
+            },
+            {
+              "id": "290391d72a0d",
+              "term": "cost-led pricing",
+              "definition": "easiest way to price a product by taking the cost of making the product and marking it up to create profit"
+            },
+            {
+              "id": "0ea10f7d62f1",
+              "term": "customer-led pricing",
+              "definition": "pricing led by what the customer is willing to pay"
+            },
+            {
+              "id": "bdcf6aa2cda4",
+              "term": "direct mail",
+              "definition": "connecting to consumers via email or through printed mailed pieces"
+            },
+            {
+              "id": "781165d78a89",
+              "term": "introductory offers",
+              "definition": "using lower initial prices to attract new customers and build a customer base before prices return to their standard amount"
+            },
+            {
+              "id": "6421327dcb16",
+              "term": "loss leader pricing",
+              "definition": "using a below-standard price to attract customers in the hope that they will purchase other, more profitable goods and services"
+            },
+            {
+              "id": "e2a530e251d3",
+              "term": "marketing",
+              "definition": "umbrella term given to those activities that companies use to identify consumers and convert them into buyers"
+            },
+            {
+              "id": "a52ac379236c",
+              "term": "marketing mix",
+              "definition": "basic set of possible strategies and approaches that marketers use to reach their target market"
+            },
+            {
+              "id": "8128f3fd3315",
+              "term": "odd numbers strategy",
+              "definition": "psychological pricing strategy that uses odd numbers in the prices to make a product’s price point more attractive to consumers"
+            },
+            {
+              "id": "0ee666e4ae81",
+              "term": "penetration pricing",
+              "definition": "pricing below that of a competitor’s price"
+            },
+            {
+              "id": "c9022680f888",
+              "term": "people",
+              "definition": "company’s human resources"
+            },
+            {
+              "id": "d44d690ce789",
+              "term": "personal selling",
+              "definition": "using face-to-face interactions to communicate and influence a customer to make a purchase"
+            },
+            {
+              "id": "65126d8eaddf",
+              "term": "physical environment",
+              "definition": "where a service takes place or a product is manufactured"
+            },
+            {
+              "id": "81df63580cc9",
+              "term": "place",
+              "definition": "channels or locations—physical or digital—where products can be found by customers"
+            },
+            {
+              "id": "99faa60db6c6",
+              "term": "premium pricing",
+              "definition": "charging a price above a competitor’s price"
+            },
+            {
+              "id": "683b531f41ec",
+              "term": "price",
+              "definition": "value that must be exchanged in order for a customer to receive a product or service"
+            },
+            {
+              "id": "19ed40bf62c3",
+              "term": "process",
+              "definition": "chain of procedures and/or activities required to provide the product to the customer"
+            },
+            {
+              "id": "a8792157cb4f",
+              "term": "product",
+              "definition": "good or a service that creates value by fulfilling a customer need or desire"
+            },
+            {
+              "id": "1ca79823ac90",
+              "term": "profit margin",
+              "definition": "amount by which revenue exceeds costs, typically described as a percent"
+            },
+            {
+              "id": "adb8457527dd",
+              "term": "promotion",
+              "definition": "process of communicating value to customers in a way that encourages them to buy"
+            },
+            {
+              "id": "3459d7a9c7fa",
+              "term": "public relations",
+              "definition": "marketing that focuses on connecting with constituents by developing goodwill"
+            },
+            {
+              "id": "bae5c3ffcef1",
+              "term": "sales promotion",
+              "definition": "incentives such as coupons and discounts that help attract customers and help them take action"
+            },
+            {
+              "id": "b27947c8b049",
+              "term": "skimming",
+              "definition": "high-pricing strategy that leverages the newness of a product in order to “skim” the most profits off the top at the beginning of a sale"
+            },
+            {
+              "id": "96726f43210d",
+              "term": "social media",
+              "definition": "online communication tool for entrepreneurs to connect with consumers, especially younger demographics"
+            },
+            {
+              "id": "a0aee1e2f3bc",
+              "term": "target market",
+              "definition": "specific group of consumers for which a company seeks to provide a good or service"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71150",
+          "title": "Market Research, Market Opportunity Recognition, and Target Market",
+          "objectives": [
+            "Distinguish between primary and secondary market research",
+            "Define a research goal and the importance of research design",
+            "Understand how to choose a sample, and collect and analyze data",
+            "Identify common sources for secondary market research",
+            "Understand how to identify the target market within the total available market and serviceable available market"
+          ],
+          "summary": "Market research is an important aspect of being an entrepreneur. Research can help you vet ideas as well as reveal opportunities that you may not have seen before. Whether you are using secondary data or performing primary research, it is important to know your research questions and goals. Good market research and analysis can help you position your product within your target market.",
+          "concepts": [
+            {
+              "id": "f00311109e4a",
+              "term": "causal research",
+              "definition": "identification of cause-and effect-relationships between two or more variables"
+            },
+            {
+              "id": "e3a8355e2ff5",
+              "term": "conjoint analysis",
+              "definition": "survey tool in which respondents must rank, choose, or a rate a number of “conjoint,” or linked, features or benefits"
+            },
+            {
+              "id": "0d2387760f63",
+              "term": "ethnographic research",
+              "definition": "use of personal observation of the subject by being immersed in the subject’s environment"
+            },
+            {
+              "id": "4915d0eee9f9",
+              "term": "focus group",
+              "definition": "gathering of people, typically six to twelve participants, who come together to discuss a topic presented by a moderator, who usually poses questions and collects qualitative data that can be used to answer questions or define research further"
+            },
+            {
+              "id": "be148e7c9f48",
+              "term": "market analysis",
+              "definition": "analysis of the overall interest in the product or service within the industry by its target market"
+            },
+            {
+              "id": "6ab0c800cc42",
+              "term": "market opportunity",
+              "definition": "unmet need within a target demographic"
+            },
+            {
+              "id": "53136e27f95e",
+              "term": "market research",
+              "definition": "collection and analysis of data related to a business’s target market"
+            },
+            {
+              "id": "ae3dd49affec",
+              "term": "positioning",
+              "definition": "(or value proposition) statement of how you want the customer to perceive your company, good, or service"
+            },
+            {
+              "id": "009f1a94adda",
+              "term": "primary research",
+              "definition": "research that involves gathering new data"
+            },
+            {
+              "id": "e1d54ea5561c",
+              "term": "qualitative research",
+              "definition": "use of open-ended techniques such as observation, focus groups, and interviews to gain an understanding of customers’ basic reasons, opinions, and motivations"
+            },
+            {
+              "id": "e8dca911882c",
+              "term": "quantitative research",
+              "definition": "generation of numerical data through techniques such as surveys and questionnaires"
+            },
+            {
+              "id": "af2bdbe1aa9b",
+              "term": "sample",
+              "definition": "group of people participating in market research"
+            },
+            {
+              "id": "f0290b25e740",
+              "term": "secondary research",
+              "definition": "research that uses existing data"
+            },
+            {
+              "id": "1dc1d906b762",
+              "term": "segmenting",
+              "definition": "separating the total population by homogeneous groups of people that have similar tastes, backgrounds, lifestyles, demographics, and culture"
+            },
+            {
+              "id": "38f51becfcd5",
+              "term": "serviceable available market (SAM)",
+              "definition": "portion of the market that a business can serve based on its products, services, and location"
+            },
+            {
+              "id": "4f5757942fb3",
+              "term": "targeting",
+              "definition": "selecting a customer group based on their ability and willingness to buy"
+            },
+            {
+              "id": "ff1b937e1484",
+              "term": "total available market (TAM)",
+              "definition": "total perceived demand for a product or service within the marketplace"
+            },
+            {
+              "id": "98c41dcd20b8",
+              "term": "validation",
+              "definition": "act of verifying that a product can be successful with a target audience"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71151",
+          "title": "Marketing Techniques and Tools for Entrepreneurs",
+          "objectives": [
+            "Describe effective entrepreneurial marketing techniques (guerilla, relationship, expeditionary, real-time, viral, digital, word-of-mouth)",
+            "Discuss the pros and cons of these marketing techniques"
+          ],
+          "summary": "Marketing doesn’t have to be expensive; entrepreneurs have many affordable techniques at their disposal. The only input necessary for these techniques is plenty of passion, creativity, and energy. These tools include guerrilla, relationship, expeditionary, real-time, viral, digital, and WOM marketing. The pros of using these techniques are plenty, as you can see from the examples shared for each of the tools. They include being able to reach many people at the same time; leveraging the timeliness of feedback; and making real, sincere connections with people. In addition, affordability, creativity, and good results (clicks, shares, comments, purchases, and awareness) can stem from using these techniques. On the negative side, customer reviews that are not so positive can also make their way through these channels and damage the reputation of a company if they are not handled with care.",
+          "concepts": [
+            {
+              "id": "4e435ad3c5c3",
+              "term": "digital marketing",
+              "definition": "online marketing"
+            },
+            {
+              "id": "0883d2fea3cd",
+              "term": "expeditionary marketing",
+              "definition": "marketing designed to move established companies and their products into new markets and territories"
+            },
+            {
+              "id": "0159233459e1",
+              "term": "guerrilla marketing",
+              "definition": "creative approaches to marketing that seek to gain maximum exposure through unconventional means"
+            },
+            {
+              "id": "2ae2b7a020e2",
+              "term": "real-time marketing",
+              "definition": "seeks to turn immediately available sales data into actionable and timely strategies that target the shifting landscape of consumer tastes and trends"
+            },
+            {
+              "id": "a07560f46dd5",
+              "term": "relationship marketing",
+              "definition": "creates customer loyalty through personal interaction and strives for long-term engagement"
+            },
+            {
+              "id": "1b3d088537e9",
+              "term": "viral marketing",
+              "definition": "marketing that uses engaging content in the hopes that viewers will share it on their personal and social media networks"
+            },
+            {
+              "id": "86f309d103f0",
+              "term": "word-of-mouth (WOM) marketing",
+              "definition": "promotion in which a satisfied customer tells others about their positive experience with a good or service"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71152",
+          "title": "Entrepreneurial Branding",
+          "objectives": [
+            "Understand the importance of customer-focused branding",
+            "Explain the steps in defining and developing a brand",
+            "Describe the benefits of brand advocacy"
+          ],
+          "summary": "Branding gives an identity to the product and company to which the customer can identify. It is based on its mission, goals, and product benefits, and it must be integrated with the marketing mix for greater impact. Brands help communicate a message to the consumer about product quality, pricing, and overall benefits. When the communication strategy is not cohesive, the consumer may become confused by the different signals the company sends. The entrepreneur must work hard to create a unified message all the way through.",
+          "concepts": [
+            {
+              "id": "04a9fba2f0c4",
+              "term": "brand",
+              "definition": "image a company promotes and the connotations it fosters of itself and its products"
+            },
+            {
+              "id": "8d9fa25631f7",
+              "term": "brand advocate",
+              "definition": "someone who is a fan of your products and passes on the word to others"
+            },
+            {
+              "id": "f4e606d3990a",
+              "term": "brand strategy",
+              "definition": "image a company conveys to its customers"
+            },
+            {
+              "id": "ed121aec34f2",
+              "term": "jingle",
+              "definition": "short song or sound that brands a product or company and helps to promote it"
+            },
+            {
+              "id": "db583fbf6c43",
+              "term": "tagline",
+              "definition": "short and catchy positioning statement that quickly communicate some core aspect of the brand to the consumer"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71175",
+          "title": "Marketing Strategy and the Marketing Plan",
+          "objectives": [
+            "Distinguish between a marketing strategy, a marketing plan, and a pitch",
+            "Describe the elements of a marketing plan"
+          ],
+          "summary": "Once you have an idea of your marketing mix, the next step is to develop actionable strategies and write them down in a marketing plan. A marketing strategy describes how a company will reach consumers and convert them into paying customers. A marketing plan is a formal business document that is used as a blueprint or guide for how a company will achieve its marketing goals. A good marketing plan can be used to guide internal decisions and attract external investors.",
+          "concepts": [
+            {
+              "id": "3d52ac9b78cd",
+              "term": "executive summary",
+              "definition": "initial section of a business plan document that summarizes the key elements of the entire plan"
+            },
+            {
+              "id": "f53de70e2a95",
+              "term": "marketing plan",
+              "definition": "formal business document that used as blueprint for how a company will achieve its marketing and business goals"
+            },
+            {
+              "id": "b798fae54874",
+              "term": "marketing strategy",
+              "definition": "company’s game plan for how it will reach consumers and convert them into paying customers"
+            },
+            {
+              "id": "5ed113a25736",
+              "term": "situation analysis",
+              "definition": "examination of the internal and external circumstances relevant to a particular business"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71153",
+          "title": "Sales and Customer Service",
+          "objectives": [
+            "Explain the importance of sales strategy and provide an example",
+            "Explain the importance of customer service"
+          ],
+          "summary": "Sales drives profit. They may require a simple sales approach or a complicated sales system. An example of a sales system is a six-step sales strategy: doing research about prospective clients and creating a list; making an appointment to talk about your good or service; meeting with them to present a proposal; handling objections; closing the deal; and nurturing the relationship after close. When selling luxury and expensive items, the sales approach is usually more thorough and requires more sales training and finesse. Customer service is a component that is linked to this process and with proper training can really differentiate a company from the competition.",
+          "concepts": [
+            {
+              "id": "310ff200149b",
+              "term": "close",
+              "definition": "step in the sales process in which the salesperson asks for and gets the sale"
+            },
+            {
+              "id": "84e6222f7d3d",
+              "term": "sales strategy",
+              "definition": "plan that the entrepreneur uses to identify and engage a consumer, from prospecting to securing the sale and beyond"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "76a43e4285ca",
+      "title": "Entrepreneurial Finance and Accounting",
+      "sections": [
+        {
+          "id": "m71155",
+          "title": "Overview of Entrepreneurial Finance and Accounting Strategies",
+          "objectives": [
+            "Distinguish between financing and accounting",
+            "Describe common financing strategies for different stages of the company lifecycle: personal savings, personal loans, friends and family, crowdfunding, angel investors, venture capitalists, self-sustaining, private equity sales, and initial public offering",
+            "Explain debt and equity financing and the advantages and disadvantages of each"
+          ],
+          "summary": "Entrepreneurial financing is concerned with understanding the funding requirements for a new business and what sources of funds are available. Each source comes with different expectations and requirements. Equity financing provides the entrepreneur with maximum flexibility: Dividends are not required and can be made when cash flow is strong enough to meet all obligations of the firm. Debt financing restricts financial flexibility but can be cheaper under some circumstances. For example, SBA loans can be subsidized by the federal government. Financing is not a one-size-fits-all procedure.",
+          "concepts": [
+            {
+              "id": "36d248854812",
+              "term": "angel investor",
+              "definition": "wealthy, private individual seeking investment options with a greater potential return than is generally available with traditional publicly traded stocks"
+            },
+            {
+              "id": "55196b5ed45e",
+              "term": "collateral",
+              "definition": "something of value pledged to secure a loan"
+            },
+            {
+              "id": "27f7ef4f1760",
+              "term": "debt financing",
+              "definition": "borrowing funds that must be repaid, usually with interest"
+            },
+            {
+              "id": "aa7cac655b0c",
+              "term": "early stage",
+              "definition": "company lifecycle stage in which the product or service has begun development"
+            },
+            {
+              "id": "61057092c474",
+              "term": "equity financing",
+              "definition": "funds provided in exchange for a share of ownership in a business"
+            },
+            {
+              "id": "e4e3e15eef8d",
+              "term": "financing",
+              "definition": "raising money to fund the startup and operation of a business"
+            },
+            {
+              "id": "bba01aeb6fbe",
+              "term": "fixed assets",
+              "definition": "major purchases with a long life, such as buildings, land, and so on"
+            },
+            {
+              "id": "1dae3331ad54",
+              "term": "funds",
+              "definition": "financial resources for acquiring assets"
+            },
+            {
+              "id": "89f40e2aaa17",
+              "term": "initial public offering (IPO)",
+              "definition": "process by which a company lists its ownership shares on a public stock exchange"
+            },
+            {
+              "id": "47a93de25c7c",
+              "term": "mature stage",
+              "definition": "company lifecycle stage in which the business has reached commercial viability"
+            },
+            {
+              "id": "2e7553c50d3f",
+              "term": "seed stage",
+              "definition": "company lifecycle stage in which the business is largely still an idea"
+            },
+            {
+              "id": "c2f3e1cb321d",
+              "term": "valuation",
+              "definition": "estimate of a company’s worth"
+            },
+            {
+              "id": "734d6f2938d0",
+              "term": "venture capitalist",
+              "definition": "individual or investment firm that specializes in funding startup companies"
+            },
+            {
+              "id": "ee168a18bc3e",
+              "term": "working capital",
+              "definition": "funds available for day-to-day operations"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71156",
+          "title": "Special Funding Strategies",
+          "objectives": [
+            "Identify funding strategies used by charitable organizations",
+            "Describe financing opportunities available to startups",
+            "Define bootstrapping",
+            "Describe the advantages and disadvantages of bootstrapping"
+          ],
+          "summary": "For nonprofit organizations, achieving a sustainable funding strategy requires hard work, creativity, and a delicate balance of financial resources. These types of organizations need to create programs that will interest patrons who are willing to pay for activities. They also rely on the generosity of their benefactors beyond simple patronage in the form of donations, and they vie for extremely competitive grant funding.",
+          "concepts": [
+            {
+              "id": "4be0918c1698",
+              "term": "bartering",
+              "definition": "exchanging goods or services for other goods or services instead of for cash"
+            },
+            {
+              "id": "d7441943d4d7",
+              "term": "bootstrapping",
+              "definition": "funding strategy that seeks to optimize use of personal funds and other creative strategies (such as bartering) to minimize cash outflows"
+            },
+            {
+              "id": "477fb56736c0",
+              "term": "charitable organization",
+              "definition": "nonprofit company founded for altruistic purposes"
+            },
+            {
+              "id": "ecc4873a1694",
+              "term": "credit",
+              "definition": "lending of funds in exchange for a promise to repay"
+            },
+            {
+              "id": "dae3b1acddf6",
+              "term": "crowdfunding",
+              "definition": "financing with investments of small amounts of money from a large number of people"
+            },
+            {
+              "id": "3433844a443e",
+              "term": "donation",
+              "definition": "financial gift intended to support an organization’s general operations"
+            },
+            {
+              "id": "15290bfedc8c",
+              "term": "financial viability",
+              "definition": "long-term financial sustainability of an organization to fulfill its mission"
+            },
+            {
+              "id": "3492ad65d05a",
+              "term": "grant",
+              "definition": "financial gift intended to fund a specific goal or project"
+            },
+            {
+              "id": "ca05fbe07482",
+              "term": "moonlighting",
+              "definition": "earning income from a source outside of one’s primary employ"
+            },
+            {
+              "id": "5c23c29c6f6d",
+              "term": "program services",
+              "definition": "basic offerings that a nonprofit provides to generate a portion of its revenue to sustain operations"
+            },
+            {
+              "id": "63a293551bae",
+              "term": "sustainable strategy",
+              "definition": "strategy that can maintain an organization’s financial stability"
+            },
+            {
+              "id": "a7b10057b8b9",
+              "term": "tax-exempt status",
+              "definition": "treatment under U.S. tax law that removes the burden of taxes from nonprofit organizations"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71157",
+          "title": "Accounting Basics for Entrepreneurs",
+          "objectives": [
+            "Explain the accounting equation and define its parts (assets, liabilities, and equity)",
+            "Define revenue, expenses, and income"
+          ],
+          "summary": "Accounting is concerned with how transactions are recorded in a way that helps entrepreneurs share information with stakeholders, including potential investors, and helps business owners make decisions about running their company.",
+          "concepts": [
+            {
+              "id": "2a31aefa266d",
+              "term": "accounting",
+              "definition": "system of recording and classifying a company’s financial transactions and summarizing and communicating those transactions in the form of financial statements"
+            },
+            {
+              "id": "99db7a3a7fde",
+              "term": "accounting equation",
+              "definition": "assets = liabilities + equity"
+            },
+            {
+              "id": "8bf729ffe074",
+              "term": "assets",
+              "definition": "items a business owns and derives future use from"
+            },
+            {
+              "id": "30703a5c0fcb",
+              "term": "equity",
+              "definition": "owner’s interest in the assets of the business"
+            },
+            {
+              "id": "c5fd94b8c335",
+              "term": "liability",
+              "definition": "company’s debt to another party"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71158",
+          "title": "Developing Startup Financial Statements and Projections",
+          "objectives": [
+            "Understand the three primary financial statements: balance sheet, income statement, and statement of cash flows",
+            "Understand how financial projections are made and how to use the run rate and the burn rate",
+            "Understand how to create a break-even analysis"
+          ],
+          "summary": "Entrepreneurs can use financial information for multiple purposes. These projections can help plan a new business. By forecasting the income and expenses of the first year, an entrepreneur can have a reasonable idea of the level of financing that may be required. Second, these projections can also show potential investors what the business will look like in the future and how long it might take them to get a return on their investment. Break-even points help illustrate a minimum amount of sales to cover expenses.",
+          "concepts": [
+            {
+              "id": "8acf900a0865",
+              "term": "accounts payable",
+              "definition": "account that includes vendors that the company owes money to"
+            },
+            {
+              "id": "189f747ecad1",
+              "term": "accounts receivable",
+              "definition": "account that includes customers that owe the business money"
+            },
+            {
+              "id": "a75e42db7584",
+              "term": "balance sheet",
+              "definition": "financial statement that summarizes a company’s financial condition according to the accounting equation"
+            },
+            {
+              "id": "89ba078dab96",
+              "term": "breakeven point",
+              "definition": "level of operations that results in exactly enough revenue to cover costs"
+            },
+            {
+              "id": "7f766a3ff128",
+              "term": "burn rate",
+              "definition": "rate at which cash outflow exceeds cash inflow"
+            },
+            {
+              "id": "0c51e1520372",
+              "term": "contribution margin",
+              "definition": "gross profit from a single item sold"
+            },
+            {
+              "id": "bddda57e2d22",
+              "term": "cost of goods sold",
+              "definition": "cost required to produce the product or service"
+            },
+            {
+              "id": "16d3bd8439c7",
+              "term": "expenses",
+              "definition": "costs incurred in the normal course of business operations"
+            },
+            {
+              "id": "6e0ff4f95e9e",
+              "term": "financial statement",
+              "definition": "output of an accounting system that is used to make financial decisions"
+            },
+            {
+              "id": "4656c14a0e6b",
+              "term": "financing activities",
+              "definition": "section of the statement of cash flows that shows where new infusions of cash are coming from"
+            },
+            {
+              "id": "e98e627d11af",
+              "term": "fixed costs",
+              "definition": "costs that do not change, regardless of the amount of sales"
+            },
+            {
+              "id": "4a391e749ebb",
+              "term": "gross profit",
+              "definition": "selling price of a product or service minus its direct costs"
+            },
+            {
+              "id": "cd2becdec02f",
+              "term": "income (profit-and-loss) statement",
+              "definition": "financial statement that describes how much a company earned while the business was operating and what costs were incurred to generate those revenues"
+            },
+            {
+              "id": "a9fa578dd4e6",
+              "term": "investing activities",
+              "definition": "section of the statement of cash flows that shows major purchases of equipment or facilities"
+            },
+            {
+              "id": "fff8b618dd01",
+              "term": "net income",
+              "definition": "revenue minus expenses"
+            },
+            {
+              "id": "edb15768eea5",
+              "term": "operating activities",
+              "definition": "section of the statement of cash flows that shows day-to-day activities of the business, such as purchasing supplies, paying rent, and receiving cash from customers"
+            },
+            {
+              "id": "1ca79823ac90",
+              "term": "profit margin",
+              "definition": "amount by which revenue exceeds costs, typically described as a percent"
+            },
+            {
+              "id": "1b250ea199be",
+              "term": "projection",
+              "definition": "forecast of the future operations of a business"
+            },
+            {
+              "id": "371f7e422380",
+              "term": "revenue",
+              "definition": "amount a business earns through product sales or providing a service"
+            },
+            {
+              "id": "62a799f1af11",
+              "term": "run rate",
+              "definition": "cost of running a business over a specified period of time"
+            },
+            {
+              "id": "2fad9c5d8191",
+              "term": "statement of cash flows",
+              "definition": "financial statement that explains the sources and uses of the company’s cash"
+            },
+            {
+              "id": "d6d39cb8c32c",
+              "term": "variable costs",
+              "definition": "costs that fluctuate with the level of revenue"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "263b8574d377",
+      "title": "Launch for Growth to Success",
+      "sections": [
+        {
+          "id": "m71164",
+          "title": "Launching the Imperfect Business: Lean Startup",
+          "objectives": [
+            "Describe how businesses use lean startup principles to develop products and test markets",
+            "Identify how the build-measure-learn method helps companies understand what potential customers want in a product",
+            "Determine what a minimum viable product (MVP) is and explain why companies don’t need to have a perfect product to launch",
+            "Explain why companies need to learn to construct a lean pitch to investors and potential customers",
+            "Explain what pivoting is and when it is necessary for companies to undertake"
+          ],
+          "summary": "There is no such thing as launching a perfect business. A startup requires time to clarify its identity, market, product, and business model through the build-measure-learn loop, which requires businesses to describe or build a prototype of a product, ask for feedback from potential and actual early customers, measure their responses, and learn from that feedback and make changes to improve the product to something customers want. Older companies usually have a more stable and developed set of strategies because they have been in business for a while, but even they have opportunities to innovate and grow. The lean startup method provides an opportunity for companies to approach management in a measurable and provable way. Customer feedback allows the companies to make iterations and pivots that are necessary to get back on the right track. Pitching to investors can yield better results when using the lean approach, because investors like to see experience-gained data. The lean startup method is a tested way for new and old companies to stay in business and operate, even when there is a lot of uncertainty.",
+          "concepts": [
+            {
+              "id": "0b3f5e3b9a06",
+              "term": "build-measure-learn loop",
+              "definition": "step-by-step approach on how to maneuver a startup, how to change course if necessary, how to persevere, and how to accelerate the expansion of a business"
+            },
+            {
+              "id": "5e38768ce528",
+              "term": "early adopters",
+              "definition": "people who like to try new things and can be found at the onset of the adoption process for a product"
+            },
+            {
+              "id": "77f4ef572cbf",
+              "term": "innovation accounting",
+              "definition": "assesses whether the changes made to the product are creating the desired results"
+            },
+            {
+              "id": "2a09eb92d4d3",
+              "term": "iterations",
+              "definition": "small changes to the current version of a product to make it better fit consumer needs"
+            },
+            {
+              "id": "92791d79a703",
+              "term": "lean startup",
+              "definition": "methodology entrepreneurs use this method to help them innovate by continuously testing their products and getting feedback from customers in real time"
+            },
+            {
+              "id": "d3d5fc77df6f",
+              "term": "lean pitch",
+              "definition": "verbal delivery of an idea or business plan as a request to a group of investors by an entrepreneur"
+            },
+            {
+              "id": "74f9c8d4e994",
+              "term": "minimum viable product (MVP)",
+              "definition": "early version or prototype of a product that may not be polished or complete but that functions well enough that you can begin to market it or test it with potential users"
+            },
+            {
+              "id": "230bb2b52c70",
+              "term": "pivoting",
+              "definition": "crucial change done to test a hypothesis regarding the basic product, its growth potential, and business model; if something is not working, then a change or a “pivot” needs to take place"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71165",
+          "title": "Why Early Failure Can Lead to Success Later",
+          "objectives": [
+            "Determine several reasons for business failure and explore strategies to overcome them",
+            "Understand the root of fear of failure",
+            "Learn to spot signs of fear of failure and take steps to overcome it"
+          ],
+          "summary": "Failure is common in business creation, especially in the early stages. Only a small percentage of ventures make it to the two-, five-, and ten-year mark. Common reasons for this include mistakes and missed opportunities in marketing, financing, management, and innovation. However, there are steps the owner can take, such as making sure they are targeting the right customer, ensuring proper finances are in place to operate and grow the business, creating contracts when sharing the business with stakeholders, and innovating when needed. Fear of failure is also a major contributor to business failure. Some suggestions to manage fear include adjusting expectations and asking for help.",
+          "concepts": [
+            {
+              "id": "51128a59810d",
+              "term": "business failure",
+              "definition": "ending a business due to the lack of goal attainment, which can include low levels of revenue and profit, or not meeting investors’ expectations"
+            },
+            {
+              "id": "a7fe150f035f",
+              "term": "Global Entrepreneurship Monitor (GEM)",
+              "definition": "organization that researches entrepreneurship around the world"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71166",
+          "title": "The Challenging Truth about Business Ownership",
+          "objectives": [
+            "Explain the pros and cons of business ownership before you launch",
+            "Understand current trends in entrepreneurship in the US",
+            "Determine the challenges women face in entrepreneurship and what resources they can use to overcome them",
+            "Determine the challenges minority entrepreneurs face and resources available for them"
+          ],
+          "summary": "Entrepreneurs operate in an extremely competitive landscape. This space has positives and negatives, including being autonomous, being able to expand one’s own ideas, and schedule flexibility. Serving people and employees well can be very satisfying as can the financial success of a strong profit. On the negative side, resolving constantly arising challenges, wearing many hats, dealing with challenges and issues, and having adequate time and cash flow can make entrepreneurship difficult. Women and minority entrepreneurs face additional challenges that can make the experience of being an entrepreneur much more difficult. These include lack of funding opportunities, lack of business education, not being taken seriously, lack of mentorship, and lack of resources. However, there are several organizations that provide the guidance and connections targeted to these groups.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m71171",
+          "title": "Managing, Following, and Adjusting the Initial Plan",
+          "objectives": [
+            "Explain the difference between a business plan and a lean plan",
+            "Know how to develop a lean plan quickly and accurately",
+            "Run the build-measure-learn loop"
+          ],
+          "summary": "Having a lean plan is helpful in setting up expectations and measurements. This is a living document, so its creation and updating are a process. The process starts with building a short document that outlines the basics of product, market, and strategies, with a short schedule of tasks. After a trial run, where the prototype or actual product is tested with customers, the plan is reviewed and revised to incorporate the feedback.",
+          "concepts": [
+            {
+              "id": "b1b3272c64e0",
+              "term": "lean plan",
+              "definition": "brief business plan shown to potential investors and employees that is a fast and effective way to set, manage, and evaluate goals and strategies in a business"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71172",
+          "title": "Growth: Signs, Pains, and Cautions",
+          "objectives": [
+            "Determine the lifecycle of a business",
+            "Identify strategies to manage the main needs of each lifecycle stage",
+            "Explain how businesses grow and adapt to changes in their cycles"
+          ],
+          "summary": "A company goes through a lifecycle of birth, growth, maturity, decline, and death or rebirth. At each of these stages, there are opportunities and choices to make based on the owner’s personal and business goals. Business growth requires the owner to innovate through various means to survive and to thrive. These strategies are meant to increase sales, cut costs, or a little of both. Some of these strategies include making changes to the product, adding new products and markets, adding new channels, and acquiring other companies.",
+          "concepts": [
+            {
+              "id": "5c25453bcdf9",
+              "term": "born global",
+              "definition": "venture seeking to be a global company from its inception"
+            },
+            {
+              "id": "3836093a6aad",
+              "term": "business lifecycle",
+              "definition": "stages companies go through: birth, growth (or expansion to new markets and products), maturity, decline, death or rebirth"
+            },
+            {
+              "id": "ab144d6fd66c",
+              "term": "franchising",
+              "definition": "form of licensing that allows the business (franchisor) to share its business model to expand through various distributors (franchisees) for a fee"
+            },
+            {
+              "id": "4f4538c8d8aa",
+              "term": "joint venture",
+              "definition": "temporary partnership in which two different enterprises combine for the purpose of mutual benefits such as sharing of expenses and to work toward shared goals and the associated potential revenue"
+            },
+            {
+              "id": "a33428cbc33d",
+              "term": "licensing",
+              "definition": "contract in which one enterprise gives permission to another entity to manufacture and sell its products for a royalty"
+            },
+            {
+              "id": "e83b7dfb1225",
+              "term": "mergers and acquisitions",
+              "definition": "when two companies combine, or one buys the majority stake of the other"
+            },
+            {
+              "id": "55c557f98322",
+              "term": "strategic alliance",
+              "definition": "arrangement created by two entities to work on a project by sharing some of their strengths and resources, but not actually creating a new entity as in the case of a joint venture"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "6bdf8728a0f7",
+      "title": "Business Model and Plan",
+      "sections": [
+        {
+          "id": "m71177",
+          "title": "Avoiding the “Field of Dreams” Approach",
+          "objectives": [
+            "Understand the importance of planning",
+            "Understand the concepts of product and service innovation, and define and understand key business models",
+            "Describe and be able to construct a value proposition for a new business idea (product or service)"
+          ],
+          "summary": "Business models and business plans are tools involved in the strategic process of charting a path for your entrepreneurial venture. When starting a company, it’s best to avoid the Field of Dreams approach of building a business and hoping that customers will just show up. Innovation has been linked to entrepreneurship for at least nine decades. More recent theories suggest that disruptive innovations are disruptive because they disturb the underlying business model of the companies being disrupted.",
+          "concepts": [
+            {
+              "id": "f0dcbf4c204a",
+              "term": "business model innovation",
+              "definition": "occurs when an existing business fundamentally changes their business model"
+            },
+            {
+              "id": "fc93062e3ab8",
+              "term": "disruptive innovation",
+              "definition": "process that significantly impacts the market by making a product or service more affordable and/or accessible often by smaller companies in an industry"
+            },
+            {
+              "id": "6611032577e5",
+              "term": "innovation",
+              "definition": "new idea, process, or product, or a change to an existing product or process"
+            },
+            {
+              "id": "902f50798913",
+              "term": "value proposition",
+              "definition": "summary describing the benefits (value) customers can expect from a particular product or service"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71178",
+          "title": "Designing the Business Model",
+          "objectives": [
+            "Define a business model and its purpose",
+            "Describe a business model canvas",
+            "Describe a lean model canvas",
+            "Describe a social business model canvas"
+          ],
+          "summary": "A business model, which is unique to a company, describes the rationale of how an organization creates, delivers, and captures values. A business model canvas is a popular tool used by entrepreneurs and intrapraneurs to map out and plan different components of a business model. The business model canvas addresses customer segments, customer relationships, channels (of distribution), revenue streams, value propositions, key partners, key activities, key resources, and cost structure. The lean model canvas and social business model canvas are derivations of the original business model canvas. They are designed more for tech/software/app endeavors and social entrepreneurial ventures, respectively.",
+          "concepts": [
+            {
+              "id": "77c06581eb8a",
+              "term": "business model",
+              "definition": "plan for how venture will be funded; how the venture creates value for its stakeholders, including customers; how the venture’s offerings are made and distributed to the end users; and the how income will be generated through this process"
+            },
+            {
+              "id": "963b8b98ec1c",
+              "term": "business model canvas",
+              "definition": "developed by Osterwalder and Pigneur, used to develop a business model for a venture, including nine blocks that are mapped out to address customer segments, customer relationships, channels, revenue streams, value propositions, key partners, key activities, key resources, and cost structure"
+            },
+            {
+              "id": "3fd3efa45956",
+              "term": "customer empathy map",
+              "definition": "portrayal of a target customer, the most promising candidate from a business’ customer segments, which explores the understanding of that person’s condition from their perspective to understand their problems and needs"
+            },
+            {
+              "id": "fc1235daa8e2",
+              "term": "lean model canvas",
+              "definition": "developed by Ash Maurya as a derivation of the original business model canvas; this canvas differs by addressing unfair advantages, problems, solutions, and key metrics rather than customer relationships, key partners, key activities, and key resources"
+            },
+            {
+              "id": "11a8cb290232",
+              "term": "social business model canvas",
+              "definition": "modification of the business model canvas, designed for social entrepreneurship venues; new areas address impact measures around social impacts and its measurement, surplus, beneficiary segments and social and customer value propositions"
+            },
+            {
+              "id": "55b1f1209c61",
+              "term": "value proposition canvas",
+              "definition": "one of the nine blocks on the business model canvas, this additional tool developed by Osterwalder and Pigneur is designed to illustrate a deeper dive into customer understanding and value creation of a business"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71179",
+          "title": "Conducting a Feasibility Analysis",
+          "objectives": [
+            "Describe the purpose of a feasibility analysis",
+            "Describe and develop the parts of a feasibility analysis",
+            "Understand how to apply feasibility outcomes to a new venture"
+          ],
+          "summary": "A feasibility study is a tool in the entrepreneurs’ toolkit that can help determine whether to proceed on a venture early on. A feasibility study is usually more in depth than a business plan and focuses on analysis of real-world numbers and projections. The most common elements of a feasibility study include a market analysis, a financial analysis, and management analysis. Feasibility studies can be used to make a “go-or-no-go” decision for a new product or business, as well as help narrow the focus of what that venture should be (what the market would potentially support).",
+          "concepts": [
+            {
+              "id": "a75e42db7584",
+              "term": "balance sheet",
+              "definition": "financial statement that summarizes a company’s financial condition according to the accounting equation"
+            },
+            {
+              "id": "89ba078dab96",
+              "term": "breakeven point",
+              "definition": "level of operations that results in exactly enough revenue to cover costs"
+            },
+            {
+              "id": "d0680ca41687",
+              "term": "feasibility analysis",
+              "definition": "feasibility analysis is the process of determining if a business idea is viable; it includes testing the viability of your product or service, evaluating your management team, assessing the market for your concept, and estimating financial viability"
+            },
+            {
+              "id": "6a6ebe8510ce",
+              "term": "financial analysis",
+              "definition": "forecasts revenue and expenses; projects a financial narrative; and estimates project costs, valuations, and cash flow projections"
+            },
+            {
+              "id": "e98e627d11af",
+              "term": "fixed costs",
+              "definition": "costs that do not change, regardless of the amount of sales"
+            },
+            {
+              "id": "9d03ed3b7b51",
+              "term": "go-or-no-go decision",
+              "definition": "determination to proceed with or abandon a plan or project"
+            },
+            {
+              "id": "be148e7c9f48",
+              "term": "market analysis",
+              "definition": "analysis of the overall interest in the product or service within the industry by its target market"
+            },
+            {
+              "id": "bb7ec7083a24",
+              "term": "projected cash flow",
+              "definition": "outline of preliminary expenses, operating expenses, and reserves"
+            },
+            {
+              "id": "38f51becfcd5",
+              "term": "serviceable available market (SAM)",
+              "definition": "portion of the market that a business can serve based on its products, services, and location"
+            },
+            {
+              "id": "ff1b937e1484",
+              "term": "total available market (TAM)",
+              "definition": "total perceived demand for a product or service within the marketplace"
+            },
+            {
+              "id": "d6d39cb8c32c",
+              "term": "variable costs",
+              "definition": "costs that fluctuate with the level of revenue"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71180",
+          "title": "The Business Plan",
+          "objectives": [
+            "Describe the different purposes of a business plan",
+            "Describe and develop the components of a brief business plan",
+            "Describe and develop the components of a full business plan"
+          ],
+          "summary": "The business plan is a formal document used for long-range planning of a company’s operation that typically includes financial information, background information, and a summary of the business. Business plans can be used as internal guiding documents early in the entrepreneurial process. They also can be presentation documents for raising funds from prospective investors later in the process, complementing an investor pitch and iterative canvases. A brief business plan functions somewhat like an extended executive summary that summarizes key elements of the entire business plan, such as the business concept, financial features, and current business position. A full business plan can range from ten to twenty-five pages. It includes a business description, industry and marketing analyses, and descriptions of management, marketing, and operational and financial plans.",
+          "concepts": [
+            {
+              "id": "1a377e52bf40",
+              "term": "business plan",
+              "definition": "formal document that typically describes the business and industry, market strategies, sales potential, and competitive analysis, as well as the company’s long-term goals and objectives"
+            },
+            {
+              "id": "3d52ac9b78cd",
+              "term": "executive summary",
+              "definition": "initial section of a business plan document that summarizes the key elements of the entire plan"
+            },
+            {
+              "id": "4fd6ddffb08c",
+              "term": "SWOT analysis",
+              "definition": "strategic analytical tool used to help a potential venture or existing company identify its strengths, weaknesses, opportunities, and threats related to business competition"
+            },
+            {
+              "id": "4bc04c1fd55c",
+              "term": "competitive matrix",
+              "definition": "shows how and why a startup has a clear if not measurable competitive advantage for relevant features/benefits by weight according to customers, such as price and quality in relation to competitors"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "6440be195ec5",
+      "title": "Building Networks and Foundations",
+      "sections": [
+        {
+          "id": "m71182",
+          "title": "Building and Connecting to Networks",
+          "objectives": [
+            "Define networking and describe its role in entrepreneurship",
+            "Describe networking opportunities",
+            "Describe local and trade organization networking opportunities",
+            "Identify nonprofit and governmental agencies offering networking opportunities"
+          ],
+          "summary": "Entrepreneurial networking is interacting with other people who have a common interest that eventually leads to the exchange of goods and services for payment. You must be comfortable approaching, talking to, and working with other individuals in order to build the circle of associates, colleagues, and professionals that you will need to start and operate your business. Likewise, you must be willing to offer your expert knowledge and professional skills to others. A good networker supports others in the community through sharing information and passing along personal introductions to expand everyone’s networks.",
+          "concepts": [
+            {
+              "id": "0032b66f8747",
+              "term": "business accelerator",
+              "definition": "organization formed by an alliance of business professionals who assist entrepreneurs in their startup or early stage businesses in exchange for an equity investment in the entrepreneur’s company"
+            },
+            {
+              "id": "e7c9e8e74c3b",
+              "term": "business incubator",
+              "definition": "organization formed by a consortium of established professionals or organizations assisting startup or early stage businesses that provides office space, financial support, technical support, or advisors whose specialized skills in management and marketing complement the technical talents of the entrepreneur"
+            },
+            {
+              "id": "dacfce07490a",
+              "term": "closed group",
+              "definition": "formal, structured group of individuals who have a strict process or specific criteria that applicants must meet before being accepted as members"
+            },
+            {
+              "id": "eac04b75fcdb",
+              "term": "hybrid group",
+              "definition": "group of individuals who have a loose and flexible set of criteria for membership and function within a very broad set of guidelines; certain criteria may be required of regular members, but guests are frequently accepted with no long-term commitment expected"
+            },
+            {
+              "id": "fefdcdb71779",
+              "term": "networking",
+              "definition": "process of establishing and maintaining bilateral relationship with other people to exchange information, ideas, products or services, and money"
+            },
+            {
+              "id": "737309a11a51",
+              "term": "open group",
+              "definition": "informal, loosely organized group of individuals who have no formal process for joining or leaving the group, and who focus on a specific activity or social cause"
+            },
+            {
+              "id": "d25b5419e479",
+              "term": "trade association",
+              "definition": "group of companies or employees of companies in a specific industry, business structure, or social cause"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71183",
+          "title": "Building the Entrepreneurial Dream Team",
+          "objectives": [
+            "Understand key resource needs for entrepreneurial ventures: accountant, attorney, banker/financial institution, insurance agent, and industry expert",
+            "Understand the value of developing a cross-functional team"
+          ],
+          "summary": "The idea that entrepreneurs are isolated loners and solo performers in the market, doing everything themselves, having absolute self-reliance, is a myth. Successful entrepreneurs quickly seek outside advice, rely on professionals in supporting areas, and are very good at establishing and maintaining personal relationships with key individuals. Perhaps their essential skill is their ability to identify, connect, and trust those individuals who can help them succeed in their personal entrepreneurial journey.",
+          "concepts": [
+            {
+              "id": "3df9a857884e",
+              "term": "capital improvements",
+              "definition": "major repairs or improvements that add to the life of an asset by improving its longevity, increasing its value or productivity, or extending its usefulness"
+            },
+            {
+              "id": "9ee613f105d2",
+              "term": "cash flow",
+              "definition": "money collected by the business through revenue and funding versus money disbursed by the business through expenses"
+            },
+            {
+              "id": "328a1ae63a85",
+              "term": "creditworthiness",
+              "definition": "lender’s assessment of how reliable a company is in repaying a debt"
+            },
+            {
+              "id": "27dcf9d30563",
+              "term": "debt service",
+              "definition": "repayment of a loan, including principal and interest"
+            },
+            {
+              "id": "4c196faf582e",
+              "term": "flat organization",
+              "definition": "organizational structure where owners, executives, or key decision makers interact directly with staff at all levels, with very few if any mid-level managers"
+            },
+            {
+              "id": "a61e1abf8ea1",
+              "term": "inventory management",
+              "definition": "business operations that include managing the quantity of inventory units in stock, scheduling and cataloguing replacement inventory, organizing shelf location for unit storage, paying for inventory received, and processing, fulfilling, packaging, and shipping customer orders"
+            },
+            {
+              "id": "9a2a2e6d5c7b",
+              "term": "North American Industry Classification System (NAICS)",
+              "definition": "standard used by US federal agencies to collect, analyze, and report statistical information about businesses"
+            },
+            {
+              "id": "48709c8c6f91",
+              "term": "pro forma",
+              "definition": "financial statement that shows how much and where monies will be collected and spent in the early stages of business creation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71184",
+          "title": "Designing a Startup Operational Plan",
+          "objectives": [
+            "Identify the major areas of operations management (money, methods, machines, people, and leadership)",
+            "Develop a checklist of operational needs"
+          ],
+          "summary": "Success is best defined as achieving what you want. Without some kind of plan, you can never be successful. Whether they are entrepreneurial owners or management employees, business managers need to have a written plan so that everyone can be certain of what tasks are needed, who is assigned those tasks, and when those tasks are scheduled. Recording and tracking financials is imperative in any business. Knowing where money is coming from, to whom it was sent, how much, and why are crucial to being a responsible business professional.",
+          "concepts": [
+            {
+              "id": "2a7aca14a73c",
+              "term": "absolute capacity",
+              "definition": "highest volume of units that a machine can produce within a specified time period"
+            },
+            {
+              "id": "3055c1726055",
+              "term": "baselining",
+              "definition": "internal comparison of actual outcomes with expected outcomes"
+            },
+            {
+              "id": "3d119f794292",
+              "term": "benchmarking",
+              "definition": "comparing one’s own company’s performance with an industry average, a leader within the industry, or a market segment"
+            },
+            {
+              "id": "8046b2541450",
+              "term": "capital expense",
+              "definition": "major purchase of a functional asset that is expected to last longer than three years or that still has financial value after being fully depreciated"
+            },
+            {
+              "id": "d36bf3381528",
+              "term": "down time",
+              "definition": "time when production is not occurring due to repair, restocking inventory, or unscheduled work"
+            },
+            {
+              "id": "5230d76f8910",
+              "term": "ergonomics",
+              "definition": "study of how work is performed"
+            },
+            {
+              "id": "821f2e80834a",
+              "term": "line of credit (LOC)",
+              "definition": "agreement between a bank and a depositor in which the bank makes available a maximum amount of money the depositor can borrow at any time during the term of the loan; the borrower pays a fee during the term, whether or not there is an outstanding balance, and also pays interest when there is a balance on the loan"
+            },
+            {
+              "id": "59b47e9ec520",
+              "term": "liquidity",
+              "definition": "measure of a company’s ability to cover its immediate and short-term (i.e., due within one year) debts and obligations"
+            },
+            {
+              "id": "b29b2c3a0788",
+              "term": "nepotism",
+              "definition": "hiring family and close friends because of personal relationships rather than for their skill sets"
+            },
+            {
+              "id": "71e70243f8f5",
+              "term": "operational capacity",
+              "definition": "number of units that can reasonably be expected to be produced within a specified time period"
+            },
+            {
+              "id": "08a0b9d9e72d",
+              "term": "operational expenses",
+              "definition": "expenses associated with daily, ongoing activities of the business, such as inventory, office supplies, wages, insurance, and utilities"
+            },
+            {
+              "id": "e2621912e6a5",
+              "term": "operational reserve",
+              "definition": "difference in unit capacity between absolute capacity and operational capacity"
+            },
+            {
+              "id": "bbab63376fe9",
+              "term": "outsourcing",
+              "definition": "hiring an outside company or third party to perform a specific task, job, or process, or to manufacture goods"
+            },
+            {
+              "id": "d9de8e91a7c0",
+              "term": "production time",
+              "definition": "amount of time that a machine is actually producing products that are to be sold; also called up time"
+            },
+            {
+              "id": "80db9d3d2d93",
+              "term": "self-performing",
+              "definition": "when employees do most of the work in a business"
+            },
+            {
+              "id": "88f0e259c343",
+              "term": "total cost of ownership",
+              "definition": "comprehensive cost of owning large capital items, including initial direct costs, operating direct costs, and indirect costs"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "fbe29752bc02",
+      "title": "Business Structure Options: Legal, Tax, and Risk Issues",
+      "sections": [
+        {
+          "id": "m71187",
+          "title": "Business Structures: Overview of Legal and Tax Considerations",
+          "objectives": [
+            "Understand why a business’s purpose is an important role in the initial business structure decision",
+            "Identify major types of business structures (corporation, LLC, partnership, sole proprietorship, joint venture)",
+            "Distinguish between for-profit and not-for-profit purposes and structures"
+          ],
+          "summary": "Being an entrepreneur carries with it the responsibility to make significant decisions, the first of which is to decide the business purpose: For example, who should benefit from the creation of the entity? The second important decision to make is whether you are going to be a for-profit or not-for-profit business. This decision is closely related to the business’s purpose and is not necessarily controlled by how much revenue you think you might have but rather by who is going to “own” the entity and what it does with the profit it makes. A third decision to make is the type of business entity or structure. Choices include corporation, LLC, partnership, and sole proprietorship.",
+          "concepts": [
+            {
+              "id": "2ffd04fec51f",
+              "term": "business purpose",
+              "definition": "reason the entrepreneur forms the company and determines who benefits from it, whether it is the entrepreneur, customers, or some other entity"
+            },
+            {
+              "id": "7037e0bba362",
+              "term": "business structure",
+              "definition": "legal organization of a business; also called entity selection"
+            },
+            {
+              "id": "c2022d1d4f6a",
+              "term": "for-profit business",
+              "definition": "business structure designed to create profits that are distributed to the owners"
+            },
+            {
+              "id": "804f1f045b0e",
+              "term": "not-for-profit organization (NFPO)",
+              "definition": "business structure that is usually dedicated to furthering a particular social cause or for advocacy related to a common shared interest by using its surplus revenues to achieve its ultimate objective"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71188",
+          "title": "Corporations",
+          "objectives": [
+            "Distinguish between C Corporations, S Corporations, and B Corporations",
+            "Distinguish between privately and publicly held corporations",
+            "Explain how corporations are taxed"
+          ],
+          "summary": "When forming a corporation, there are numerous choices. One choice is whether to form a C- or S corporation. This is primarily a tax decision, with C corporations being taxed as corporations, and S corporations being taxed as partnerships. Which one is the best for you depends on a number of variables, including how many shareholders you aim to have and how much of the revenue you want to leave in the corporation versus take out of it in the form of dividends, considering possible double taxation issues. Another choice is whether you want to go through the process of becoming a certified B corporation through adherence to a number of social/sustainability guidelines. Finally, you must decide if you eventually want your equity (stock) to be publicly held, as it is in most large companies, or privately held, which may give you more control but limit access to capital.",
+          "concepts": [
+            {
+              "id": "6f916b9b7687",
+              "term": "B corporation",
+              "definition": "business that meets a very high standard of social and environmental performance, public transparency, and accountability to balance profit with social purpose"
+            },
+            {
+              "id": "bd08022e8fb8",
+              "term": "capital",
+              "definition": "money raised for operating a business"
+            },
+            {
+              "id": "6b01d3ef8728",
+              "term": "C corporation",
+              "definition": "corporation taxed the corporate level, and then again on the owners’ personal income tax returns if corporate income is distributed to the shareholders as dividends"
+            },
+            {
+              "id": "65a07093bf15",
+              "term": "corporation",
+              "definition": "complex business structure created by filing the appropriate documents with the state of incorporation"
+            },
+            {
+              "id": "aac6f794e422",
+              "term": "privately held corporation",
+              "definition": "company that does not allow members of the investing public to own stock; instead, it is owned by the founder’s family or friends, or a private group of investors"
+            },
+            {
+              "id": "540338607b2d",
+              "term": "public corporation",
+              "definition": "quasi-governmental entity, a corporation owned or sponsored by the government"
+            },
+            {
+              "id": "d4f2030a9074",
+              "term": "publicly held corporation",
+              "definition": "entity in which members of the investing public own the stock"
+            },
+            {
+              "id": "58762b18ce2f",
+              "term": "S corporation",
+              "definition": "“pass-through” entity, also known as a small corporation, where shareholders report and claim the business’s profits as their own and pay personal income taxes on it"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71189",
+          "title": "Partnerships and Joint Ventures",
+          "objectives": [
+            "Describe the ownership structure of a partnership",
+            "Describe the ownership structure of a joint venture",
+            "Summarize the advantages and disadvantages of partnership and joint venture structures"
+          ],
+          "summary": "Partnerships are a popular form of doing business. Within the structure of partnerships, there are multiple entities or structures. Making the choice can be rather complicated because an ill-informed choice could result in legal problems. Choices include a GP, LP, LLP, and LLLP, each with a different set of circumstances that might make it the right or wrong choice. The factors that would play a role in selecting which type of partnership to form include business purpose, management structure, taxation, and liability. In addition to partnerships, a related type of entity is a joint venture. Joint ventures can be combinations of two or more business entities that decide to come together for a limited period of time for a specified purpose.",
+          "concepts": [
+            {
+              "id": "7365a0b244e4",
+              "term": "general partnership",
+              "definition": "business created when two or more individuals or entities agree to work together to operate a business for profit"
+            },
+            {
+              "id": "4f4538c8d8aa",
+              "term": "joint venture",
+              "definition": "temporary partnership in which two different enterprises combine for the purpose of mutual benefits such as sharing of expenses and to work toward shared goals and the associated potential revenue"
+            },
+            {
+              "id": "8cdd8acfb267",
+              "term": "limited liability partnership (LLP)",
+              "definition": "business arrangement for professional partnerships, such as law firms or accounting firms, in which partners are licensed professionals, with limited liability for financial obligations related to contracts or torts, but full liability for their own personal malpractice"
+            },
+            {
+              "id": "c468e56d91c6",
+              "term": "limited partnership (LP)",
+              "definition": "business arrangement that has at least one general partner and one or more limited partners"
+            },
+            {
+              "id": "76f9df77e8af",
+              "term": "partnership",
+              "definition": "business entity formed by two or more individuals, or partners, each of whom contributes something such as capital, equipment, or skills"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m80301",
+          "title": "Limited Liability Companies",
+          "objectives": [
+            "Describe the ownership structure of a limited liability company",
+            "Explain how limited liability companies are taxed",
+            "Summarize the advantages and disadvantages of the limited liability company structure"
+          ],
+          "summary": "LLCs have become, over the past twenty-five years, one of the most popular business entities for new startups. The phenomenal growth in LLCs is due to a straightforward equation: easy formation + easy operation + limited liability = popularity. LLCs offer entrepreneurs several qualities that they seem to like: They are low cost, low maintenance, protect the owner’s personal assets from liability, and offer flexible taxation choices.",
+          "concepts": [
+            {
+              "id": "f853ea46e4bb",
+              "term": "limited liability company (LLC)",
+              "definition": "hybrid of a corporation and a partnership that limits the owner’s liability"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m80312",
+          "title": "Sole Proprietorships",
+          "objectives": [
+            "Describe the ownership structure of a sole proprietorship",
+            "Explain the advantages and disadvantages of operating as a sole proprietor"
+          ],
+          "summary": "The sole proprietorship structure or entity is the most common form of doing business in the US. It is easy and inexpensive to form, is directly managed by the owner, and is subject to minimal regulation in terms of its formation and/or operation. However, with these good points are also some drawbacks. The owner has unlimited personal liability for all business-related obligations, which makes using this form of business very risky. Additionally, the only way a sole proprietor can remain that way and get access to capital is to borrow money from the bank or a perhaps a family member. Sole proprietorships cannot sell stock like a corporation can nor can they take on more partners as in a partnership or LLC.",
+          "concepts": [
+            {
+              "id": "c06b23e24adb",
+              "term": "sole proprietorship",
+              "definition": "business entity that is owned and managed by one individual that has very little formal structure and no mandatory filing/registration with the state"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m80316",
+          "title": "Additional Considerations: Capital Acquisition, Business Domicile, and Technology",
+          "objectives": [
+            "Describe the capital acquisition opportunities available to different types of business structures",
+            "Explain how the advantages and disadvantages of where a business is registered should inform the decision of where to create a business domicile",
+            "Understand the role technology considerations may play in selecting a business structure"
+          ],
+          "summary": "Multiple considerations play a role in the selection of the best business structure for each entrepreneur. This decision flows from the entrepreneur’s vision of how the proposed business will operate and affects all aspects of business operations. The decision includes issues related to legal liability, taxation, and the ability to raise capital. This process may also include consideration of the best state to form and operate in, as a result of taxation, regulation, and other related matters.",
+          "concepts": [
+            {
+              "id": "ff5bc3811645",
+              "term": "equity crowdfunding",
+              "definition": "raising of capital through the online sale of securities to the general public"
+            },
+            {
+              "id": "ddb73de31fce",
+              "term": "economic nexus",
+              "definition": "virtual connection with a state based on sales volume or number of transactions"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71190",
+          "title": "Mitigating and Managing Risks",
+          "objectives": [
+            "Explain Enterprise Risk Management and how a company uses it",
+            "Describe litigation and financial risks",
+            "Describe common insurance needs"
+          ],
+          "summary": "Risk is part of the equation for any startup business. There is no way to protect against every risk. However, there is a way to identify risk, plan for it, manage it, mitigate against it, and protect against it to an extent. The key to understanding and dealing with risk is not to take a utopian approach to a business startup, thinking that it will never happen to you. Risk is omnipresent. Statistically, some unexpected things will happen. Thus, the best approach to risk is to consider and implement strategies to help you and your business deal with it such as incorporation, insurance, and monitoring.",
+          "concepts": [
+            {
+              "id": "be577fe2121c",
+              "term": "enterprise risk management",
+              "definition": "integrated cross-disciplinary approach to monitoring risk"
+            },
+            {
+              "id": "f7515dfb7b29",
+              "term": "financial risk",
+              "definition": "starting a new business with insufficient funds to sustain operations over an extended period of time"
+            },
+            {
+              "id": "64e8937abc6d",
+              "term": "insurance",
+              "definition": "spreading risk over a large number of people (policyholders)"
+            },
+            {
+              "id": "3597c1dbc0e6",
+              "term": "legal risk",
+              "definition": "risk stemming primarily from a breach of contract, a regulatory violation, and/or the commission of a tort"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8569cc4c6940",
+      "title": "Fundamentals of Resource Planning",
+      "sections": [
+        {
+          "id": "m71192",
+          "title": "Types of Resources",
+          "objectives": [
+            "Distinguish between tangible and intangible resources",
+            "Determine the venture’s tangible and intangible resource needs and how to attain them",
+            "Describe the various funding resources available to entrepreneurs and discuss the pros and cons of each"
+          ],
+          "summary": "Determining which resources a venture needs is essential to its success. Assets are types of property that benefit the person or company in possession of them. They can be tangible or intangible. Tangible resources can be seen, touched, and felt. They may include raw materials, land, facilities, buildings, machinery, computers, supplies, furniture, information technology, and vehicles.",
+          "concepts": [
+            {
+              "id": "c2fca2aa3a97",
+              "term": "copyright",
+              "definition": "grants the creator of a work the exclusive right to reproduce the work, typically for a specified period of time"
+            },
+            {
+              "id": "4f3bae063bb9",
+              "term": "decision tree",
+              "definition": "flowchart diagram used to explore the outcomes of different decisions"
+            },
+            {
+              "id": "16595c303d59",
+              "term": "funding sources",
+              "definition": "monetary resources used by the entrepreneur in the operation of the initial startup and early business"
+            },
+            {
+              "id": "de267f77559d",
+              "term": "intangible resources",
+              "definition": "assets that cannot be seen, touched, or felt, such as intellectual property, patents, designs, and processes"
+            },
+            {
+              "id": "9d13ae7b3dc8",
+              "term": "line of credit",
+              "definition": "lending of funds in exchange for a promise to repay"
+            },
+            {
+              "id": "ce97ce5b5d58",
+              "term": "service mark",
+              "definition": "word, phrase, symbol, or graphic that identifies the origin or source of a service"
+            },
+            {
+              "id": "6eb23679eae4",
+              "term": "tangible resources",
+              "definition": "assets that have a physical form as they can be seen, touched, and felt"
+            },
+            {
+              "id": "40f41af6e6a8",
+              "term": "trademark",
+              "definition": "registration that provides the owner the ability to use a name, symbol, jingle, or character in conjunction with a specific product or service, and prevents others from using those same symbols to sell their products"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71193",
+          "title": "Using the PEST Framework to Assess Resource Needs",
+          "objectives": [
+            "Describe the components of the PEST framework (political, economic, sociocultural, and technological factors)",
+            "Apply the PEST framework to assessing resource needs",
+            "Understand how to assess typical resource costs at startup"
+          ],
+          "summary": "Business owners need to know what resources they need before launching. The PEST framework can help you become aware of outside forces that affect the procurement of resources you need to succeed. PEST looks at the political, economic, sociocultural, and technological factors that affect resource costs and availability. Different businesses require different resources, so going through a checklist of basic needs, finding the associated costs, splitting them into one-time costs and ongoing costs, and adding them up will ensure the entrepreneur is aware and ready to document for an investor or bank the resources needed.",
+          "concepts": [
+            {
+              "id": "898fb154e04d",
+              "term": "economic factors",
+              "definition": "inflation, interest, employment, and currency exchange, rates, (among many other factors) that impact the business owner’s pricing of goods or services, the demand for such services, and the cost of production"
+            },
+            {
+              "id": "071f30d7be8e",
+              "term": "PEST",
+              "definition": "framework that can be used to distinguish political, economic, sociocultural, and technological factors influencing access to needed resources"
+            },
+            {
+              "id": "42636d5ac441",
+              "term": "political factors",
+              "definition": "stem from changes in politics, such as the policies of a new presidential administration or congressional legislation, as well as of state and local offices"
+            },
+            {
+              "id": "c45c34c0a2eb",
+              "term": "pre-launch costs",
+              "definition": "cost of all the resources needed to open the business to the public"
+            },
+            {
+              "id": "b878a6801d9a",
+              "term": "quota",
+              "definition": "specific number of units allowed into a country; sometimes quotas are limited to one source, such as one country, and sometimes the limit is placed on aggregate quantity regardless of source(s)"
+            },
+            {
+              "id": "e9632890e4db",
+              "term": "sociocultural factors",
+              "definition": "changes in how society is moving and the direction of that movement as it relates to a customer base and potential new markets"
+            },
+            {
+              "id": "3057902be319",
+              "term": "tariffs",
+              "definition": "taxes or duties that are added to imported goods from another nation"
+            },
+            {
+              "id": "009e0edebf5a",
+              "term": "technological factors",
+              "definition": "technological equipment and tools the enterprise needs to be sure it operates efficiently"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71194",
+          "title": "Managing Resources over the Venture Life Cycle",
+          "objectives": [
+            "Explain how resource dependence theory helps a venture grow",
+            "Understand typical resource needs through the life cycle",
+            "Describe the basic steps in securing human resources",
+            "Understand the importance of educational and personal resources to the entrepreneur"
+          ],
+          "summary": "The life cycle of the business requires resource allocation and planning at each stage. These stages include the startup phase, growth phase, maturity phase, and decline/rebirth phase. There are instances where a business has failed because the owner failed to re-assess shifting resource needs caused by changes in the marketplace and the overall environment. Research is an ongoing process, and keeping an eye on the external environment allows a business to be able to shift on time.",
+          "concepts": [
+            {
+              "id": "48e4b67ba1f1",
+              "term": "advisory board",
+              "definition": "group of advisors that helps an organization make strategic decisions about the business, and brings certain knowledge and experience that can bring a new perspective on issues without having the actual authority to vote or govern"
+            },
+            {
+              "id": "2061685af327",
+              "term": "human resources",
+              "definition": "people hired by the entrepreneur to perform various duties in the business, provide customer service, or produce the goods"
+            },
+            {
+              "id": "5d6a5c67b31c",
+              "term": "independent contractors",
+              "definition": "(also, freelancer) people or businesses that provide work similar to an employee without being part of the payroll for the contracting business, and who pay their own taxes and pay for their own benefits"
+            },
+            {
+              "id": "bbab63376fe9",
+              "term": "outsourcing",
+              "definition": "hiring an outside company or third party to perform a specific task, job, or process, or to manufacture goods"
+            },
+            {
+              "id": "167270015da8",
+              "term": "resource dependence theory (RDT) model",
+              "definition": "creating networks with business partners through mergers, vertical integration, joint ventures, or engaging in joint political activities to slow dependency among member groups"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "759f4c021357",
+      "title": "Next Steps",
+      "sections": [
+        {
+          "id": "m71198",
+          "title": "Launching Your Venture",
+          "objectives": [
+            "Explain the importance of creating and discussing the vision statement",
+            "Determine the documents necessary for managing risks",
+            "Describe company culture and the purpose of a code of conduct",
+            "Summarize how to outline and schedule the operational steps of the launch"
+          ],
+          "summary": "Before launching a venture, the entrepreneurial team should ensure its members agree on the vision and then develop a founder’s agreement. The company culture should be defined, and a code of conduct developed. The team should identify all operational tasks needed to launch the venture and their associated time requirements and dependencies. Staying openminded and flexible at launch can help support the venture’s success.",
+          "concepts": [
+            {
+              "id": "aa36883c9837",
+              "term": "buyback clause",
+              "definition": "legal agreement regarding an exit by a founding team member prior to the harvesting of the venture"
+            },
+            {
+              "id": "1be775fe4f07",
+              "term": "code of conduct",
+              "definition": "formal statement that provides guidance on how ethical conduct is demonstrated"
+            },
+            {
+              "id": "cb0439512142",
+              "term": "company culture",
+              "definition": "shared beliefs, values and assumptions held by people regarding how to behave or conduct themselves within the context of fitting into an organization"
+            },
+            {
+              "id": "e17086c42241",
+              "term": "founders’ agreement",
+              "definition": "written document that addresses contractual topics such as division of equity, compensation, contributions to the venture, and commitments to the venture with timelines included"
+            },
+            {
+              "id": "9320a2905bfa",
+              "term": "Gannt chart",
+              "definition": "bar chart used to organize and plan sequential steps in a process"
+            },
+            {
+              "id": "71610ebca0c2",
+              "term": "lifestyle business",
+              "definition": "business that provides incomes similar to other forms of employment"
+            },
+            {
+              "id": "49ef2be7d6df",
+              "term": "noncompete agreement",
+              "definition": "formal agreement that the person signing the document will not work for another organization that is a direct competitor of their current employer during employment and usually for a specified length of time after employment ends"
+            },
+            {
+              "id": "f865a9b270fe",
+              "term": "nondisclosure agreement",
+              "definition": "formal agreement that the person signing the document will not sharing proprietary information with outside sources"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71199",
+          "title": "Making Difficult Business Decisions in Response to Challenges",
+          "objectives": [
+            "Recognize that cognitive biases can sabotage the success of the venture",
+            "Identify key problem indicators",
+            "Distinguish the emotional components involved in difficult decisions"
+          ],
+          "summary": "Some of the same characteristics that make entrepreneurs successful (such as confidence and optimism) can sabotage success. Entrepreneurs should be aware of potential biases or thinking patterns that obfuscate the current reality of the venture so they are able to recognize key problem indicators and put solutions in place. Some of the more difficult decisions an entrepreneur makes are difficult because of the emotional connection to previous decisions or decisions that affect other people involved in the venture. Early agreement that the success of the venture is the primary focus can help to work through these difficult decisions.",
+          "concepts": [
+            {
+              "id": "7f766a3ff128",
+              "term": "burn rate",
+              "definition": "rate at which cash outflow exceeds cash inflow"
+            },
+            {
+              "id": "fa7ee2ecc521",
+              "term": "escalation of commitment",
+              "definition": "tendency to continue with a predetermined action based on the past efforts and contributions to the project rather than an analysis of the current realities that disclose a new solution or approach is necessary"
+            },
+            {
+              "id": "8bd638a84249",
+              "term": "fail-safe point",
+              "definition": "identified point that triggers the entrepreneur to consider what actions are needed to bring the venture back to a healthy position and whether this action is reasonable and feasible"
+            },
+            {
+              "id": "9e9c36d49691",
+              "term": "hindsight bias",
+              "definition": "belief that, in retrospect, the outcome was predictable when the outcome wasn’t predictable due to various uncontrollable factors"
+            },
+            {
+              "id": "5eb43c5597cf",
+              "term": "hubris",
+              "definition": "overinflated belief in oneself"
+            },
+            {
+              "id": "900b3f77dced",
+              "term": "planning fallacy",
+              "definition": "creation of a plan that is too optimistic and not aligned with conservative assumptions"
+            },
+            {
+              "id": "e8e7b65429ce",
+              "term": "status quo bias",
+              "definition": "pattern of relying on previous actions and results as the accepted pattern and outcome with a bias against change or new information or new results"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71200",
+          "title": "Seeking Help or Support",
+          "objectives": [
+            "Identify sources for assistance",
+            "Explain the benefits provided through seeking assistance",
+            "Compare tools to assist in deciding what advice to follow"
+          ],
+          "summary": "Entrepreneurs should recognize the wisdom in seeking help and support as they plan, launch, and grow their ventures. Sources of advice include the entrepreneur’s own network, the connections of the start-up team, and angel investors and their resources. Tools to assist in decision making include the Delphi method and the Nominal Group technique.",
+          "concepts": [
+            {
+              "id": "c4eda5268107",
+              "term": "Delphi method",
+              "definition": "group decision-making process that includes a diverse group of people who are located at different locations and willing to respond to a series of questionnaires to assist in providing ideas, information or solutions to a defined question or problem"
+            },
+            {
+              "id": "9e72848142a1",
+              "term": "Nominal Group technique",
+              "definition": "group decision-making process that requests multiple rounds of responses and discussions of response"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71201",
+          "title": "Now What? Serving as a Mentor, Consultant, or Champion",
+          "objectives": [
+            "Evaluate potential next steps after exiting the venture",
+            "Explain the roles of mentors, consultants, and champions"
+          ],
+          "summary": "Once you become an entrepreneur, you can consider giving back to the entrepreneurial community by becoming a mentor, consultant, or champion to support other people in their ventures.",
+          "concepts": [
+            {
+              "id": "d9c75c512c81",
+              "term": "serial entrepreneur",
+              "definition": "entrepreneur who becomes involved in starting multiple entrepreneurial ventures"
+            },
+            {
+              "id": "3cbaef92661d",
+              "term": "social capital",
+              "definition": "goodwill that is created through helping someone else"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m71211",
+          "title": "Reflections: Documenting the Journey",
+          "objectives": [
+            "Examine the value of journaling and reflection",
+            "Experiment with reflection as a daily habit"
+          ],
+          "summary": "Reflection and journaling are useful tools for entrepreneurial growth. These practices can help you to identify patterns that act as obstacles, to brainstorm solutions, to set goals, and to document ideas that may lead to your next venture.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

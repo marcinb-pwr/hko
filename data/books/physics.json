@@ -1,0 +1,3259 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-physics",
+  "commit": "dfb731c737e5056750e792643fe6377425b0a067",
+  "date": "2024-12-20",
+  "slug": "physics",
+  "domain": "physics",
+  "title": "Physics",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m54081",
+  "chapters": [
+    {
+      "id": "6fd7cce76b41",
+      "title": "What is Physics?",
+      "sections": [
+        {
+          "id": "m54057",
+          "title": "Physics: Definitions and Applications",
+          "objectives": [
+            "Describe the definition, aims, and branches of physics",
+            "Describe and distinguish classical physics from modern physics and describe the importance of relativity, quantum mechanics, and relativistic quantum mechanics in modern physics",
+            "Describe how aspects of physics are used in other sciences (e.g., biology, chemistry, geology, etc.) as well as in everyday technology"
+          ],
+          "summary": "Physics is the most fundamental of the sciences, concerning itself with energy, matter, space and time, and their interactions.",
+          "concepts": [
+            {
+              "id": "1bf521836de9",
+              "term": "atom",
+              "definition": "smallest and most basic units of matter"
+            },
+            {
+              "id": "967caea4656f",
+              "term": "classical physics",
+              "definition": "physics, as it developed from the Renaissance to the end of the nineteenth century"
+            },
+            {
+              "id": "33567f01ea16",
+              "term": "modern physics",
+              "definition": "physics as developed from the twentieth century to the present, involving the theories of relativity and quantum mechanics"
+            },
+            {
+              "id": "742b27454919",
+              "term": "physics",
+              "definition": "science aimed at describing the fundamental aspects of our universeenergy, matter, space, motion, and time"
+            },
+            {
+              "id": "c92057f601d9",
+              "term": "quantum mechanics",
+              "definition": "major theory of modern physics which describes the properties and nature of atoms and their subatomic particles"
+            },
+            {
+              "id": "7de6ef9a170f",
+              "term": "theory of relativity",
+              "definition": "theory constructed by Albert Einstein which describes how space, time and energy are different for different observers in relative motion"
+            },
+            {
+              "id": "790fad4744a9",
+              "term": "science",
+              "definition": "the study or knowledge of how the physical world operates, based on objective evidence determined through observation and experimentation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54083",
+          "title": "The Scientific Methods",
+          "objectives": [
+            "Explain how the methods of science are used to make scientific discoveries",
+            "Define a scientific model and describe examples of physical and mathematical models used in physics",
+            "Compare and contrast hypothesis, theory, and law"
+          ],
+          "summary": "Science seeks to discover and describe the underlying order and simplicity in nature.",
+          "concepts": [
+            {
+              "id": "a530c507fd89",
+              "term": "experiment",
+              "definition": "process involved with testing a hypothesis"
+            },
+            {
+              "id": "7beb7f4a5725",
+              "term": "hypothesis",
+              "definition": "testable statement that describes how something in the natural world works"
+            },
+            {
+              "id": "9372c470eead",
+              "term": "model",
+              "definition": "system that is analogous to the real system of interest in essential ways but more easily analyzed"
+            },
+            {
+              "id": "772c6953848b",
+              "term": "observation",
+              "definition": "step where a scientist observes a pattern or trend within the natural world"
+            },
+            {
+              "id": "763f2223af42",
+              "term": "principle",
+              "definition": "description of nature that is true in many, but not all situations"
+            },
+            {
+              "id": "0cdd66fe96d2",
+              "term": "scientific law",
+              "definition": "pattern in nature that is true in all circumstances studied thus far"
+            },
+            {
+              "id": "8d8096e9f7b7",
+              "term": "scientific methods",
+              "definition": "techniques and processes used in the constructing and testing of scientific hypotheses, laws, and theories, and in deciding issues on the basis of experiment and observation"
+            },
+            {
+              "id": "f4397b4805e0",
+              "term": "theory",
+              "definition": "explanation of patterns in nature that is supported by much scientific evidence and verified multiple times by various groups of researchers"
+            },
+            {
+              "id": "a9fd07856242",
+              "term": "universal",
+              "definition": "applies throughout the known universe"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54599",
+          "title": "The Language of Physics: Physical Quantities and Units",
+          "objectives": [
+            "Associate physical quantities with their International System of Units (SI)and perform conversions among SI units using scientific notation",
+            "Relate measurement uncertainty to significant figures and apply the rules for using significant figures in calculations",
+            "Correctly create, label, and identify relationships in graphs using mathematical relationships (e.g., slope, y-intercept, inverse, quadratic and logarithmic)"
+          ],
+          "summary": "Physical quantities are a characteristic or property of an object that can be measured or calculated from other measurements.",
+          "concepts": [
+            {
+              "id": "5879092f86c5",
+              "term": "accuracy",
+              "definition": "how close a measurement is to the correct value for that measurement"
+            },
+            {
+              "id": "fbe4a0869947",
+              "term": "ampere",
+              "definition": "the SI unit for electrical current"
+            },
+            {
+              "id": "bf158ceabc43",
+              "term": "base quantity",
+              "definition": "physical quantity chosen by convention and practical considerations such that all other physical quantities can be expressed as algebraic combinations of them"
+            },
+            {
+              "id": "0bb304da28b2",
+              "term": "base unit",
+              "definition": "standard for expressing the measurement of a base quantity within a particular system of units; defined by a particular procedure used to measure the corresponding base quantity"
+            },
+            {
+              "id": "96f6549c6b97",
+              "term": "constant",
+              "definition": "a quantity that does not change"
+            },
+            {
+              "id": "051ffcab1681",
+              "term": "conversion factor",
+              "definition": "a ratio expressing how many of one unit are equal to another unit"
+            },
+            {
+              "id": "66af4b6d3b53",
+              "term": "dependent variable",
+              "definition": "the vertical, or y-axis, variable, which changes with (or is dependent on) the value of the independent variable"
+            },
+            {
+              "id": "3c730cc641c5",
+              "term": "derived quantity",
+              "definition": "physical quantity defined using algebraic combinations of base quantities"
+            },
+            {
+              "id": "6529258505e1",
+              "term": "derived units",
+              "definition": "units that are derived by combining the fundamental physical units"
+            },
+            {
+              "id": "54b85240e70d",
+              "term": "exponential relationship",
+              "definition": "relation between variables in which a constant change in the independent variable is accompanied by change in the dependent variable that is proportional to the value it already had"
+            },
+            {
+              "id": "5f0eba124f72",
+              "term": "fundamental physical units",
+              "definition": "the seven fundamental physical units in the SI system of units are length, mass, time, electric current, temperature, amount of a substance, and luminous intensity"
+            },
+            {
+              "id": "af61fbb9b7e2",
+              "term": "independent variable",
+              "definition": "the horizontal, or x-axis, variable, which is not influence by the second variable on the graph, the dependent variable"
+            },
+            {
+              "id": "588a80707f41",
+              "term": "inverse relationship",
+              "definition": "any relation between variables where one variable decreases as the other variable increases"
+            },
+            {
+              "id": "16db10b28489",
+              "term": "kilogram",
+              "definition": "the SI unit for mass, abbreviated (kg)"
+            },
+            {
+              "id": "0a0ab5b6bc9e",
+              "term": "linear relationships",
+              "definition": "relation between variables that produce a straight line when graphed"
+            },
+            {
+              "id": "7dbc6e8f03fb",
+              "term": "logarithmic scale",
+              "definition": "a graphing scale in which each major tick on an axis is the previous tick multiplied by some value; minor ticks are often included at intermediate values which are logarithmically spaced"
+            },
+            {
+              "id": "8f7f3bf7f467",
+              "term": "log-log plot",
+              "definition": "a plot that uses a logarithmic scale in both axes"
+            },
+            {
+              "id": "5eff322a1bd4",
+              "term": "meter",
+              "definition": "the SI unit for length, abbreviated (m)"
+            },
+            {
+              "id": "60e3475dbf01",
+              "term": "method of adding percents",
+              "definition": "calculating the percent uncertainty of a quantity in multiplication or division by adding the percent uncertainties in the quantities being added or divided"
+            },
+            {
+              "id": "43d84ded534e",
+              "term": "order of magnitude",
+              "definition": "the size of a quantity in terms of its power of 10 when expressed in scientific notation"
+            },
+            {
+              "id": "68c2f9ee3147",
+              "term": "precision",
+              "definition": "how well repeated measurements generate the same or closely similar results"
+            },
+            {
+              "id": "e460b7268e9d",
+              "term": "scientific notation",
+              "definition": "way of writing numbers that are too large or small to be conveniently written in simple decimal form; the measurement is multiplied by a power of 10, which indicates the number of placeholder zeros in the measurement"
+            },
+            {
+              "id": "16367aacb67a",
+              "term": "second",
+              "definition": "the SI unit for time, abbreviated (s)"
+            },
+            {
+              "id": "7fb2dad9098b",
+              "term": "semi-log plot",
+              "definition": "A plot that uses a logarithmic scale on one axis of the graph and a linear scale on the other axis."
+            },
+            {
+              "id": "c9472cad920e",
+              "term": "significant figures",
+              "definition": "when writing a number, the digits, or number of digits, that express the precision of a measuring tool used to measure the number"
+            },
+            {
+              "id": "9019f8058b99",
+              "term": "uncertainty",
+              "definition": "a quantitative measure of how much measured values deviate from a standard or expected value"
+            },
+            {
+              "id": "e24930af3a11",
+              "term": "y-intercept",
+              "definition": "the point where a plot line intersects the y-axis"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "f68e5a721248",
+      "title": "Motion in One Dimension",
+      "sections": [
+        {
+          "id": "m54108",
+          "title": "Relative Motion, Distance, and Displacement",
+          "objectives": [
+            "Describe motion in different reference frames",
+            "Define distance and displacement, and distinguish between the two",
+            "Solve problems involving distance and displacement"
+          ],
+          "summary": "A description of motion depends on the reference frame from which it is described.",
+          "concepts": [
+            {
+              "id": "dcd2d24e4ae9",
+              "term": "displacement",
+              "definition": "the change in position of an object against a fixed axis"
+            },
+            {
+              "id": "63e6ce93e1bc",
+              "term": "distance",
+              "definition": "the length of the path actually traveled between an initial and a final position"
+            },
+            {
+              "id": "fa3d2e3ced4f",
+              "term": "kinematics",
+              "definition": "the study of motion without considering its causes"
+            },
+            {
+              "id": "cdcb99c2404c",
+              "term": "magnitude",
+              "definition": "size or amount"
+            },
+            {
+              "id": "5a452459503b",
+              "term": "position",
+              "definition": "the location of an object at any particular time"
+            },
+            {
+              "id": "5aedcb08b3d6",
+              "term": "reference frame",
+              "definition": "a coordinate system from which the positions of objects are described"
+            },
+            {
+              "id": "da3a456ba70b",
+              "term": "scalar",
+              "definition": "a quantity that has magnitude (and possibly sign) but no direction"
+            },
+            {
+              "id": "b0d51c58c8b9",
+              "term": "vector",
+              "definition": "a quantity that has both magnitude and direction"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54104",
+          "title": "Speed and Velocity",
+          "objectives": [
+            "Calculate the average speed of an object",
+            "Relate displacement and average velocity"
+          ],
+          "summary": "Average speed is a scalar quantity that describes distance traveled divided by the time during which the motion occurs.",
+          "concepts": [
+            {
+              "id": "d7e0019db939",
+              "term": "average speed",
+              "definition": "distance traveled divided by time during which motion occurs"
+            },
+            {
+              "id": "f06ec8c17edd",
+              "term": "average velocity",
+              "definition": "displacement divided by time over which displacement occurs"
+            },
+            {
+              "id": "cfe3fbff2062",
+              "term": "instantaneous speed",
+              "definition": "speed at a specific instant in time"
+            },
+            {
+              "id": "48b5970b97f2",
+              "term": "instantaneous velocity",
+              "definition": "velocity at a specific instant in time"
+            },
+            {
+              "id": "bbccb9c002d5",
+              "term": "speed",
+              "definition": "rate at which an object changes its location"
+            },
+            {
+              "id": "7d2857159e30",
+              "term": "velocity",
+              "definition": "the speed and direction of an object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54110",
+          "title": "Position vs. Time Graphs",
+          "objectives": [
+            "Explain the meaning of slope in position vs. time graphs",
+            "Solve problems using position vs. time graphs"
+          ],
+          "summary": "The slope of a position vs. time graph is the velocity.",
+          "concepts": [
+            {
+              "id": "66af4b6d3b53",
+              "term": "dependent variable",
+              "definition": "the variable that changes as the independent variable changes"
+            },
+            {
+              "id": "af61fbb9b7e2",
+              "term": "independent variable",
+              "definition": "the variable, usually along the horizontal axis of a graph, that does not change based on human or experimental action; in physics this is usually time"
+            },
+            {
+              "id": "ba01435d2b41",
+              "term": "tangent",
+              "definition": "a line that touches another at exactly one point"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54094",
+          "title": "Velocity vs. Time Graphs",
+          "objectives": [
+            "Explain the meaning of slope and area in velocity vs. time graphs",
+            "Solve problems using velocity vs. time graphs"
+          ],
+          "summary": "The slope of a velocity vs. time graph is the acceleration.",
+          "concepts": [
+            {
+              "id": "8da078cc2a03",
+              "term": "acceleration",
+              "definition": "the rate at which velocity changes"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "91663a8e5fa0",
+      "title": "Acceleration",
+      "sections": [
+        {
+          "id": "m54123",
+          "title": "Acceleration",
+          "objectives": [
+            "Explain acceleration and determine the direction and magnitude of acceleration in one dimension",
+            "Analyze motion in one dimension using kinematic equations and graphic representations"
+          ],
+          "summary": "The components of acceleration may be positive or negative.",
+          "concepts": [
+            {
+              "id": "61874145e6e6",
+              "term": "average acceleration",
+              "definition": "change in velocity divided by the time interval over which it changed"
+            },
+            {
+              "id": "164e561a815b",
+              "term": "instantaneous acceleration",
+              "definition": "rate of change of velocity at a specific instant in time"
+            },
+            {
+              "id": "538c9bf7ff6d",
+              "term": "negative acceleration",
+              "definition": "a component of acceleration in the negative direction of the component axis"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54116",
+          "title": "Representing Acceleration with Equations and Graphs",
+          "objectives": [
+            "Explain the kinematic equations related to acceleration and illustrate them with graphs",
+            "Apply the kinematic equations and related graphs to problems involving acceleration"
+          ],
+          "summary": "The kinematic equations show how time, displacement, velocity, and acceleration are related for objects in motion.",
+          "concepts": [
+            {
+              "id": "c592174c8709",
+              "term": "constant acceleration",
+              "definition": "acceleration that does not change with respect to time"
+            },
+            {
+              "id": "520c30462f9c",
+              "term": "kinematic equations",
+              "definition": "the five equations that describe constant acceleration motion in terms of time, displacement, velocity, and acceleration"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "ad176c8ab91a",
+      "title": "Forces and Newton’s Laws of Motion",
+      "sections": [
+        {
+          "id": "m54135",
+          "title": "Force",
+          "objectives": [
+            "Differentiate between force, net force, and dynamics",
+            "Draw a free-body diagram"
+          ],
+          "summary": "Dynamics is the study of how forces affect the motion of objects and systems.",
+          "concepts": [
+            {
+              "id": "c6e10c13cff8",
+              "term": "dynamics",
+              "definition": "the study of how forces affect the motion of objects and systems"
+            },
+            {
+              "id": "170d496ad65c",
+              "term": "external force",
+              "definition": "a force acting on an object or system that originates outside of the object or system"
+            },
+            {
+              "id": "32500d7500ce",
+              "term": "force",
+              "definition": "a push or pull on an object with a specific magnitude and direction; can be represented by vectors; can be expressed as a multiple of a standard force; the SI unit of force is the Newton (N)"
+            },
+            {
+              "id": "c38f1b6b2759",
+              "term": "free-body diagram",
+              "definition": "a diagram showing all external forces acting on a body"
+            },
+            {
+              "id": "ae5752a8ffae",
+              "term": "net external force",
+              "definition": "the sum of all external forces acting on an object or system"
+            },
+            {
+              "id": "b8ed780f0b28",
+              "term": "net force",
+              "definition": "the sum of all forces acting on an object or system"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54138",
+          "title": "Newton's First Law of Motion: Inertia",
+          "objectives": [
+            "Describe Newton’s first law and friction, and",
+            "Discuss the relationship between mass and inertia."
+          ],
+          "summary": "Newton’s first law states that a body at rest remains at rest or, if moving, remains in motion in a straight line at a constant speed, unless acted on by a net external force. This law is also known as the law of inertia.",
+          "concepts": [
+            {
+              "id": "b0de598f2e8e",
+              "term": "friction",
+              "definition": "an external force that acts opposite to the direction of motion or, for when there is no relative motion, in the direction needed to prevent slipping"
+            },
+            {
+              "id": "4a49c3b2035a",
+              "term": "inertia",
+              "definition": "the tendency of an object at rest to remain at rest, or for a moving object to remain in motion in a straight line and at a constant speed"
+            },
+            {
+              "id": "5c67e9a46c87",
+              "term": "law of inertia",
+              "definition": "Newton’s first law of motion: a body at rest remains at rest or, if in motion, remains in motion at a constant speed in a straight line, unless acted on by a net external force; also known as the law of inertia"
+            },
+            {
+              "id": "4084a32b9bba",
+              "term": "mass",
+              "definition": "the quantity of matter in a substance; the SI unit of mass is the kilogram"
+            },
+            {
+              "id": "fbcf1bcd841c",
+              "term": "Newton’s first law of motion",
+              "definition": "a body at rest remains at rest or, if in motion, remains in motion at a constant speed in a straight line, unless acted on by a net external force; also known as the law of inertia"
+            },
+            {
+              "id": "bbc5e661e106",
+              "term": "system",
+              "definition": "one or more objects of interest for which only the forces acting on them from the outside are considered, but not the forces acting between them or inside them"
+            },
+            {
+              "id": "1e04e7ba6917",
+              "term": "rolling resistance",
+              "definition": "various forces that may impede a rolling wheel; these include axle friction, drag, and imperfectly elastic deformation of the wheel and/or surface"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54142",
+          "title": "Newton's Second Law of Motion",
+          "objectives": [
+            "Describe Newton’s second law, both verbally and mathematically",
+            "Use Newton’s second law to solve problems"
+          ],
+          "summary": "Acceleration is a change in velocity, meaning a change in speed, direction, or both.",
+          "concepts": [
+            {
+              "id": "355550250b12",
+              "term": "freefall",
+              "definition": "a situation in which the only force acting on an object is the force of gravity"
+            },
+            {
+              "id": "0844df8fee9e",
+              "term": "weight",
+              "definition": "the force of gravity, W, acting on an object of mass m; defined mathematically as W = mg, where g is the magnitude and direction of the acceleration due to gravity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54131",
+          "title": "Newton's Third Law of Motion",
+          "objectives": [
+            "Describe Newton’s third law, both verbally and mathematically",
+            "Use Newton’s third law to solve problems"
+          ],
+          "summary": "Newton’s third law of motion states that when one body exerts a force on a second body, the first body experiences a force that is equal in magnitude and opposite in direction to the force that it exerts.",
+          "concepts": [
+            {
+              "id": "8c56d80e0d6a",
+              "term": "Newton’s third law of motion",
+              "definition": "when one body exerts a force on a second body, the first body experiences a force that is equal in magnitude and opposite in direction to the force that it exerts"
+            },
+            {
+              "id": "50cefb6732ed",
+              "term": "normal force",
+              "definition": "that component of the contact force between two objects, which acts perpendicularly to and away from their plane of contact"
+            },
+            {
+              "id": "4ae1b844e0e9",
+              "term": "tension",
+              "definition": "a pulling force that acts along a connecting medium, especially a stretched flexible connector, such as a rope or cable; when a rope supports the weight of an object, the force exerted on the object by the rope is called tension"
+            },
+            {
+              "id": "2081cc0de301",
+              "term": "thrust",
+              "definition": "a force that pushes an object forward in response to the backward ejection of mass by the object; rockets and airplanes are pushed forward by a thrust reaction force in response to ejecting gases backward"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "5824a761e9bc",
+      "title": "Motion in Two Dimensions",
+      "sections": [
+        {
+          "id": "m54165",
+          "title": "Vector Addition and Subtraction: Graphical Methods",
+          "objectives": [
+            "Describe the graphical method of vector addition and subtraction",
+            "Use the graphical method of vector addition and subtraction to solve physics problems"
+          ],
+          "summary": "Addition of vectors is independent of the order in which they are added; A + B = B + A.",
+          "concepts": [
+            {
+              "id": "684c2dfa3fca",
+              "term": "graphical method",
+              "definition": "drawing vectors on a graph to add them using the head-to-tail method"
+            },
+            {
+              "id": "2173907bd38f",
+              "term": "head (of a vector)",
+              "definition": "the end point of a vector; the location of the vector’s arrow; also referred to as the tip"
+            },
+            {
+              "id": "8ee96fc4ffc7",
+              "term": "head-to-tail method",
+              "definition": "a method of adding vectors in which the tail of each vector is placed at the head of the previous vector"
+            },
+            {
+              "id": "10a9bef2fd8a",
+              "term": "resultant",
+              "definition": "the sum of the a collection of vectors"
+            },
+            {
+              "id": "c4b425fe6863",
+              "term": "resultant vector",
+              "definition": "the vector sum of two or more vectors"
+            },
+            {
+              "id": "0c62f876ef1d",
+              "term": "tail",
+              "definition": "the starting point of a vector; the point opposite to the head or tip of the arrow"
+            },
+            {
+              "id": "e1923b22a465",
+              "term": "vector addition",
+              "definition": "adding together two or more vectors"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54147",
+          "title": "Vector Addition and Subtraction: Analytical Methods",
+          "objectives": [
+            "Define components of vectors",
+            "Describe the analytical method of vector addition and subtraction",
+            "Use the analytical method of vector addition and subtraction to solve problems"
+          ],
+          "summary": "The analytical method of vector addition and subtraction uses the Pythagorean theorem and trigonometric identities to determine the magnitude and direction of a resultant vector.",
+          "concepts": [
+            {
+              "id": "4d60a039eb74",
+              "term": "analytical method",
+              "definition": "the method of determining the magnitude and direction of a resultant vector using the Pythagorean theorem and trigonometric identities"
+            },
+            {
+              "id": "b5424db3ab5d",
+              "term": "component (of a 2-dimensional vector)",
+              "definition": "a piece of a vector that points in a particular direction, usually in the direction of one of the axes of a chosen coordinate system; every 2-d vector can be expressed as a sum of two perpendicular vector components"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54162",
+          "title": "Projectile Motion",
+          "objectives": [
+            "Describe the properties of projectile motion",
+            "Apply kinematic equations and vectors to solve problems involving projectile motion"
+          ],
+          "summary": "Projectile motion is the motion of an object through the air that is subject only to the acceleration of gravity.",
+          "concepts": [
+            {
+              "id": "3eeca9efd5f7",
+              "term": "air resistance",
+              "definition": "a frictional force that slows the motion of objects as they travel through the air; when solving basic physics problems, air resistance is assumed to be zero"
+            },
+            {
+              "id": "d96461484d01",
+              "term": "maximum height (of a projectile)",
+              "definition": "the highest altitude, or maximum displacement in the vertical position reached in the path of a projectile"
+            },
+            {
+              "id": "ffd44008712f",
+              "term": "projectile",
+              "definition": "an object that travels through the air and experiences only acceleration due to gravity"
+            },
+            {
+              "id": "ddacfc03a8b7",
+              "term": "projectile motion",
+              "definition": "the motion of an object that is subject only to the acceleration of gravity"
+            },
+            {
+              "id": "2269c0be009b",
+              "term": "range",
+              "definition": "the maximum horizontal distance that a projectile travels"
+            },
+            {
+              "id": "c32662785b59",
+              "term": "trajectory",
+              "definition": "the path of a projectile through the air"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54159",
+          "title": "Inclined Planes",
+          "objectives": [
+            "Distinguish between static friction and kinetic friction",
+            "Solve problems involving inclined planes"
+          ],
+          "summary": "Friction is a contact force between systems that opposes the motion or attempted motion between them. Simple friction is proportional to the normal force N pushing the systems together. A normal force is always perpendicular to the contact surface between systems. Friction depends on both of the materials involved.",
+          "concepts": [
+            {
+              "id": "36926a5fb6cd",
+              "term": "kinetic friction",
+              "definition": "a force that opposes the motion of two systems that are in contact and moving relative to one another"
+            },
+            {
+              "id": "4df091ba60a1",
+              "term": "static friction",
+              "definition": "a force that prevents the relative motion of two systems that are in contact and are not moving relative to one another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54154",
+          "title": "Simple Harmonic Motion",
+          "objectives": [
+            "Describe Hooke’s law and Simple Harmonic Motion",
+            "Describe periodic motion, oscillations, amplitude, frequency, and period",
+            "Solve problems in simple harmonic motion involving springs and pendulums"
+          ],
+          "summary": "An oscillation is a back and forth motion of an object between two points of deformation.",
+          "concepts": [
+            {
+              "id": "4fea05be302d",
+              "term": "amplitude",
+              "definition": "the maximum displacement from the equilibrium position of an object oscillating around the equilibrium position"
+            },
+            {
+              "id": "a34bd89628d3",
+              "term": "deformation",
+              "definition": "displacement from equilibrium, or change in shape due to the application of force"
+            },
+            {
+              "id": "84e0bd0d9412",
+              "term": "equilibrium position",
+              "definition": "where an object would naturally rest in the absence of a net force"
+            },
+            {
+              "id": "2e9089fefc7a",
+              "term": "frequency",
+              "definition": "number of events per unit of time"
+            },
+            {
+              "id": "f3aaf99c1ed2",
+              "term": "oscillate",
+              "definition": "moving back and forth regularly between two points"
+            },
+            {
+              "id": "514cb13f6034",
+              "term": "period",
+              "definition": "time it takes to complete one oscillation"
+            },
+            {
+              "id": "6a3eaf1a1cf3",
+              "term": "periodic motion",
+              "definition": "motion that repeats itself at regular time intervals"
+            },
+            {
+              "id": "f4e6138e7c69",
+              "term": "restoring force",
+              "definition": "force acting in opposition to the force causing the deformation"
+            },
+            {
+              "id": "5b1be03ff447",
+              "term": "simple harmonic motion",
+              "definition": "the oscillatory motion in a system where the net force can be described by Hooke’s law"
+            },
+            {
+              "id": "20da9b883cd7",
+              "term": "simple pendulum",
+              "definition": "an object with a small mass suspended from a light wire or string"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "11cb4380a6ed",
+      "title": "Circular and Rotational Motion",
+      "sections": [
+        {
+          "id": "m54176",
+          "title": "Angle of Rotation and Angular Velocity",
+          "objectives": [
+            "Describe the angle of rotation and relate it to its linear counterpart",
+            "Describe angular velocity and relate it to its linear counterpart",
+            "Solve problems involving angle of rotation and angular velocity"
+          ],
+          "summary": "Circular motion is motion in a circular path.",
+          "concepts": [
+            {
+              "id": "de5dfb0d49e8",
+              "term": "angle of rotation",
+              "definition": "the ratio of the arc length to the radius of curvature of a circular path"
+            },
+            {
+              "id": "e16b24f891cf",
+              "term": "circular motion",
+              "definition": "the motion of an object along a circular path"
+            },
+            {
+              "id": "9acbbdb0732b",
+              "term": "radius of curvature",
+              "definition": "the distance between the center of a circular path and the path"
+            },
+            {
+              "id": "a1b821b4c012",
+              "term": "rotational motion",
+              "definition": "the circular motion of an object about an axis of rotation"
+            },
+            {
+              "id": "a5a2729ffa0e",
+              "term": "spin",
+              "definition": "rotation about an axis that goes through the center of mass of the object"
+            },
+            {
+              "id": "d05e539fcd01",
+              "term": "tangential velocity",
+              "definition": "the instantaneous linear velocity of an object in circular or rotational motion"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54181",
+          "title": "Uniform Circular Motion",
+          "objectives": [
+            "Describe centripetal acceleration and relate it to linear acceleration",
+            "Describe centripetal force and relate it to linear force",
+            "Solve problems involving centripetal acceleration and centripetal force"
+          ],
+          "summary": "Centripetal acceleration force is a center-seeking force that always points toward the center of rotation, perpendicular to the linear velocity, in the same direction as the net force, and in the direction opposite that of the radius vector.",
+          "concepts": [
+            {
+              "id": "d09ef2bd1ceb",
+              "term": "centrifugal force",
+              "definition": "a fictitious force that acts in the direction opposite the centripetal acceleration"
+            },
+            {
+              "id": "67627fcd3a8b",
+              "term": "centripetal acceleration",
+              "definition": "the component of the acceleration of an object perpendicular to the velocity; an object moving in a circular path experiences centripetal acceleration directed toward the center of the circle"
+            },
+            {
+              "id": "738ae4208e4a",
+              "term": "centripetal force",
+              "definition": "the component of the net force which is perpendicular to the velocity; an object moving in a circular path does so due to a centripetal force"
+            },
+            {
+              "id": "12ea965176f0",
+              "term": "uniform circular motion",
+              "definition": "the motion of an object in a circular path at constant speed"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54180",
+          "title": "Rotational Motion",
+          "objectives": [
+            "Describe rotational kinematic variables and equations and relate them to their linear counterparts",
+            "Describe torque and lever arm",
+            "Solve problems involving torque and rotational kinematics"
+          ],
+          "summary": "The kinematics of rotational motion describes the relationships between rotation angle, angular velocity, angular acceleration, and time.",
+          "concepts": [
+            {
+              "id": "a6b6071a1175",
+              "term": "angular acceleration",
+              "definition": "the rate of change of angular velocity with time"
+            },
+            {
+              "id": "b8b29ee7cafe",
+              "term": "kinematics of rotational motion",
+              "definition": "the relationships between rotation angle, angular velocity, angular acceleration, and time"
+            },
+            {
+              "id": "9036db992dbb",
+              "term": "lever arm",
+              "definition": "the distance between the point of rotation (pivot point) and the location where force is applied"
+            },
+            {
+              "id": "27017752dd29",
+              "term": "tangential acceleration",
+              "definition": "the acceleration in a direction tangent to the circular path of motion and in the same direction or opposite direction as the tangential velocity"
+            },
+            {
+              "id": "77c1f0ad5be9",
+              "term": "torque",
+              "definition": "the effectiveness of a force to change the rotational speed of an object"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "360b19363f56",
+      "title": "Newton's Law of Gravitation",
+      "sections": [
+        {
+          "id": "m54192",
+          "title": "Kepler's Laws of Planetary Motion",
+          "objectives": [
+            "Explain Kepler’s three laws of planetary motion",
+            "Apply Kepler’s laws to calculate characteristics of orbits"
+          ],
+          "summary": "The line from the satellite to the parent body sweeps out equal areas in equal time.",
+          "concepts": [
+            {
+              "id": "b0d557ec10ed",
+              "term": "aphelion",
+              "definition": "the point farthest from the sun in the path of an orbiting planet (called apoapsis for other celestial bodies)"
+            },
+            {
+              "id": "8e1fabf6efad",
+              "term": "Copernican model",
+              "definition": "the model of the solar system where the sun is at the center of the solar system and all the planets orbit around it; this is also called the heliocentric model"
+            },
+            {
+              "id": "713547ce7315",
+              "term": "eccentricity",
+              "definition": "a measure of the separation of the foci of an ellipse"
+            },
+            {
+              "id": "925191fd573b",
+              "term": "Kepler’s laws of planetary motion",
+              "definition": "three laws derived by Johannes Kepler that describe the properties of all orbiting satellites"
+            },
+            {
+              "id": "fd821357caae",
+              "term": "perihelion",
+              "definition": "closest distance between a planet and the sun (called periapsis for other celestial bodies)"
+            },
+            {
+              "id": "9b003619c2da",
+              "term": "Ptolemaic model",
+              "definition": "the model of the solar system where Earth is at the center of the solar system and the sun and all the planets orbit around it; this is also called the geocentric model"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54189",
+          "title": "Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity",
+          "objectives": [
+            "Explain Newton’s law of universal gravitation and compare it to Einstein’s theory of general relativity",
+            "Perform calculations using Newton’s law of universal gravitation"
+          ],
+          "summary": "Newton’s law of universal gravitation provides a mathematical basis for gravitational force and Kepler’s laws of planetary motion.",
+          "concepts": [
+            {
+              "id": "53e421bd9c2f",
+              "term": "Einstein’s theory of general relativity",
+              "definition": "the theory that gravitational force results from the bending of spacetime by an object’s mass"
+            },
+            {
+              "id": "d05e959b9274",
+              "term": "gravitational constant",
+              "definition": "the proportionality constant in Newton’s law of universal gravitation"
+            },
+            {
+              "id": "86c1c920f0fe",
+              "term": "Newton’s universal law of gravitation",
+              "definition": "states that gravitational force between two objects is directly proportional to the product of their masses and inversely proportional to the square of the distance between them."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "438280e0494b",
+      "title": "Momentum",
+      "sections": [
+        {
+          "id": "m54215",
+          "title": "Linear Momentum, Force, and Impulse",
+          "objectives": [
+            "Describe momentum, what can change momentum, impulse, and the impulse-momentum theorem",
+            "Describe Newton’s second law in terms of momentum",
+            "Solve problems using the impulse-momentum theorem"
+          ],
+          "summary": "Linear momentum, often referenced as momentum for short, is defined as the product of a system’s mass multiplied by its velocity, p = mv.",
+          "concepts": [
+            {
+              "id": "332805ade7c8",
+              "term": "change in momentum",
+              "definition": "the difference between the final and initial values of momentum; the mass times the change in velocity"
+            },
+            {
+              "id": "d490624d0f21",
+              "term": "impulse",
+              "definition": "average net external force multiplied by the time the force acts; equal to the change in momentum"
+            },
+            {
+              "id": "44660fcb4cd0",
+              "term": "impulse–momentum theorem",
+              "definition": "the impulse, or change in momentum, is the product of the net external force and the time over which the force acts"
+            },
+            {
+              "id": "ef04d2697fba",
+              "term": "linear momentum",
+              "definition": "the product of a system's mass and velocity"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54202",
+          "title": "Conservation of Momentum",
+          "objectives": [
+            "Describe the law of conservation of momentum verbally and mathematically"
+          ],
+          "summary": "In an isolated system, the net external force is zero.",
+          "concepts": [
+            {
+              "id": "91aca08187b0",
+              "term": "angular momentum",
+              "definition": "the product of the moment of inertia and angular velocity"
+            },
+            {
+              "id": "1171eba3e735",
+              "term": "isolated system",
+              "definition": "system in which the net external force is zero"
+            },
+            {
+              "id": "db2e8e0cc6f0",
+              "term": "law of conservation of momentum",
+              "definition": "when the net external force is zero, the total momentum of the system is conserved or constant"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54209",
+          "title": "Elastic and Inelastic Collisions",
+          "objectives": [
+            "Distinguish between elastic and inelastic collisions",
+            "Solve collision problems by applying the law of conservation of momentum"
+          ],
+          "summary": "If kinetic energy is conserved, the collision is elastic. If they stick together, the collision is perfectly inelastic.",
+          "concepts": [
+            {
+              "id": "054eba2d51d2",
+              "term": "elastic collision",
+              "definition": "collision in which objects separate after impact and kinetic energy is conserved"
+            },
+            {
+              "id": "db1db560be18",
+              "term": "inelastic collision",
+              "definition": "collision in which kinetic energy is not conserved"
+            },
+            {
+              "id": "0b23a3a2b793",
+              "term": "perfectly inelastic collision",
+              "definition": "collision in which objects stick together after impact and kinetic energy is not conserved"
+            },
+            {
+              "id": "0d64c051ea1b",
+              "term": "point masses",
+              "definition": "structureless particles that cannot rotate or spin"
+            },
+            {
+              "id": "554805d476c1",
+              "term": "recoil",
+              "definition": "backward movement of an object caused by the transfer of momentum from another object in a collision"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "842063d9a4db",
+      "title": "Work, Energy, and Simple Machines",
+      "sections": [
+        {
+          "id": "m54271",
+          "title": "Work, Power, and the Work–Energy Theorem",
+          "objectives": [
+            "Describe and apply the work–energy theorem",
+            "Describe and calculate work and power"
+          ],
+          "summary": "Doing work on a system or object changes its energy.",
+          "concepts": [
+            {
+              "id": "381cfb6e1e42",
+              "term": "energy",
+              "definition": "the ability to do work"
+            },
+            {
+              "id": "fb5f07fdd938",
+              "term": "gravitational potential energy",
+              "definition": "energy acquired by doing work against gravity"
+            },
+            {
+              "id": "4ffdac3c9905",
+              "term": "joule",
+              "definition": "the metric unit for work and energy; equal to 1 newton meter (N∙m)"
+            },
+            {
+              "id": "a055e89869bd",
+              "term": "kinetic energy",
+              "definition": "energy of motion"
+            },
+            {
+              "id": "a9560de39035",
+              "term": "mechanical energy",
+              "definition": "kinetic or potential energy"
+            },
+            {
+              "id": "07d715edb696",
+              "term": "power",
+              "definition": "the rate at which work is done"
+            },
+            {
+              "id": "d8725eaff83f",
+              "term": "potential energy",
+              "definition": "stored energy"
+            },
+            {
+              "id": "13fb2af44882",
+              "term": "watt",
+              "definition": "the metric unit of power; equivalent to joules per second"
+            },
+            {
+              "id": "00e13ed7af55",
+              "term": "work",
+              "definition": "force multiplied by distance"
+            },
+            {
+              "id": "6fccfc5bd796",
+              "term": "work–energy theorem",
+              "definition": "states that the net work done on a system equals the change in kinetic energy"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54273",
+          "title": "Mechanical Energy and Conservation of Energy",
+          "objectives": [
+            "Explain the law of conservation of energy in terms of kinetic and potential energy",
+            "Perform calculations related to kinetic and potential energy. Apply the law of conservation of energy"
+          ],
+          "summary": "Mechanical energy may be either kinetic (energy of motion) or potential (stored energy).",
+          "concepts": [
+            {
+              "id": "0e863f93c5f8",
+              "term": "law of conservation of energy",
+              "definition": "states that energy is neither created nor destroyed"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54274",
+          "title": "Simple Machines",
+          "objectives": [
+            "Describe simple and complex machines",
+            "Calculate mechanical advantage and efficiency of simple and complex machines"
+          ],
+          "summary": "The six types of simple machines make work easier by changing the fd term so that force is reduced at the expense of increased distance.",
+          "concepts": [
+            {
+              "id": "06a714404d09",
+              "term": "complex machine",
+              "definition": "a machine that combines two or more simple machines"
+            },
+            {
+              "id": "b3b8ab66b02e",
+              "term": "efficiency",
+              "definition": "output work divided by input work"
+            },
+            {
+              "id": "8f4fe06242e2",
+              "term": "ideal mechanical advantage",
+              "definition": "the mechanical advantage of an idealized machine that loses no energy to friction"
+            },
+            {
+              "id": "1d9b82888479",
+              "term": "inclined plane",
+              "definition": "a simple machine consisting of a slope"
+            },
+            {
+              "id": "91ef4753c0b7",
+              "term": "input work",
+              "definition": "effort force multiplied by the distance over which it is applied"
+            },
+            {
+              "id": "21f2dcaa6f47",
+              "term": "lever",
+              "definition": "a simple machine consisting of a rigid arm that pivots on a fulcrum"
+            },
+            {
+              "id": "bc5ee618ced3",
+              "term": "mechanical advantage",
+              "definition": "the number of times the input force is multiplied"
+            },
+            {
+              "id": "0af650b0e632",
+              "term": "output work",
+              "definition": "output force multiplied by the distance over which it acts"
+            },
+            {
+              "id": "fc6f05bc5fad",
+              "term": "pulley",
+              "definition": "a simple machine consisting of a rope that passes over one or more grooved wheels"
+            },
+            {
+              "id": "df2b7e245fea",
+              "term": "screw",
+              "definition": "a simple machine consisting of a spiral inclined plane"
+            },
+            {
+              "id": "bda849ee89df",
+              "term": "simple machine",
+              "definition": "a machine that makes work easier by changing the amount or direction of force required to move an object"
+            },
+            {
+              "id": "19b533d50b89",
+              "term": "wedge",
+              "definition": "a simple machine consisting of two back-to-back inclined planes"
+            },
+            {
+              "id": "2b265b846756",
+              "term": "wheel and axle",
+              "definition": "a simple machine consisting of a rod fixed to the center of a wheel"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "452f42e6cec0",
+      "title": "Special Relativity",
+      "sections": [
+        {
+          "id": "m54280",
+          "title": "Postulates of Special Relativity",
+          "objectives": [
+            "Describe the experiments and scientific problems that led Albert Einstein to develop the special theory of relativity",
+            "Understand the postulates on which the special theory of relativity was based"
+          ],
+          "summary": "One postulate of special relativity theory is that the laws of physics are the same in all inertial frames of reference.",
+          "concepts": [
+            {
+              "id": "8fe215591c32",
+              "term": "ether",
+              "definition": "scientists once believed there was a medium that carried light waves; eventually, experiments proved that ether does not exist"
+            },
+            {
+              "id": "6a87e9a35488",
+              "term": "frame of reference",
+              "definition": "the point or collection of points arbitrarily chosen, which motion is measured in relation to"
+            },
+            {
+              "id": "7a72bb57400a",
+              "term": "inertial reference frame",
+              "definition": "a frame of reference where all objects follow Newton’s first law of motion"
+            },
+            {
+              "id": "f7afa4227ef4",
+              "term": "general relativity",
+              "definition": "the theory proposed to explain gravity and acceleration"
+            },
+            {
+              "id": "1244cb7b43a3",
+              "term": "postulate",
+              "definition": "a statement that is assumed to be true for the purposes of reasoning in a scientific or mathematic argument"
+            },
+            {
+              "id": "69bf3575281a",
+              "term": "relativity",
+              "definition": "the explanation of how objects move relative to one another"
+            },
+            {
+              "id": "06d0e975926b",
+              "term": "simultaneity",
+              "definition": "the property of events that occur at the same time"
+            },
+            {
+              "id": "8d8f950a2ce2",
+              "term": "special relativity",
+              "definition": "the theory proposed to explain the consequences of requiring the speed of light and the laws of physics to be the same in all inertial frames"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54282",
+          "title": "Consequences of Special Relativity",
+          "objectives": [
+            "Describe the relativistic effects seen in time dilation, length contraction, and conservation of relativistic momentum",
+            "Explain and perform calculations involving mass-energy equivalence"
+          ],
+          "summary": "Time dilates, length contracts, and momentum increases as an object approaches the speed of light.",
+          "concepts": [
+            {
+              "id": "822036cc8716",
+              "term": "binding energy",
+              "definition": "the energy equivalent of the difference between the mass of a nucleus and the masses of its nucleons"
+            },
+            {
+              "id": "54c4c136aa89",
+              "term": "length contraction",
+              "definition": "the shortening of an object as seen by an observer who is moving relative to the frame of reference of the object"
+            },
+            {
+              "id": "aa2506af5529",
+              "term": "mass defect",
+              "definition": "the difference between the mass of a nucleus and the masses of its nucleons"
+            },
+            {
+              "id": "5a19860d3750",
+              "term": "proper length",
+              "definition": "the length of an object within its own frame of reference, as opposed to the length observed by an observer moving relative to that frame of reference"
+            },
+            {
+              "id": "436ed0af4b75",
+              "term": "rest mass",
+              "definition": "the mass of an object that is motionless with respect to its frame of reference"
+            },
+            {
+              "id": "764df5722ab7",
+              "term": "time dilation",
+              "definition": "the contraction of time as seen by an observer in a frame of reference that is moving relative to the observer"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8403cb3adfb7",
+      "title": "Thermal Energy, Heat, and Work",
+      "sections": [
+        {
+          "id": "m54287",
+          "title": "Temperature and Thermal Energy",
+          "objectives": [
+            "Explain that temperature is a measure of internal kinetic energy",
+            "Interconvert temperatures between Celsius, Kelvin, and Fahrenheit scales"
+          ],
+          "summary": "Temperature is the quantity measured by a thermometer.",
+          "concepts": [
+            {
+              "id": "3515f6b61bac",
+              "term": "absolute zero",
+              "definition": "lowest possible temperature; the temperature at which all molecular motion ceases"
+            },
+            {
+              "id": "6ac5b9a0a9a8",
+              "term": "degree Celsius",
+              "definition": "unit on the Celsius temperature scale"
+            },
+            {
+              "id": "f1ad43603dcf",
+              "term": "degree Fahrenheit",
+              "definition": "unit on the Fahrenheit temperature scale"
+            },
+            {
+              "id": "5a2a0ed9aa3a",
+              "term": "heat",
+              "definition": "transfer of thermal (or internal) energy due to a temperature difference"
+            },
+            {
+              "id": "000dc6cd431b",
+              "term": "Kelvin",
+              "definition": "unit on the Kelvin temperature scale; note that it is never referred to in terms of “degrees” Kelvin"
+            },
+            {
+              "id": "2845fda4b208",
+              "term": "Kelvin scale",
+              "definition": "temperature scale in which 0 K is the lowest possible temperature, representing absolute zero"
+            },
+            {
+              "id": "b314ae60cb74",
+              "term": "temperature",
+              "definition": "quantity measured by a thermometer"
+            },
+            {
+              "id": "71a4ad695c49",
+              "term": "thermal energy",
+              "definition": "average random kinetic energy of a molecule or an atom"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54290",
+          "title": "Heat, Specific Heat, and Heat Transfer",
+          "objectives": [
+            "Explain heat, heat capacity, and specific heat",
+            "Distinguish between conduction, convection, and radiation",
+            "Solve problems involving specific heat and heat transfer"
+          ],
+          "summary": "Heat is thermal (internal) energy transferred due to a temperature difference.",
+          "concepts": [
+            {
+              "id": "4cad17910bd7",
+              "term": "conduction",
+              "definition": "heat transfer through stationary matter by physical contact"
+            },
+            {
+              "id": "db5e18d0a154",
+              "term": "convection",
+              "definition": "heat transfer by the movement of fluid"
+            },
+            {
+              "id": "23e6580eace0",
+              "term": "radiation",
+              "definition": "energy transferred by electromagnetic waves"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54292",
+          "title": "Phase Change and Latent Heat",
+          "objectives": [
+            "Explain changes in heat during changes of state, and describe latent heats of fusion and vaporization",
+            "Solve problems involving thermal energy changes when heating and cooling substances with phase changes"
+          ],
+          "summary": "Most substances have four distinct phases: solid, liquid, gas, and plasma.",
+          "concepts": [
+            {
+              "id": "397d7847b96d",
+              "term": "condensation",
+              "definition": "phase change from gas to liquid"
+            },
+            {
+              "id": "7f1f8d597baa",
+              "term": "freezing",
+              "definition": "phase change from liquid to solid"
+            },
+            {
+              "id": "593037006d3a",
+              "term": "latent heat",
+              "definition": "heat related to the phase change of a substance rather than a change of temperature"
+            },
+            {
+              "id": "3260697c9d77",
+              "term": "latent heat of fusion",
+              "definition": "amount of heat needed to cause a phase change between solid and liquid"
+            },
+            {
+              "id": "545b7772622a",
+              "term": "latent heat of vaporization",
+              "definition": "amount of heat needed to cause a phase change between liquid and gas"
+            },
+            {
+              "id": "aa463bda3b05",
+              "term": "melting",
+              "definition": "phase change from solid to liquid"
+            },
+            {
+              "id": "5617eb125379",
+              "term": "phase change",
+              "definition": "transition between solid, liquid, or gas states of a substance"
+            },
+            {
+              "id": "0c4ac837abc0",
+              "term": "plasma",
+              "definition": "ionized gas that is a combination of the negatively charged free electrons and positively charged ions"
+            },
+            {
+              "id": "8ec12d9c1994",
+              "term": "sublimation",
+              "definition": "phase change from solid to gas"
+            },
+            {
+              "id": "b896d2aebd88",
+              "term": "vaporization",
+              "definition": "phase change from liquid to gas"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "89d5cc7f5ba4",
+      "title": "Thermodynamics",
+      "sections": [
+        {
+          "id": "m54302",
+          "title": "Zeroth Law of Thermodynamics: Thermal Equilibrium",
+          "objectives": [
+            "Explain the zeroth law of thermodynamics"
+          ],
+          "summary": "Systems are in thermal equilibrium when they have the same temperature.",
+          "concepts": [
+            {
+              "id": "79961a76e43b",
+              "term": "thermal equilibrium",
+              "definition": "condition in which heat no longer transfers energy between two objects that are in contact; the two objects have the same temperature"
+            },
+            {
+              "id": "2fe19d5a574e",
+              "term": "zeroth law of thermodynamics",
+              "definition": "states that if two objects are in thermal equilibrium, and a third object is in thermal equilibrium with one of those objects, it is also in thermal equilibrium with the other object"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54305",
+          "title": "First law of Thermodynamics: Thermal Energy and Work",
+          "objectives": [
+            "Describe how pressure, volume, and temperature relate to one another and to work, based on the ideal gas law",
+            "Describe pressure–volume work",
+            "Describe the first law of thermodynamics verbally and mathematically",
+            "Solve problems involving the first law of thermodynamics"
+          ],
+          "summary": "Pressure is the force per unit area over which the force is applied perpendicular to the area.",
+          "concepts": [
+            {
+              "id": "646dc31f8a81",
+              "term": "first law of thermodynamics",
+              "definition": "states that the change in internal energy of a system equals the net energy transfer by heat into the system minus the net work done by the system"
+            },
+            {
+              "id": "fd364b642024",
+              "term": "ideal gas law",
+              "definition": "physical law that relates the pressure and volume of a gas to the number of gas molecules or atoms, or number of moles of gas, and the absolute temperature of the gas"
+            },
+            {
+              "id": "2626eb083a0e",
+              "term": "internal energy",
+              "definition": "sum of the kinetic and potential energies of a system’s constituent particles (atoms or molecules)"
+            },
+            {
+              "id": "b667446e6eb2",
+              "term": "pressure",
+              "definition": "force per unit area perpendicular to the force, over which the force acts"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54306",
+          "title": "Second Law of Thermodynamics: Entropy",
+          "objectives": [
+            "Describe entropy",
+            "Describe the second law of thermodynamics",
+            "Solve problems involving the second law of thermodynamics"
+          ],
+          "summary": "Entropy is a measure of a system's disorder: the greater the disorder, the larger the entropy.",
+          "concepts": [
+            {
+              "id": "67671a2f53dd",
+              "term": "entropy",
+              "definition": "measurement of a system's disorder and how much energy is not available to do work in a system"
+            },
+            {
+              "id": "be1c61392fb1",
+              "term": "second law of thermodynamics",
+              "definition": "states that the total entropy of a system either increases or remains constant in any spontaneous process; it never decreases"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54307",
+          "title": "Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators",
+          "objectives": [
+            "Explain how heat engines, heat pumps, and refrigerators work in terms of the laws of thermodynamics",
+            "Describe thermal efficiency",
+            "Solve problems involving thermal efficiency"
+          ],
+          "summary": "Heat engines use the heat transfer of energy to do work.",
+          "concepts": [
+            {
+              "id": "469795e5f28e",
+              "term": "cyclical process",
+              "definition": "process in which a system is brought back to its original state at the end of every cycle"
+            },
+            {
+              "id": "95d97bc45e49",
+              "term": "heat engine",
+              "definition": "machine that uses energy transfer by heat to do work"
+            },
+            {
+              "id": "e28d26d67110",
+              "term": "heat pump",
+              "definition": "machine that generates the heat transfer of energy from cold to hot"
+            },
+            {
+              "id": "30afa276de4e",
+              "term": "thermal efficiency",
+              "definition": "ratio of useful energy output to the energy input"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "274d06133625",
+      "title": "Waves and Their Properties",
+      "sections": [
+        {
+          "id": "m54314",
+          "title": "Types of Waves",
+          "objectives": [
+            "Define mechanical waves and medium, and relate the two",
+            "Distinguish a pulse wave from a periodic wave",
+            "Distinguish a longitudinal wave from a transverse wave and give examples of such waves"
+          ],
+          "summary": "A wave is a disturbance that moves from the point of creation and carries energy but not mass.",
+          "concepts": [
+            {
+              "id": "895573bad891",
+              "term": "longitudinal wave",
+              "definition": "wave in which the disturbance is parallel to the direction of propagation"
+            },
+            {
+              "id": "64ceb0f825c4",
+              "term": "mechanical wave",
+              "definition": "wave that requires a medium through which it can travel"
+            },
+            {
+              "id": "c082456a7766",
+              "term": "medium",
+              "definition": "solid, liquid, or gas material through which a wave propagates"
+            },
+            {
+              "id": "2c48d7729a5d",
+              "term": "periodic wave",
+              "definition": "wave that repeats the same oscillation for several cycles and is associated with simple harmonic motion"
+            },
+            {
+              "id": "038352a449a2",
+              "term": "pulse wave",
+              "definition": "sudden disturbance with only one wave or a few waves generated"
+            },
+            {
+              "id": "d136f12d519c",
+              "term": "transverse wave",
+              "definition": "wave in which the disturbance is perpendicular to the direction of propagation"
+            },
+            {
+              "id": "4b125ec99a74",
+              "term": "wave",
+              "definition": "disturbance that moves from its source and carries energy"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54321",
+          "title": "Wave Properties: Speed, Amplitude, Frequency, and Period",
+          "objectives": [
+            "Define amplitude, frequency, period, wavelength, and velocity of a wave",
+            "Relate wave frequency, period, wavelength, and velocity",
+            "Solve problems involving wave properties"
+          ],
+          "summary": "The time for one complete wave cycle is the period T.",
+          "concepts": [
+            {
+              "id": "cbf73350941b",
+              "term": "wavelength",
+              "definition": "distance between adjacent identical parts of a wave"
+            },
+            {
+              "id": "e0d86b094863",
+              "term": "wave velocity",
+              "definition": "speed at which the disturbance moves; also called the propagation velocity or propagation speed"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54318",
+          "title": "Wave Interaction: Superposition and Interference",
+          "objectives": [
+            "Describe superposition of waves",
+            "Describe interference of waves and distinguish between constructive and destructive interference of waves",
+            "Describe the characteristics of standing waves",
+            "Distinguish reflection from refraction of waves"
+          ],
+          "summary": "Superposition is the combination of two waves at the same location.",
+          "concepts": [
+            {
+              "id": "cfaafafd96ee",
+              "term": "antinode",
+              "definition": "location of maximum amplitude in standing waves"
+            },
+            {
+              "id": "c67ff718f747",
+              "term": "constructive interference",
+              "definition": "when two waves arrive at the same point exactly in phase; that is, the crests of the two waves are precisely aligned, as are the troughs"
+            },
+            {
+              "id": "8c0dba409413",
+              "term": "destructive interference",
+              "definition": "when two identical waves arrive at the same point exactly out of phase that is precisely aligned crest to trough"
+            },
+            {
+              "id": "418df28d06f4",
+              "term": "inversion",
+              "definition": "vertical flipping of a wave after reflection from a fixed end"
+            },
+            {
+              "id": "45978ecb2996",
+              "term": "nodes",
+              "definition": "points where the string does not move; more generally, points where the wave disturbance is zero in a standing wave"
+            },
+            {
+              "id": "f30409c51a78",
+              "term": "reflection",
+              "definition": "change in direction of a wave at a boundary or fixed end"
+            },
+            {
+              "id": "3e0aa7edd444",
+              "term": "refraction",
+              "definition": "bending of a wave as it passes from one medium to another medium with a different density"
+            },
+            {
+              "id": "355e7539578d",
+              "term": "standing wave",
+              "definition": "wave made by the superposition of two waves of the same amplitude and wavelength moving in opposite directions and which appears to vibrate in place"
+            },
+            {
+              "id": "f2cb73a7b411",
+              "term": "superposition",
+              "definition": "phenomenon that occurs when two or more waves arrive at the same point"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "46124e023603",
+      "title": "Sound",
+      "sections": [
+        {
+          "id": "m54331",
+          "title": "Speed of Sound, Frequency, and Wavelength",
+          "objectives": [
+            "Relate the characteristics of waves to properties of sound waves",
+            "Describe the speed of sound and how it changes in various media",
+            "Relate the speed of sound to frequency and wavelength of a sound wave"
+          ],
+          "summary": "Sound is a disturbance of matter that is transmitted from its source outward in the form of longitudinal waves.",
+          "concepts": [
+            {
+              "id": "90d82ad2f69c",
+              "term": "rarefaction",
+              "definition": "a low-pressure region in a sound wave"
+            },
+            {
+              "id": "dd29442deca6",
+              "term": "sound",
+              "definition": "a disturbance of matter that is transmitted from its source outward by longitudinal waves"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54333",
+          "title": "Sound Intensity and Sound Level",
+          "objectives": [
+            "Relate amplitude of a wave to loudness and energy of a sound wave",
+            "Describe the decibel scale for measuring sound intensity",
+            "Solve problems involving the intensity of a sound wave",
+            "Describe how humans produce and hear sounds"
+          ],
+          "summary": "The intensity of a sound is proportional to its amplitude squared.",
+          "concepts": [
+            {
+              "id": "4fea05be302d",
+              "term": "amplitude",
+              "definition": "the amount that matter is disrupted during a sound wave, as measured by the difference in height between the crests and troughs of the sound wave."
+            },
+            {
+              "id": "9d1b9e1e77b5",
+              "term": "decibel",
+              "definition": "a unit used to describe sound intensity levels"
+            },
+            {
+              "id": "cf1a8e2ff02d",
+              "term": "hearing",
+              "definition": "the perception of sound"
+            },
+            {
+              "id": "36e3d2997154",
+              "term": "loudness",
+              "definition": "the perception of sound intensity"
+            },
+            {
+              "id": "4502846f2b07",
+              "term": "pitch",
+              "definition": "the perception of the frequency of a sound"
+            },
+            {
+              "id": "827071ffa830",
+              "term": "sound intensity",
+              "definition": "the power per unit area carried by a sound wave"
+            },
+            {
+              "id": "2c153d1746e8",
+              "term": "sound intensity level",
+              "definition": "the level of sound relative to a fixed standard related to human hearing"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54334",
+          "title": "Doppler Effect and Sonic Booms",
+          "objectives": [
+            "Describe the Doppler effect of sound waves",
+            "Explain a sonic boom",
+            "Calculate the frequency shift of sound from a moving object by the Doppler shift formula, and calculate the speed of an object by the Doppler shift formula"
+          ],
+          "summary": "The Doppler effect is a shift in the observed frequency of a sound due to motion of either the source or the observer.",
+          "concepts": [
+            {
+              "id": "61b27e15e6ab",
+              "term": "Doppler effect",
+              "definition": "an alteration in the observed frequency of a sound due to relative motion between the source and the observer"
+            },
+            {
+              "id": "563518701492",
+              "term": "sonic boom",
+              "definition": "a constructive interference of sound created by an object moving faster than sound"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54335",
+          "title": "Sound Interference and Resonance",
+          "objectives": [
+            "Describe resonance and beats",
+            "Define fundamental frequency and harmonic series",
+            "Contrast an open-pipe and closed-pipe resonator",
+            "Solve problems involving harmonic series and beat frequency"
+          ],
+          "summary": "A system’s natural frequency is the frequency at which the system will oscillate if not affected by driving or damping forces.",
+          "concepts": [
+            {
+              "id": "f9eeb63bf773",
+              "term": "beat",
+              "definition": "a phenomenon produced by the superposition of two waves with slightly different frequencies but the same amplitude"
+            },
+            {
+              "id": "1cc502b87d1e",
+              "term": "beat frequency",
+              "definition": "the frequency of the amplitude fluctuations of a wave"
+            },
+            {
+              "id": "fc738e51f9ec",
+              "term": "damping",
+              "definition": "the reduction in amplitude over time as the energy of an oscillation dissipates"
+            },
+            {
+              "id": "c215cc7ced6a",
+              "term": "fundamental",
+              "definition": "the lowest-frequency resonance"
+            },
+            {
+              "id": "66a05402fdb7",
+              "term": "harmonics",
+              "definition": "the term used to refer to the fundamental and its overtones"
+            },
+            {
+              "id": "c8f74bff5c9b",
+              "term": "natural frequency",
+              "definition": "the frequency at which a system would oscillate if there were no driving and no damping forces"
+            },
+            {
+              "id": "b1770aa6cffe",
+              "term": "overtones",
+              "definition": "all resonant frequencies higher than the fundamental"
+            },
+            {
+              "id": "2972f9afb85b",
+              "term": "resonance",
+              "definition": "the phenomenon of driving a system with a frequency equal to the system's natural frequency"
+            },
+            {
+              "id": "568283adf366",
+              "term": "resonate",
+              "definition": "to drive a system at its natural frequency"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "dbcd5e7bb7a0",
+      "title": "Light",
+      "sections": [
+        {
+          "id": "m54342",
+          "title": "The Electromagnetic Spectrum",
+          "objectives": [
+            "Define the electromagnetic spectrum, and describe it in terms of frequencies and wavelengths",
+            "Describe and explain the differences and similarities of each section of the electromagnetic spectrum and the applications of radiation from those sections"
+          ],
+          "summary": "The electromagnetic spectrum is made up of a broad range of frequencies of electromagnetic radiation.",
+          "concepts": [
+            {
+              "id": "1d19f4967106",
+              "term": "electric field",
+              "definition": "a field that tells us the force per unit charge at all locations in space around a charge distribution"
+            },
+            {
+              "id": "c4f060367237",
+              "term": "electromagnetic radiation (EMR)",
+              "definition": "radiant energy that consists of oscillating electric and magnetic fields"
+            },
+            {
+              "id": "8e923bfc2b23",
+              "term": "magnetic field",
+              "definition": "the directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force"
+            },
+            {
+              "id": "b40834243303",
+              "term": "Maxwell’s equations",
+              "definition": "equations that describe the interrelationship between electric and magnetic fields, and how these fields combine to form electromagnetic radiation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54346",
+          "title": "The Behavior of Electromagnetic Radiation",
+          "objectives": [
+            "Describe the behavior of electromagnetic radiation",
+            "Solve quantitative problems involving the behavior of electromagnetic radiation"
+          ],
+          "summary": "EM radiation travels at different speeds in different media, produces colors on thin films, and can be polarized to oscillate in only one direction.",
+          "concepts": [
+            {
+              "id": "028608987c28",
+              "term": "illuminance",
+              "definition": "number of lumens per square meter, given in units of lux (lx)"
+            },
+            {
+              "id": "e3b1f58e9bd1",
+              "term": "interference",
+              "definition": "increased or decreased light intensity caused by the phase differences between waves"
+            },
+            {
+              "id": "edd892ed2a58",
+              "term": "lumens",
+              "definition": "unit of measure for luminous flux"
+            },
+            {
+              "id": "9397a54fc71c",
+              "term": "luminous flux",
+              "definition": "rate at which light is radiated from a source"
+            },
+            {
+              "id": "cdb983afc7d0",
+              "term": "lux",
+              "definition": "unit of measure for illuminance"
+            },
+            {
+              "id": "46aefa8d77b2",
+              "term": "polarized light",
+              "definition": "light whose electric field component vibrates in a specific plane"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "244cfc582e72",
+      "title": "Mirrors and Lenses",
+      "sections": [
+        {
+          "id": "m54357",
+          "title": "Reflection",
+          "objectives": [
+            "Explain reflection from mirrors, describe image formation as a consequence of reflection from mirrors, apply ray diagrams to predict and interpret image and object locations, and describe applications of mirrors",
+            "Perform calculations based on the law of reflection and the equations for curved mirrors"
+          ],
+          "summary": "The angle of reflection equals the angle of incidence.",
+          "concepts": [
+            {
+              "id": "403fb6defc5c",
+              "term": "angle of incidence",
+              "definition": "the angle, with respect to the normal, at which a ray meets a boundary between media or a reflective surface"
+            },
+            {
+              "id": "fcf9f48b5175",
+              "term": "angle of reflection",
+              "definition": "the angle, with respect to the normal, at which a ray leaves a reflective surface"
+            },
+            {
+              "id": "56429093081d",
+              "term": "central axis",
+              "definition": "a line perpendicular to the center of a lens or mirror extending in both directions"
+            },
+            {
+              "id": "a670b0c139ba",
+              "term": "concave mirror",
+              "definition": "a mirror with a reflective side that is curved inward"
+            },
+            {
+              "id": "15c014eb7490",
+              "term": "convex mirror",
+              "definition": "a mirror with a reflective side that is curved outward"
+            },
+            {
+              "id": "ca5636b3c919",
+              "term": "focal length",
+              "definition": "the distance from the focal point to the mirror"
+            },
+            {
+              "id": "d4d6e838c48e",
+              "term": "focal point",
+              "definition": "the point at which rays converge or appear to converge"
+            },
+            {
+              "id": "bf7bc0f95304",
+              "term": "law of reflection",
+              "definition": "the law that indicates the angle of reflection equals the angle of incidence"
+            },
+            {
+              "id": "c04bc270f965",
+              "term": "ray",
+              "definition": "light traveling in a straight line"
+            },
+            {
+              "id": "f545ec6e4cc6",
+              "term": "real image",
+              "definition": "an optical image formed when light rays converge and pass through the image, producing an image that can be projected onto a screen"
+            },
+            {
+              "id": "565441966c54",
+              "term": "virtual image",
+              "definition": "the point from which light rays appear to diverge without actually doing so"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54365",
+          "title": "Refraction",
+          "objectives": [
+            "Explain refraction at media boundaries, predict the path of light after passing through a boundary (Snell’s law), describe the index of refraction of materials, explain total internal reflection, and describe applications of refraction and total internal reflection",
+            "Perform calculations based on the law of refraction, Snell’s law, and the conditions for total internal reflection"
+          ],
+          "summary": "The index of refraction for a material is given by the speed of light in a vacuum divided by the speed of light in that material.",
+          "concepts": [
+            {
+              "id": "fc44bd4ce60c",
+              "term": "angle of refraction",
+              "definition": "the angle between the normal and the refracted ray"
+            },
+            {
+              "id": "9fbfd07da9e7",
+              "term": "critical angle",
+              "definition": "an incident angle that produces an angle of refraction of 90°"
+            },
+            {
+              "id": "9639b250b40b",
+              "term": "dispersion",
+              "definition": "separation of white light into its component wavelengths"
+            },
+            {
+              "id": "bbb6c9988300",
+              "term": "incident ray",
+              "definition": "the incoming ray toward a medium boundary or a reflective surface"
+            },
+            {
+              "id": "725b51431f2c",
+              "term": "index of refraction",
+              "definition": "the speed of light in a vacuum divided by the speed of light in a given material"
+            },
+            {
+              "id": "a49a67620f7f",
+              "term": "refracted ray",
+              "definition": "the light ray after it has been refracted"
+            },
+            {
+              "id": "1c6f4ec67f93",
+              "term": "total internal reflection",
+              "definition": "reflection of light traveling through a medium with a large refractive index at a boundary of a medium with a low refractive index under conditions such that refraction cannot occur"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54361",
+          "title": "Lenses",
+          "objectives": [
+            "Describe and predict image formation and magnification as a consequence of refraction through convex and concave lenses, use ray diagrams to confirm image formation, and discuss how these properties of lenses determine their applications",
+            "Explain how the human eye works in terms of geometric optics",
+            "Perform calculations, based on the thin-lens equation, to determine image and object distances, focal length, and image magnification, and use these calculations to confirm values determined from ray diagrams"
+          ],
+          "summary": "The characteristics of images formed by concave and convex lenses can be predicted using ray tracing. Characteristics include real versus virtual, inverted versus upright, and size.",
+          "concepts": [
+            {
+              "id": "b5619163b4e3",
+              "term": "aberration",
+              "definition": "a distortion in an image produced by a lens"
+            },
+            {
+              "id": "cb588af8fc40",
+              "term": "chromatic aberration",
+              "definition": "an aberration related to color"
+            },
+            {
+              "id": "6a5af027c67f",
+              "term": "concave lens",
+              "definition": "a lens that causes light rays to diverge from the central axis"
+            },
+            {
+              "id": "d9193d41e250",
+              "term": "converging lens",
+              "definition": "a convex lens"
+            },
+            {
+              "id": "f3e359c42266",
+              "term": "convex lens",
+              "definition": "a lens that causes light rays to converge toward the central axis"
+            },
+            {
+              "id": "6854fdd28ba1",
+              "term": "diverging lens",
+              "definition": "a concave lens"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "71f01a0706a6",
+      "title": "Diffraction and Interference",
+      "sections": [
+        {
+          "id": "m54369",
+          "title": "Understanding Diffraction and Interference",
+          "objectives": [
+            "Explain wave behavior of light, including diffraction and interference, including the role of constructive and destructive interference in Young’s single-slit and double-slit experiments",
+            "Perform calculations involving diffraction and interference, in particular the wavelength of light using data from a two-slit interference pattern"
+          ],
+          "summary": "The wavelength of light varies with the refractive index of the medium.",
+          "concepts": [
+            {
+              "id": "b767a98a02bc",
+              "term": "diffraction",
+              "definition": "bending of a wave around the edges of an opening or an obstacle"
+            },
+            {
+              "id": "24dec8883ff0",
+              "term": "Huygens’s principle",
+              "definition": "Every point on a wavefront is a source of wavelets that spread out in the forward direction at the same speed as the wave itself; the new wavefront is a line tangent to all of the wavelets."
+            },
+            {
+              "id": "e21d98e1afd1",
+              "term": "monochromatic",
+              "definition": "one color"
+            },
+            {
+              "id": "7f3f4a4c7bd7",
+              "term": "wavefront",
+              "definition": "points on a wave surface that all share an identical, constant phase"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54371",
+          "title": "Applications of Diffraction, Interference, and Coherence",
+          "objectives": [
+            "Explain behaviors of waves, including reflection, refraction, diffraction, interference, and coherence, and describe applications based on these behaviors",
+            "Perform calculations related to applications based on wave properties of light"
+          ],
+          "summary": "The focused, coherent radiation emitted by lasers has many uses in medicine and industry.",
+          "concepts": [
+            {
+              "id": "30c12b1c0c2b",
+              "term": "diffraction grating",
+              "definition": "many of evenly spaced slits having dimensions such that they produce an interference pattern"
+            },
+            {
+              "id": "aed3246b4026",
+              "term": "differential interference contrast (DIC)",
+              "definition": "separating a polarized light source into two beams polarized at right angles to each other and coherent with each other then, after passing through the sample, recombining and realigning the beams so they have the same plane of polarization, and then creating an interference pattern caused by the differences in their optical path and the refractive indices of the parts of the sample they passed through; the result is an image with contrast and shadowing that could not be observed with traditional optics"
+            },
+            {
+              "id": "001b7fc54d87",
+              "term": "iridescence",
+              "definition": "the effect that occurs when tiny, fingerlike structures in regular patterns act as reflection gratings, producing constructive interference that gives feathers colors not solely due to their pigmentation"
+            },
+            {
+              "id": "94d8fe2cffbe",
+              "term": "laser",
+              "definition": "acronym for a device that produces light amplification by stimulated emission of radiation"
+            },
+            {
+              "id": "9f0a89f99180",
+              "term": "monochromator",
+              "definition": "device that separates the various wavelengths of incoming light and allows a beam with only a specific wavelength to pass through"
+            },
+            {
+              "id": "f752fd75076e",
+              "term": "Rayleigh criterion",
+              "definition": "two images are just resolvable when the center of the diffraction pattern of one is directly over the first minimum of the diffraction pattern of the other"
+            },
+            {
+              "id": "f7fbd5853d11",
+              "term": "resolution",
+              "definition": "degree to which two images can be distinguished from one another, which is limited by diffraction"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "2db1d089d884",
+      "title": "Static Electricity",
+      "sections": [
+        {
+          "id": "m54410",
+          "title": "Electrical Charges, Conservation of Charge, and Transfer of Charge",
+          "objectives": [
+            "Describe positive and negative electric charges",
+            "Use conservation of charge to calculate quantities of charge transferred between objects",
+            "Characterize materials as conductors or insulators based on their electrical properties",
+            "Describe electric polarization and charging by induction"
+          ],
+          "summary": "Electric charge is a conserved quantity, which means it can be neither created nor destroyed.",
+          "concepts": [
+            {
+              "id": "0380db97ec50",
+              "term": "conductor",
+              "definition": "material through which electric charge can easily move, such as metals"
+            },
+            {
+              "id": "88b1deea6a18",
+              "term": "electron",
+              "definition": "subatomic particle that carries one indivisible unit of negative electric charge"
+            },
+            {
+              "id": "58a8b6aefea5",
+              "term": "induction",
+              "definition": "creating an unbalanced charge distribution in an object by moving a charged object toward it (but without touching)"
+            },
+            {
+              "id": "a4b521220c71",
+              "term": "insulator",
+              "definition": "material through which a charge does not move, such as rubber"
+            },
+            {
+              "id": "712f1f74de14",
+              "term": "law of conservation of charge",
+              "definition": "states that total charge is constant in any process"
+            },
+            {
+              "id": "8d671a110013",
+              "term": "polarization",
+              "definition": "separation of charge induced by nearby excess charge"
+            },
+            {
+              "id": "469dfc0b18c7",
+              "term": "proton",
+              "definition": "subatomic particle that carries the same magnitude charge as the electron, but its charge is positive"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54414",
+          "title": "Coulomb's law",
+          "objectives": [
+            "Describe Coulomb’s law verbally and mathematically",
+            "Solve problems involving Coulomb’s law"
+          ],
+          "summary": "Coulomb’s law is an inverse square law and describes the electrostatic force between particles.",
+          "concepts": [
+            {
+              "id": "3df472b1ea25",
+              "term": "Coulomb’s law",
+              "definition": "describes the electrostatic force between charged objects, which is proportional to the charge on each object and inversely proportional to the square of the distance between the objects"
+            },
+            {
+              "id": "072a4e4d234d",
+              "term": "inverse-square law",
+              "definition": "law that has the form of a ratio, with the denominator being the distance squared"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54428",
+          "title": "Electric Field",
+          "objectives": [
+            "Calculate the strength of an electric field",
+            "Create and interpret drawings of electric fields"
+          ],
+          "summary": "The electric field defines the force per unit charge in the space around a charge distribution.",
+          "concepts": [
+            {
+              "id": "1d19f4967106",
+              "term": "electric field",
+              "definition": "defines the force per unit charge at all locations in space around a charge distribution"
+            },
+            {
+              "id": "9fc7fd6a7238",
+              "term": "test charge",
+              "definition": "positive electric charge whose with a charge magnitude so small that it does not significantly perturb any nearby charge distribution"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54426",
+          "title": "Electric Potential",
+          "objectives": [
+            "Explain the similarities and differences between electric potential energy and gravitational potential energy",
+            "Calculate the electric potential difference between two point charges and in a uniform electric field"
+          ],
+          "summary": "Electric potential energy is a concept similar to gravitational potential energy: It is the potential that charges have to do work by virtue of their positions relative to each other.",
+          "concepts": [
+            {
+              "id": "918cd29e81cc",
+              "term": "electric potential",
+              "definition": "the electric potential energy per unit charge"
+            },
+            {
+              "id": "879075d0cdd0",
+              "term": "electric potential energy",
+              "definition": "the work that a charge can do by virtue of its position in an electric field"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m63179",
+          "title": "Capacitors and Dielectrics",
+          "objectives": [
+            "Calculate the energy stored in a charged capacitor and the capacitance of a capacitor",
+            "Explain the properties of capacitors and dielectrics"
+          ],
+          "summary": "The capacitance of a capacitor depends only on the geometry of the capacitor and the materials from which it is made. It does not depend on the voltage across the capacitor.",
+          "concepts": [
+            {
+              "id": "da38bb593bb3",
+              "term": "capacitor",
+              "definition": "arrangement of objects that can store electrical energy by virtue of their geometry"
+            },
+            {
+              "id": "88e0b2895575",
+              "term": "dielectric",
+              "definition": "electrically insulating material that becomes polarized in an electric field"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4815b7757935",
+      "title": "Electrical Circuits",
+      "sections": [
+        {
+          "id": "m54437",
+          "title": "Ohm's law",
+          "objectives": [
+            "Describe how current is related to charge and time, and distinguish between direct current and alternating current",
+            "Define resistance and verbally describe Ohm’s law",
+            "Calculate current and solve problems involving Ohm’s law"
+          ],
+          "summary": "Direct current is constant over time; alternating current alternates smoothly back and forth over time.",
+          "concepts": [
+            {
+              "id": "306e696ae497",
+              "term": "alternating current",
+              "definition": "electric current whose direction alternates back and forth at regular intervals"
+            },
+            {
+              "id": "f16254379294",
+              "term": "conventional current",
+              "definition": "flows in the direction that a positive charge would flow if it could move"
+            },
+            {
+              "id": "373b8825da2e",
+              "term": "direct current",
+              "definition": "electric current that flows in a single direction"
+            },
+            {
+              "id": "e1a0b925fa3b",
+              "term": "electric current",
+              "definition": "electric charge that is moving"
+            },
+            {
+              "id": "394ecc567254",
+              "term": "nonohmic",
+              "definition": "material that does not follow Ohm’s law"
+            },
+            {
+              "id": "c085fe599ad1",
+              "term": "ohmic",
+              "definition": "material that obeys Ohm’s law"
+            },
+            {
+              "id": "60d6f88fd6a0",
+              "term": "Ohm’s law",
+              "definition": "electric current is proportional to the voltage applied across a circuit or other path"
+            },
+            {
+              "id": "be970d090a9b",
+              "term": "resistance",
+              "definition": "how much a circuit element opposes the passage of electric current; it appears as the constant of proportionality in Ohm’s law"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54435",
+          "title": "Series Circuits",
+          "objectives": [
+            "Interpret circuit diagrams and diagram basic circuit elements",
+            "Calculate equivalent resistance of resistors in series and apply Ohm’s law to resistors in series and apply Ohm’s law to resistors in series"
+          ],
+          "summary": "Circuit diagrams are schematic representations of electric circuits.",
+          "concepts": [
+            {
+              "id": "7fbe5e974739",
+              "term": "circuit diagram",
+              "definition": "schematic drawing of an electrical circuit including all circuit elements, such as resistors, capacitors, batteries, and so on"
+            },
+            {
+              "id": "561cf4f6077b",
+              "term": "electric circuit",
+              "definition": "physical network of paths through which electric current can flow"
+            },
+            {
+              "id": "76c7d70180a9",
+              "term": "equivalent resistor",
+              "definition": "resistance of a single resistor that is the same as the combined resistance of a group of resistors"
+            },
+            {
+              "id": "860cd0ae22ac",
+              "term": "in series",
+              "definition": "when elements in a circuit are connected one after the other in the same branch of the circuit"
+            },
+            {
+              "id": "ebe940c27ef6",
+              "term": "resistor",
+              "definition": "circuit element that provides a known resistance"
+            },
+            {
+              "id": "02929c14a729",
+              "term": "steady state",
+              "definition": "when the characteristics of a system do not change over time"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54442",
+          "title": "Parallel Circuits",
+          "objectives": [
+            "Interpret circuit diagrams with parallel resistors",
+            "Calculate equivalent resistance of resistor combinations containing series and parallel resistors"
+          ],
+          "summary": "The equivalent resistance of a group of N identical resistors R connected in parallel is R/N.",
+          "concepts": [
+            {
+              "id": "cd5d00e2ec92",
+              "term": "in parallel",
+              "definition": "when a group of resistors are connected side by side, with the top ends of the resistors connected together by a wire and the bottom ends connected together by a different wire"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54446",
+          "title": "Electric Power",
+          "objectives": [
+            "Define electric power and describe the electric power equation",
+            "Calculate electric power in circuits of resistors in series, parallel, and complex arrangements"
+          ],
+          "summary": "Electric power is dissipated in the resistances of a circuit. Capacitors do not dissipate electric power.",
+          "concepts": [
+            {
+              "id": "bd20d7f1ba7a",
+              "term": "electric power",
+              "definition": "rate at which electric energy is transferred in a circuit"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "02a7e0c6238e",
+      "title": "Magnetism",
+      "sections": [
+        {
+          "id": "m54465",
+          "title": "Magnetic Fields, Field Lines, and Force",
+          "objectives": [
+            "Summarize properties of magnets and describe how some nonmagnetic materials can become magnetized",
+            "Describe and interpret drawings of magnetic fields around permanent magnets and current-carrying wires",
+            "Calculate the magnitude and direction of magnetic force in a magnetic field and the force on a current-carrying wire in a magnetic field"
+          ],
+          "summary": "All magnets have two poles: a north pole and a south pole. If the magnet is free to move, its north pole orients itself toward the geographic North Pole of Earth, and the south pole orients itself toward the geographic South Pole of Earth.",
+          "concepts": [
+            {
+              "id": "29ba0379de3c",
+              "term": "Curie temperature",
+              "definition": "well-defined temperature for ferromagnetic materials above which they cannot be magnetized"
+            },
+            {
+              "id": "f2ff83860a4d",
+              "term": "domain",
+              "definition": "region within a magnetic material in which the magnetic poles of individual atoms are aligned"
+            },
+            {
+              "id": "a347b7a22996",
+              "term": "electromagnet",
+              "definition": "device that uses electric current to make a magnetic field"
+            },
+            {
+              "id": "243f8405800e",
+              "term": "electromagnetism",
+              "definition": "study of electric and magnetic phenomena"
+            },
+            {
+              "id": "812643615d12",
+              "term": "ferromagnetic",
+              "definition": "material such as iron, cobalt, nickel, or gadolinium that exhibits strong magnetic effects"
+            },
+            {
+              "id": "298485a5f87c",
+              "term": "magnetic dipole",
+              "definition": "term that describes magnets because they always have two poles: north and south"
+            },
+            {
+              "id": "8e923bfc2b23",
+              "term": "magnetic field",
+              "definition": "directional lines around a magnetic material that indicates the direction and magnitude of the magnetic force"
+            },
+            {
+              "id": "3305dd631b07",
+              "term": "magnetic pole",
+              "definition": "part of a magnet that exerts the strongest force on other magnets or magnetic material"
+            },
+            {
+              "id": "00c1e9cc7d37",
+              "term": "magnetized",
+              "definition": "material that is induced to be magnetic or that is made into a permanent magnet"
+            },
+            {
+              "id": "0fdf13238fc8",
+              "term": "north pole",
+              "definition": "part of a magnet that orients itself toward the geographic North Pole of Earth"
+            },
+            {
+              "id": "e5fef3cdaaa9",
+              "term": "permanent magnet",
+              "definition": "material that retains its magnetic behavior for a long time, even when exposed to demagnetizing influences"
+            },
+            {
+              "id": "7319c13c774e",
+              "term": "right-hand rule",
+              "definition": "rule involving curling the right-hand fingers from one vector to another; the direction in which the right thumb points is the direction of the resulting vector"
+            },
+            {
+              "id": "ac160a618eb3",
+              "term": "solenoid",
+              "definition": "uniform cylindrical coil of wire through which electric current is passed to produce a magnetic field"
+            },
+            {
+              "id": "7500166e5be2",
+              "term": "south pole",
+              "definition": "part of a magnet that orients itself toward the geographic South Pole of Earth"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54467",
+          "title": "Motors, Generators, and Transformers",
+          "objectives": [
+            "Explain how electric motors, generators, and transformers work",
+            "Explain how commercial electric power is produced, transmitted, and distributed"
+          ],
+          "summary": "Electric motors contain wire loops in a magnetic field. Current is passed through the wire loops, which forces them to rotate in the magnetic field. The current is reversed every half rotation so that the torque on the loop is always in the same direction.",
+          "concepts": [
+            {
+              "id": "cf2997b0dd37",
+              "term": "electric motor",
+              "definition": "device that transforms electrical energy into mechanical energy"
+            },
+            {
+              "id": "9123dcbb0b42",
+              "term": "generator",
+              "definition": "device that transforms mechanical energy into electrical energy"
+            },
+            {
+              "id": "361b904b2761",
+              "term": "transformer",
+              "definition": "device that transforms voltages from one value to another"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54456",
+          "title": "Electromagnetic Induction",
+          "objectives": [
+            "Explain how a changing magnetic field produces a current in a wire",
+            "Calculate induced electromotive force and current"
+          ],
+          "summary": "Faraday’s law of induction states that a changing magnetic flux that occurs within an area enclosed by a conducting loop induces an electric current in the loop.",
+          "concepts": [
+            {
+              "id": "77c80177c17d",
+              "term": "emf",
+              "definition": "rate at which energy is drawn from a source per unit current flowing through a circuit"
+            },
+            {
+              "id": "58a8b6aefea5",
+              "term": "induction",
+              "definition": "rate at which energy is drawn from a source per unit current flowing through a circuit"
+            },
+            {
+              "id": "30467674d12c",
+              "term": "magnetic flux",
+              "definition": "component of the magnetic field perpendicular to the surface area through which it passes and multiplied by the area"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c96379471357",
+      "title": "The Quantum Nature of Light",
+      "sections": [
+        {
+          "id": "m54566",
+          "title": "Planck and Quantum Nature of Light",
+          "objectives": [
+            "Describe blackbody radiation",
+            "Define quantum states and their relationship to modern physics",
+            "Calculate the quantum energy of lights",
+            "Explain how photon energies vary across divisions of the electromagnetic spectrum"
+          ],
+          "summary": "A blackbody will radiate energy across all wavelengths of the electromagnetic spectrum.",
+          "concepts": [
+            {
+              "id": "5cfaf88089c9",
+              "term": "blackbody",
+              "definition": "object that absorbs all radiated energy that strikes it and also emits energy across all wavelengths of the electromagnetic spectrum"
+            },
+            {
+              "id": "919559d14527",
+              "term": "quantized",
+              "definition": "the fact that certain physical entities exist only with particular discrete values and not every conceivable value"
+            },
+            {
+              "id": "8fb7cf7a4699",
+              "term": "quantum",
+              "definition": "discrete packet or bundle of a physical entity such as energy"
+            },
+            {
+              "id": "79e78d58d0b6",
+              "term": "ultraviolet catastrophe",
+              "definition": "misconception that blackbodies would radiate high frequency energy at a much higher rate than energy radiated at lower frequencies"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54559",
+          "title": "Einstein and the Photoelectric Effect",
+          "objectives": [
+            "Describe Einstein’s explanation of the photoelectric effect",
+            "Describe how the photoelectric effect could not be explained by classical physics",
+            "Calculate the energy of a photoelectron under given conditions",
+            "Describe use of the photoelectric effect in biological applications, photoelectric devices and movie soundtracks"
+          ],
+          "summary": "The photoelectric effect is the process in which EM radiation ejects electrons from a material.",
+          "concepts": [
+            {
+              "id": "a460bb2df050",
+              "term": "electric eye",
+              "definition": "group of devices that use the photoelectric effect for detection"
+            },
+            {
+              "id": "e2da6fd34fd1",
+              "term": "photoelectric effect",
+              "definition": "phenomenon whereby some materials eject electrons when exposed to light"
+            },
+            {
+              "id": "aac26ff9f97b",
+              "term": "photoelectron",
+              "definition": "electron that has been ejected from a material by a photon of light"
+            },
+            {
+              "id": "db44daf2e965",
+              "term": "photon",
+              "definition": "a quantum, or particle, of electromagnetic radiation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54552",
+          "title": "The Dual Nature of Light",
+          "objectives": [
+            "Describe the Compton effect",
+            "Calculate the momentum of a photon",
+            "Explain how photon momentum is used in solar sails",
+            "Explain the particle-wave duality of light"
+          ],
+          "summary": "Compton scattering provided evidence that photon-electron interactions abide by the principles of conservation of momentum and conservation of energy.",
+          "concepts": [
+            {
+              "id": "3058dfc6e733",
+              "term": "Compton effect",
+              "definition": "phenomenon whereby X-rays scattered from materials have decreased energy"
+            },
+            {
+              "id": "0c2bb58f567f",
+              "term": "particle-wave duality",
+              "definition": "property of behaving like either a particle or a wave; the term for the phenomenon that all particles have wave-like characteristics and waves have particle-like characteristics"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "ec08d042d42c",
+      "title": "The Atom",
+      "sections": [
+        {
+          "id": "m54582",
+          "title": "The Structure of the Atom",
+          "objectives": [
+            "Describe Rutherford’s experiment and his model of the atom",
+            "Describe emission and absorption spectra of atoms",
+            "Describe the Bohr model of the atom",
+            "Calculate the energy of electrons when they change energy levels",
+            "Calculate the frequency and wavelength of emitted photons when electrons change energy levels",
+            "Describe the quantum model of the atom"
+          ],
+          "summary": "Rutherford’s gold foil experiment provided evidence that the atom is composed of a small, dense nucleus with electrons occupying the mostly empty space around it.",
+          "concepts": [
+            {
+              "id": "2e3f6713d2b8",
+              "term": "energy-level diagram",
+              "definition": "a diagram used to analyze the energy levels of electrons in the orbits of an atom"
+            },
+            {
+              "id": "b4999fa340fb",
+              "term": "excited state",
+              "definition": "any state beyond the n = 1 orbital in which the electron stores energy"
+            },
+            {
+              "id": "2d5ce661292a",
+              "term": "Fraunhofer lines",
+              "definition": "black lines shown on an absorption spectrum that show the wavelengths absorbed by a gas"
+            },
+            {
+              "id": "b60306e99bbf",
+              "term": "ground state",
+              "definition": "the n=1 orbital of an electron"
+            },
+            {
+              "id": "a1e14f4a6553",
+              "term": "Heisenberg uncertainty principle",
+              "definition": "fundamental limit to the precision with which pairs of quantities such as momentum and position can be measured"
+            },
+            {
+              "id": "778f3f629e79",
+              "term": "hydrogen-like atom",
+              "definition": "any atom with only a single electron"
+            },
+            {
+              "id": "8ee4f6b1b5ba",
+              "term": "planetary model of the atom",
+              "definition": "model of the atom that shows electrons orbiting like planets about a Sun-like nucleus"
+            },
+            {
+              "id": "636326035ae1",
+              "term": "Rutherford scattering",
+              "definition": "scattering of alpha particles by gold nuclei in the gold foil experiment"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54580",
+          "title": "Nuclear Forces and Radioactivity",
+          "objectives": [
+            "Describe the structure and forces present within the nucleus",
+            "Explain the three types of radiation",
+            "Write nuclear equations associated with the various types of radioactive decay"
+          ],
+          "summary": "The structure of the nucleus is defined by its two nucleons, the neutron and proton.",
+          "concepts": [
+            {
+              "id": "9ba07e050ec6",
+              "term": "alpha decay",
+              "definition": "type of radioactive decay in which an atomic nucleus emits an alpha particle"
+            },
+            {
+              "id": "1b046c85ff06",
+              "term": "atomic number",
+              "definition": "number of protons in a nucleus"
+            },
+            {
+              "id": "52d615921eb3",
+              "term": "beta decay",
+              "definition": "type of radioactive decay in which an atomic nucleus emits a beta particle"
+            },
+            {
+              "id": "bb7a4e70361b",
+              "term": "gamma decay",
+              "definition": "type of radioactive decay in which an atomic nucleus emits a gamma ray"
+            },
+            {
+              "id": "71100a119e0d",
+              "term": "Geiger tube",
+              "definition": "very common radiation detector that usually gives an audio output"
+            },
+            {
+              "id": "3baac24f680c",
+              "term": "isotope",
+              "definition": "nuclei having the same Z and different N’s"
+            },
+            {
+              "id": "62e30426eddc",
+              "term": "mass number",
+              "definition": "number of nucleons in a nucleus"
+            },
+            {
+              "id": "5c9ea6d56d23",
+              "term": "nucleons",
+              "definition": "particles found inside nuclei"
+            },
+            {
+              "id": "5a301e035663",
+              "term": "radioactive",
+              "definition": "substance or object that emits nuclear radiation"
+            },
+            {
+              "id": "3acea6f6902e",
+              "term": "radioactive decay",
+              "definition": "process by which an atomic nucleus of an unstable atom loses mass and energy by emitting ionizing particles"
+            },
+            {
+              "id": "149a807f82e2",
+              "term": "radioactivity",
+              "definition": "emission of rays from the nuclei of atoms"
+            },
+            {
+              "id": "975fe4598857",
+              "term": "scintillator",
+              "definition": "radiation detection method that records light produced when radiation interacts with materials"
+            },
+            {
+              "id": "717def4cc4f5",
+              "term": "strong nuclear force",
+              "definition": "attractive force that holds nucleons together within the nucleus"
+            },
+            {
+              "id": "a0569b6bfb1f",
+              "term": "transmutation",
+              "definition": "process of changing elemental composition"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m63183",
+          "title": "Half Life and Radiometric Dating",
+          "objectives": [
+            "Explain radioactive half-life and its role in radiometric dating",
+            "Calculate radioactive half-life and solve problems associated with radiometric dating"
+          ],
+          "summary": "Radioactive half-life is the time it takes a sample of nuclei to decay to half of its original amount.",
+          "concepts": [
+            {
+              "id": "0651863bf5d9",
+              "term": "activity",
+              "definition": "rate of decay for radioactive nuclides"
+            },
+            {
+              "id": "0c9e9ce7d0e6",
+              "term": "becquerel",
+              "definition": "SI unit for rate of decay of a radioactive material"
+            },
+            {
+              "id": "5424fe04ce7d",
+              "term": "carbon-14 dating",
+              "definition": "radioactive dating technique based on the radioactivity of carbon-14"
+            },
+            {
+              "id": "0a671efe1613",
+              "term": "decay constant",
+              "definition": "quantity that is inversely proportional to the half-life and that is used in the equation for number of nuclei as a function of time"
+            },
+            {
+              "id": "02c545db4390",
+              "term": "half-life",
+              "definition": "time in which there is a 50 percent chance that a nucleus will decay"
+            },
+            {
+              "id": "6e8453715d84",
+              "term": "radioactive dating",
+              "definition": "application of radioactive decay in which the age of a material is determined by the amount of radioactivity of a particular type that occurs"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54578",
+          "title": "Medical Applications of Radioactivity: Diagnostic Imaging and Radiation",
+          "objectives": [
+            "Describe how nuclear imaging works (e.g., radioisotope imaging, PET)",
+            "Describe the ionizing effects of radiation and how they can be used for medical treatment"
+          ],
+          "summary": "Medical imaging occurs when a radiopharmaceutical placed in the body provides information to an array of radiation detectors outside the body.",
+          "concepts": [
+            {
+              "id": "885b3768c15e",
+              "term": "anger camera",
+              "definition": "common medical imaging device that uses a scintillator connected to a series of photomultipliers"
+            },
+            {
+              "id": "9a07c3e252c1",
+              "term": "rad",
+              "definition": "amount of ionizing energy deposited per kilogram of tissue"
+            },
+            {
+              "id": "c4487e7f55d2",
+              "term": "radiopharmaceutical",
+              "definition": "compound used for medical imaging"
+            },
+            {
+              "id": "5dfca75760ee",
+              "term": "relative biological effectiveness (RBE)",
+              "definition": "number that expresses the relative amount of damage that a fixed amount of ionizing radiation of a given type can inflict on biological tissues"
+            },
+            {
+              "id": "3031e5b64358",
+              "term": "roentgen equivalent man (rem)",
+              "definition": "dose unit more closely related to effects in biological tissue"
+            },
+            {
+              "id": "2ea11021a75a",
+              "term": "tagged",
+              "definition": "having a radioactive substance attached (to a chemical compound)"
+            },
+            {
+              "id": "36b4e3a510b1",
+              "term": "therapeutic ratio",
+              "definition": "the ratio of abnormal cells killed to normal cells killed"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "86071faa978e",
+      "title": "Particle Physics",
+      "sections": [
+        {
+          "id": "m54593",
+          "title": "The Four Fundamental Forces",
+          "objectives": [
+            "Define, describe, and differentiate the four fundamental forces",
+            "Describe the carrier particles and explain how their exchange transmits force",
+            "Explain how particle accelerators work to gather evidence about particle physics"
+          ],
+          "summary": "The four fundamental forces are gravity, the electromagnetic force, the weak nuclear force, and the strong nuclear force.",
+          "concepts": [
+            {
+              "id": "22350406c23f",
+              "term": "carrier particle",
+              "definition": "a virtual particle exchanged in the transmission of a fundamental force"
+            },
+            {
+              "id": "d2b961d44585",
+              "term": "colliding beam",
+              "definition": "head-on collisions between particles moving in opposite directions"
+            },
+            {
+              "id": "a8b712904143",
+              "term": "cyclotron",
+              "definition": "accelerator that uses fixed-frequency alternating electric fields and fixed magnets to accelerate particles in a circular spiral path"
+            },
+            {
+              "id": "29797b0f69a0",
+              "term": "Feynman diagram",
+              "definition": "a graph of time versus position that describes the exchange of virtual particles between subatomic particles"
+            },
+            {
+              "id": "b393377a1b55",
+              "term": "graviton",
+              "definition": "hypothesized particle exchanged between two particles of mass, transmitting the gravitational force between them"
+            },
+            {
+              "id": "f71a32e633ff",
+              "term": "particle physics",
+              "definition": "the study of and the quest for those truly fundamental particles having no substructure"
+            },
+            {
+              "id": "e1fc3de5af88",
+              "term": "pion",
+              "definition": "particle exchanged between nucleons, transmitting the strong nuclear force between them"
+            },
+            {
+              "id": "a3649a937b3d",
+              "term": "quantum electrodynamics",
+              "definition": "the theory of electromagnetism on the particle scale"
+            },
+            {
+              "id": "8ffcead2c6f6",
+              "term": "synchrotron",
+              "definition": "a version of a cyclotron in which the frequency of the alternating voltage and the magnetic field strength are increased as the beam particles are accelerated"
+            },
+            {
+              "id": "5288730ffabc",
+              "term": "weak nuclear force",
+              "definition": "fundamental force responsible for particle decay"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54595",
+          "title": "Quarks",
+          "objectives": [
+            "Describe quarks and their relationship to other particles",
+            "Distinguish hadrons from leptons",
+            "Distinguish matter from antimatter",
+            "Describe the standard model of the atom",
+            "Define a Higgs boson and its importance to particle physics"
+          ],
+          "summary": "There are three types of fundamental particles—leptons, quarks, and carrier particles.",
+          "concepts": [
+            {
+              "id": "9708decd4cac",
+              "term": "annihilation",
+              "definition": "the process of destruction that occurs when a particle and antiparticle interact"
+            },
+            {
+              "id": "90971d03b7af",
+              "term": "antimatter",
+              "definition": "matter constructed of antiparticles; antimatter shares most of the same properties of regular matter, with charge being the only difference between many particles and their antiparticle analogues"
+            },
+            {
+              "id": "c49554c5f199",
+              "term": "baryon",
+              "definition": "hadrons that always decay to another baryon"
+            },
+            {
+              "id": "63708860b959",
+              "term": "bottom quark",
+              "definition": "a quark flavor"
+            },
+            {
+              "id": "0035f573de3a",
+              "term": "charmed quark",
+              "definition": "a quark flavor, which is the counterpart of the strange quark"
+            },
+            {
+              "id": "74284d9dcbcc",
+              "term": "color",
+              "definition": "a property of quarks the relates to their interactions through the strong force"
+            },
+            {
+              "id": "b8bd5065a70d",
+              "term": "down quark",
+              "definition": "the second lightest of all quarks"
+            },
+            {
+              "id": "b5d2f4515ba3",
+              "term": "flavor",
+              "definition": "quark type"
+            },
+            {
+              "id": "230913f01e3f",
+              "term": "gluons",
+              "definition": "exchange particles of the nuclear strong force"
+            },
+            {
+              "id": "f0d109366310",
+              "term": "hadron",
+              "definition": "particles composed of quarks that feel the strong and weak nuclear force"
+            },
+            {
+              "id": "53dcd6810eb5",
+              "term": "Higgs boson",
+              "definition": "a massive particle that provides mass to the weak bosons and provides validity to the theory that carrier particles are identical under certain circumstances"
+            },
+            {
+              "id": "16cb7db894d6",
+              "term": "Higgs field",
+              "definition": "the field through which all fundamental particles travel that provides them varying mass through the transport of the Higgs boson"
+            },
+            {
+              "id": "fa116fba7680",
+              "term": "lepton",
+              "definition": "fundamental particles that do not feel the nuclear strong force"
+            },
+            {
+              "id": "9b209f1f441a",
+              "term": "meson",
+              "definition": "hadrons that can decay to leptons and leave no hadrons"
+            },
+            {
+              "id": "95af3d3fac4a",
+              "term": "pair production",
+              "definition": "the creation of a particle and antiparticle, commonly an electron and positron, due to the annihilation of a photon"
+            },
+            {
+              "id": "0995103010d3",
+              "term": "positron",
+              "definition": "a particle of antimatter that has the properties of a positively charged electron"
+            },
+            {
+              "id": "eb801a3e5ae2",
+              "term": "quantum chromodynamics",
+              "definition": "the theory of color interaction between quarks that leads to understanding of the nuclear strong force"
+            },
+            {
+              "id": "6e0f5e50cfaf",
+              "term": "quark",
+              "definition": "an elementary particle and fundamental constituent of matter that is a substructure of hadrons"
+            },
+            {
+              "id": "ca7fa7a66aaa",
+              "term": "Standard Model",
+              "definition": "an organization of fundamental particles and forces that is a result of quantum chromodynamics and electroweak theory"
+            },
+            {
+              "id": "ec59329c8923",
+              "term": "strange quark",
+              "definition": "the third lightest of all quarks"
+            },
+            {
+              "id": "4afa71961ee7",
+              "term": "top quark",
+              "definition": "a quark flavor"
+            },
+            {
+              "id": "0b48f7ff9eff",
+              "term": "up quark",
+              "definition": "the lightest of all quarks"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m54588",
+          "title": "The Unification of Forces",
+          "objectives": [
+            "Define a grand unified theory and its importance",
+            "Explain the evolution of the four fundamental forces from the Big Bang onward",
+            "Explain how grand unification theories can be tested"
+          ],
+          "summary": "Attempts to show unification of the four forces are called Grand Unified Theories (GUTs) and have been partially successful, with connections proven between EM and weak forces in electroweak theory.",
+          "concepts": [
+            {
+              "id": "6695b8fd6779",
+              "term": "Big Bang",
+              "definition": "a gigantic explosion that threw out matter a few billion years ago"
+            },
+            {
+              "id": "4c9f7a60d926",
+              "term": "electroweak theory",
+              "definition": "theory showing connections between EM and weak forces"
+            },
+            {
+              "id": "8df994edae47",
+              "term": "Grand Unified Theory",
+              "definition": "theory that shows unification of the strong and electroweak forces"
+            },
+            {
+              "id": "235f760d4881",
+              "term": "superforce",
+              "definition": "the unification of all four fundamental forces into one force"
+            },
+            {
+              "id": "fda1aafbc857",
+              "term": "Theory of Everything",
+              "definition": "the theory that shows unification of all four fundamental forces"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

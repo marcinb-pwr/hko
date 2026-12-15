@@ -1,0 +1,984 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-introductory-statistics-bundle",
+  "commit": "fc004a462a69bb1b64ac327c6dd1847899476e06",
+  "date": "2024-12-16",
+  "slug": "introductory-statistics-2e",
+  "domain": "statistics",
+  "title": "Introductory Statistics 2e",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m47830",
+  "chapters": [
+    {
+      "id": "2c42378c1b44",
+      "title": "Sampling and Data",
+      "sections": [
+        {
+          "id": "m46909",
+          "title": "Definitions of Statistics, Probability, and Key Terms",
+          "objectives": [],
+          "summary": "The mathematical theory of statistics is easier to learn when you know the language. This module presents important terms that will be used throughout the text.",
+          "concepts": [
+            {
+              "id": "b38ae2c5b845",
+              "term": "Average",
+              "definition": "also called mean; a number that describes the central tendency of the data"
+            },
+            {
+              "id": "28f83e4910c7",
+              "term": "Categorical Variable",
+              "definition": "variables that take on values that are names or labels"
+            },
+            {
+              "id": "cec3a9b89b2e",
+              "term": "Data",
+              "definition": "a set of observations (a set of possible outcomes); most data can be put into two groups: qualitative (an attribute whose value is indicated by a label) or quantitative (an attribute whose value is indicated by a number). Quantitative data can be separated into two subgroups: discrete and continuous. Data is discrete if it is the result of counting (such as the number of students of a given ethnic group in a class or the number of books on a shelf). Data is continuous if it is the result of measuring (such as distance traveled or weight of luggage)"
+            },
+            {
+              "id": "5212c5ad9124",
+              "term": "Numerical Variable",
+              "definition": "variables that take on values that are indicated by numbers"
+            },
+            {
+              "id": "dd066ec1bf1d",
+              "term": "Parameter",
+              "definition": "a number that is used to represent a population characteristic and that generally cannot be determined easily"
+            },
+            {
+              "id": "5b828861aec1",
+              "term": "Population",
+              "definition": "all individuals, objects, or measurements whose properties are being studied"
+            },
+            {
+              "id": "9c9be01ba212",
+              "term": "Probability",
+              "definition": "a number between zero and one, inclusive, that gives the likelihood that a specific event will occur"
+            },
+            {
+              "id": "62198ed6f007",
+              "term": "Proportion",
+              "definition": "the number of successes divided by the total number in the sample"
+            },
+            {
+              "id": "402c911f9794",
+              "term": "Representative Sample",
+              "definition": "a subset of the population that has the same characteristics as the population"
+            },
+            {
+              "id": "95a2f1edb08a",
+              "term": "Sample",
+              "definition": "a subset of the population studied"
+            },
+            {
+              "id": "855c126e96f9",
+              "term": "Statistic",
+              "definition": "a numerical characteristic of the sample; a statistic estimates the corresponding population parameter."
+            },
+            {
+              "id": "e57e99872603",
+              "term": "Variable",
+              "definition": "a characteristic of interest for each person or object in a population"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46885",
+          "title": "Data, Sampling, and Variation in Data and Sampling",
+          "objectives": [],
+          "summary": "Data are individual items of information that come from a population or sample. Data may be classified as qualitative (categorical), quantitative continuous, or quantitative discrete.",
+          "concepts": [
+            {
+              "id": "b6a272469785",
+              "term": "Cluster Sampling",
+              "definition": "a method for selecting a random sample and dividing the population into groups (clusters); use simple random sampling to select a set of clusters. Every individual in the chosen clusters is included in the sample."
+            },
+            {
+              "id": "8ff535fff128",
+              "term": "Continuous Random Variable",
+              "definition": "a random variable (RV) whose outcomes are measured; the height of trees in the forest is a continuous RV."
+            },
+            {
+              "id": "f447cc668e8f",
+              "term": "Convenience Sampling",
+              "definition": "a nonrandom method of selecting a sample; this method selects individuals that are easily accessible and may result in biased data."
+            },
+            {
+              "id": "ef2a5954e732",
+              "term": "Nonsampling Error",
+              "definition": "an issue that affects the reliability of sampling data other than natural variation; it includes a variety of human errors including poor study design, biased sampling methods, inaccurate information provided by study participants, data entry errors, and poor analysis."
+            },
+            {
+              "id": "ec324cb42621",
+              "term": "Qualitative Data",
+              "definition": "a set of observations (a set of possible outcomes); qualitative data has an attribute whose value is indicated by a label"
+            },
+            {
+              "id": "0826d9a1839c",
+              "term": "Quantitative Data",
+              "definition": "a set of observations (a set of possible outcomes); quantitative (an attribute whose value is indicated by a number) data can be separated into two subgroups: discrete and continuous. Data is discrete if it is the result of counting (such as the number of students of a given ethnic group in a class or the number of books on a shelf). Data is continuous if it is the result of measuring (such as distance traveled or weight of luggage)."
+            },
+            {
+              "id": "cd8f2a24897e",
+              "term": "Random Sampling",
+              "definition": "a method of selecting a sample that gives every member of the population an equal chance of being selected."
+            },
+            {
+              "id": "dc23284ebf68",
+              "term": "Sampling Bias",
+              "definition": "not all members of the population are equally likely to be selected"
+            },
+            {
+              "id": "3e8721a43a52",
+              "term": "Sampling Error",
+              "definition": "the natural variation that results from selecting a sample to represent a larger population; this variation decreases as the sample size increases, so selecting larger samples reduces sampling error."
+            },
+            {
+              "id": "486d88132e64",
+              "term": "Sampling with Replacement",
+              "definition": "Once a member of the population is selected for inclusion in a sample, that member is returned to the population for the selection of the next individual."
+            },
+            {
+              "id": "185437a1dea2",
+              "term": "Sampling without Replacement",
+              "definition": "A member of the population may be chosen for inclusion in a sample only once. If chosen, the member is not returned to the population before the next selection."
+            },
+            {
+              "id": "b3a38c075ad6",
+              "term": "Simple Random Sampling",
+              "definition": "a straightforward method for selecting a random sample; give each member of the population a number. Use a random number generator to select a set of labels. These randomly selected labels identify the members of your sample."
+            },
+            {
+              "id": "0b979dc4c92d",
+              "term": "Stratified Sampling",
+              "definition": "a method for selecting a random sample used to ensure that subgroups of the population are represented adequately; divide the population into groups (strata). Use simple random sampling to identify a proportionate number of individuals from each stratum."
+            },
+            {
+              "id": "babfe2c13ece",
+              "term": "Systematic Sampling",
+              "definition": "a method for selecting a random sample; list the members of the population. Use simple random sampling to select a starting point in the population. Let k = (number of individuals in the population)/(number of individuals needed in the sample). Choose every kth individual in the list starting with the one that was randomly selected. If necessary, return to the beginning of the population list to complete your sample."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46882",
+          "title": "Frequency, Frequency Tables, and Levels of Measurement",
+          "objectives": [],
+          "summary": "Some calculations generate numbers that are artificially precise. It is not necessary to report a value to eight decimal places when the measures that generated that value were only accurate to the nearest tenth. Round off your final answer to one more decimal place than was present in the original data. This means that if you have data measured to the nearest tenth of a unit, report the final statistic to the nearest hundredth.",
+          "concepts": [
+            {
+              "id": "9a9035e25052",
+              "term": "Cumulative Relative Frequency",
+              "definition": "The term applies to an ordered set of observations from smallest to largest. The cumulative relative frequency is the sum of the relative frequencies for all values that are less than or equal to the given value."
+            },
+            {
+              "id": "16b6668d9831",
+              "term": "Frequency",
+              "definition": "the number of times a value of the data occurs"
+            },
+            {
+              "id": "a88084c7a65b",
+              "term": "Relative Frequency",
+              "definition": "the ratio of the number of times a value of the data occurs in the set of all outcomes to the total number of outcomes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46919",
+          "title": "Experimental Design and Ethics",
+          "objectives": [],
+          "summary": "A poorly designed study will not produce reliable data. There are certain key components that must be included in every experiment. To eliminate lurking variables, subjects must be assigned randomly to different treatment groups. One of the groups must act as a control group, demonstrating what happens when the active treatment is not applied. To counter the influence of the power of suggestion in the study, participants in the control group receive an inactive placebo treatment that looks exactly like the active treatments, but cannot directly influence the response variable. To preserve the integrity of the placebo, both researchers and subjects may be blinded. When a study is designed properly, the only difference between treatment groups is the one imposed by the researcher. Therefore, when groups respond differently to different treatments, the difference must be due to the influence of the explanatory variable.",
+          "concepts": [
+            {
+              "id": "5120ee78fd22",
+              "term": "Explanatory Variable",
+              "definition": "the independent variable in an experiment; the value controlled by researchers"
+            },
+            {
+              "id": "e2c27349de55",
+              "term": "Treatments",
+              "definition": "different values or components of the explanatory variable applied in an experiment"
+            },
+            {
+              "id": "3af527346ba6",
+              "term": "Response Variable",
+              "definition": "the dependent variable in an experiment; the value that is measured for change at the end of an experiment"
+            },
+            {
+              "id": "c758bbfabc54",
+              "term": "Experimental Unit",
+              "definition": "any individual or object to be measured"
+            },
+            {
+              "id": "7b9f26d09f28",
+              "term": "Lurking Variable",
+              "definition": "a variable that has an effect on a study even though it is neither an explanatory variable nor a response variable"
+            },
+            {
+              "id": "1f31716b0e16",
+              "term": "Random Assignment",
+              "definition": "the act of organizing experimental units into treatment groups using random methods"
+            },
+            {
+              "id": "2058330c4bbf",
+              "term": "Control Group",
+              "definition": "a group in a randomized experiment that receives an inactive treatment but is otherwise managed exactly as the other groups"
+            },
+            {
+              "id": "d741535feee8",
+              "term": "Informed Consent",
+              "definition": "Any human subject in a research study must be cognizant of any risks or costs associated with the study. The subject has the right to know the nature of the treatments included in the study, their potential risks, and their potential benefits. Consent must be given freely by an informed, fit participant."
+            },
+            {
+              "id": "ef55c5cf31e2",
+              "term": "Institutional Review Board",
+              "definition": "a committee tasked with oversight of research programs that involve human subjects"
+            },
+            {
+              "id": "e00ca231a3b3",
+              "term": "Placebo",
+              "definition": "an inactive treatment that cannot directly affect the response variable, used to counter the power of suggestion"
+            },
+            {
+              "id": "bff0a195607c",
+              "term": "Blinding",
+              "definition": "not telling participants which treatment a subject is receiving"
+            },
+            {
+              "id": "318452d74c40",
+              "term": "Double-blind experiment",
+              "definition": "an experiment in which both the subjects of an experiment and the researchers who work with the subjects are blinded"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "5455120179a6",
+      "title": "Descriptive Statistics",
+      "sections": [
+        {
+          "id": "m46934",
+          "title": "Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs",
+          "objectives": [],
+          "summary": "A stem-and-leaf plot is a way to plot data and look at the distribution. In a stem-and-leaf plot, all data values within a class are visible. The advantage in a stem-and-leaf plot is that all values are listed, unlike a histogram, which gives classes of data values. A line graph is often used to represent a set of data values in which a quantity varies with time. These graphs are useful for finding trends. That is, finding a general pattern in data sets including temperature, sales, employment, company profit or cost over a period of time. A bar graph is a chart that uses either horizontal or vertical bars to show comparisons among categories. One axis of the chart shows the specific categories being compared, and the other axis represents a discrete value. Some bar graphs present bars clustered in groups of more than one (grouped bar graphs), and others show the bars divided into subparts to show cumulative effect (stacked bar graphs). Bar graphs are especially useful when categorical data is being used.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m46924",
+          "title": "Histograms, Frequency Polygons, and Time Series Graphs",
+          "objectives": [],
+          "summary": "A histogram is a graphic version of a frequency distribution. The graph consists of bars of equal width drawn adjacent to each other. The horizontal scale represents classes of quantitative data values and the vertical scale represents frequencies. The heights of the bars correspond to frequency values. Histograms are typically used for large, continuous, quantitative data sets. A frequency polygon can also be used when graphing large data sets with data points that repeat. The data usually goes on y-axis with the frequency being graphed on the x-axis. Time series graphs can be helpful when looking at large amounts of data for one variable over a period of time.",
+          "concepts": [
+            {
+              "id": "16b6668d9831",
+              "term": "Frequency",
+              "definition": "the number of times a value of the data occurs"
+            },
+            {
+              "id": "b32dc489fba8",
+              "term": "Histogram",
+              "definition": "a graphical representation in x-y form of the distribution of data in a data set; x represents the data and y represents the frequency, or relative frequency. The graph consists of contiguous rectangles."
+            },
+            {
+              "id": "a88084c7a65b",
+              "term": "Relative Frequency",
+              "definition": "the ratio of the number of times a value of the data occurs in the set of all outcomes to the number of all outcomes"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46930",
+          "title": "Measures of the Location of the Data",
+          "objectives": [],
+          "concepts": [
+            {
+              "id": "f5b9f81379de",
+              "term": "Interquartile Range",
+              "definition": "or IQR, is the range of the middle 50 percent of the data values; the IQR is found by subtracting the first quartile from the third quartile."
+            },
+            {
+              "id": "c1f25bd5c273",
+              "term": "Outlier",
+              "definition": "an observation that does not fit the rest of the data"
+            },
+            {
+              "id": "6fe4665b9cb9",
+              "term": "Quartiles",
+              "definition": "the numbers that separate the data into quarters; quartiles may or may not be part of the data. The second quartile is the median of the data."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46920",
+          "title": "Box Plots",
+          "objectives": [],
+          "summary": "Box plots are a type of graph that can help visually organize data. To graph a box plot the following data points must be calculated: the minimum value, the first quartile, the median, the third quartile, and the maximum value. Once the box plot is graphed, you can display and compare distributions of data.",
+          "concepts": [
+            {
+              "id": "e4d59eb4ea94",
+              "term": "Box plot",
+              "definition": "a graph that gives a quick picture of the middle 50% of the data"
+            },
+            {
+              "id": "d6c6219b7d68",
+              "term": "First Quartile",
+              "definition": "the value that is the median of the of the lower half of the ordered data set"
+            },
+            {
+              "id": "2b46a44cd01c",
+              "term": "Frequency Polygon",
+              "definition": "looks like a line graph but uses intervals to display ranges of large amounts of data"
+            },
+            {
+              "id": "6f45b0005e3b",
+              "term": "Interval",
+              "definition": "also called a class interval; an interval represents a range of data and is used when displaying large data sets"
+            },
+            {
+              "id": "b0e1e5df8cd4",
+              "term": "Skewed",
+              "definition": "used to describe data that is not symmetrical; when the right side of a graph looks “chopped off” compared the left side, we say it is “skewed to the left.” When the left side of the graph looks “chopped off” compared to the right side, we say the data is “skewed to the right.” Alternatively: when the lower values of the data are more spread out, we say the data are skewed to the left. When the greater values are more spread out, the data are skewed to the right."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46928",
+          "title": "Measures of the Center of the Data",
+          "objectives": [],
+          "summary": "The mean and the median can be calculated to help you find the \"center\" of a data set. The mean is the best estimate for the actual data set, but the median is the best measurement when a data set contains several outliers or extreme values. The mode will tell you the most frequently occurring datum (or data) in your data set. The mean, median, and mode are extremely helpful when you need to analyze your data, but if your data set consists of ranges which lack specific values, the mean may seem impossible to calculate. However, the mean can be approximated if you add the lower boundary with the upper boundary and divide by two to find the midpoint of each interval. Multiply each midpoint by the number of values found in the corresponding range. Divide the sum of these values by the total number of data values in the set.",
+          "concepts": [
+            {
+              "id": "ab6c764af218",
+              "term": "Frequency Table",
+              "definition": "a data representation in which grouped data is displayed along with the corresponding frequencies"
+            },
+            {
+              "id": "daab7c435134",
+              "term": "Median",
+              "definition": "a number that separates ordered data into halves; half the values are the same number or smaller than the median and half the values are the same number or larger than the median. The median may or may not be part of the data."
+            },
+            {
+              "id": "10f69a3669c8",
+              "term": "Midpoint",
+              "definition": "the mean of an interval in a frequency table"
+            },
+            {
+              "id": "5e23ec6a300d",
+              "term": "Mode",
+              "definition": "the value that appears most frequently in a set of data"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46922",
+          "title": "Measures of the Spread of the Data",
+          "objectives": [],
+          "summary": "The standard deviation can help you calculate the spread of data. There are different equations to use if are calculating the standard deviation of a sample or of a population.",
+          "concepts": [
+            {
+              "id": "9166847fad21",
+              "term": "Standard Deviation",
+              "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9a01036d2ef2",
+      "title": "Probability Topics",
+      "sections": [
+        {
+          "id": "m46942",
+          "title": "Terminology",
+          "objectives": [],
+          "summary": "In this module we learned the basic terminology of probability. The set of all possible outcomes of an experiment is called the sample space. Events are subsets of the sample space, and they are assigned a probability that is a number between zero and one, inclusive.",
+          "concepts": [
+            {
+              "id": "27266da57f13",
+              "term": "Conditional Probability",
+              "definition": "the likelihood that an event will occur given that another event has already occurred"
+            },
+            {
+              "id": "7dac80862e73",
+              "term": "Equally Likely",
+              "definition": "Each outcome of an experiment has the same probability."
+            },
+            {
+              "id": "4e1f49a9c8ae",
+              "term": "Event",
+              "definition": "a subset of the set of all outcomes of an experiment; the set of all outcomes of an experiment is called a sample space and is usually denoted by S. An event is an arbitrary subset in S. It can contain one outcome, two outcomes, no outcomes (empty subset), the entire sample space, and the like. Standard notations for events are capital letters such as A, B, C, and so on."
+            },
+            {
+              "id": "72bf6e495cc8",
+              "term": "Experiment",
+              "definition": "a planned activity carried out under controlled conditions"
+            },
+            {
+              "id": "4e80abb5b146",
+              "term": "Outcome",
+              "definition": "a particular result of an experiment"
+            },
+            {
+              "id": "70840993dc73",
+              "term": "Sample Space",
+              "definition": "the set of all possible outcomes of an experiment"
+            },
+            {
+              "id": "b60c6c020d03",
+              "term": "AND Event",
+              "definition": "An outcome is in the event A AND B if the outcome is in both A AND B at the same time."
+            },
+            {
+              "id": "85d22eaa46cb",
+              "term": "Complement Event",
+              "definition": "The complement of event A consists of all outcomes that are NOT in A."
+            },
+            {
+              "id": "bf74b0eb6873",
+              "term": "Conditional Probability of A GIVEN B",
+              "definition": "P(A|B) is the probability that event A will occur given that the event B has already occurred."
+            },
+            {
+              "id": "c7ba47a79fdd",
+              "term": "Or Event",
+              "definition": "An outcome is in the event A OR B if the outcome is in A or is in B or is in both A and B."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46948",
+          "title": "Independent and Mutually Exclusive Events",
+          "objectives": [],
+          "summary": "Two events A and B are independent if the knowledge that one occurred does not affect the chance the other occurs. If two events are not independent, then we say that they are dependent.",
+          "concepts": [
+            {
+              "id": "24aa8724dc58",
+              "term": "Dependent Events",
+              "definition": "If two events are NOT independent, then we say that they are dependent."
+            },
+            {
+              "id": "596dde219524",
+              "term": "Conditional Probability of One Event Given Another Event",
+              "definition": "P(A|B) is the probability that event A will occur given that the event B has already occurred."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46947",
+          "title": "Two Basic Rules of Probability",
+          "objectives": [],
+          "summary": "The multiplication rule and the addition rule are used for computing the probability of A and B, as well as the probability of A or B for two given events A, B defined on the sample space. In sampling with replacement each member of a population is replaced after it is picked, so that member has the possibility of being chosen more than once, and the events are considered to be independent. In sampling without replacement, each member of a population may be chosen only once, and the events are considered to be not independent. The events A and B are mutually exclusive events when they do not have any outcomes in common.",
+          "concepts": [
+            {
+              "id": "b3ebb817ba34",
+              "term": "Mutually Exclusive",
+              "definition": "Two events are mutually exclusive if the probability that they both happen at the same time is zero. If events A and B are mutually exclusive, then P(A AND B) = 0."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46935",
+          "title": "Contingency Tables",
+          "objectives": [],
+          "summary": "There are several tools you can use to help organize and sort data when calculating probabilities. Contingency tables help display data and are particularly useful when calculating probabilites that have multiple dependent variables.",
+          "concepts": [
+            {
+              "id": "480c4640eec1",
+              "term": "contingency table",
+              "definition": "the method of displaying a frequency distribution as a table with rows and columns to show how two variables may be dependent (contingent) upon each other; the table provides an easy way to calculate conditional probabilities."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46944",
+          "title": "Tree and Venn Diagrams",
+          "objectives": [],
+          "summary": "A tree diagram use branches to show the different outcomes of experiments and makes complex probability questions easy to visualize.",
+          "concepts": [
+            {
+              "id": "9ae737f28e9d",
+              "term": "Tree Diagram",
+              "definition": "the useful visual representation of a sample space and events in the form of a “tree” with branches marked by possible outcomes together with associated probabilities (frequencies, relative frequencies)"
+            },
+            {
+              "id": "f943d1ca866d",
+              "term": "Venn Diagram",
+              "definition": "the visual representation of a sample space and events in the form of circles or ovals showing their intersections"
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "203c1d1ea2c0",
+      "title": "Discrete Random Variables",
+      "sections": [
+        {
+          "id": "m46963",
+          "title": "Probability Distribution Function (PDF) for a Discrete Random Variable",
+          "objectives": [],
+          "summary": "Each probability is between zero and one, inclusive (inclusive means to include zero and one).",
+          "concepts": [
+            {
+              "id": "d6db6d21a701",
+              "term": "Probability Distribution Function (PDF)",
+              "definition": "a mathematical description of a discrete random variable (RV), given either in the form of an equation (formula) or in the form of a table listing all the possible outcomes of an experiment and the probability associated with each outcome."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46959",
+          "title": "Mean or Expected Value and Standard Deviation",
+          "objectives": [],
+          "summary": "The expected value, or mean, of a discrete random variable predicts the long-term results of a statistical experiment that has been repeated many times. The standard deviation of a probability distribution is used to measure the variability of possible outcomes.",
+          "concepts": [
+            {
+              "id": "63934026fd47",
+              "term": "Mean of a Probability Distribution",
+              "definition": "the long-term average of many trials of a statistical experiment"
+            },
+            {
+              "id": "f585eb1ad754",
+              "term": "The Law of Large Numbers",
+              "definition": "As the number of trials in a probability experiment increases, the difference between the theoretical probability of an event and the relative frequency probability approaches zero."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46950",
+          "title": "Binomial Distribution",
+          "objectives": [],
+          "summary": "There are only two possible outcomes, called \"success\" and, \"failure\" for each trial. The letter p denotes the probability of a success on one trial and q denotes the probability of a failure on one trial.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m46953",
+          "title": "Geometric Distribution",
+          "objectives": [],
+          "summary": "In a geometric experiment, define the discrete random variable X as the number of independent trials until the first success. We say that X has a geometric distribution and write X ~ G(p) where p is the probability of success in a single trial.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m46964",
+          "title": "Hypergeometric Distribution",
+          "objectives": [],
+          "summary": "You are concerned with a group of interest, called the first group.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m46961",
+          "title": "Poisson Distribution",
+          "objectives": [],
+          "summary": "A Poisson probability distribution of a discrete random variable gives the probability of a number of events occurring in a fixed interval of time or space, if these events happen at a known average rate and independently of the time since the last event. The Poisson distribution may be used to approximate the binomial, if the probability of success is \"small\" (less than or equal to 0.05) and the number of trials is \"large\" (greater than or equal to 20).",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "24776c85dd77",
+      "title": "Continuous Random Variables",
+      "sections": [
+        {
+          "id": "m46965",
+          "title": "Continuous Probability Functions",
+          "objectives": [],
+          "summary": "The probability density function (pdf) is used to describe probabilities for continuous random variables. The area under the density curve between two points corresponds to the probability that the variable falls between those two values. In other words, the area under the density curve between points a and b is equal to P(a < x < b). The cumulative distribution function (cdf) gives the probability as an area. If X is a continuous random variable, the probability density function (pdf), f(x), is used to draw the graph of the probability distribution. The total area under the graph of f(x) is one. The area under the graph of f(x) and between values a and b gives the probability P(a < x < b).",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m46972",
+          "title": "The Uniform Distribution",
+          "objectives": [],
+          "summary": "The probability P(c < X < d) may be found by computing the area under f(x), between c and d. Since the corresponding area is a rectangle, the area may be found simply by multiplying the width and the height.",
+          "concepts": [
+            {
+              "id": "27266da57f13",
+              "term": "Conditional Probability",
+              "definition": "the likelihood that an event will occur given that another event has already occurred."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46969",
+          "title": "The Exponential Distribution",
+          "objectives": [],
+          "summary": "The exponential distribution has the memoryless property, which says that future probabilities do not depend on any past information. Mathematically, it says that P(X > x + k|X > x) = P(X > k).",
+          "concepts": [
+            {
+              "id": "dc3745b84e03",
+              "term": "memoryless property",
+              "definition": "For an exponential random variable X, the memoryless property is the statement that knowledge of what has occurred in the past has no effect on future probabilities. This means that the probability that X exceeds x + k, given that it has exceeded x, is the same as the probability that X would exceed k if we had no knowledge about it. In symbols we say that P(X > x + k|X > x) = P(X > k)."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "87ea02efd159",
+      "title": "The Normal Distribution",
+      "sections": [
+        {
+          "id": "m46980",
+          "title": "The Standard Normal Distribution",
+          "objectives": [],
+          "summary": "A z-score is a standardized value. Its distribution is the standard normal, Z ~ N(0, 1). The mean of the z-scores is zero and the standard deviation is one. If z is the z-score for a value x from the normal distribution N(µ, σ) then z tells you how many standard deviations x is above (greater than) or below (less than) µ.",
+          "concepts": [
+            {
+              "id": "ab44c88dbc1c",
+              "term": "Standard Normal Distribution",
+              "definition": "a continuous random variable (RV) X ~ N(0, 1); when X follows the standard normal distribution, it is often noted as Z ~ N(0, 1)."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46973",
+          "title": "Using the Normal Distribution",
+          "objectives": [],
+          "summary": "The normal distribution, which is continuous, is the most important of all the probability distributions. Its graph is bell-shaped. This bell-shaped curve is used in almost all disciplines. Since it is a continuous distribution, the total area under the curve is one. The parameters of the normal are the mean µ and the standard deviation σ. A special normal distribution, called the standard normal distribution is the distribution of z-scores. Its mean is zero, and its standard deviation is one.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "422b13eab3b5",
+      "title": "The Central Limit Theorem",
+      "sections": [
+        {
+          "id": "m46994",
+          "title": "The Central Limit Theorem for Sample Means (Averages)",
+          "objectives": [],
+          "summary": "In a population whose distribution may be known or unknown, if the size (n) of samples is sufficiently large, the distribution of the sample means will be approximately normal. The mean of the sample means will equal the population mean. The standard deviation of the distribution of the sample means, called the standard error of the mean, is equal to the population standard deviation divided by the square root of the sample size (n).",
+          "concepts": [
+            {
+              "id": "b38ae2c5b845",
+              "term": "Average",
+              "definition": "a number that describes the central tendency of the data; there are a number of specialized averages, including the arithmetic mean, weighted mean, median, mode, and geometric mean."
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "8bb034a8cc37",
+      "title": "Confidence Intervals",
+      "sections": [
+        {
+          "id": "m47002",
+          "title": "A Single Population Mean using the Normal Distribution",
+          "objectives": [],
+          "summary": "Given a confidence interval, you can work backwards to find the error bound (EBM) or the sample mean. To find the error bound, find the difference of the upper bound of the interval and the mean. If you do not know the sample mean, you can find the error bound by calculating half the difference of the upper and lower bounds. To find the sample mean given a confidence interval, find the difference of the upper bound and the error bound. If the error bound is unknown, then average the upper and lower bounds of the confidence interval to find the sample mean.",
+          "concepts": [
+            {
+              "id": "20cefe044628",
+              "term": "Confidence Level (CL)",
+              "definition": "the percent expression for the probability that the confidence interval contains the true population parameter; for example, if the CL = 90%, then in 90 out of 100 samples the interval estimate will enclose the true population parameter."
+            },
+            {
+              "id": "c841723529ec",
+              "term": "Error Bound for a Population Mean (EBM)",
+              "definition": "the margin of error; depends on the confidence level, sample size, and known or estimated population standard deviation."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m47001",
+          "title": "A Single Population Mean using the Student t Distribution",
+          "objectives": [],
+          "concepts": [
+            {
+              "id": "bae272c17f3e",
+              "term": "Degrees of Freedom (df)",
+              "definition": "the number of objects in a sample that are free to vary"
+            },
+            {
+              "id": "9166847fad21",
+              "term": "Standard Deviation",
+              "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation"
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m46999",
+          "title": "A Population Proportion",
+          "objectives": [],
+          "summary": "Some statistical measures, like many survey questions, measure qualitative rather than quantitative data. In this case, the population parameter being estimated is a proportion. It is possible to create a confidence interval for the true population proportion following procedures similar to those used in creating confidence intervals for population means. The formulas are slightly different, but they follow the same reasoning.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "c0afae9550c8",
+      "title": "Hypothesis Testing with One Sample",
+      "sections": [
+        {
+          "id": "m47029",
+          "title": "Outcomes and the Type I and Type II Errors",
+          "objectives": [],
+          "summary": "In every hypothesis test, the outcomes are dependent on a correct interpretation of the data. Incorrect calculations or misunderstood summary statistics can yield errors that affect the results. A Type I error occurs when a true null hypothesis is rejected. A Type II error occurs when a false null hypothesis is not rejected.",
+          "concepts": [
+            {
+              "id": "63a26bbd6ac8",
+              "term": "Type 1 Error",
+              "definition": "The decision is to reject the null hypothesis when, in fact, the null hypothesis is true."
+            },
+            {
+              "id": "99b05c87dba7",
+              "term": "Type 2 Error",
+              "definition": "The decision is not to reject the null hypothesis when, in fact, the null hypothesis is false."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m47036",
+          "title": "Probability Distribution Needed for Hypothesis Testing",
+          "objectives": [],
+          "summary": "In order for a hypothesis test’s results to be generalized to a population, certain requirements must be satisfied.",
+          "concepts": [
+            {
+              "id": "9166847fad21",
+              "term": "Standard Deviation",
+              "definition": "a number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m47044",
+          "title": "Rare Events, the Sample, Decision and Conclusion",
+          "objectives": [],
+          "concepts": [
+            {
+              "id": "cc924a8df162",
+              "term": "Level of Significance of the Test",
+              "definition": "probability of a Type I error (reject the null hypothesis when it is true). Notation: α. In hypothesis testing, the Level of Significance is called the preconceived α or the preset α."
+            },
+            {
+              "id": "c70a5551b2cd",
+              "term": "p-value",
+              "definition": "the probability that an event will happen purely by chance assuming the null hypothesis is true. The smaller the p-value, the stronger the evidence is against the null hypothesis."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m47019",
+          "title": "Additional Information and Full Hypothesis Test Examples",
+          "objectives": [],
+          "summary": "Notice that in performing the hypothesis test, you use α and not β. β is needed to help determine the sample size of the data that is used in calculating the p-value. Remember that the quantity 1 – β is called the Power of the Test. A high power is desirable. If the power is too low, statisticians typically increase the sample size while keeping α the same. If the power is low, the null hypothesis might not be rejected when it should be.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "77fe3219f249",
+      "title": "Hypothesis Testing with Two Samples",
+      "sections": [
+        {
+          "id": "m47050",
+          "title": "Two Population Means with Unknown Standard Deviations",
+          "objectives": [],
+          "summary": "Distribution: Student's t-distribution with degrees of freedom (variances not pooled)",
+          "concepts": [
+            {
+              "id": "bae272c17f3e",
+              "term": "Degrees of Freedom (df)",
+              "definition": "the number of objects in a sample that are free to vary."
+            },
+            {
+              "id": "9166847fad21",
+              "term": "Standard Deviation",
+              "definition": "A number that is equal to the square root of the variance and measures how far data values are from their mean; notation: s for sample standard deviation and σ for population standard deviation."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m47045",
+          "title": "Matched or Paired Samples",
+          "objectives": [],
+          "summary": "Test the differences by subtracting one measurement from the other measurement",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "bee7df3fb80e",
+      "title": "The Chi-Square Distribution",
+      "sections": [
+        {
+          "id": "m47062",
+          "title": "Facts About the Chi-Square Distribution",
+          "objectives": [],
+          "summary": "The chi-square distribution is a useful tool for assessment in a series of problem categories. These problem categories include primarily (i) whether a data set fits a particular distribution, (ii) whether the distributions of two populations are the same, (iii) whether two events might be independent, and (iv) whether there is a different variability than expected within a population.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47064",
+          "title": "Goodness-of-Fit Test",
+          "objectives": [],
+          "summary": "To assess whether a data set fits a specific distribution, you can apply the goodness-of-fit hypothesis test that uses the chi-square distribution. The null hypothesis for this test states that the data come from the assumed distribution. The test compares observed values against the values you would expect to have if your data followed the assumed distribution. The test is almost always right-tailed. Each observation or cell category must have an expected value of at least five.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47077",
+          "title": "Test of Independence",
+          "objectives": [],
+          "summary": "To assess whether two factors are independent or not, you can apply the test of independence that uses the chi-square distribution. The null hypothesis for this test states that the two factors are independent. The test compares observed values to expected values. The test is right-tailed. Each observation or cell category must have an expected value of at least 5.",
+          "concepts": [
+            {
+              "id": "e27dee9357a5",
+              "term": "Contingency Table",
+              "definition": "a table that displays sample values for two different factors that may be dependent or contingent on one another; it facilitates determining conditional probabilities."
+            }
+          ],
+          "checks": []
+        },
+        {
+          "id": "m47091",
+          "title": "Test for Homogeneity",
+          "objectives": [],
+          "summary": "To assess whether two data sets are derived from the same distribution—which need not be known, you can apply the test for homogeneity that uses the chi-square distribution. The null hypothesis for this test states that the populations of the two data sets come from the same distribution. The test compares the observed values against the expected values if the two populations followed the same distribution. The test is right-tailed. Each observation or cell category must have an expected value of at least five.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47082",
+          "title": "Comparison of the Chi-Square Tests",
+          "objectives": [],
+          "summary": "The goodness-of-fit test is typically used to determine if data fits a particular distribution. The test of independence makes use of a contingency table to determine the independence of two factors. The test for homogeneity determines whether two populations come from the same distribution, even if this distribution is unknown.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47085",
+          "title": "Test of a Single Variance",
+          "objectives": [],
+          "summary": "To test variability, use the chi-square test of a single variance. The test may be left-, right-, or two-tailed, and its hypotheses are always expressed in terms of the variance (or standard deviation).",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4b4dd7327da8",
+      "title": "Linear Regression and Correlation",
+      "sections": [
+        {
+          "id": "m47100",
+          "title": "Linear Equations",
+          "objectives": [],
+          "summary": "The most basic type of association is a linear association. This type of relationship can be defined algebraically by the equations used, numerically with actual or predicted data values, or graphically from a plotted curve. (Lines are classified as straight curves.) Algebraically, a linear equation typically takes the form y = mx + b, where m and b are constants, x is the independent variable, y is the dependent variable. In a statistical context, a linear equation is written in the form y = a + bx, where a and b are the constants. This form is used to help readers distinguish the statistical context from the algebraic context. In the equation y = a + bx, the constant b, called a coefficient, represents the slope. The constant a is called the y-intercept.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47109",
+          "title": "Scatter Plots",
+          "objectives": [],
+          "summary": "Scatter plots are particularly helpful graphs when we want to see if there is a linear relationship among data points. They indicate both the direction of the relationship between the x variables and the y variables, and the strength of the relationship. We calculate the strength of the relationship between an independent variable and a dependent variable using linear regression.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47117",
+          "title": "The Regression Equation",
+          "objectives": [],
+          "summary": "A regression line, or a line of best fit, can be drawn on a scatter plot and used to predict outcomes for the x and y variables in a given data set or sample data. There are several ways to find a regression line, but usually the least-squares regression line is used because it creates a uniform line. Residuals, also called “errors,” measure the distance from the actual value of y and the estimated value of y. The Sum of Squared Errors, when set to its minimum, calculates the points on the line of best fit. Regression lines can be used to predict values within the given set of data, but should not be used to make predictions for values outside the set of data.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47111",
+          "title": "Testing the Significance of the Correlation Coefficient",
+          "objectives": [],
+          "summary": "Linear In the population, there is a linear relationship that models the average value of y for different values of x.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47105",
+          "title": "Prediction",
+          "objectives": [],
+          "summary": "After determining the presence of a strong correlation coefficient and calculating the line of best fit, you can use the least squares regression line to make predictions about your data.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "be3886509206",
+      "title": "F Distribution and One-Way ANOVA",
+      "sections": [
+        {
+          "id": "m47124",
+          "title": "One-Way ANOVA",
+          "objectives": [],
+          "summary": "Analysis of variance extends the comparison of two groups to several, each a level of a categorical variable (factor). Samples from each group are independent, and must be randomly selected from normal populations with equal variances. We test the null hypothesis of equal means of the response in every group versus the alternative hypothesis of one or more group means being different from the others. A one-way ANOVA hypothesis test determines if several population means are equal. The distribution for the test is the F distribution with two different degrees of freedom.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47128",
+          "title": "The F Distribution and the F-Ratio",
+          "objectives": [],
+          "summary": "Analysis of variance compares the means of a response variable for several groups. ANOVA compares the variation within each group to the variation of the mean of each group. The ratio of these two is the F statistic from an F distribution with (number of groups – 1) as the numerator degrees of freedom and (number of observations – number of groups) as the denominator degrees of freedom. These statistics are summarized in the ANOVA table.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47119",
+          "title": "Facts About the F Distribution",
+          "objectives": [],
+          "summary": "The graph of the F distribution is always positive and skewed right, though the shape can be mounded or exponential depending on the combination of numerator and denominator degrees of freedom. The F statistic is the ratio of a measure of the variation in the group means to a similar measure of the variation within the groups. If the null hypothesis is correct, then the numerator should be small compared to the denominator. A small F statistic will result, and the area under the F curve to the right will be large, representing a large p-value. When the null hypothesis of equal group means is incorrect, then the numerator should be large compared to the denominator, giving a large F statistic and a small area (small p-value) to the right of the statistic under the F curve.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m47125",
+          "title": "Test of Two Variances",
+          "objectives": [],
+          "summary": "The F test for the equality of two variances rests heavily on the assumption of normal distributions. The test is unreliable if this assumption is not met. If both distributions are normal, then the ratio of the two sample variances is distributed as an F statistic, with numerator and denominator degrees of freedom that are one less than the samples sizes of the corresponding two groups. A test of two variances hypothesis test determines if two variances are the same. The distribution for the hypothesis test is the F distribution with two different degrees of freedom.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}

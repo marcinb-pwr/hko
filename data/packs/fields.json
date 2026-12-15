@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "id": "fields",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "education",
+      "label": "Education and learning"
+    },
+    {
+      "id": "pedagogy",
+      "label": "Teaching and learning",
+      "parent": "education"
+    },
+    {
+      "id": "humanities",
+      "label": "Humanities"
+    },
+    {
+      "id": "philosophy",
+      "label": "Philosophy and ethics",
+      "parent": "humanities"
+    },
+    {
+      "id": "history",
+      "label": "History and archaeology",
+      "parent": "humanities"
+    },
+    {
+      "id": "literature",
+      "label": "Literature",
+      "parent": "humanities"
+    },
+    {
+      "id": "religion",
+      "label": "Religion and belief",
+      "parent": "humanities"
+    },
+    {
+      "id": "design",
+      "label": "Design and architecture",
+      "parent": "arts"
+    },
+    {
+      "id": "visual",
+      "label": "Visual and performing arts",
+      "parent": "arts"
+    },
+    {
+      "id": "business",
+      "label": "Business and management",
+      "parent": "society"
+    },
+    {
+      "id": "economics",
+      "label": "Economics",
+      "parent": "society"
+    },
+    {
+      "id": "law",
+      "label": "Law and government",
+      "parent": "society"
+    },
+    {
+      "id": "psychology",
+      "label": "Psychology",
+      "parent": "society"
+    },
+    {
+      "id": "community",
+      "label": "Sociology and anthropology",
+      "parent": "society"
+    },
+    {
+      "id": "media",
+      "label": "Media and communication",
+      "parent": "society"
+    },
+    {
+      "id": "earth",
+      "label": "Earth and environmental sciences",
+      "parent": "science"
+    },
+    {
+      "id": "space",
+      "label": "Astronomy and space",
+      "parent": "science"
+    },
+    {
+      "id": "statistics",
+      "label": "Statistics and data analysis",
+      "parent": "math"
+    },
+    {
+      "id": "software",
+      "label": "Software and information systems",
+      "parent": "computing"
+    },
+    {
+      "id": "agriculture",
+      "label": "Agriculture, food and forestry"
+    },
+    {
+      "id": "health",
+      "label": "Health and wellbeing"
+    },
+    {
+      "id": "care",
+      "label": "Medicine and care",
+      "parent": "health"
+    },
+    {
+      "id": "sport",
+      "label": "Movement and sport",
+      "parent": "health"
+    },
+    {
+      "id": "craft",
+      "label": "Crafts, trades and repair",
+      "parent": "practice"
+    },
+    {
+      "id": "everyday",
+      "label": "Home, travel and services",
+      "parent": "practice"
+    }
+  ],
+  "sources": [],
+  "skills": [],
+  "goals": []
+}

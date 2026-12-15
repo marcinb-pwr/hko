@@ -157,6 +157,9 @@
       "relatedTopics": [
         "MATH-PERC-003",
         "ECON-BUDGET-008-002"
+      ],
+      "readings": [
+        "college-algebra-2e/m49361"
       ]
     },
     {
@@ -178,6 +181,9 @@
       "relatedTopics": [
         "MATH-GAME-003",
         "MATH-GAME-007"
+      ],
+      "readings": [
+        "introductory-statistics-2e/m46947"
       ]
     },
     {
@@ -193,6 +199,9 @@
       "requires": [],
       "relatedTopics": [
         "SCI-LOGIC-008"
+      ],
+      "readings": [
+        "introduction-philosophy/m00027"
       ]
     },
     {
@@ -210,6 +219,9 @@
           "id": "scope",
           "why": "Negating “none” requires assuming one valid witness exists."
         }
+      ],
+      "readings": [
+        "introduction-philosophy/m00028"
       ]
     },
     {
@@ -242,6 +254,10 @@
       ],
       "relatedTopics": [
         "PHYS-ENERGY-006"
+      ],
+      "readings": [
+        "physics/m54271",
+        "physics/m54446"
       ]
     },
     {
@@ -258,6 +274,9 @@
       "relatedTopics": [
         "CHEM-REACTION-004",
         "CHEM-REACTION-009"
+      ],
+      "readings": [
+        "astronomy-2e/m59794"
       ]
     },
     {
@@ -270,7 +289,10 @@
       "sources": [
         "practice-note"
       ],
-      "requires": []
+      "requires": [],
+      "readings": [
+        "introductory-statistics-2e/m46919"
+      ]
     },
     {
       "id": "units",

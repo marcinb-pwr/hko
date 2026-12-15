@@ -1,0 +1,763 @@
+{
+  "version": 1,
+  "repository": "openstax/osbooks-college-success-bundle",
+  "commit": "964da1b4e0343a4607b8af1b49470a35faf55f96",
+  "date": "2024-10-16",
+  "slug": "college-success",
+  "domain": "education",
+  "title": "College Success",
+  "rights": "OpenStax, Rice University and credited authors",
+  "license": "CC-BY-4.0",
+  "creditsModule": "m79844",
+  "chapters": [
+    {
+      "id": "4b6f168f6463",
+      "title": "Exploring College",
+      "sections": [
+        {
+          "id": "m79845",
+          "title": "Why College?",
+          "objectives": [
+            "Why are you in college?",
+            "What are the rewards and value of a college degree?",
+            "Why this course?"
+          ],
+          "excerpt": "We know that college is not mandatory—like kindergarten through 12th grade is—and it is not free. You have made a choice to commit several years of hard work to earn a degree or credential. In some cases, you may have had to work really hard to get here by getting good grades and test scores in high school and earning money to pay for tuition and fees and other expenses. Now you have more at stake and a clearer path to achieving your goals, but you still need to be able to answer the question.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79846",
+          "title": "The First Year of College Will Be an Experience",
+          "objectives": [
+            "How will you adjust to college?",
+            "What are the common college experiences you will have?"
+          ],
+          "excerpt": "The table Six Areas of Adjustment for First-Year College Students provides a succinct definition for each of the areas as well as examples of how you can demonstrate that you have adjusted. Think about what you have done so far to navigate these transitions in addition to other things you can do to make your college experience a successful one.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79847",
+          "title": "College Culture and Expectations",
+          "objectives": [
+            "What language and customs do you need to know to succeed in college?",
+            "What is your responsibility for learning in college?",
+            "What resources will you use to meet these expectations?",
+            "What are the common challenges in the first year?"
+          ],
+          "excerpt": "Going to college—even if you are not far from home—is a cultural experience. It comes with its own language and customs, some of which can be confusing or confounding at first. Just like traveling to a foreign country, it is best if you prepare by learning what words mean and what you are expected to say and do in certain situations.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79849",
+          "title": "How Can This Book And This Course Help?",
+          "objectives": [
+            "How will you be able to develop your purpose?",
+            "In what ways will you be able to create strategies for your success?",
+            "What other resources can you use to help you succeed?"
+          ],
+          "excerpt": "As Reginald and Madison go through their college experiences and create a balance between their academic and personal lives, their stories, no doubt, will diverge. But you can be assured that each of them will demonstrate grit, the ability to stay focused on a goal over the long-term, along the way. As Duckworth (2016) has said, it takes passion and perseverance to be gritty. It also takes resilience, or the ability to bounce back from adversity. The challenges you face will certainly stretch you, but if you have these three things—purpose, strategies, and resources—you will be more likely to bounce back, even become stronger in the process. This book has been designed with these things in mind.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "3845506c23b7",
+      "title": "The Truth About Learning Styles",
+      "sections": [
+        {
+          "id": "m79853",
+          "title": "The Power to Learn",
+          "objectives": [
+            "What actually happens to me when I learn something?",
+            "Am I aware of different types of learning?",
+            "Do I approach studying or practicing differently depending on the desired outcome?"
+          ],
+          "excerpt": "Welcome to one of the most empowering chapters in this book! While each chapter focuses on showing you clear paths to success as a student, this one deals specifically with what is at the core of being a student: the act of learning.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79854",
+          "title": "The Motivated Learner",
+          "objectives": [
+            "How do different types of motivation affect my learning?",
+            "What is resilience and grit?",
+            "How can I apply the Uses and Gratification Theory to make decisions about my learning?",
+            "How do I prevent negative bias from hindering learning?"
+          ],
+          "excerpt": "There are three main motivation concepts that have been found to directly relate to learning. Each of these has been proven to mean the difference between success and failure. You will find that each of these is a strong tool that will enable you to engage with learning material in a way that not only suits your needs, but also gives you ownership over your own learning processes.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79855",
+          "title": "It's All in the Mindset",
+          "objectives": [
+            "What is a growth mindset, and how does it affect my learning?",
+            "What are performance goals versus learning goals?"
+          ],
+          "excerpt": "In the previous sections of this chapter you have focused on a number of concepts and models about learning. One of the things they all have in common is that they utilize different approaches to education by presenting new ways to think about learning. In each of these, the common element has been a better understanding of yourself as a learner and how to apply what you know about yourself to your own learning experience. If you were to distill all that you have learned in this chapter so far down to a single factor, it would be about using your mindset to your best advantage. In this next section, you will examine how all of this works in a broader sense by learning about the significance of certain mindsets and how they can hinder or promote your own learning efforts.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82008",
+          "title": "Learning Preferences",
+          "objectives": [
+            "What are learning styles, and do they really work?",
+            "How do I take advantage of learning in a way that works for me?",
+            "How can I combine learning preferences and styles for better outcomes?",
+            "What opportunities and resources are available for students with disabilities?"
+          ],
+          "excerpt": "Several decades ago, a new way of thinking about learning became very prominent in education. It was based on the concept that each person has a preferred way to learn. It was thought that these preferences had to do with each person’s natural tendencies toward one of their senses. The idea was that learning might be easier if a student sought out content that was specifically oriented to their favored sense. For example, it was thought that a student who preferred to learn visually would respond better to pictures and diagrams.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82009",
+          "title": "Personality Types and Learning",
+          "objectives": [
+            "Is there any connection between personality types and learning?",
+            "Can the Myers-Briggs test be used to identify personality traits and learning styles?",
+            "Is there a real correlation between personality styles and learning?",
+            "What is the impact on learning with work that you enjoy?"
+          ],
+          "excerpt": "Much like learning styles, there have been a number of theories surrounding the idea that different personality types may prefer different kinds of learning. Again, this builds on the original learning style concept that people may have a single preference toward how they learn, and then adds to it that certain personality traits may determine which learning style a person prefers.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m84323",
+          "title": "Applying What You Know about Learning",
+          "objectives": [
+            "How can I apply what I now know to learning?",
+            "How can I make decisions about my own learning?",
+            "Will doing so be different from what I have experienced before?"
+          ],
+          "excerpt": "Another useful part of being an informed learner is recognizing that as a college student you will have many choices when it comes to learning. Looking back at the Uses and Gratification model, you’ll discover that your motivations as well as your choices in how you interact with learning activities can make a significant difference in not only what you learn, but how you learn. By being aware of a few learning theories, students can take initiative and tailor their own learning so that it best benefits them and meets their main needs.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82010",
+          "title": "The Hidden Curriculum",
+          "objectives": [
+            "What is the hidden or invisible curriculum?",
+            "How can I work within the hidden curriculum to prevent negative results?",
+            "What is an unwritten rule about what you should be doing before attending class?",
+            "What is an unwritten rule about what you should be doing in class?",
+            "What is an unwritten rule about what you should be doing after class?",
+            "What is an unwritten rule if you are not able to attend that class?"
+          ],
+          "excerpt": "The hidden curriculum is a phrase used to cover a wide variety of circumstances at school that can influence learning and affect your experience. Sometimes called the invisible curriculum, it varies by institution and can be thought of as a set of unwritten rules or expectations.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "798f42fd4735",
+      "title": "Managing Your Time and Priorities",
+      "sections": [
+        {
+          "id": "m79857",
+          "title": "Time Management in College",
+          "objectives": [
+            "Is time management different in college from what I am used to?",
+            "How different is college schoolwork from high school work?"
+          ],
+          "excerpt": "You may find that time management in college is very different from anything you have experienced previously. For the last 12 years, almost all your school time was managed by educators and your parents. What you did and when you did it was controlled by others. In many cases, even after-school time was set by scheduled activities (such as athletics) and by nightly homework that was due the next day.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m80072",
+          "title": "Procrastination: The Enemy Within",
+          "objectives": [
+            "Why do we procrastinate?",
+            "What are the effects of procrastination?",
+            "How can we avoid procrastination?"
+          ],
+          "excerpt": "Simply put, procrastination is the act of delaying some task that needs to be completed. It is something we all do to greater and lesser degrees. For most people, a little minor procrastination is not a cause for great concern. But there are situations where procrastination can become a serious problem with a lot of risk. These include: when it becomes a chronic habit, when there are a number of tasks to complete and little time, or when the task being avoided is very important.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79856",
+          "title": "How to Manage Time",
+          "objectives": [
+            "How can I use time-on-task estimates to improve time management?",
+            "What behaviors can help or hinder when it comes to managing time?"
+          ],
+          "excerpt": "Of all the parts of time management, accurately predicting how long a task will take is usually the most difficult—and the most elusive. Part of the problem comes from the fact that most of us are not very accurate timekeepers, especially when we are busy applying ourselves to a task. The other issue that makes it so difficult to accurately estimate time on task is that our estimations must also account for things like interruptions or unforeseen problems that cause delays.?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79858",
+          "title": "Prioritization: Self-Management of What You Do and When You Do It",
+          "objectives": [
+            "Why is prioritization important?",
+            "What are the steps involved in prioritization?",
+            "How do I deal with situation where others’ priorities are not the same as my own?",
+            "What do I do when priorities conflict?",
+            "What are the best ways to make sure I complete tasks?"
+          ],
+          "excerpt": "Another key component in time management is that of prioritization. Prioritization can be thought of as ordering tasks and allotting time for them based on their identified needs or value.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79859",
+          "title": "Goal Setting and Motivation",
+          "objectives": [
+            "How do I set motivational goals?",
+            "What are SMART goals?",
+            "What’s the importance of an action plan?",
+            "How do I keep to my plan?"
+          ],
+          "excerpt": "Motivation often means the difference between success and failure. That applies to school, to specific tasks, and to life in general. One of the most effective ways to keep motivated is to set goals.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79861",
+          "title": "Enhanced Strategies for Time and Task Management",
+          "objectives": [
+            "What strategy helps me prioritize my top tasks?",
+            "How do I make the best use of my time when prioritizing?",
+            "How do I make sure I tackle unpleasant tasks instead of putting them off?",
+            "What’s the best way to plan for long-term tasks?",
+            "How do I find time in a busy schedule?"
+          ],
+          "excerpt": "Over the years, people have developed a number of different strategies to manage time and tasks. Some of the strategies have proven to be effective and helpful, while others have been deemed not as useful.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "04a192163dbd",
+      "title": "Planning Your Academic Pathways",
+      "sections": [
+        {
+          "id": "m79862",
+          "title": "Defining Values and Setting Goals",
+          "objectives": [
+            "What beliefs help shape your decision-making and goals?",
+            "How do you set manageable goals that will help you stay on track?"
+          ],
+          "excerpt": "Mateo appreciated the advice of his uncles and realized that they might both be right. He wanted to do something that interested him, but he also wanted to be employable and to make money. Clarifying his interests and recognizing his values would be key to helping Mateo decide his path.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79863",
+          "title": "Planning Your Degree Path",
+          "objectives": [
+            "What types of college degrees or certifications can I pursue?",
+            "What is the difference between majors and minors?",
+            "How do preprofessional programs differ from other majors?",
+            "Do some majors have special requirements beyond regular coursework?"
+          ],
+          "excerpt": "To set goals for your academic and career path, you must first have an understanding of the options available for you to pursue and the requirements you will need to meet. The next section provides an overview of academic programs and college degrees that are common among many colleges and universities in the United States. Please note that each institution will have its own specific options and requirements, so the intention of this section is both to help you understand your opportunities and to familiarize you with language that colleges typically use to describe these opportunities. After reviewing this section, you should be better able to formulate specific questions to ask at your school or be better prepared to navigate and search your own college’s website.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79864",
+          "title": "Making a Plan",
+          "objectives": [
+            "What resources are available to help me understand my degree program requirements?",
+            "Who can assist me in making a plan?",
+            "What tools are available to help me develop and track the progress of my plan?",
+            "Is there anything else I can do now to plan for after I graduate?"
+          ],
+          "excerpt": "Many colleges and universities will provide curriculum maps, or course checklists to illustrate the sequence of courses necessary to follow this timeline. These timelines often assume that you are ready to take college-level math and English courses and that you will be attending college as a full-time student. If placement tests demonstrate a need for prerequisite math and English coursework to get you up to speed, your timeline will likely be longer.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79865",
+          "title": "Managing Change and the Unexpected",
+          "objectives": [
+            "What happens if things don’t go according to plan?",
+            "How can I make adjustments to my plan if things change?",
+            "Is it OK to ask for planning help, and from whom?"
+          ],
+          "excerpt": "Though we’ve discussed planning in a great degree of detail, the good news is that you don’t have to have it all figured out in order to be successful. Recall the upside-down puzzle analogy from earlier in this chapter. You can still put a puzzle together picture-side down by fitting together the pieces with trial and error. Similarly, you can absolutely be successful in your academic and career life even if you don’t have it all figured out. It will be especially important to keep this in mind as circumstances change or things don’t go according to your original plan.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "260b1cc14933",
+      "title": "Reading and Note-Taking",
+      "sections": [
+        {
+          "id": "m79867",
+          "title": "The Nature and Types of Reading",
+          "objectives": [
+            "What are the pros and cons of online reading?",
+            "How can distinguishing between reading types help you academically and personally?",
+            "How can you best prepare to read for college?"
+          ],
+          "excerpt": "Research supports the idea that reading is good for you. Students who read at or above reading level throughout elementary and secondary school have a higher chance of starting—and more importantly, finishing—college. Educational researchers convincingly claim that reading improves everything from grades to vocabulary (Cunningham 2).",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79868",
+          "title": "Effective Reading Strategies",
+          "objectives": [
+            "What methods can you incorporate into your routine to allow adequate time for reading?",
+            "What are the benefits and approaches to active reading?",
+            "Do your courses or major have specific reading requirements?"
+          ],
+          "excerpt": "You should determine the reading requirements and expectations for every class very early in the semester. You also need to understand why you are reading the particular text you are assigned. Do you need to read closely for minute details that determine cause and effect? Or is your instructor asking you to skim several sources so you become more familiar with the topic? Knowing this reasoning will help you decide your timing, what notes to take, and how best to undertake the reading assignment.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79869",
+          "title": "Taking Notes",
+          "objectives": [
+            "How can you prepare to take notes to maximize the effectiveness of the experience?",
+            "What are some specific strategies you can employ for better note-taking?",
+            "Why is annotating your notes after the note-taking session a critical step to follow?"
+          ],
+          "excerpt": "Beyond providing a record of the information you are reading or hearing, notes help you organize the ideas and help you make meaning out of something about which you may not be familiar, so note-taking and reading are two compatible skill sets. Taking notes also helps you stay focused on the question at hand. Nanami often takes notes during presentations or class lectures so she can follow the speaker’s main points and condense the material into a more readily usable format. Strong notes build on your prior knowledge of a subject, help you discuss trends or patterns present in the information, and direct you toward areas needing further research or reading.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "4312f9ce7cf1",
+      "title": "Studying, Memory, and Test Taking",
+      "sections": [
+        {
+          "id": "m79871",
+          "title": "Memory",
+          "objectives": [
+            "How does working memory work, exactly?",
+            "What’s the difference between working and short-term memory?",
+            "How does long-term memory function?",
+            "What obstacles exist to remembering?",
+            "When and how should you memorize things?"
+          ],
+          "excerpt": "In what situations is it best to memorize, and what do you memorize?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79872",
+          "title": "Studying",
+          "objectives": [
+            "How do you prepare yourself and your environment for successful studying?",
+            "What study strategies will be most beneficial to you?",
+            "What are learning preferences and strategies, and how can you leverage those to your advantage?"
+          ],
+          "excerpt": "Studying is hard work, but you can still learn some techniques to help you be a more effective learner. Two major and interrelated techniques involve avoiding distractions to the best of your ability and creating a study environment that works to help you concentrate.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79873",
+          "title": "Test Taking",
+          "objectives": [
+            "What are the differences between test prep and taking the actual test?",
+            "How can you take a whole person approach to test taking?",
+            "What can you do on test day to increase your confidence and success?",
+            "What should you know about test anxiety?"
+          ],
+          "excerpt": "Once you are practicing good study habits, you’ll be better prepared for actual test taking. Since studying and test taking are both part of learning, honing your skills in one will help you in the other.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "a20d12c5e9c4",
+      "title": "Thinking",
+      "sections": [
+        {
+          "id": "m79875",
+          "title": "Creative Thinking",
+          "objectives": [
+            "How can you go about generating original ideas?",
+            "What is the best way to approach working with unconventional ideas?"
+          ],
+          "excerpt": "Has anyone ever told you that you have a flair for the creative? If so, celebrate! That’s a good personality trait to nurture. Creativity is needed in all occupations and during all stages of life. Learning to be more in tune with your own version of creativity can help you think more clearly, resolve problems, and appreciate setbacks. You’re creative if you repurpose old furniture into a new function. You’re also creative if you invent a new cookie recipe for a friend who has a nut allergy. And you’re using creativity if you can explain complex biological concepts to your classmates in your lab class. Creativity pops up everywhere. When creative thinking comes into play, you’ll be looking for both original and unconventional ideas, and learning to recognize those ideas improves your thinking skills all around.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79876",
+          "title": "Analytical Thinking",
+          "objectives": [
+            "How can you best establish component parts in thinking?",
+            "How can you use analysis to improve efficiency?"
+          ],
+          "excerpt": "Thinking helps in many situations, as we’ve discussed throughout this chapter. When we work out a problem or situation systematically, breaking the whole into its component parts for separate analysis, to come to a solution or a variety of possible solutions, we call that analytical thinking. Characteristics of analytical thinking include setting up the parts, using information literacy, and verifying the validity of any sources you reference. While the phrase analytical thinking may sound daunting, we actually do this sort of thinking in our everyday lives when we brainstorm, budget, detect patterns, plan, compare, work puzzles, and make decisions based on multiple sources of information. Think of all the thinking that goes into the logistics of a dinner-and-a-movie date—where to eat, what to watch, who to invite, what to wear, popcorn or candy—when choices and decisions are rapid-fire, but we do it relatively successfully all the time.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82019",
+          "title": "Critical Thinking",
+          "objectives": [
+            "How can determining the situation help you think critically?",
+            "How do you present informed, unbiased thinking?",
+            "What is the difference between factual arguments and opinions?"
+          ],
+          "excerpt": "Critical thinking has become a buzz phrase in education and corporate environments in recent years. The definitions vary slightly, but most agree that thinking critically includes some form of judgement that thinkers generate after careful analysis of the perspectives, opinions, or experimental results present for a particular problem or situation. Before you wonder if you’re even capable of critical thinking, consider that you think critically every day. When you grab an unwashed T-shirt off the top of the pile on the floor of your bedroom to wear into class but then suddenly remember that you may see the person of your dreams on that route, you may change into something a bit less disheveled. That’s thinking critically—you used data (the memory that your potential soul mate walks the same route you use on that day on campus) to change a sartorial decision (dirty shirt for clean shirt), and you will validate your thinking if and when you do have a successful encounter with said soul mate.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82020",
+          "title": "Problem-Solving",
+          "objectives": [
+            "How can determining the best approach to solve a problem help you generate solutions?",
+            "Why do thinkers create multiple solutions to problems?"
+          ],
+          "excerpt": "Determining the best approach to any given problem and generating more than one possible solution to the problem constitutes the complicated process of problem-solving. People who are good at these skills are highly marketable because many jobs consist of a series of problems that need to be solved for production, services, goods, and sales to continue smoothly. Think about what happens when a worker at your favorite coffee shop slips on a wet spot behind the counter, dropping several drinks she just prepared. One problem is the employee may be hurt, in need of attention, and probably embarrassed; another problem is that several customers do not have the drinks they were waiting for; and another problem is that stopping production of drinks (to care for the hurt worker, to clean up her spilled drinks, to make new drinks) causes the line at the cash register to back up. A good manager has to juggle all of these elements to resolve the situation as quickly and efficiently as possible. That resolution and return to standard operations doesn’t happen without a great deal of thinking: prioritizing needs, shifting other workers off one station onto another temporarily, and dealing with all the people involved, from the injured worker to the impatient patrons.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82021",
+          "title": "Metacognition",
+          "objectives": [
+            "How can you become more aware of your own thinking?",
+            "What is the benefit of thinkers using their thoughts deliberately?"
+          ],
+          "excerpt": "If you stop and recognize this challenge with the aim of improving your comprehension, you are practicing metacognition. You may decide to highlight difficult terms to look up, write a summary of each paragraph in as few sentences as you can, or join a peer study group to work on your comprehension. If you know you retain material better if you hear it, you may read out loud or watch video tutorials covering the material. These are all examples of thinking about how you think and adapting your behavior based on this metacognition. Likewise, if you periodically assess your progress toward a goal, such as when you check your grades in a course every few weeks during a long semester so you know how well you are doing, this too is metacognition.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m82022",
+          "title": "Information Literacy",
+          "objectives": [
+            "How do you go about verifying source validity, and why is this important?",
+            "How do you use resources to improve your thinking?",
+            "Where do you go to find print and online resources?"
+          ],
+          "excerpt": "What type of system best helps you to manage your resources?",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "cf8ed3f373c4",
+      "title": "Communicating",
+      "sections": [
+        {
+          "id": "m79877",
+          "title": "An Overview of Communication",
+          "objectives": [
+            "Do I think about the ways in which I communicate?",
+            "Do I consider the variables present in every communication method and situation?"
+          ],
+          "excerpt": "Although using the acronyms (symbols of communication) above allow us to do more in less space and time, we need to be careful about how we pass information to others as well as think more clearly about what is being communicated to us. Certainly, with the scope of the Internet we are seeing briefer messages, a wider reach, and greater immediacy.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79878",
+          "title": "Purpose of Communication",
+          "objectives": [
+            "Does everything I say or write have a purpose?",
+            "Do I expect a response or a result from my communication?",
+            "Do I change how I communicate depending on what response I want or need?"
+          ],
+          "excerpt": "Another important purpose of communication is to forge relationships, whether these are of short or long duration or for particular purposes. What kind of relationships do you hope to develop when using various forms of communication? Are you looking for a partner for a project, or perhaps a date for the football game, or just want to nurture the relationships you have with friends already? The impact of flawed communication on relationships can be long-lasting, so it is important to be thoughtful when posting your thoughts and ideas.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79879",
+          "title": "Communication and Technology",
+          "objectives": [
+            "Is technology vital to your ability to communicate well?",
+            "Are there rules to follow when using communication technology?",
+            "How do you take control of your online communication?"
+          ],
+          "excerpt": "Over a billion people use chat rooms, mailing lists, instant messengers, social network services, newsgroups, games, wikis, blogs, and more in order to share social relationships and organize collective action. Everything is connected: people, information, events, and places, all the more so with the advent of online social media. You live in a world where the traditional forms of education, conversations, relationships, and social activity in general have been transformed by the ubiquitous presence of technology. Digital media affects every student’s life and that of their families, friends, and the wider community. Most of you have grown up while this transformation has taken place. The new technologies have created dramatic changes in the relationship between people and information. Though you will come across people who don’t want to believe that these new technologies are here to stay, we, as humans, will never be able to separate ourselves from our own inventions, and trying to do so is perhaps only a step backward in an evolutionary sense. Therefore it is important that we learn to adapt our behavior to include the new inventions. Technology, after all, is an extension of the human mind, and the new technologies are only tools we have created over years of fashioning new ways to do things.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m84281",
+          "title": "The Context of Communication",
+          "objectives": [
+            "Does my form of communication change in certain situations?",
+            "Do I use an altered style of talking when I am with different people?",
+            "What role does listening play in communication?"
+          ],
+          "excerpt": "The circumstances surrounding a message provide the context. These include the setting you are in, the culture that guides you and whomever you are communicating with, and the purpose of the communication to begin with. Context also includes the values people have, appropriateness of the message, the timing you choose to convey your message, and the reason behind your wanting to communicate. This means considering your audience, the place, the time, and all other variables that impact communicating constructively.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m84282",
+          "title": "Barriers to Effective Communication",
+          "objectives": [
+            "Can you remember a time when you were surprised that what you communicated was not well received?",
+            "What are some other barriers to effective communication?"
+          ],
+          "excerpt": "Meredith and Anvi are working together on a project on marketing for a communications class: Anvi will create content for a flier, and Meredith will determine the best platform for advertising. In their brainstorming session the two realized they had some outstanding questions about how much content the flier should contain and whether they needed to turn in additional documentation. Meredith left it to Anvi to clarify this material since the content of the flier was her responsibility. Meredith waited impatiently the entire class session for Anvi to ask about the assignment. With class time almost up, Meredith spoke up, telling the instructor in front of the class that Anvi had a question about the assignment.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "470928bbc325",
+      "title": "Understanding Civility and Cultural Competence",
+      "sections": [
+        {
+          "id": "m79881",
+          "title": "What Is Diversity, and Why Is Everybody Talking About It?",
+          "objectives": [
+            "Historically, has diversity always been a concern?",
+            "What does it mean to be civil?",
+            "Why do people argue about diversity?"
+          ],
+          "excerpt": "Consider a classroom containing 25 college students and their instructor. In this particular class, all of the students and the instructor share the same racial group—White. In fact, everyone in the class is a White American from the Midwest.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79882",
+          "title": "Categories of Diversity",
+          "objectives": [
+            "What is identity?",
+            "Can a person have more than one identity?",
+            "Can identity be ambiguous?",
+            "What are fluidity and intersectionality?"
+          ],
+          "excerpt": "To better understand identity, consider how social psychologists describe it. Social psychologists, those who study how social interactions take place, often categorize identity into four types: personal identity, role identity, social identity, and collective identity.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79884",
+          "title": "Navigating the Diversity Landscape",
+          "objectives": [
+            "What happens when we make assumptions about others?",
+            "Are microaggressions honest mistakes?",
+            "How do I know if I have a diversity “problem”?",
+            "How important is diversity awareness in the college classroom?"
+          ],
+          "excerpt": "By now you should be aware of the many ways diversity can be both observable and less apparent. Based on surface clues, we may be able to approximate someone’s age, weight, and perhaps their geographical origin, but even with those observable characteristics, we cannot be sure about how individuals define themselves. If we rely too heavily on assumptions, we may be buying into stereotypes, or generalizations.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79886",
+          "title": "Inclusivity and Civility: What Role Can I Play?",
+          "objectives": [
+            "Is it my fault that I have privilege?",
+            "How long will diversity, equity, and inclusion efforts continue?",
+            "What is to be gained by cultural competency?"
+          ],
+          "excerpt": "Just as everyone has implicit bias, everyone has a certain amount of privilege, too. For example, consider the privilege brought by being a certain height. If someone's height is close to the average height, they likely have a privilege of convenience when it comes to many day-to-day activities. A person of average height does not need assistance reaching items on high store shelves and does not need adjustments to their car to reach the brake pedal. There’s nothing wrong with having this privilege, but recognizing it, especially when considering others who do not share it, can be eye-opening and empowering.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "9880ccd35960",
+      "title": "Understanding Financial Literacy",
+      "sections": [
+        {
+          "id": "m79890",
+          "title": "Personal Financial Planning",
+          "objectives": [
+            "What simple steps do I take to create a financial plan?",
+            "How do I use financial planning in everyday life?",
+            "How is the financial planning process implemented for every purchase?"
+          ],
+          "excerpt": "Honestly, practicing money management isn’t that hard to figure out. In many ways it’s similar to playing a video game. The first time you play a game, you may feel awkward or have the lowest score. Playing for a while can make you OK at the game. But if you learn the rules of the game, figure out how to best use each tool in the game, read strategy guides from experts, and practice, you can get really good at it.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79891",
+          "title": "Savings, Expenses, and Budgeting",
+          "objectives": [
+            "How is the flow of money best measured?",
+            "How do I keep things balanced?"
+          ],
+          "excerpt": "What is the best way to get to the Mississippi River from here? Do you know? To answer the question, even with a map app, you would need to know where you are starting from and exactly where on the river you want to arrive before you can map the best route. Our financial lives need maps, too. You need to know where you are now and where you want to end up in order to map a course to meet the goal.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79893",
+          "title": "Banking and Emergency Funds",
+          "objectives": [
+            "How do I plan appropriately for a financial emergency?",
+            "What do I need to keep in mind when it comes to the banking system?"
+          ],
+          "excerpt": "The banking system in the United States is one of the safest and most regulated banking systems in the world. A host of federal and state agencies regulate financial institutions to keep them from accidentally or purposefully losing customer money.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79894",
+          "title": "Credit Cards and Other Debt",
+          "objectives": [
+            "What do I need to know about student loans?",
+            "How dangerous is debt?",
+            "What should I think about when getting and using a credit card?"
+          ],
+          "excerpt": "Yes, taking on too much debt can (and does) have disastrous effects on people’s personal finances, but if used appropriately, debt can be a tool to help you build wealth. Debt is like fire. You can use it to keep yourself warm, cook food, and ward off animals—but if you don’t know how to control it, it’ll burn your house down.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m84285",
+          "title": "Education Debt: Paying for College",
+          "objectives": [
+            "What choices should you consider when taking on student debt?",
+            "How do you match debt to postgraduate income?",
+            "What types of financial aid are available?",
+            "How do you apply for financial aid?",
+            "What are the best repayment strategies?"
+          ],
+          "excerpt": "Education is vital to living. Education starts at the beginning of our life, and as we grow, we learn language, sharing, and to look both ways before crossing the street. We also generally pursue a secular or public education that often ends at high school graduation. After that, we have many choices, including getting a job and stopping our education, working at a trade or business started by our parents and bypassing additional schooling, earning a certificate from a community college or four-year college or university, earning a two-year or associate degree from one of the same schools, and completing a bachelor’s or advanced degree at a college or university. We can choose to attend a public or private school. We can live at home or on a campus.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m84287",
+          "title": "Defending against Attack: Securing Your Identity and Accounts",
+          "objectives": [
+            "How should you manage passwords and online security?",
+            "What’s the best way to deal with identity theft?",
+            "How can you get help and avoid scams?"
+          ],
+          "excerpt": "Another important strategy is to implement two-factor authentication (TFA) on all your online accounts. TFA adds another method of identifying you in addition to your password. Many TFA systems use your cell phone and will text you a code to allow you to log in to your account. A criminal would then need both your password and access to your cell phone to log in. Check the settings on your email, bank website, and other accounts to see how to enable two-factor authentication.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "2511226126f8",
+      "title": "Engaging in a Healthy Lifestyle",
+      "sections": [
+        {
+          "id": "m79895",
+          "title": "Taking Care of Your Physical Health",
+          "objectives": [
+            "What is healthy eating?",
+            "Why is it important to stay hydrated?",
+            "How important is exercise to a healthy body?",
+            "Are you getting enough sleep to be healthy?",
+            "What are toxins, and how can they affect your health?"
+          ],
+          "excerpt": "You have one body. Treat it well so as to maximize its ability to serve you throughout your life. Often physical health gets moved to the bottom of the priority list when we are busy. Taking care of your physical health doesn’t mean six-pack abs or training for a marathon. It means honoring your physical needs so your body can function properly, feeding your cells the nutrients that will keep your body working well your entire life, and minimizing exposure to toxins to reduce your risk of disease.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79896",
+          "title": "Sleep",
+          "objectives": [
+            "How much sleep is enough?",
+            "What are the impacts of sleep deprivation?",
+            "Which strategies and support can enhance sleep?"
+          ],
+          "excerpt": "How often do you wake up filled with energy, eager to embrace the day? How often do you wake up still tired, with heavy eyes that just don’t want to open? Your answer to these questions has a direct bearing on the quality of your decisions, your ability to use good judgement, the extent to which you can focus in the classroom, and ultimately your long-term health.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79897",
+          "title": "Taking Care of Your Emotional Health",
+          "objectives": [
+            "What are some of the ways to tell if you are holding onto stress?",
+            "How do mindfulness and gratitude encourage emotional health?"
+          ],
+          "excerpt": "Stress is not always bad. In fact, some stress is helpful. Good stress is stress in amounts small enough to help you meet daily challenges. It’s also a warning system that produces the fight-or-flight response, which increases blood pressure and your heart rate so you can avoid a potentially life-threatening situation. Feeling stressed can be perfectly normal, especially during exam time. It can motivate you to focus on your work, but it can also become so overwhelming you can’t concentrate. It’s when stress is chronic (meaning you always feel stressed) that it starts to damage your body.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79898",
+          "title": "Taking Care of Your Mental Health",
+          "objectives": [
+            "What is mental health?",
+            "How can I take care of it?"
+          ],
+          "excerpt": "The World Health Organization ranks mental health conditions as the leading cause of disability in the United States. One in four adults experience a diagnosable mental health disorder in any given year, yet more than half will not seek treatment. The primary reason people don’t seek the help they need is shame and fear of judgment from friends, family, and coworkers. It is important to remove any stigma associated with mental health and encourage those who need help to seek support.",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79899",
+          "title": "Maintaining Healthy Relationships",
+          "objectives": [
+            "How does self-care benefit relationships?",
+            "Why is community so important to healthy relationships?"
+          ],
+          "excerpt": "Relationships are key to happy and healthy lives. According to Dr. Robert Waldinger, director of the Harvard Study of Adult Development, people with the best health outcomes were people who “leaned into relationships, with family, with friends, with community.”",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79900",
+          "title": "Your Safety",
+          "objectives": [
+            "What makes a person safety conscious?",
+            "How can you improve your personal safety?"
+          ],
+          "excerpt": "The contributors to physical health include eating clean, non-processed food; staying hydrated; moving your body daily; and getting sufficient sleep. You now understand why it is necessary to prioritize sleep, and that quality sleep is also dependent on the way you eat and exercise. You have identified ways to improve what you eat and how you sleep. With these changes you should be able to fall asleep with ease, stay asleep all night, and wake up feeling energized. Your mind will be clear and sharp. and you’ll get more done in less time, massively increasing your productivity and your success in college.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    },
+    {
+      "id": "ce3fc60cfd93",
+      "title": "Planning for Your Future",
+      "sections": [
+        {
+          "id": "m79901",
+          "title": "Why Worry about a Career While I'm in College?",
+          "objectives": [
+            "What should I consider when choosing a career?",
+            "How do I separate career myths from reality?"
+          ],
+          "excerpt": "Because you are a student, many people will want to give you advice as you make your way through college. Older family members like to talk about how things were when they were in and graduated from college. Your parents might have very definite ideas about what you should major in and the best way to get a job (or perhaps they don’t know at all, and you wish they did). Your friends, particularly those already in college, might tell you what their experience is, but maybe yours will be very different. Then there are all kinds of things you hear about in the news as to whether there are jobs out there. The economy can be very confusing at times. The stock market is up, then down. Government statistics tell us that the unemployment rate is lower than ever before, but many people say it is still very difficult to get a job. Students have seen their parents or grandparents get laid off, then hear that there is a new company in town that will hire thousands of people. Any and all of these things can be true, and all at the same time. So what does that mean for college students looking to begin their careers?",
+          "concepts": [],
+          "checks": []
+        },
+        {
+          "id": "m79902",
+          "title": "Your Map to Success: The Career Planning Cycle",
+          "objectives": [
+            "What steps should I take to learn about my best opportunities?",
+            "What can I do to prepare for my career while in college?",
+            "What experiences and resources can help me in my search?"
+          ],
+          "excerpt": "The Career Planning Cycle helps us apply some concrete steps to figuring out where we might fit into the work world. If you follow the steps, you will learn about who you truly are, and can be, as a working professional. You will discover important knowledge about the work world. You will gain more information to help you make solid career decisions. You will get experience that will increase your qualifications. You will be more prepared to reach your professional goals. And the good news is that colleges and universities are set up nicely to help you utilize this process.",
+          "concepts": [],
+          "checks": []
+        }
+      ]
+    }
+  ]
+}
