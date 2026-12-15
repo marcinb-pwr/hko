@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "id": "fermat",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "number-theory",
+      "label": "Number theory",
+      "parent": "math"
+    },
+    {
+      "id": "modular",
+      "label": "Elliptic curves and modular forms",
+      "parent": "number-theory"
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiles",
+      "citation": "A. Wiles (1995), Modular elliptic curves and Fermat’s Last Theorem, introduction and Theorem 0.4",
+      "url": "https://doi.org/10.2307/2118559"
+    },
+    {
+      "id": "tw",
+      "citation": "R. Taylor and A. Wiles (1995), Ring-theoretic properties of certain Hecke algebras",
+      "url": "https://doi.org/10.2307/2118560"
+    },
+    {
+      "id": "ribet",
+      "citation": "K. Ribet (1990), On modular representations of Gal(ℚ̄/ℚ) arising from modular forms, Inventiones 100, 431–476",
+      "url": "https://doi.org/10.1007/BF01231195"
+    },
+    {
+      "id": "flt-notes",
+      "citation": "K. Conrad, Proofs by Descent, fourth-power case",
+      "url": "https://kconrad.math.uconn.edu/blurbs/ugradnumthy/descent.pdf"
+    },
+    {
+      "id": "ec",
+      "citation": "A. V. Sutherland, MIT 18.783 Elliptic Curves, lectures on elliptic curves, point counts and modularity",
+      "url": "https://math.mit.edu/classes/18.783/2025/lectures.html"
+    }
+  ],
+  "skills": [
+    {
+      "id": "exponents",
+      "domain": "arithmetic",
+      "title": "Rewrite a power of a power",
+      "learn": "For positive integers a, m and k, grouping mk factors into k equal blocks gives a^(mk) = (a^m)^k.",
+      "check": "Rewrite x¹⁵ as a cube and as a fifth power.",
+      "passCriterion": "Give (x⁵)³ and (x³)⁵. Explain what happens to the base.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "MATH-EXP-001",
+        "MATH-EXP-005"
+      ]
+    },
+    {
+      "id": "flt-state",
+      "domain": "number-theory",
+      "title": "State Fermat’s Last Theorem precisely",
+      "learn": "There are no positive integers a, b, c and integer n > 2 satisfying aⁿ + bⁿ = cⁿ. This leaves many neighboring equations open to solutions.",
+      "check": "Explain why 3² + 4² = 5² and 0³ + 2³ = 2³ are allowed without refuting the theorem.",
+      "passCriterion": "Reject the first by exponent and the second by positivity. State what a single counterexample would require.",
+      "sources": [
+        "wiles"
+      ],
+      "requires": [
+        {
+          "id": "scope",
+          "why": "Distinguish a counterexample from an excluded case."
+        }
+      ],
+      "quiz": {
+        "question": "Which equations fall outside Fermat’s Last Theorem as stated?",
+        "options": [
+          {
+            "text": "3² + 4² = 5²",
+            "correct": true,
+            "feedback": "The exponent is only two."
+          },
+          {
+            "text": "0³ + 7³ = 7³",
+            "correct": true,
+            "feedback": "The bases must be positive integers."
+          },
+          {
+            "text": "A proposed equality with three positive integers and exponent 5",
+            "correct": false,
+            "feedback": "Five is an integer greater than two."
+          },
+          {
+            "text": "A proposed equality with three positive integers and exponent 4",
+            "correct": false,
+            "feedback": "Four is covered even though it is composite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "flt-reduce",
+      "domain": "number-theory",
+      "title": "Reduce the exponent to essential cases",
+      "learn": "An exponent divisible by an odd prime p would give a solution at p by grouping powers. Every remaining n > 2 is a power of two divisible by 4. The cases 3 and 4 have classical proofs.",
+      "check": "Reduce hypothetical solutions for n = 15, 16 and 18. Explain why the modern argument can focus on primes at least 5.",
+      "passCriterion": "Use 3 or 5 for 15, 4 for 16 and 3 for 18. Justify both general branches and cite the two smaller cases as separate inputs.",
+      "sources": [
+        "flt-notes",
+        "wiles"
+      ],
+      "requires": [
+        {
+          "id": "exponents",
+          "why": "Regroup each term without changing the equality."
+        },
+        {
+          "id": "flt-state",
+          "why": "The reduction must preserve positive integral bases."
+        }
+      ]
+    },
+    {
+      "id": "flt-story",
+      "domain": "logic",
+      "title": "Tell the story of the contradiction",
+      "learn": "For a prime exponent at least 5, a primitive solution would give a special semistable elliptic curve over the rationals. Work of Frey, Serre and Ribet forces that curve to be nonmodular. Wiles, with Taylor–Wiles, proves semistable elliptic curves over the rationals are modular.",
+      "check": "Using only these implications, explain why the assumed solution cannot exist.",
+      "passCriterion": "Apply both conclusions to the same curve. State where the prime restriction and separate small cases enter. Do not claim to have proved modularity.",
+      "sources": [
+        "wiles",
+        "ribet",
+        "tw"
+      ],
+      "requires": [
+        {
+          "id": "contradiction",
+          "why": "The incompatible conclusions eliminate the hypothetical solution."
+        },
+        {
+          "id": "flt-reduce",
+          "why": "The curve argument covers only the remaining exponents."
+        }
+      ],
+      "quiz": {
+        "question": "What makes the modern contradiction work?",
+        "options": [
+          {
+            "text": "Checking many triples proves impossibility.",
+            "correct": false,
+            "feedback": "A finite search alone cannot exclude every solution."
+          },
+          {
+            "text": "The assumed solution would yield a semistable curve over ℚ.",
+            "correct": true,
+            "feedback": "That is the bridge from arithmetic to the modularity theorem."
+          },
+          {
+            "text": "The argument requires every elliptic curve over every field to be modular.",
+            "correct": false,
+            "feedback": "The semistable rational case suffices."
+          },
+          {
+            "text": "The same curve would have to be both modular and nonmodular.",
+            "correct": true,
+            "feedback": "The two implications are incompatible."
+          }
+        ]
+      }
+    },
+    {
+      "id": "residues",
+      "domain": "number-theory",
+      "title": "Calculate in a small finite field",
+      "learn": "Working modulo a prime identifies numbers with the same remainder. A prime modulus gives a field where nonzero elements have inverses.",
+      "check": "List the squares of 0 through 4 modulo 5. Which values can y² take?",
+      "passCriterion": "Give 0, 1, 4, 4, 1 in order. Only 0, 1 and 4 occur.",
+      "sources": [
+        "ec"
+      ],
+      "requires": []
+    },
+    {
+      "id": "points",
+      "domain": "modular",
+      "title": "Count points on a small elliptic curve",
+      "learn": "For y² = x³ + Ax + B over a field of characteristic above 3, nonzero 4A³ + 27B² ensures nonsingularity. Include the point at infinity. For a good prime q the trace is q + 1 − #E(𝔽q).",
+      "check": "Count y² = x³ − x over 𝔽₅ and find its trace.",
+      "passCriterion": "For x from 0 to 4, count 1, 1, 2, 2, 1 affine points. Add one for infinity to get 8 and trace −2.",
+      "sources": [
+        "ec"
+      ],
+      "requires": [
+        {
+          "id": "residues",
+          "why": "Residues determine how many y values fit each x."
+        }
+      ]
+    },
+    {
+      "id": "mod-match",
+      "domain": "modular",
+      "title": "Interpret modularity as a matching condition",
+      "learn": "A modular elliptic curve over ℚ corresponds to a weight-two normalized newform. Its Fourier coefficient at a good prime matches the curve’s trace there. Agreement at a single prime is weak evidence.",
+      "check": "A candidate form has coefficient +2 at 5 for the previous curve. Could it match? What if it has −2?",
+      "passCriterion": "Exclude +2. Keep −2 as consistent at this prime only. Describe the two mathematical objects being related.",
+      "sources": [
+        "ec",
+        "wiles"
+      ],
+      "requires": [
+        {
+          "id": "points",
+          "why": "The trace supplies one side of the comparison."
+        },
+        {
+          "id": "scope",
+          "why": "One test cannot establish a universal match."
+        }
+      ]
+    },
+    {
+      "id": "frey",
+      "domain": "modular",
+      "title": "Trace the assumptions of the Frey curve",
+      "learn": "Divide a hypothetical triple by its common divisor and normalize signs and order appropriately. A model is y² = x(x − aᵖ)(x + bᵖ). Distinct roots give nonsingularity in characteristic zero. Semistability is a further arithmetic assertion about reduction at primes.",
+      "check": "Find the three roots and their pairwise differences up to sign. Which property still needs a local argument?",
+      "passCriterion": "Identify 0, aᵖ, −bᵖ and differences aᵖ, bᵖ, cᵖ up to sign. Distinguish nonsingularity over ℚ from semistability at all primes.",
+      "sources": [
+        "wiles",
+        "ribet"
+      ],
+      "requires": [
+        {
+          "id": "flt-story",
+          "why": "This identifies the curve in the contradiction."
+        },
+        {
+          "id": "points",
+          "why": "Reduction at primes and nonsingularity are different checks."
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "domain": "modular",
+      "title": "Locate the impossible modular form",
+      "learn": "Under the Frey setup, modularity would give a modular residual representation on p-torsion. Ribet’s level lowering, with the necessary local and irreducibility inputs, would force a weight-two cusp form at level 2. That space is zero.",
+      "check": "Explain what is lowered and why “the curve has conductor 2” is an incorrect shortcut.",
+      "passCriterion": "Identify a modular representation arising from a form at lower level. State the vanishing result. Avoid asserting the original curve itself has conductor 2.",
+      "sources": [
+        "ribet",
+        "wiles"
+      ],
+      "requires": [
+        {
+          "id": "frey",
+          "why": "The special curve supplies local information."
+        },
+        {
+          "id": "mod-match",
+          "why": "Modularity supplies a connection to a form."
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "domain": "modular",
+      "title": "Separate modularity lifting from level lowering",
+      "learn": "In the semistable theorem, modularity lifting passes from suitable residual Galois representations to lifts under explicit hypotheses. A key step compares a deformation ring R with a Hecke algebra T. The 3–5 trick handles cases where a direct start at 3 fails.",
+      "check": "Annotate the two arrows “residual to lift” and “higher level to lower level” with their starting assumptions and jobs in the argument.",
+      "passCriterion": "Assign lifting to the proof of semistable modularity and lowering to ruling out the Frey case. Label R = T and the residual starting point as substantial inputs.",
+      "sources": [
+        "wiles",
+        "tw"
+      ],
+      "requires": [
+        {
+          "id": "lower",
+          "why": "Both arguments involve residual representations with different aims."
+        }
+      ]
+    },
+    {
+      "id": "flt-audit",
+      "domain": "number-theory",
+      "title": "Audit the proof outline from primary sources",
+      "learn": "The contradiction has a short logical skeleton and deep imported theorems. A dependency audit makes that distinction visible.",
+      "check": "Write a one-page proof map. Attach a theorem or reference to every imported implication and erase one assumption to see what breaks.",
+      "passCriterion": "Include the reduction, primitive Frey construction, semistability, modularity, level lowering and vanishing. Identify a precise gap if semistability is removed. Mark unresolved proof obligations honestly.",
+      "sources": [
+        "wiles",
+        "ribet",
+        "tw",
+        "flt-notes"
+      ],
+      "requires": [
+        {
+          "id": "lift",
+          "why": "The proof map must distinguish what is proved from what is imported."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "fermat",
+      "title": "Fermat’s Last Theorem",
+      "question": "Why does Fermat’s Last Theorem hold?",
+      "aliases": [
+        "last fermat theorem",
+        "fermat last theorem",
+        "fermat",
+        "flt",
+        "wiles proof",
+        "fermat’s last theorem"
+      ],
+      "scope": "Reconstruct and audit the logic of the modern proof. Treat advanced theorems as explicit inputs. Proving modularity lifting from first principles is a separate research curriculum.",
+      "levels": [
+        {
+          "outcome": "Tell a genuine counterexample from an excluded case.",
+          "targets": [
+            "flt-state"
+          ]
+        },
+        {
+          "outcome": "Explain the contradiction in ordinary language.",
+          "targets": [
+            "flt-story"
+          ]
+        },
+        {
+          "outcome": "Compute an example of a modularity check.",
+          "targets": [
+            "mod-match"
+          ]
+        },
+        {
+          "outcome": "Trace the Frey construction and the two uses of modularity.",
+          "targets": [
+            "lift"
+          ]
+        },
+        {
+          "outcome": "Audit the proof and name what remains unproved in your account.",
+          "targets": [
+            "flt-audit"
+          ]
+        }
+      ]
+    }
+  ]
+}

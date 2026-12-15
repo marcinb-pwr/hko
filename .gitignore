@@ -1,0 +1,10 @@
+node_modules/
+*.local.*
+.env*
+*.zip
+.DS_Store
+drafts/
+coverage/
+master*.json
+progress*.json
+

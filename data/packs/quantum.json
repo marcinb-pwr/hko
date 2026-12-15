@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "id": "quantum",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "quantum-states",
+      "label": "Quantum information",
+      "parent": "physics"
+    },
+    {
+      "id": "cryptography",
+      "label": "Cryptography",
+      "parent": "computing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bb84",
+      "citation": "Bennett and Brassard, Quantum cryptography: Public key distribution and coin tossing (1984, reprinted 2014)",
+      "url": "https://arxiv.org/abs/2003.06557"
+    },
+    {
+      "id": "qkd-review",
+      "citation": "Scarani et al. (2009), The security of practical quantum key distribution, Reviews of Modern Physics 81",
+      "url": "https://arxiv.org/abs/0802.4155"
+    },
+    {
+      "id": "qubits",
+      "citation": "IBM Quantum Learning, Basics of quantum information, single systems",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/introduction"
+    },
+    {
+      "id": "qkd-proof",
+      "citation": "Shor and Preskill (2000), Simple proof of security of the BB84 quantum key distribution protocol",
+      "url": "https://arxiv.org/abs/quant-ph/0003004"
+    }
+  ],
+  "skills": [
+    {
+      "id": "qkd-goal",
+      "domain": "cryptography",
+      "title": "Identify what key distribution produces",
+      "learn": "Quantum key distribution (QKD) aims to give two parties matching secret random bits or an abort. Sending a private message is a later task. BB84 also needs an authenticated classical channel.",
+      "check": "Sketch two participants, two channels and the output. Which step actually carries the message?",
+      "passCriterion": "Label quantum signals, authenticated public discussion, shared key or abort, and separate message encryption.",
+      "sources": [
+        "bb84",
+        "qkd-review"
+      ],
+      "requires": [],
+      "quiz": {
+        "question": "What does ideal BB84 require or produce?",
+        "options": [
+          {
+            "text": "An authenticated classical channel.",
+            "correct": true,
+            "feedback": "Public announcements still need trustworthy origins."
+          },
+          {
+            "text": "A message already encrypted by the act of sifting.",
+            "correct": false,
+            "feedback": "Key distribution and message encryption are separate."
+          },
+          {
+            "text": "A shared secret key or an abort after processing.",
+            "correct": true,
+            "feedback": "The parties may have insufficient evidence for a secure key."
+          },
+          {
+            "text": "A guarantee that every run succeeds.",
+            "correct": false,
+            "feedback": "The protocol can reject a noisy run."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bases",
+      "domain": "quantum-states",
+      "title": "Predict measurements in two bases",
+      "learn": "In the ideal BB84 model, Z encodes 0 and 1 as two orthogonal states. X encodes them as + and −. Measuring in the preparation basis returns the bit. In the other basis either bit has probability 1/2.",
+      "check": "For a + state, give the outcome distribution in X and in Z. Can a single Z result identify the original state?",
+      "passCriterion": "Give X bit 0 with certainty and a fair Z outcome. Explain why one Z result is ambiguous.",
+      "sources": [
+        "qubits",
+        "bb84"
+      ],
+      "requires": []
+    },
+    {
+      "id": "sift",
+      "domain": "cryptography",
+      "title": "Sift a short BB84 transcript",
+      "learn": "The parties publicly compare bases and keep positions with matching bases. They do not publish all the retained bit values. Sifting alone yields no certified secret key.",
+      "check": "Alice sends bits 1 0 1 1 0 in bases Z X Z X X. Bob uses Z Z Z X Z. Which positions remain and what bits should he see ideally?",
+      "passCriterion": "Keep positions 1, 3 and 4, giving 1 1 1. Distinguish announcing bases from disclosing bits.",
+      "sources": [
+        "bb84"
+      ],
+      "requires": [
+        {
+          "id": "qkd-goal",
+          "why": "Public discussion is part of the protocol."
+        },
+        {
+          "id": "bases",
+          "why": "Basis agreement determines which measurements are usable."
+        }
+      ],
+      "quiz": {
+        "question": "Alice uses Z X X Z and Bob uses X X Z Z. In ideal BB84, which statements hold?",
+        "options": [
+          {
+            "text": "Keep positions 1 and 3.",
+            "correct": false,
+            "feedback": "These are precisely the mismatched bases."
+          },
+          {
+            "text": "Keep positions 2 and 4.",
+            "correct": true,
+            "feedback": "Only those positions have matching bases."
+          },
+          {
+            "text": "Publicly comparing bases need not disclose every retained bit.",
+            "correct": true,
+            "feedback": "A basis identifies a measurement choice, not its outcome."
+          },
+          {
+            "text": "The sifted bits are immediately a certified secret key.",
+            "correct": false,
+            "feedback": "The parties still need estimation, reconciliation and privacy amplification."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qber",
+      "domain": "probability",
+      "title": "Estimate an error fraction and its limits",
+      "learn": "The error fraction is mismatches divided by compared sifted bits. A random sample carries uncertainty. Sampled bits revealed for checking cannot be reused as secret key bits.",
+      "check": "After sifting 400 bits, 3 of 100 randomly disclosed bits disagree. Estimate the error rate. How many undisclosed bits remain before other processing?",
+      "passCriterion": "Report 3% on the sample and 300 remaining. Explain why the remaining bits need not have exactly 3% errors.",
+      "sources": [
+        "qkd-review"
+      ],
+      "requires": [
+        {
+          "id": "sift",
+          "why": "The denominator concerns matching bases."
+        },
+        {
+          "id": "ratio",
+          "why": "State precisely which positions were compared."
+        }
+      ]
+    },
+    {
+      "id": "disturb",
+      "domain": "quantum-states",
+      "title": "Quantify disturbance in an idealized example",
+      "learn": "Consider an intermediate measurement in a uniformly random BB84 basis followed by a fresh state in that basis. On sifted positions a wrong intermediate basis occurs half the time and then gives a half chance of mismatch.",
+      "check": "Derive the ideal expected error fraction for this textbook thought experiment. What if only half the positions undergo this measurement and there is no other noise?",
+      "passCriterion": "Give 1/2 × 1/2 = 1/4 and then 1/8. Explain why neither number is a general security threshold.",
+      "sources": [
+        "bb84",
+        "qkd-review"
+      ],
+      "requires": [
+        {
+          "id": "chance",
+          "why": "Mismatch depends on choosing a different basis."
+        },
+        {
+          "id": "sift",
+          "why": "The calculation is conditioned on sifted positions."
+        }
+      ]
+    },
+    {
+      "id": "processing",
+      "domain": "cryptography",
+      "title": "Explain why matching bits may still leak information",
+      "learn": "The parties estimate errors, reconcile mismatches, check agreement and compress using privacy amplification. Public reconciliation leaks information. A protocol may abort when a secure length cannot be established.",
+      "check": "A teammate wants to keep all 300 undisclosed bits after correcting errors. Identify two missing inputs to a secure length calculation.",
+      "passCriterion": "Name a bound on an observer’s information with finite-sample uncertainty and the leakage from reconciliation. Explain the role of authentication and compression.",
+      "sources": [
+        "qkd-review",
+        "qkd-proof"
+      ],
+      "requires": [
+        {
+          "id": "qber",
+          "why": "The sample informs a bound rather than a guarantee."
+        },
+        {
+          "id": "disturb",
+          "why": "Disturbance motivates estimating information leakage."
+        }
+      ]
+    },
+    {
+      "id": "qkd-review-task",
+      "domain": "cryptography",
+      "title": "Evaluate an absolute security claim",
+      "learn": "A mathematical proof makes assumptions about sources, detectors, randomness, authentication and finite data. Real devices need evidence that those assumptions hold.",
+      "check": "Review “zero observed errors guarantees a private conversation.” Write a conditional replacement and a checklist of evidence.",
+      "passCriterion": "Separate key establishment from encryption. Identify finite sampling, authentication, device assumptions and a security parameter. State a condition for aborting or withholding judgment.",
+      "sources": [
+        "qkd-proof",
+        "qkd-review"
+      ],
+      "requires": [
+        {
+          "id": "processing",
+          "why": "The security claim concerns the whole protocol."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "quantum",
+      "title": "Quantum cryptography",
+      "question": "How does quantum cryptography work?",
+      "aliases": [
+        "quantum key distribution",
+        "quantum cryptography",
+        "qkd",
+        "bb84",
+        "quantum encryption",
+        "quantum crypto",
+        "quantum cryptography works"
+      ],
+      "scope": "Use ideal BB84 to understand key establishment and its limits. Post-quantum algorithms on classical computers are a different subject.",
+      "levels": [
+        {
+          "outcome": "Describe the job of quantum key distribution.",
+          "targets": [
+            "qkd-goal"
+          ]
+        },
+        {
+          "outcome": "Explain basis choices and sifting.",
+          "targets": [
+            "sift"
+          ]
+        },
+        {
+          "outcome": "Calculate a measured error rate and a theoretical disturbance.",
+          "targets": [
+            "qber",
+            "disturb"
+          ]
+        },
+        {
+          "outcome": "Account for the public discussion and the final key length.",
+          "targets": [
+            "processing"
+          ]
+        },
+        {
+          "outcome": "Evaluate a security claim under explicit assumptions.",
+          "targets": [
+            "qkd-review-task"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "id": "english",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "english-grammar",
+      "label": "English grammar",
+      "parent": "linguistics"
+    },
+    {
+      "id": "discourse",
+      "label": "Discourse and editing",
+      "parent": "language"
+    }
+  ],
+  "sources": [
+    {
+      "id": "verb",
+      "citation": "British Council, LearnEnglish, English grammar reference, Verbs",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs"
+    },
+    {
+      "id": "perfect",
+      "citation": "British Council, LearnEnglish, Present perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    },
+    {
+      "id": "past",
+      "citation": "British Council, LearnEnglish, Past tense",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-tense"
+    },
+    {
+      "id": "future",
+      "citation": "British Council, LearnEnglish, Talking about the future",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future"
+    }
+  ],
+  "skills": [
+    {
+      "id": "verb-time",
+      "domain": "english-grammar",
+      "title": "Separate verb form from event time",
+      "learn": "A tense form helps locate a situation in time. Context can shift the interpretation. English marks present and past in its inflectional system and uses several constructions to refer to the future.",
+      "check": "Underline the finite verb in “The train leaves tomorrow” and “The train left yesterday.” Label form and event time.",
+      "passCriterion": "Leaves is present form with future reference here. Left is past form with past reference. Identify the time words.",
+      "sources": [
+        "verb",
+        "future"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "LIT-READ-002-3",
+        "LANG-TRANS-002-006"
+      ],
+      "quiz": {
+        "question": "In “The ferry leaves tomorrow”, what can you conclude?",
+        "options": [
+          {
+            "text": "Leaves is a present-tense form.",
+            "correct": true,
+            "feedback": "Third-person singular present takes the ending -s here."
+          },
+          {
+            "text": "The event must be happening now.",
+            "correct": false,
+            "feedback": "The time expression places it in the future."
+          },
+          {
+            "text": "English always requires will to refer to future time.",
+            "correct": false,
+            "feedback": "Schedules can use the simple present."
+          },
+          {
+            "text": "The sentence can describe a future schedule.",
+            "correct": true,
+            "feedback": "Form and event time can differ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "aspect",
+      "domain": "english-grammar",
+      "title": "Contrast simple and progressive viewpoints",
+      "learn": "The progressive uses be plus an -ing form and presents an activity as unfolding around a reference time. A simple present often expresses a routine. Stative meanings like know generally resist the progressive.",
+      "check": "Explain “I work here” versus “I am working here this week.” Form a negative and a question for each.",
+      "passCriterion": "Explain regular versus temporary framing. Use do for the simple form and be for the progressive, as in “Do I work?” and “Am I working?”",
+      "sources": [
+        "verb"
+      ],
+      "requires": [
+        {
+          "id": "verb-time",
+          "why": "Keep tense marking distinct from the speaker’s viewpoint."
+        },
+        {
+          "id": "units",
+          "why": "Several words can express one grammatical construction."
+        }
+      ]
+    },
+    {
+      "id": "reference",
+      "domain": "english-grammar",
+      "title": "Locate an earlier event relative to a reference time",
+      "learn": "The perfect uses have plus a past participle. A present perfect connects an earlier situation to now. A past perfect looks back from a past reference point.",
+      "check": "Draw a timeline for “When I arrived, she had left.” Contrast it with “When I arrived, she left.”",
+      "passCriterion": "Place her departure before arrival in the first. Explain a natural reading in which the departure follows or coincides with arrival in the second.",
+      "sources": [
+        "perfect",
+        "past"
+      ],
+      "requires": [
+        {
+          "id": "verb-time",
+          "why": "Reference time is distinct from speech time."
+        }
+      ],
+      "quiz": {
+        "question": "What follows from “By the time I arrived, Jo had left”?",
+        "options": [
+          {
+            "text": "Jo left after I arrived.",
+            "correct": false,
+            "feedback": "The earlier departure is marked by past perfect."
+          },
+          {
+            "text": "My arrival acts as a past reference point.",
+            "correct": true,
+            "feedback": "The departure is viewed from that point."
+          },
+          {
+            "text": "Jo’s departure occurred before my arrival.",
+            "correct": true,
+            "feedback": "Had left marks the prior event."
+          },
+          {
+            "text": "Jo has never returned since.",
+            "correct": false,
+            "feedback": "The sentence tells us nothing about a later return."
+          }
+        ]
+      }
+    },
+    {
+      "id": "choose",
+      "domain": "english-grammar",
+      "title": "Select forms that fit a context",
+      "learn": "A finished past time such as yesterday normally takes the past simple. An open period and a present connection can favor the present perfect. The perfect progressive can foreground duration.",
+      "check": "Complete “I ___ (lose) my key yesterday”, “I ___ (wait) since noon and I am still here” and “She ___ (cook) when the phone rang.” Explain each.",
+      "passCriterion": "Give lost, have been waiting and was cooking for the intended readings. Accept a different grammatical choice if you explain the resulting meaning and context.",
+      "sources": [
+        "perfect",
+        "past"
+      ],
+      "requires": [
+        {
+          "id": "aspect",
+          "why": "Ongoing actions use a different viewpoint."
+        },
+        {
+          "id": "reference",
+          "why": "Since connects an earlier start to a reference point."
+        }
+      ]
+    },
+    {
+      "id": "future-form",
+      "domain": "english-grammar",
+      "title": "Choose between future expressions",
+      "learn": "Present simple can report schedules, present progressive can signal arrangements, going to can express intention or evidence and will can express predictions or immediate decisions. Uses overlap.",
+      "check": "Give a scheduled departure, a personal arrangement and a spontaneous offer about tomorrow’s trip.",
+      "passCriterion": "Produce examples such as “It leaves at six”, “I’m meeting Jo at five” and “I’ll carry that.” Explain why each fits.",
+      "sources": [
+        "future"
+      ],
+      "requires": [
+        {
+          "id": "aspect",
+          "why": "Progressive forms can describe future arrangements."
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "domain": "discourse",
+      "title": "Diagnose a change of time in a narrative",
+      "learn": "A tense shift can be justified by a change of viewpoint. A blanket rule to keep every verb in the same tense loses information.",
+      "check": "Edit “Yesterday I have arrived late. The film already started before I got there. Now I understood the ending.” Assume the understanding holds now.",
+      "passCriterion": "Use arrived and understand. Explain why had already started makes the earlier event explicit while simple past can also work with before.",
+      "sources": [
+        "past",
+        "perfect"
+      ],
+      "requires": [
+        {
+          "id": "choose",
+          "why": "Diagnose which time expression controls each choice."
+        }
+      ],
+      "relatedTopics": [
+        "WRITING-REVISE-003B"
+      ]
+    },
+    {
+      "id": "retell",
+      "domain": "discourse",
+      "title": "Retell events from a new point in time",
+      "learn": "A shift of narrator or time changes which events are completed, ongoing or anticipated. A useful explanation predicts the listener’s interpretation.",
+      "check": "Write a five-sentence account before a trip, then rewrite it from the following week. Include an arrangement, a completed event and an action in progress.",
+      "passCriterion": "Mark three changed verb groups and justify each on a timeline. Give one alternative that changes meaning and one that largely preserves it.",
+      "sources": [
+        "verb",
+        "future"
+      ],
+      "requires": [
+        {
+          "id": "edit",
+          "why": "The narrative needs a consistent reference point."
+        },
+        {
+          "id": "future-form",
+          "why": "Planning language must be reinterpreted after the event."
+        }
+      ],
+      "relatedTopics": [
+        "LANG-TRANS-015-1"
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "english",
+      "title": "English tenses",
+      "question": "How do English tenses work?",
+      "aliases": [
+        "english tenses",
+        "english grammar",
+        "verb tenses",
+        "present perfect",
+        "past tense",
+        "english tense",
+        "english verb forms",
+        "tenses",
+        "english verb tense"
+      ],
+      "scope": "Choose tense and aspect in everyday standard English. Start with form, time and viewpoint. Register and regional alternatives can change what sounds natural.",
+      "levels": [
+        {
+          "outcome": "Recognize a difference between form and time.",
+          "targets": [
+            "verb-time"
+          ]
+        },
+        {
+          "outcome": "Explain viewpoint and reference time.",
+          "targets": [
+            "aspect",
+            "reference"
+          ]
+        },
+        {
+          "outcome": "Choose forms for past, ongoing and future situations.",
+          "targets": [
+            "choose",
+            "future-form"
+          ]
+        },
+        {
+          "outcome": "Edit a narrative without erasing deliberate time shifts.",
+          "targets": [
+            "edit"
+          ]
+        },
+        {
+          "outcome": "Retell the same events from a new time perspective.",
+          "targets": [
+            "retell"
+          ]
+        }
+      ]
+    }
+  ]
+}

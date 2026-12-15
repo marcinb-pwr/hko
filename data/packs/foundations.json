@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "id": "foundations",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "math",
+      "label": "Mathematics"
+    },
+    {
+      "id": "arithmetic",
+      "label": "Quantitative reasoning",
+      "parent": "math"
+    },
+    {
+      "id": "logic",
+      "label": "Logic and proof",
+      "parent": "math"
+    },
+    {
+      "id": "probability",
+      "label": "Probability",
+      "parent": "math"
+    },
+    {
+      "id": "algebra",
+      "label": "Algebra",
+      "parent": "math"
+    },
+    {
+      "id": "science",
+      "label": "Natural sciences"
+    },
+    {
+      "id": "physics",
+      "label": "Physics",
+      "parent": "science"
+    },
+    {
+      "id": "chemistry",
+      "label": "Chemistry",
+      "parent": "science"
+    },
+    {
+      "id": "biology",
+      "label": "Biology",
+      "parent": "science"
+    },
+    {
+      "id": "inquiry",
+      "label": "Evidence and inference"
+    },
+    {
+      "id": "systems",
+      "label": "Systems thinking",
+      "parent": "inquiry"
+    },
+    {
+      "id": "language",
+      "label": "Language"
+    },
+    {
+      "id": "linguistics",
+      "label": "Linguistics",
+      "parent": "language"
+    },
+    {
+      "id": "arts",
+      "label": "Arts"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering"
+    },
+    {
+      "id": "computing",
+      "label": "Computing"
+    },
+    {
+      "id": "practice",
+      "label": "Practical skills"
+    },
+    {
+      "id": "society",
+      "label": "Society and decisions"
+    }
+  ],
+  "sources": [
+    {
+      "id": "arith",
+      "citation": "OpenStax, Prealgebra 2e, chapters 5 and 6 on ratios and percentages",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+    },
+    {
+      "id": "prob",
+      "citation": "OpenStax, Introductory Statistics 2e, chapter 3 on probability rules",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events"
+    },
+    {
+      "id": "proof",
+      "citation": "Richard Hammack, Book of Proof, chapters 2, 6 and 9",
+      "url": "https://richardhammack.github.io/BookOfProof/"
+    },
+    {
+      "id": "balance",
+      "citation": "OpenStax, Chemistry 2e, §4.1 on balancing equations",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"
+    },
+    {
+      "id": "energy",
+      "citation": "OpenStax, University Physics vol. 1, §§7.4 and 8.3 on power and energy",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power"
+    },
+    {
+      "id": "ling",
+      "citation": "Anderson et al., Essentials of Linguistics, 2nd edition, chapters 3 and 5",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+    },
+    {
+      "id": "practice-note",
+      "citation": "HKO original worked exercise. Check by reproducing the example or comparing the two cases."
+    }
+  ],
+  "skills": [
+    {
+      "id": "ratio",
+      "domain": "arithmetic",
+      "title": "Choose the denominator of a ratio",
+      "learn": "A rate is a comparison with a stated base. Three misses in 12 trials means 3/12 of all trials, not 3/9 of the hits.",
+      "check": "Of 40 attempts, 10 fail. Report failure rate and failures per success.",
+      "passCriterion": "Give 25% of attempts and 1 failure per 3 successes, with both bases named.",
+      "sources": [
+        "arith"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "MATH-PERC-002",
+        "MATH-UNITS-001-7"
+      ]
+    },
+    {
+      "id": "compound",
+      "domain": "arithmetic",
+      "title": "Combine successive percentage changes",
+      "learn": "A change of r multiplies the current amount by 1+r. Different periods generally have different bases.",
+      "check": "Start at 100. Gain 20% and then lose 20%.",
+      "passCriterion": "Get 120 then 96 and explain why equal changes did not cancel.",
+      "sources": [
+        "arith"
+      ],
+      "requires": [
+        {
+          "id": "ratio",
+          "why": "The changing base is the denominator of each percentage."
+        }
+      ],
+      "relatedTopics": [
+        "MATH-PERC-003",
+        "ECON-BUDGET-008-002"
+      ]
+    },
+    {
+      "id": "chance",
+      "domain": "probability",
+      "title": "Multiply conditional fractions",
+      "learn": "For two events, P(A and B) = P(A) × P(B given A). Use P(B) in the second factor only when independence is justified.",
+      "check": "Half of 80 trials qualify. A quarter of those fail. How many qualify and fail?",
+      "passCriterion": "Find 10, or 1/8 of the original 80. Distinguish the conditional 1/4.",
+      "sources": [
+        "prob"
+      ],
+      "requires": [
+        {
+          "id": "ratio",
+          "why": "The second fraction is taken within a smaller group."
+        }
+      ],
+      "relatedTopics": [
+        "MATH-GAME-003",
+        "MATH-GAME-007"
+      ]
+    },
+    {
+      "id": "scope",
+      "domain": "logic",
+      "title": "Separate a universal claim from an example",
+      "learn": "A universal statement covers every allowed input. A single valid counterexample defeats it. A positive example alone cannot prove it over an infinite set.",
+      "check": "Assess “every odd integer above 1 is prime.”",
+      "passCriterion": "Use 9 = 3 × 3, and explain why testing 3, 5 and 7 was insufficient.",
+      "sources": [
+        "proof"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "SCI-LOGIC-008"
+      ]
+    },
+    {
+      "id": "contradiction",
+      "domain": "logic",
+      "title": "Reconstruct a proof by contradiction",
+      "learn": "Assume the negation of the desired conclusion and derive incompatible consequences under the same assumptions.",
+      "check": "Show there is no largest positive integer by assuming one exists.",
+      "passCriterion": "Call it m. The integer m+1 is larger and positive. Point out exactly which assumption fails.",
+      "sources": [
+        "proof"
+      ],
+      "requires": [
+        {
+          "id": "scope",
+          "why": "Negating “none” requires assuming one valid witness exists."
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "domain": "systems",
+      "title": "Distinguish a stock from flows across a boundary",
+      "learn": "A stock at the end equals the opening stock plus inflows minus outflows over the same interval. A net change can hide large flows in both directions.",
+      "check": "A tank starts at 30 L, gains 12 L and loses 9 L. What can an observer infer from the endpoints alone?",
+      "passCriterion": "Give 33 L and net +3 L. Show a different pair of flows with the same net change.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": []
+    },
+    {
+      "id": "power",
+      "domain": "physics",
+      "title": "Separate power from energy",
+      "learn": "Power is an energy rate. One MW sustained for two hours delivers 2 MWh. Internal loads reduce what crosses the site boundary.",
+      "check": "A facility produces 50 MW for three hours and uses 8 MW continuously. Find exported energy.",
+      "passCriterion": "Give (50 − 8) × 3 = 126 MWh and distinguish MW from MWh.",
+      "sources": [
+        "energy"
+      ],
+      "requires": [
+        {
+          "id": "ledger",
+          "why": "Both flows must be counted at the same boundary."
+        }
+      ],
+      "relatedTopics": [
+        "PHYS-ENERGY-006"
+      ]
+    },
+    {
+      "id": "atoms",
+      "domain": "chemistry",
+      "title": "Track atoms through a chemical reaction",
+      "learn": "A subscript counts atoms per molecule. A coefficient counts molecules. A chemical equation conserves each element separately.",
+      "check": "Count H and O atoms on each side of 2H₂ + O₂ → 2H₂O.",
+      "passCriterion": "Count four H and two O on each side. Explain the two uses of 2.",
+      "sources": [
+        "balance"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "CHEM-REACTION-004",
+        "CHEM-REACTION-009"
+      ]
+    },
+    {
+      "id": "compare",
+      "domain": "inquiry",
+      "title": "Make a fair comparison",
+      "learn": "A proposed cause is hard to isolate when other differences change at the same time. Specify the outcome, what varies and what stays comparable.",
+      "check": "One class studies longer with a new book and scores higher. Does this isolate the effect of the book?",
+      "passCriterion": "Identify time as a competing explanation. Propose equal time, comparable learners and a common test.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": []
+    },
+    {
+      "id": "units",
+      "domain": "linguistics",
+      "title": "Distinguish form, sound and meaning",
+      "learn": "A letter is a written unit. A syllable is a spoken unit. A morpheme is a minimal unit of meaning or grammatical function. These counts can differ.",
+      "check": "Count letters, syllables and morphemes in the English word cats.",
+      "passCriterion": "Four letters, one syllable and two morphemes, cat and plural -s. Explain the job of -s.",
+      "sources": [
+        "ling"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "LIT-PHON-003"
+      ]
+    },
+    {
+      "id": "sequence",
+      "domain": "practice",
+      "title": "Break a sequence into repeatable chunks",
+      "learn": "Preserve order and mark a checkpoint after a short group of actions. Repetition becomes easier to verify at a boundary.",
+      "check": "Tap L R R L twice with your hands. Pause only between groups and describe the join.",
+      "passCriterion": "Produce eight taps with adjacent lefts at positions 4 and 5. Identify which group a mistake belongs to.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": []
+    }
+  ],
+  "goals": []
+}

@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "id": "oxygen",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "photosynthesis",
+      "label": "Photosynthesis",
+      "parent": "biology"
+    },
+    {
+      "id": "metabolism",
+      "label": "Metabolism",
+      "parent": "biology"
+    }
+  ],
+  "sources": [
+    {
+      "id": "light",
+      "citation": "OpenStax, Biology 2e, §8.2, The Light-Dependent Reactions of Photosynthesis",
+      "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+    },
+    {
+      "id": "carbon",
+      "citation": "OpenStax, Biology 2e, §8.3, Using Light Energy to Make Organic Molecules",
+      "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"
+    },
+    {
+      "id": "resp",
+      "citation": "OpenStax, Biology 2e, §7.4, Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+    },
+    {
+      "id": "isotope",
+      "citation": "Ruben et al. (1941), Heavy Oxygen (O¹⁸) as a Tracer in the Study of Photosynthesis, JACS 63, 877–879",
+      "url": "https://doi.org/10.1021/ja01848a512"
+    }
+  ],
+  "skills": [
+    {
+      "id": "leaf",
+      "domain": "photosynthesis",
+      "title": "Locate the source of a leaf’s oxygen",
+      "learn": "In oxygenic photosynthesis, light powers the removal of electrons from water. Its oxygen atoms form O₂. Carbon dioxide supplies carbon for building organic molecules.",
+      "check": "Draw a leaf with water, CO₂, light and O₂ arrows. Which input donates the atoms in the O₂?",
+      "passCriterion": "Trace released O₂ back to water and carbon in new sugars to CO₂. Mark light as energy.",
+      "sources": [
+        "light",
+        "carbon"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "BIO-PHOTOSYN-004",
+        "BIO-PHOTOSYN-007"
+      ],
+      "quiz": {
+        "question": "Which claims correctly trace matter in a green leaf?",
+        "options": [
+          {
+            "text": "The oxygen released as O₂ comes from water.",
+            "correct": true,
+            "feedback": "Water is oxidized during the light reactions."
+          },
+          {
+            "text": "The carbon in a newly made sugar comes from sunlight.",
+            "correct": false,
+            "feedback": "Light supplies energy. Carbon dioxide supplies carbon."
+          },
+          {
+            "text": "Carbon dioxide supplies carbon for organic molecules.",
+            "correct": true,
+            "feedback": "Carbon fixation incorporates carbon from CO₂."
+          },
+          {
+            "text": "The released O₂ comes directly from splitting CO₂.",
+            "correct": false,
+            "feedback": "Oxygenic photosynthesis obtains those O atoms by oxidizing water."
+          }
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "domain": "photosynthesis",
+      "title": "Balance the water oxidation half-reaction",
+      "learn": "Photosystem II replaces electrons lost after light absorption. Its oxygen-evolving complex oxidizes water. The half-reaction is 2H₂O → O₂ + 4H⁺ + 4e⁻.",
+      "check": "Rebuild the half-reaction from two water molecules. Verify charge as well as atom counts.",
+      "passCriterion": "Balance 4 H and 2 O atoms. Four positive charges and four electrons sum to zero.",
+      "sources": [
+        "light"
+      ],
+      "requires": [
+        {
+          "id": "leaf",
+          "why": "The equation explains the source identified in the leaf."
+        },
+        {
+          "id": "atoms",
+          "why": "Both oxygen atoms must be accounted for."
+        }
+      ],
+      "relatedTopics": [
+        "BIO-PHOTOSYN-007-1",
+        "BIO-PHOTOSYN-007-2"
+      ]
+    },
+    {
+      "id": "coupling",
+      "domain": "photosynthesis",
+      "title": "Connect light reactions to carbon fixation",
+      "learn": "In thylakoid membranes, light-driven electron flow helps build a proton gradient for ATP synthesis and reduces NADP⁺ to NADPH. The Calvin cycle in the stroma uses ATP and NADPH to reduce carbon compounds.",
+      "check": "Sketch the two processes and predict the immediate effect of blocking water oxidation on sustained linear electron flow.",
+      "passCriterion": "Show water feeding photosystem II, O₂ leaving, ATP and NADPH funding fixation, and loss of the electron supply to linear flow.",
+      "sources": [
+        "light",
+        "carbon"
+      ],
+      "requires": [
+        {
+          "id": "water",
+          "why": "Electron and proton products connect oxidation to the rest of the light reactions."
+        }
+      ],
+      "relatedTopics": [
+        "BIO-PHOTOSYN-007-3",
+        "BIO-PHOTOSYN-102",
+        "BIO-PHOTOSYN-008"
+      ],
+      "quiz": {
+        "question": "A leaf can no longer oxidize water at photosystem II. What follows in the ordinary linear pathway?",
+        "options": [
+          {
+            "text": "CO₂ automatically replaces water as the electron donor.",
+            "correct": false,
+            "feedback": "The carbon-fixation cycle consumes reducing power."
+          },
+          {
+            "text": "Sustained electron supply from water is interrupted.",
+            "correct": true,
+            "feedback": "Water normally replaces the electrons lost by photosystem II."
+          },
+          {
+            "text": "O₂ evolution from that reaction stops.",
+            "correct": true,
+            "feedback": "Water oxidation is the source of the released O₂."
+          },
+          {
+            "text": "All cellular ATP must disappear instantly.",
+            "correct": false,
+            "feedback": "Stored ATP and other metabolic pathways make this conclusion too strong."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tracer",
+      "domain": "photosynthesis",
+      "title": "Predict where an oxygen isotope appears",
+      "learn": "An isotope such as ¹⁸O is a label on oxygen atoms. Compare idealized short pulses of labeled water and labeled CO₂ before substantial isotope exchange.",
+      "check": "Predict the first enrichment in released O₂ for two otherwise identical leaves, one with H₂¹⁸O and one with C¹⁸O₂.",
+      "passCriterion": "Predict early enrichment from labeled water. Explain how oxygen exchange with water would confound a long exposure.",
+      "sources": [
+        "isotope",
+        "light"
+      ],
+      "requires": [
+        {
+          "id": "water",
+          "why": "The balanced reaction identifies the donor atoms."
+        },
+        {
+          "id": "compare",
+          "why": "Only the labeled input should vary."
+        }
+      ],
+      "relatedTopics": [
+        "BIO-PHOTOSYN-007-4",
+        "CHEM-ATOMS-005"
+      ]
+    },
+    {
+      "id": "respire",
+      "domain": "metabolism",
+      "title": "Account for oxygen consumption in a living leaf",
+      "learn": "Mitochondrial respiration uses oxygen as a terminal electron acceptor and continues in illuminated tissue. Gas exchange measures net release.",
+      "check": "A leaf releases 12 units of O₂ by photosynthesis and consumes 5 over the same hour. What leaves the chamber if storage is negligible?",
+      "passCriterion": "Answer 7 units net. Give another compatible gross production and uptake pair.",
+      "sources": [
+        "resp",
+        "light"
+      ],
+      "requires": [
+        {
+          "id": "ledger",
+          "why": "Consumption and production are separate flows."
+        }
+      ],
+      "relatedTopics": [
+        "BIO-PLANTS-002-007"
+      ]
+    },
+    {
+      "id": "net-leaf",
+      "domain": "photosynthesis",
+      "title": "Audit a light and dark reading",
+      "learn": "A dark measurement is sometimes used to estimate O₂ consumption in the light. The rates can differ. Other uptake processes also matter.",
+      "check": "Net exchange is +8 in light and −3 in dark per hour. Estimate gross production and give a reason it could be wrong.",
+      "passCriterion": "Give 11 per hour assuming equal total uptake and negligible storage or leaks. If light uptake is 5, revise to 13.",
+      "sources": [
+        "resp",
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "respire",
+          "why": "Dark uptake is a proxy for a flow hidden in the net value."
+        },
+        {
+          "id": "compare",
+          "why": "The two conditions differ in more than O₂ production."
+        }
+      ]
+    },
+    {
+      "id": "leaf-case",
+      "domain": "photosynthesis",
+      "title": "Defend an explanation of zero net oxygen",
+      "learn": "A flat trace can reflect balanced production and uptake. Tracing atoms asks a different question from measuring a net flow.",
+      "check": "A lit sample has zero net O₂ release. Write two competing explanations and propose a labeled-water observation to separate them.",
+      "passCriterion": "Contrast no production or uptake with matched nonzero flows. Explain why new labeled O₂ above background supports active production, and discuss exchange, detection limits or rapid uptake.",
+      "sources": [
+        "isotope",
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "tracer",
+          "why": "The isotope distinguishes newly evolved gas from background."
+        },
+        {
+          "id": "net-leaf",
+          "why": "A net reading alone cannot identify gross production."
+        },
+        {
+          "id": "coupling",
+          "why": "Tie the observation to a mechanism."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "oxygen",
+      "title": "Oxygen from plants",
+      "question": "How do plants generate oxygen?",
+      "aliases": [
+        "plants generating oxygen",
+        "plants produce oxygen",
+        "photosynthesis",
+        "oxygen from plants",
+        "plant oxygen",
+        "water splitting in plants",
+        "leaf oxygen",
+        "plants are generating oxygen",
+        "oxygen production in plants",
+        "plants make oxygen",
+        "produce oxygen",
+        "plant photosynthesis"
+      ],
+      "scope": "Follow oxygen atoms and gas exchange in a green leaf. The global atmospheric oxygen budget is a separate question.",
+      "levels": [
+        {
+          "outcome": "Identify the source of released O₂.",
+          "targets": [
+            "leaf"
+          ]
+        },
+        {
+          "outcome": "Explain how light, water and carbon fixation connect.",
+          "targets": [
+            "coupling"
+          ]
+        },
+        {
+          "outcome": "Use a tracer to test the explanation.",
+          "targets": [
+            "tracer"
+          ]
+        },
+        {
+          "outcome": "Reconcile measured uptake and release.",
+          "targets": [
+            "net-leaf"
+          ]
+        },
+        {
+          "outcome": "Defend a mechanism when the gas reading looks contradictory.",
+          "targets": [
+            "leaf-case"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "id": "chinese",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "writing",
+      "label": "Writing systems",
+      "parent": "linguistics"
+    },
+    {
+      "id": "hanzi",
+      "label": "Chinese characters",
+      "parent": "writing"
+    }
+  ],
+  "sources": [
+    {
+      "id": "writing-systems",
+      "citation": "Unicode Standard, chapter 18, East Asia, §18.1 Han",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/"
+    },
+    {
+      "id": "unihan",
+      "citation": "Unicode Standard Annex #38, Unicode Han Database, definitions, readings, variants and sources",
+      "url": "https://www.unicode.org/reports/tr38/"
+    },
+    {
+      "id": "qiu",
+      "citation": "Qiu Xigui (2000), Chinese Writing, translated by Gilbert Mattos and Jerry Norman, chapters on semantic-phonetic compounds and phonetic borrowing, ISBN 9781557290717"
+    }
+  ],
+  "skills": [
+    {
+      "id": "character",
+      "domain": "writing",
+      "title": "Compare what a letter and a character represent",
+      "learn": "An alphabet has a small reusable inventory of letters associated with sounds. A Chinese character often writes a morpheme and corresponds to one spoken syllable. Words can contain several characters. Exceptions exist.",
+      "check": "Compare the two characters in 学生 (xuésheng, student) with the letters in student. Is each character a letter of a Chinese alphabet?",
+      "passCriterion": "Count two characters making one word. Explain the approximate meaning and sound links and avoid a one-character-per-word rule.",
+      "sources": [
+        "writing-systems",
+        "qiu"
+      ],
+      "requires": [],
+      "quiz": {
+        "question": "Which statements fit 学生 (student)?",
+        "options": [
+          {
+            "text": "It is a word written with two characters.",
+            "correct": true,
+            "feedback": "Word boundaries and character boundaries differ."
+          },
+          {
+            "text": "The two characters are alphabet letters, one per consonant.",
+            "correct": false,
+            "feedback": "Their functions are closer to syllables and meaningful units."
+          },
+          {
+            "text": "The Mandarin reading has two syllables.",
+            "correct": true,
+            "feedback": "Xué and sheng give the two syllables."
+          },
+          {
+            "text": "Every Chinese word must therefore have two characters.",
+            "correct": false,
+            "feedback": "This example alone does not determine word length."
+          }
+        ]
+      }
+    },
+    {
+      "id": "homophones",
+      "domain": "hanzi",
+      "title": "Explain why one sound can have several spellings",
+      "learn": "In Mandarin, 是 (to be), 市 (market or city) and 事 (matter) can all be read shì. These distinct morphemes have different histories and written forms. Speech can use context to disambiguate.",
+      "check": "Explain what is lost if these three entries are represented only by shì in isolation. Why can a listener still understand a sentence?",
+      "passCriterion": "Distinguish shared pronunciation from meaning. Give a role for surrounding words. Avoid claiming homophony alone caused the script.",
+      "sources": [
+        "qiu",
+        "unihan"
+      ],
+      "requires": [
+        {
+          "id": "character",
+          "why": "Compare the unit written with the sound spoken."
+        },
+        {
+          "id": "units",
+          "why": "Homophones show that a sound need not have a unique meaning."
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "domain": "hanzi",
+      "title": "Find repeating sound and meaning clues",
+      "learn": "Many characters combine a component suggesting meaning and one suggesting pronunciation. In 清 qīng (clear), 情 qíng (feeling) and 晴 qíng (clear weather), 青 qīng offers a sound clue. 氵, 忄 and 日 suggest water, feeling and sun.",
+      "check": "Cover the glosses, group the three forms by their shared component and predict the broad meaning of each from the remaining part.",
+      "passCriterion": "Identify 青 in all three. Match the other components to the three meaning areas. Notice that the tone is not guaranteed.",
+      "sources": [
+        "qiu",
+        "unihan"
+      ],
+      "requires": [
+        {
+          "id": "character",
+          "why": "Components can recur inside distinct characters."
+        }
+      ],
+      "quiz": {
+        "question": "Compare 清 qīng, 情 qíng and 晴 qíng. Which patterns are reliable observations?",
+        "options": [
+          {
+            "text": "The shared component forces an identical tone.",
+            "correct": false,
+            "feedback": "The readings given differ in tone."
+          },
+          {
+            "text": "青 provides a clue to pronunciation.",
+            "correct": true,
+            "feedback": "The shared syllable shape is informative."
+          },
+          {
+            "text": "The three forms must have the same meaning.",
+            "correct": false,
+            "feedback": "Water, feeling and sun components point in different directions."
+          },
+          {
+            "text": "The components outside 青 give broad meaning clues.",
+            "correct": true,
+            "feedback": "The clues help distinguish the forms without fully defining them."
+          }
+        ]
+      }
+    },
+    {
+      "id": "new-family",
+      "domain": "hanzi",
+      "title": "Test a component hypothesis on an unseen form",
+      "learn": "A phonetic component reflects a historical relationship. Sound change and differences between varieties weaken exact predictions.",
+      "check": "Given 马 mǎ (horse), 妈 mā (mother) and 吗 ma (question particle), predict a broad sound and meaning area for 码. Then look up U+7801 in Unihan.",
+      "passCriterion": "Predict a ma-like syllable. Verify mǎ and meanings including code or number. Explain why 石 (stone) is a poor literal predictor of this modern sense.",
+      "sources": [
+        "qiu",
+        "unihan"
+      ],
+      "requires": [
+        {
+          "id": "components",
+          "why": "The shared element generates a testable guess."
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "domain": "writing",
+      "title": "Define the population behind a character count",
+      "learn": "A dictionary, a modern reading sample and a digital encoding standard count different things. Historical variants, rare names and shared Han characters used in several languages affect the totals.",
+      "check": "A claim says every learner must memorize every encoded Han character. Compare what a corpus frequency list and an encoding inventory can tell you.",
+      "passCriterion": "Separate unique types, running occurrences and code points. Explain why neither a universal literacy threshold nor a count of everyday Chinese follows from a code chart.",
+      "sources": [
+        "writing-systems",
+        "unihan"
+      ],
+      "requires": [
+        {
+          "id": "homophones",
+          "why": "A count of syllables is another, different inventory."
+        }
+      ]
+    },
+    {
+      "id": "corpus",
+      "domain": "hanzi",
+      "title": "Measure useful coverage on a small text",
+      "learn": "Token coverage asks what share of occurrences you can recognize. Type coverage asks how many distinct symbols you know. Neither alone establishes comprehension.",
+      "check": "In 人人学中文 count distinct characters and total occurrences. If you recognize 人 and 学, calculate both coverage measures. Then repeat on a new short text and explain why the results differ.",
+      "passCriterion": "Give 4 types and 5 tokens, 2/4 type coverage and 3/5 token coverage. Describe sampling bias and how component families can guide the next study list.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "inventory",
+          "why": "Choose the inventory and counting unit first."
+        },
+        {
+          "id": "ratio",
+          "why": "The two denominators answer different questions."
+        },
+        {
+          "id": "new-family",
+          "why": "A study plan should use component predictions cautiously."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "chinese",
+      "title": "Chinese writing",
+      "question": "Why are there so many Chinese characters?",
+      "aliases": [
+        "letters in chinese",
+        "chinese letters",
+        "chinese alphabet",
+        "chinese characters",
+        "hanzi",
+        "chinese writing",
+        "mandarin characters"
+      ],
+      "scope": "Explain a writing system using simplified characters and Mandarin readings. Mandarin is one spoken variety. A sound clue is a hypothesis, and writing does not map perfectly to speech.",
+      "levels": [
+        {
+          "outcome": "Explain why “letters” is an imperfect starting point.",
+          "targets": [
+            "character"
+          ]
+        },
+        {
+          "outcome": "Describe homophones and recurring components.",
+          "targets": [
+            "homophones",
+            "components"
+          ]
+        },
+        {
+          "outcome": "Predict a reading and check the limits of the prediction.",
+          "targets": [
+            "new-family"
+          ]
+        },
+        {
+          "outcome": "Compare character inventories with actual reading needs.",
+          "targets": [
+            "inventory"
+          ]
+        },
+        {
+          "outcome": "Use a text sample to choose what to learn next.",
+          "targets": [
+            "corpus"
+          ]
+        }
+      ]
+    }
+  ]
+}

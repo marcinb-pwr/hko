@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "id": "cube",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "spatial",
+      "label": "Spatial reasoning",
+      "parent": "practice"
+    },
+    {
+      "id": "cubing",
+      "label": "Cube solving",
+      "parent": "spatial"
+    }
+  ],
+  "sources": [
+    {
+      "id": "beginner",
+      "citation": "J Perm, How to Solve the 3×3 Rubik’s Cube, illustrated beginner method, steps 1–7",
+      "url": "https://jperm.net/3x3"
+    },
+    {
+      "id": "notation",
+      "citation": "World Cube Association Regulations, Article 12, notation",
+      "url": "https://www.worldcubeassociation.org/regulations/#article-12-notation"
+    }
+  ],
+  "skills": [
+    {
+      "id": "pieces",
+      "domain": "spatial",
+      "title": "Locate a piece by its colors",
+      "learn": "On a standard 3×3, six centers define the face colors relative to one another. Each of 12 edges has two stickers. Each of eight corners has three. A face can look finished while its side colors are wrong.",
+      "check": "Pick one edge and one corner on a scrambled cube. Point to their homes without turning any faces.",
+      "passCriterion": "Use all colors and adjacent centers to identify both positions. Distinguish correct location from correct orientation.",
+      "sources": [
+        "beginner"
+      ],
+      "requires": [],
+      "quiz": {
+        "question": "Which observations hold on a standard 3×3?",
+        "options": [
+          {
+            "text": "One sticker identifies an edge’s exact home.",
+            "correct": false,
+            "feedback": "Several edges share that color."
+          },
+          {
+            "text": "An edge has two stickers.",
+            "correct": true,
+            "feedback": "Its pair of colors identifies the neighboring centers."
+          },
+          {
+            "text": "A corner can be in its home but twisted.",
+            "correct": true,
+            "feedback": "Position and orientation are separate."
+          },
+          {
+            "text": "A solid white face guarantees the bottom layer is solved.",
+            "correct": false,
+            "feedback": "The side colors can still be misplaced."
+          }
+        ]
+      }
+    },
+    {
+      "id": "moves",
+      "domain": "cubing",
+      "title": "Read, perform and undo a turn sequence",
+      "learn": "R, U, F, L and D mean right, up, front, left and down. A letter turns that face clockwise as you look directly at it. A prime reverses it and 2 means a half turn. Keep a fixed front.",
+      "check": "From solved, do R U R′ U′. Undo the whole sequence by reasoning about order.",
+      "passCriterion": "Perform U R U′ R′ to return to solved. Show how each inverse cancels its partner.",
+      "sources": [
+        "notation",
+        "beginner"
+      ],
+      "requires": [
+        {
+          "id": "sequence",
+          "why": "A fixed chunk makes it easier to track the turn order."
+        },
+        {
+          "id": "pieces",
+          "why": "Identify which layer moves."
+        }
+      ],
+      "relatedTopics": [
+        "MATH-GEOM-POINT-009-003"
+      ]
+    },
+    {
+      "id": "cross",
+      "domain": "cubing",
+      "title": "Build a cross aligned with four centers",
+      "learn": "On a white-opposite-yellow cube, arrange the white edges like petals around the yellow center. Match each petal’s side sticker to its center by turning the top, then turn that side 180° to send it down.",
+      "check": "Make the white cross on the bottom. Check the sides without disturbing it.",
+      "passCriterion": "All four bottom edges show white and each side edge matches its center. Redo a misplaced edge rather than trusting the white face alone.",
+      "sources": [
+        "beginner"
+      ],
+      "requires": [
+        {
+          "id": "moves",
+          "why": "Tracking a half turn keeps the other petals intact."
+        }
+      ],
+      "quiz": {
+        "question": "Which checks establish a correctly aligned white cross?",
+        "options": [
+          {
+            "text": "The four white edge stickers face the white side.",
+            "correct": true,
+            "feedback": "All four edges must be oriented."
+          },
+          {
+            "text": "Each edge’s side sticker agrees with its center.",
+            "correct": true,
+            "feedback": "This tests placement as well as color."
+          },
+          {
+            "text": "All four white corners are installed.",
+            "correct": false,
+            "feedback": "A cross concerns just the edges."
+          },
+          {
+            "text": "The top face is completed first.",
+            "correct": false,
+            "feedback": "The opposite face is irrelevant to this checkpoint."
+          }
+        ]
+      }
+    },
+    {
+      "id": "first-layer",
+      "domain": "cubing",
+      "title": "Insert the first four corners",
+      "learn": "Keep white down. Put a white corner above its home at front right. Repeat complete R U R′ U′ groups until it drops in correctly. A trapped wrong corner at bottom front right can be brought up with one group.",
+      "check": "Finish the bottom layer and rotate the entire cube to inspect each side.",
+      "passCriterion": "The bottom face is white and all four bottom rows match their centers. Stop only at group boundaries.",
+      "sources": [
+        "beginner"
+      ],
+      "requires": [
+        {
+          "id": "cross",
+          "why": "Inserting corners must preserve aligned edges."
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "domain": "cubing",
+      "title": "Insert left and right middle edges",
+      "learn": "With white down, find a top edge without yellow. Match its side sticker to the front center. If its upper color belongs right, do U R U′ R′ U′ F′ U F. For left, use U′ L′ U L U F U′ F′. Inserting a substitute frees a trapped edge.",
+      "check": "Solve the middle layer. Describe one setup for each insertion direction.",
+      "passCriterion": "Show two complete lower rows on every side and a preserved bottom. Decide direction from the top sticker before beginning.",
+      "sources": [
+        "beginner"
+      ],
+      "requires": [
+        {
+          "id": "first-layer",
+          "why": "The insertion sequences restore the completed first layer."
+        }
+      ]
+    },
+    {
+      "id": "top-cross",
+      "domain": "cubing",
+      "title": "Orient and align the last four edges",
+      "learn": "With yellow up, look only at yellow edge stickers. Hold a line horizontally or an L at back and left. From a dot use any front. Apply F R U R′ U′ F′, reassess and repeat to make the cross. Turn U to match two or four sides. For two, hold adjacent matches at back and right, or opposite matches in either opposite arrangement. Apply R U R′ U R U2 R′ U and reassess.",
+      "check": "Build a yellow cross with all four side colors aligned. Use the illustrated cases in steps 4–5 if the pattern changes.",
+      "passCriterion": "Check all four edge side colors and the lower layers. If the opposite pair did not finish, set up the adjacent pair next.",
+      "sources": [
+        "beginner"
+      ],
+      "requires": [
+        {
+          "id": "middle",
+          "why": "The top sequences assume the lower two layers are finished."
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "domain": "cubing",
+      "title": "Position and then orient the last corners",
+      "learn": "Place a correctly located yellow corner at top front right, regardless of twist. With none correct, choose any front. Apply U R U′ L′ U R′ U′ L and reassess until all four are located. Flip the cube to put yellow down. At bottom front right repeat full R U R′ U′ groups until yellow faces down. Turn only D to bring each next unsolved corner there. Finish by aligning D.",
+      "check": "Solve from a fresh scramble with the illustrated method available. Continue through temporarily disrupted layers during the final twists.",
+      "passCriterion": "End with six uniform faces. Explain why rotating the whole cube between final twists or skipping the last U′ causes trouble.",
+      "sources": [
+        "beginner"
+      ],
+      "requires": [
+        {
+          "id": "top-cross",
+          "why": "Fix edge positions before identifying correctly located corners."
+        }
+      ]
+    },
+    {
+      "id": "recover",
+      "domain": "cubing",
+      "title": "Diagnose a solve that stalls",
+      "learn": "Inspect the most recent checkpoint that should be complete. Separate an orientation error from a location error and a setup error from a turn error.",
+      "check": "Pause during a new solve. Deliberately apply a single recorded wrong turn between stages. Identify the broken checkpoint and recover without starting over.",
+      "passCriterion": "Name the affected layer, undo the turn and complete the solve. Explain when temporary disruption is expected.",
+      "sources": [
+        "beginner",
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "finish",
+          "why": "The checkpoints become diagnostic tools once the whole sequence is familiar."
+        }
+      ]
+    },
+    {
+      "id": "teach-cube",
+      "domain": "cubing",
+      "title": "Demonstrate independent solves",
+      "learn": "Independent execution requires recognizing cases in new scrambles. Speed is optional.",
+      "check": "Solve three new legal scrambles without a guide. Narrate the decision at one middle edge and one last-layer case.",
+      "passCriterion": "Finish all three with correct side colors. Record any hesitation and show the setup and recovery on a fourth example.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "recover",
+          "why": "A novel state tests whether you can recognize and repair a mistake."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "cube",
+      "title": "Solving a 3×3 cube",
+      "question": "How do I solve a Rubik’s Cube?",
+      "aliases": [
+        "rubik cube",
+        "rubik’s cube",
+        "rubiks cube",
+        "rubik",
+        "3x3 cube",
+        "cube solving",
+        "solve a cube",
+        "speedcubing",
+        "solve rubik cube"
+      ],
+      "scope": "Use a standard, legally scrambled 3×3 with white opposite yellow. Follow one beginner method from setup to independent solving. No group theory is required.",
+      "levels": [
+        {
+          "outcome": "Identify pieces and their homes.",
+          "targets": [
+            "pieces"
+          ]
+        },
+        {
+          "outcome": "Read turns and build an aligned cross.",
+          "targets": [
+            "cross"
+          ]
+        },
+        {
+          "outcome": "Complete a guided solve, checking each layer.",
+          "targets": [
+            "finish"
+          ]
+        },
+        {
+          "outcome": "Localize and repair a mistake.",
+          "targets": [
+            "recover"
+          ]
+        },
+        {
+          "outcome": "Solve independently and explain unfamiliar cases.",
+          "targets": [
+            "teach-cube"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "id": "fusion",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "plasma",
+      "label": "Plasma physics",
+      "parent": "physics"
+    },
+    {
+      "id": "energy-systems",
+      "label": "Energy systems",
+      "parent": "engineering"
+    },
+    {
+      "id": "environment",
+      "label": "Environmental assessment",
+      "parent": "inquiry"
+    }
+  ],
+  "sources": [
+    {
+      "id": "iter",
+      "citation": "ITER, What is fusion? Basic reaction, plasma and confinement",
+      "url": "https://www.iter.org/fusion-energy/what-fusion"
+    },
+    {
+      "id": "gain",
+      "citation": "ITER, What will ITER do? The boundary of the project and its energy goals",
+      "url": "https://www.iter.org/fusion-energy/what-will-iter-do"
+    },
+    {
+      "id": "pilot",
+      "citation": "National Academies (2021), Bringing Fusion to the U.S. Grid, chapters 2–5",
+      "url": "https://doi.org/10.17226/25991"
+    },
+    {
+      "id": "lca",
+      "citation": "ISO 14040, Environmental management — Life cycle assessment, principles and framework",
+      "url": "https://www.iso.org/standard/37456.html"
+    }
+  ],
+  "skills": [
+    {
+      "id": "fusion-reaction",
+      "domain": "physics",
+      "title": "Explain the source of fusion energy",
+      "learn": "Light nuclei can combine into more tightly bound products. A smaller total rest mass leaves energy in motion and radiation. In deuterium–tritium fusion the products include helium and a neutron.",
+      "check": "Sketch the conversion from fuel to products, then to useful electricity.",
+      "passCriterion": "Distinguish a nuclear reaction from combustion. Include energy capture, conversion losses and electricity used on site.",
+      "sources": [
+        "iter",
+        "pilot"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "CHEM-ATOMS-002",
+        "PHYS-ENERGY-005"
+      ],
+      "quiz": {
+        "question": "What belongs in the energy story of a deuterium–tritium power plant?",
+        "options": [
+          {
+            "text": "Some rest mass becomes energy carried by reaction products.",
+            "correct": true,
+            "feedback": "The products are more tightly bound."
+          },
+          {
+            "text": "Every joule becomes electrical energy.",
+            "correct": false,
+            "feedback": "Conversion losses and plant loads matter."
+          },
+          {
+            "text": "Oxygen must feed the fusion reaction as in a flame.",
+            "correct": false,
+            "feedback": "Combining nuclei is different from chemical combustion."
+          },
+          {
+            "text": "The plant must power its own systems.",
+            "correct": true,
+            "feedback": "The net export depends on internal consumption."
+          }
+        ]
+      }
+    },
+    {
+      "id": "plasma-loss",
+      "domain": "plasma",
+      "title": "Explain the confinement problem",
+      "learn": "A hot ionized gas loses energy. Temperature, density and energy confinement time jointly govern how much fusion heating competes with losses.",
+      "check": "Explain why a record temperature alone cannot establish a useful power source.",
+      "passCriterion": "Mention collision rates, density and energy losses. Distinguish a brief hot state from sustained energy production.",
+      "sources": [
+        "iter"
+      ],
+      "requires": [
+        {
+          "id": "fusion-reaction",
+          "why": "Energy release must offset losses before a plasma can sustain itself."
+        }
+      ]
+    },
+    {
+      "id": "plant-gain",
+      "domain": "energy-systems",
+      "title": "Distinguish plasma gain from grid output",
+      "learn": "Plasma gain Q compares fusion power with external heating delivered to the plasma. A site must convert heat to electricity and supply its own loads. These are different system boundaries.",
+      "check": "A hypothetical plasma yields 100 MW from 10 MW of delivered heating. The site generates 35 MW electric and draws 40 MW electric internally, including heating. Report Q and net export.",
+      "passCriterion": "Give Q = 10 and net −5 MW electric. Do not subtract delivered heating again. Explain why positive plasma gain alone cannot certify net electricity.",
+      "sources": [
+        "gain",
+        "pilot"
+      ],
+      "requires": [
+        {
+          "id": "power",
+          "why": "Site loads and output must use compatible power units."
+        },
+        {
+          "id": "ratio",
+          "why": "The denominator defines the claim."
+        },
+        {
+          "id": "plasma-loss",
+          "why": "External heating is measured at the plasma boundary."
+        }
+      ],
+      "relatedTopics": [
+        "ENERGY-ALT-003-04"
+      ],
+      "quiz": {
+        "question": "A plasma produces 200 MW from 20 MW of delivered heating. The whole plant generates 70 MW electric and uses 80 MW electric, including heating. Which are true?",
+        "options": [
+          {
+            "text": "The plasma gain is 10.",
+            "correct": true,
+            "feedback": "The plasma boundary gives 200 divided by 20."
+          },
+          {
+            "text": "The site exports 120 MW of electricity.",
+            "correct": false,
+            "feedback": "Fusion power and electrical output are different quantities."
+          },
+          {
+            "text": "The site imports 10 MW net.",
+            "correct": true,
+            "feedback": "70 minus 80 equals −10 MW electric."
+          },
+          {
+            "text": "Subtract the 20 MW again from the electrical balance.",
+            "correct": false,
+            "feedback": "The site total already includes heating."
+          }
+        ]
+      }
+    },
+    {
+      "id": "availability",
+      "domain": "energy-systems",
+      "title": "Compare delivered energy across downtime scenarios",
+      "learn": "Nameplate output is a rate. Downtime and power consumed while offline change annual delivery.",
+      "check": "For an illustrative 1,000 hours, a site exports 60 MW for 750 hours and imports 4 MW for the rest. What changes if it runs for only 500 hours?",
+      "passCriterion": "Compute 44,000 MWh then 28,000 MWh net. State the assumed shutdown draw and constant operating output.",
+      "sources": [
+        "pilot",
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "plant-gain",
+          "why": "Only net electrical flows belong in the delivered energy comparison."
+        }
+      ]
+    },
+    {
+      "id": "fuel-cycle",
+      "domain": "energy-systems",
+      "title": "Identify fuel and materials constraints",
+      "learn": "A deuterium–tritium power concept must address limited tritium supply, losses, radioactive inventories, neutron damage, activated components and remote maintenance. Performance in one area does not establish feasibility in the others.",
+      "check": "Give two independent reasons a high-gain experiment might fail to scale to a fleet.",
+      "passCriterion": "Connect fuel availability to sustained operation and materials damage to downtime or waste. Name evidence needed for each.",
+      "sources": [
+        "pilot"
+      ],
+      "requires": [
+        {
+          "id": "fusion-reaction",
+          "why": "The reaction identifies the fuel and neutron exposure."
+        }
+      ]
+    },
+    {
+      "id": "life-cycle",
+      "domain": "environment",
+      "title": "Define what clean means per unit delivered",
+      "learn": "Compare options over construction, supply, operation, replacement and retirement. Use the same functional unit and track climate impact, water and radioactive waste separately.",
+      "check": "Two hypothetical sites each emit 1,000 t CO₂e over a lifetime and deliver 50,000 or 100,000 MWh. Compare climate intensity and list two missing dimensions.",
+      "passCriterion": "Give 20 and 10 kg CO₂e per MWh. Describe waste and water indicators with matching boundaries. Treat values as illustrative.",
+      "sources": [
+        "lca",
+        "pilot"
+      ],
+      "requires": [
+        {
+          "id": "availability",
+          "why": "Outages affect the denominator."
+        },
+        {
+          "id": "fuel-cycle",
+          "why": "Supply and component replacement belong in the boundary."
+        },
+        {
+          "id": "compare",
+          "why": "The same functional unit makes the comparison meaningful."
+        }
+      ]
+    },
+    {
+      "id": "fusion-review",
+      "domain": "energy-systems",
+      "title": "Write a decision memo on a fusion claim",
+      "learn": "Evidence can be measured, simulated or assumed. A plant proposal earns confidence only where its evidence matches the claimed operating conditions.",
+      "check": "Review a fictional proposal with Q = 10, projected 90% availability and no published site balance. Specify what would change your recommendation.",
+      "passCriterion": "Classify the three claims by evidence, request net export, fuel, maintenance and life-cycle data, vary one assumption and state a measurable decision threshold. Leave unsupported conclusions open.",
+      "sources": [
+        "pilot",
+        "lca"
+      ],
+      "requires": [
+        {
+          "id": "life-cycle",
+          "why": "A sustainability claim needs multiple impact measures."
+        },
+        {
+          "id": "plant-gain",
+          "why": "The missing site balance is independent of plasma gain."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "fusion",
+      "title": "Sustainable fusion power",
+      "question": "What would it take to build clean, sustainable fusion power?",
+      "aliases": [
+        "clean and sustainable fusion",
+        "fusion energy",
+        "fusion power",
+        "nuclear fusion",
+        "fusion",
+        "fusion reactor"
+      ],
+      "scope": "Evaluate a civilian electricity proposal at system level. This is a feasibility study. It does not establish a viable design or provide construction instructions.",
+      "levels": [
+        {
+          "outcome": "Describe the conversion from fuel to electricity.",
+          "targets": [
+            "fusion-reaction"
+          ]
+        },
+        {
+          "outcome": "Explain the difference between a plasma result and net power.",
+          "targets": [
+            "plant-gain"
+          ]
+        },
+        {
+          "outcome": "Compute delivery and identify operating constraints.",
+          "targets": [
+            "availability",
+            "fuel-cycle"
+          ]
+        },
+        {
+          "outcome": "Compare environmental burdens on a consistent basis.",
+          "targets": [
+            "life-cycle"
+          ]
+        },
+        {
+          "outcome": "Defend a conditional go or no-go decision with missing evidence.",
+          "targets": [
+            "fusion-review"
+          ]
+        }
+      ]
+    }
+  ]
+}

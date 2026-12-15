@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "id": "investing",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "personal-finance",
+      "label": "Personal finance",
+      "parent": "society"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio decisions",
+      "parent": "personal-finance"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sec",
+      "citation": "US SEC, Investor.gov, Asset Allocation and Diversification",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+    },
+    {
+      "id": "fees",
+      "citation": "US SEC, Investor.gov, How Fees and Expenses Affect Your Investment Portfolio",
+      "url": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/updated-investor-bulletin-how-fees-expenses-affect"
+    },
+    {
+      "id": "reserve",
+      "citation": "US CFPB, An essential guide to building an emergency fund",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+    }
+  ],
+  "skills": [
+    {
+      "id": "cash",
+      "domain": "personal-finance",
+      "title": "Separate near-term cash needs from long-term capital",
+      "learn": "List dates, essential payments, expensive debt, income uncertainty and a reserve for shocks. Funds needed soon may have little capacity to absorb a loss.",
+      "check": "A fictional household has 20,000 available, a separate 3,000 bill next month and a chosen 5,000 reserve within that 20,000. What is the most initially unassigned?",
+      "passCriterion": "Give 12,000 before any additional obligations. Identify one missing fact that could reduce it. The reserve is an example, not a rule.",
+      "sources": [
+        "reserve"
+      ],
+      "requires": [],
+      "relatedTopics": [
+        "ECON-BUDGET-008-001"
+      ],
+      "quiz": {
+        "question": "A fictional household has 15,000 total, a separate 4,000 obligation and a 3,000 reserve, both funded from the total. Which conclusions follow?",
+        "options": [
+          {
+            "text": "11,000 is unassigned.",
+            "correct": false,
+            "feedback": "That calculation overlooks the reserve."
+          },
+          {
+            "text": "At most 8,000 is initially unassigned.",
+            "correct": true,
+            "feedback": "Subtract both commitments."
+          },
+          {
+            "text": "Every household needs exactly a 3,000 reserve.",
+            "correct": false,
+            "feedback": "The amount depends on circumstances."
+          },
+          {
+            "text": "An additional debt payment could reduce that amount.",
+            "correct": true,
+            "feedback": "The example may omit other commitments."
+          }
+        ]
+      }
+    },
+    {
+      "id": "horizon",
+      "domain": "personal-finance",
+      "title": "Distinguish ability to take risk from willingness",
+      "learn": "A fixed withdrawal date reduces flexibility even for someone comfortable with volatility. Recovery dates are uncertain. A decline of 25% needs a gain of one third to recover.",
+      "check": "Compare two people with the same risk appetite but a fixed payment in one year versus flexible spending in 20 years.",
+      "passCriterion": "Identify which faces greater forced-sale risk. Give one condition that could reverse a simple age-based recommendation.",
+      "sources": [
+        "sec",
+        "reserve"
+      ],
+      "requires": [
+        {
+          "id": "cash",
+          "why": "The spending schedule determines the risk budget."
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "domain": "personal-finance",
+      "title": "Calculate purchasing power after fees",
+      "learn": "In a simplified annual model, multiply by (1 + gross return) × (1 − annual fee), then divide by (1 + inflation). Tax rules and timing depend on the situation.",
+      "check": "Start with 1,000. Assume a 5% gain, a 1% fee on the ending balance and 3% inflation. Ignore taxes. Estimate the real balance.",
+      "passCriterion": "Compute 1,039.50 nominal and about 1,009.22 in starting money. Explain why 5% is an assumption.",
+      "sources": [
+        "fees",
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "compound",
+          "why": "Returns and fees act on different bases."
+        }
+      ],
+      "quiz": {
+        "question": "A hypothetical investment starts at 100, grows 10%, then pays a 1% fee on the ending balance. Prices rise 10%. Ignore tax. Which are true?",
+        "options": [
+          {
+            "text": "The final nominal amount is 108.90.",
+            "correct": true,
+            "feedback": "110 times 0.99 gives 108.90."
+          },
+          {
+            "text": "The fee costs exactly 1.",
+            "correct": false,
+            "feedback": "It applies to 110 and costs 1.10."
+          },
+          {
+            "text": "Purchasing power falls to 99 in starting units.",
+            "correct": true,
+            "feedback": "108.90 divided by 1.10 gives 99."
+          },
+          {
+            "text": "Purchasing power is unchanged because inflation equals gross return.",
+            "correct": false,
+            "feedback": "The fee changes the result."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mix",
+      "domain": "portfolio",
+      "title": "Test diversification with a loss scenario",
+      "learn": "Portfolio return over a period without cash flows is a weighted average. Several funds holding the same assets may still concentrate exposure. Diversification cannot remove market-wide losses.",
+      "check": "For a hypothetical 60/40 mix, component returns are −30% and +5%. Find the total return. Then replace +5% with −10%.",
+      "passCriterion": "Get −16% and −22%. Explain the importance of joint behavior and check one possible holding overlap. The mix is illustrative.",
+      "sources": [
+        "sec"
+      ],
+      "requires": [
+        {
+          "id": "ratio",
+          "why": "Portfolio weights are fractions of a total."
+        },
+        {
+          "id": "horizon",
+          "why": "Judge the loss against a time-bound obligation."
+        }
+      ],
+      "relatedTopics": [
+        "ECON-BUDGET-008-004"
+      ]
+    },
+    {
+      "id": "sequence-risk",
+      "domain": "portfolio",
+      "title": "Model the order of returns with withdrawals",
+      "learn": "Without flows the product of return factors is unchanged by reordering. With withdrawals a loss early on can leave less principal for recovery.",
+      "check": "Start with 100 and withdraw 10 at the end of each year. Compare +20% then −20% with the reverse. Repeat without withdrawals.",
+      "passCriterion": "Finish at 78 versus 74. Without withdrawals both end at 96. Explain the effect of selling after a decline.",
+      "sources": [
+        "practice-note"
+      ],
+      "requires": [
+        {
+          "id": "compound",
+          "why": "Growth factors compound on remaining assets."
+        },
+        {
+          "id": "ledger",
+          "why": "The withdrawal is a separate cash flow."
+        }
+      ],
+      "relatedTopics": [
+        "ECO-SAVINGS-SURVIVABILITY-001"
+      ]
+    },
+    {
+      "id": "rebalance",
+      "domain": "portfolio",
+      "title": "Specify and test a rebalancing rule",
+      "learn": "An allocation policy needs a review trigger, an action and allowances for taxes, costs and account limits. Contributions may restore weights without selling.",
+      "check": "A fictional 50/50 policy drifts to 6,000 and 4,000. Compare rebalancing with no new cash and with a 2,000 contribution.",
+      "passCriterion": "Ignoring costs, shift 1,000 from the first to the second, or put the contribution entirely in the second. Name a real-world cost or constraint.",
+      "sources": [
+        "sec",
+        "fees"
+      ],
+      "requires": [
+        {
+          "id": "mix",
+          "why": "Allocation drift is a change in portfolio weights."
+        },
+        {
+          "id": "real",
+          "why": "Costs can affect which action is sensible."
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "domain": "personal-finance",
+      "title": "Write and challenge a finite-capital policy",
+      "learn": "Make assumptions explicit before making a decision. A policy can include cash needs, a spending range, diversified exposures, review triggers and contingency actions.",
+      "check": "Write a one-page policy for a fictional household. Revisit it after an income interruption and a drawdown just before a withdrawal.",
+      "passCriterion": "State time horizon, reserve, debt and tax unknowns, loss capacity, costs and review rule. Show a numerical stress case and a fallback if the plan fails without promising a return.",
+      "sources": [
+        "sec",
+        "reserve",
+        "fees"
+      ],
+      "requires": [
+        {
+          "id": "sequence-risk",
+          "why": "Timing can invalidate an average-return plan."
+        },
+        {
+          "id": "rebalance",
+          "why": "A written rule must be executable under constraints."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "investing",
+      "title": "Long-term investing",
+      "question": "How can I invest for the long term with finite assets?",
+      "aliases": [
+        "long term invest",
+        "finite assets",
+        "long term investing",
+        "long term investment",
+        "investing",
+        "invest",
+        "retirement portfolio",
+        "investment plan",
+        "portfolio allocation",
+        "long-term invest given finite assets"
+      ],
+      "scope": "Use fictional amounts to write and test a policy. Educational examples use US references. Personal advice and local tax or product choices need individual context.",
+      "levels": [
+        {
+          "outcome": "Identify money genuinely available for a long horizon.",
+          "targets": [
+            "cash"
+          ]
+        },
+        {
+          "outcome": "Explain risk capacity and purchasing power.",
+          "targets": [
+            "horizon",
+            "real"
+          ]
+        },
+        {
+          "outcome": "Calculate losses in a diversified example.",
+          "targets": [
+            "mix"
+          ]
+        },
+        {
+          "outcome": "Stress-test cash flows and rebalancing.",
+          "targets": [
+            "sequence-risk",
+            "rebalance"
+          ]
+        },
+        {
+          "outcome": "Write a policy that survives a change of circumstances.",
+          "targets": [
+            "policy"
+          ]
+        }
+      ]
+    }
+  ]
+}

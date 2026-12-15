@@ -1,0 +1,13 @@
+{
+  "name": "hko",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn a question into a prerequisite-aware learning checklist",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node hko.js validate",
+    "build": "node hko.js build"
+  }
+}

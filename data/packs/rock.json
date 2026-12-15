@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "id": "rock",
+  "status": "seed",
+  "domains": [
+    {
+      "id": "music",
+      "label": "Music",
+      "parent": "arts"
+    },
+    {
+      "id": "songwriting",
+      "label": "Songwriting",
+      "parent": "music"
+    },
+    {
+      "id": "production",
+      "label": "Recording and production",
+      "parent": "music"
+    }
+  ],
+  "sources": [
+    {
+      "id": "omt",
+      "citation": "Open Music Theory, Second edition, rhythm and meter, popular music form and harmony",
+      "url": "https://viva.pressbooks.pub/openmusictheory/"
+    },
+    {
+      "id": "rock-study",
+      "citation": "David Temperley (2018), The Musical Language of Rock, Oxford University Press",
+      "url": "https://doi.org/10.1093/oso/9780190653774.001.0001"
+    },
+    {
+      "id": "record",
+      "citation": "HKO original listening and songwriting exercises. Judge choices against an explicit artistic intention and listener observations."
+    }
+  ],
+  "skills": [
+    {
+      "id": "listen",
+      "domain": "music",
+      "title": "Describe what makes a passage feel heavy",
+      "learn": "A riff is a recurring figure. Weight can arise from attack, register, rhythmic placement, space, timbre or ensemble coordination. “Good” also depends on audience and intent.",
+      "check": "Choose two tracks you know. For one passage in each, write a timestamp, one audible feature and your reaction.",
+      "passCriterion": "Separate observation such as “bass and guitar stop together” from preference such as “the silence makes the return exciting.” Give a counterexample to one rule of taste.",
+      "sources": [
+        "rock-study",
+        "record"
+      ],
+      "requires": [],
+      "quiz": {
+        "question": "Which notes describe audible features that another listener can check directly?",
+        "options": [
+          {
+            "text": "This is the most powerful riff ever written.",
+            "correct": false,
+            "feedback": "That is an aesthetic ranking."
+          },
+          {
+            "text": "The bass and guitar stop on the same beat.",
+            "correct": true,
+            "feedback": "A listener can check the timing."
+          },
+          {
+            "text": "The chorus is objectively better because it is louder.",
+            "correct": false,
+            "feedback": "Preference is separate from measured level."
+          },
+          {
+            "text": "The opening pattern returns after a one-beat rest.",
+            "correct": true,
+            "feedback": "Both the gap and recurrence can be checked."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pulse",
+      "domain": "music",
+      "title": "Lock a pattern to a pulse",
+      "learn": "Count 1 and 2 and 3 and 4 and. Keep a steady foot pulse on the numbers. Attacks between beats and deliberate gaps can define a groove.",
+      "check": "At a comfortable tempo, clap on 1, the and after 2, and 4. Repeat for four bars without stopping the foot.",
+      "passCriterion": "Four stable groups of four beats, with three intended claps in each. Record and replay to check the offbeat.",
+      "sources": [
+        "omt"
+      ],
+      "requires": [
+        {
+          "id": "sequence",
+          "why": "Repeating a small unit makes drift audible."
+        }
+      ],
+      "relatedTopics": [
+        "MUSIC-RHYTHM-COUNTS-101",
+        "MUSIC-RHYTHM-COUNTS-103"
+      ]
+    },
+    {
+      "id": "riff",
+      "domain": "songwriting",
+      "title": "Build a recognizable two-bar riff",
+      "learn": "Give a short rhythmic idea a pitch contour. Repetition establishes identity. Change one ending to create an answer. Humming and tapping work as well as guitar.",
+      "check": "Invent and record a two-bar figure in two versions. Keep the rhythm fixed and alter the final pitch in the second.",
+      "passCriterion": "Sing or tap the shared pattern back after a break. Point to the single change and describe the different landing.",
+      "sources": [
+        "omt",
+        "record"
+      ],
+      "requires": [
+        {
+          "id": "pulse",
+          "why": "A stable pulse lets you tell a rhythmic idea from a timing error."
+        },
+        {
+          "id": "listen",
+          "why": "Choose the effect you want the figure to produce."
+        }
+      ],
+      "relatedTopics": [
+        "MUSIC-SCALES-007"
+      ],
+      "quiz": {
+        "question": "You want to test the effect of only the final pitch of a two-bar riff. Which actions help?",
+        "options": [
+          {
+            "text": "Keep the rhythm and tempo identical.",
+            "correct": true,
+            "feedback": "This holds the timing constant."
+          },
+          {
+            "text": "Speed up the second recording for excitement.",
+            "correct": false,
+            "feedback": "Tempo would be an additional variable."
+          },
+          {
+            "text": "Compare two versions at similar perceived loudness.",
+            "correct": true,
+            "feedback": "This limits a loudness preference."
+          },
+          {
+            "text": "Change the drum pattern as well.",
+            "correct": false,
+            "feedback": "A drum change would compete with the intended difference."
+          }
+        ]
+      }
+    },
+    {
+      "id": "arrange",
+      "domain": "songwriting",
+      "title": "Create contrast without losing the hook",
+      "learn": "A hook is the part a listener remembers. Change density, vocal range, articulation or duration to give a chorus a different role while keeping a link to the riff.",
+      "check": "Sketch an eight-bar verse and an eight-bar chorus. Keep one recognizable motif. Mark a vocal entrance, a rest and the return.",
+      "passCriterion": "Play or sing the transition. A listener should be able to mark the change and identify what returned. If not, note what obscured it.",
+      "sources": [
+        "omt",
+        "record"
+      ],
+      "requires": [
+        {
+          "id": "riff",
+          "why": "The figure gives the two sections something to share."
+        }
+      ]
+    },
+    {
+      "id": "ab",
+      "domain": "production",
+      "title": "Test whether the arrangement carries the impact",
+      "learn": "A louder playback can bias a preference. Compare rough takes at similar perceived loudness and a comfortable listening level. Change one arrangement choice at a time.",
+      "check": "Record two transitions differing only in a one-beat stop before the chorus. Vary play order and ask a listener where the impact changes.",
+      "passCriterion": "Log the order, a specific listener comment and one confound. Avoid generalizing one listener’s preference to a genre.",
+      "sources": [
+        "record"
+      ],
+      "requires": [
+        {
+          "id": "compare",
+          "why": "Hold performance and level as constant as possible."
+        },
+        {
+          "id": "arrange",
+          "why": "The transition supplies the test case."
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "domain": "songwriting",
+      "title": "Revise a demo against an artistic intention",
+      "learn": "A song can succeed through restraint, force, tension or surprise. Choose your criterion before collecting feedback.",
+      "check": "Record an original short demo with two contrasting sections. Collect feedback on recall and impact, revise one passage and keep both takes.",
+      "passCriterion": "Submit the two takes, a timestamped change and an explanation of what improved or was lost. Defend one choice you kept despite feedback.",
+      "sources": [
+        "record"
+      ],
+      "requires": [
+        {
+          "id": "ab",
+          "why": "Comparing versions connects the revision to its intended effect."
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "rock",
+      "title": "Writing a hard rock song",
+      "question": "What makes a good hard rock song?",
+      "aliases": [
+        "hard rock",
+        "hard rock song",
+        "rock songwriting",
+        "rock song",
+        "guitar riff",
+        "songwriting",
+        "hard rock music"
+      ],
+      "scope": "Develop an original riff and test its effect in a short demo. Artistic judgments are tied to the intended listener and sound. Voice and body percussion are enough.",
+      "levels": [
+        {
+          "outcome": "Describe a musical choice and its perceived effect.",
+          "targets": [
+            "listen"
+          ]
+        },
+        {
+          "outcome": "Construct a repeatable groove and riff.",
+          "targets": [
+            "riff"
+          ]
+        },
+        {
+          "outcome": "Arrange a verse and chorus with a shared idea.",
+          "targets": [
+            "arrange"
+          ]
+        },
+        {
+          "outcome": "Compare two versions at similar loudness.",
+          "targets": [
+            "ab"
+          ]
+        },
+        {
+          "outcome": "Revise and defend an original demo.",
+          "targets": [
+            "demo"
+          ]
+        }
+      ]
+    }
+  ]
+}
