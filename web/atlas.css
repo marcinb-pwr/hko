@@ -28,8 +28,9 @@ form:focus-within{box-shadow:0 0 0 3px var(--mint)}
 .submit{background:#176552;color:white;font-size:22px;border-radius:8px;width:46px;height:46px}.submit:hover{background:#0d4438;color:white}
 .suggestions{flex-wrap:wrap;gap:12px;font-size:13px;color:var(--quiet);margin-top:14px}
 .suggestions button,#close,#reset{border-bottom:1px solid #638686;padding:1px 0}
-.browse{display:inline-block;margin:23px 0 0;color:var(--mint);font-size:15px;font-weight:600}
-.browse:hover{text-decoration:underline}
+.browse,.practice{display:inline-block;margin:23px 0 0;color:var(--mint);font-size:15px;font-weight:600}
+.intro .practice{display:block;width:fit-content;margin-top:8px;color:#ffc96b}
+.browse:hover,.practice:hover{text-decoration:underline}
 .filters{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:20px 0 25px;color:var(--quiet);font-size:15px}
 .filters select,.filters input[type=search]{max-width:100%;padding:10px 12px;border:1px solid #4f7375;border-radius:8px;background:#122a32;color:var(--cream);font:inherit}
 .filters label{display:flex;gap:9px;align-items:center;cursor:pointer}

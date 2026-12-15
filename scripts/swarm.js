@@ -13,7 +13,7 @@ const {check,blind}=require('./proposal');
 
 function candidate(r) {
   const {id,term,domain,path,title,context,definition,url}=r;
-  return {id,term,domain,path,title,context,definition,url};
+  return {id,term,domain,path,title,context,definition,url,...(r.correction?{correction:r.correction}:{})};
 }
 
 // A matching path can have a narrower scope than the term used to find it.

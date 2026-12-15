@@ -207,3 +207,32 @@ test('the two interactive models isolate relative pull and independent budget co
   assert.equal(experiments.budget(4500,5).cases[1].within,true);
   assert.throws(()=>experiments.budget(-1,5));
 });
+
+test('new worked activities keep earlier comparison credit separate by method and source',()=>{
+  const id='physics-m54271-00e13ed7af55', p={...learner.empty(),study:{[id]:3}};
+  assert.equal(concepts.preferred(id),'calculate');
+  assert.equal(routes.progress(db,p,id,'distinguish').done,3);
+  assert.equal(routes.progress(db,p,id).done,2);
+  assert.ok(concepts.study(id,p).next.worked);
+  assert.equal(routes.plan(db,id,p).recommendation.stage,3);
+  routes.complete(db,p,id,3,'calculate');
+  assert.deepEqual(p.applications[id],['distinguish','calculate']);
+  const other=teaching.practice.get(id).entries.find(k=>k!==id);
+  assert.ok(other);
+  assert.equal(routes.progress(db,p,other).done,0);
+  assert.equal(routes.plan(db,id,p).remaining,0);
+});
+
+test('worked practice reaches every field and all problem and transfer prompts are distinct',()=>{
+  const fields=new Set(), prompts=new Set();
+  for(const record of teaching.data.practice) {
+    for(const id of record.entries) fields.add(concepts.byId.get(id).path[0]);
+    for(const activity of [record,...(record.variants || [])]) {
+      for(const task of [activity.task,activity.transfer.task]) {
+        assert.ok(!prompts.has(task.trim()),'Repeated prompt for '+record.entries[0]);
+        prompts.add(task.trim());
+      }
+    }
+  }
+  assert.deepEqual(fields,new Set([...db.domains.values()].filter(d=>!d.parent).map(d=>d.label)));
+});

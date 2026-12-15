@@ -4,7 +4,7 @@
 
 **Start with a question. Find the next thing you can learn, skip what you already know and check your understanding.**
 
-[Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Browse plans](https://marcinb-pwr.github.io/hko/#plans=all) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
+[Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Browse plans](https://marcinb-pwr.github.io/hko/#plans=all) · [Try a worked problem](https://marcinb-pwr.github.io/hko/#practice=all) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
 
 [Use HKO with Codex, Factory, Claude Code or GitHub Copilot](docs/SWARM.md) · [Suggest a learning goal](https://github.com/marcinb-pwr/hko/issues/new?template=learn.yml) · [Report a learning problem](https://github.com/marcinb-pwr/hko/issues/new?template=correction.yml)
 
@@ -21,7 +21,17 @@ A harbor gauge reads 4.8 m at high water and 1.3 m at low water. Could someone c
 
 The same principle applies within a longer path. In the [fictional household exercise](https://marcinb-pwr.github.io/hko/HKO.html#ask=investing&skill=policy), open **Test the household’s limits**. Change the reserve and the size of a hypothetical loss. Which constraint rules out each option? Opening this later task leaves earlier skills uncredited.
 
-[Explore by activity](https://marcinb-pwr.github.io/hko/#plans=all&method=calculate) · [See the nine methods and coverage](docs/COVERAGE.md#teaching-methods) · [Author a new task](docs/FRAMEWORK.md#teaching-methods)
+[Explore by activity](https://marcinb-pwr.github.io/hko/#practice=all&method=calculate) · [See the nine methods and coverage](docs/COVERAGE.md#teaching-methods) · [Author a new task](docs/FRAMEWORK.md#teaching-methods)
+
+### Try a problem, then change one condition
+
+[Find a worked problem](https://marcinb-pwr.github.io/hko/#practice=all) by field, activity or prerequisite. Each card shows the question and the source of the definition. Choose a plan and use **Apply** to check your answer, then try the second case.
+
+| Try this | What changes in the second case |
+|---|---|
+| [How much work does a stagehand do pushing a cart?](https://marcinb-pwr.github.io/hko/HKO.html#plan=physics-m54271-00e13ed7af55&method=calculate) | The force points upward while a tray moves horizontally. |
+| [Why do “sip” and “ship” sound different?](https://marcinb-pwr.github.io/hko/HKO.html#plan=psychology-2e-m82206-42e0313d8f0b&method=distinguish) | Compare “night” with “knight” and “light”. |
+| [Which branch should receive a café’s spare servings?](https://marcinb-pwr.github.io/hko/HKO.html#plan=introduction-business-m67754-7db39b39e8ef&method=decide) | Some orders will be canceled before delivery. |
 
 ## Build your own plan
 
@@ -35,7 +45,7 @@ Try the [violin plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-04544
 
 Why does a computer label “book” differently in “book a room” and “a good book”? Open the [part-of-speech tagger plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-06590092-n). It brings together what a tagging program does and how to identify a word’s grammatical role. Choose **Distinguish** to compare the definitions, or pass the optional check to try a fresh sentence with “paint.”
 
-[Browse 3,911 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 3,481 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Search by title or direct prerequisite. Try [plans that use gravity](https://marcinb-pwr.github.io/hko/#plans=all&q=gravity), filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
+[Browse 4,077 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 3,635 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Search by title or direct prerequisite. Try [plans that use gravity](https://marcinb-pwr.github.io/hko/#plans=all&q=gravity), filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
 
 | Try this question | Ideas you’ll combine |
 |---|---|
@@ -77,21 +87,23 @@ The nine example paths cover quantum key distribution, fusion energy, Fermat’s
 | Layer | Contents |
 |---|---|
 | [Term directory](data/concepts.jsonl) | 16,620 normalized terms across 34 reference sources. 1,473 terms occur in more than one source. |
-| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 44,314 directed links, including 6,916 across top-level fields. |
+| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 44,373 directed links, including 6,978 across top-level fields. |
 | [Field hierarchy](data/packs/fields.json) | 133 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
 | [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
 | [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
 | [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
-| [Personalized plans](data/teaching.json) | [5,788 explicit prerequisite links](data/dependencies.json) with explanations, including 424 across top-level fields. 31 select-all checks and 78 worked applications with follow-up cases across 97 source meanings. Eight skills can support recall in selected plans. |
+| [Personalized plans](data/teaching.json) | [6,074 explicit prerequisite links](data/dependencies.json) with explanations, including 492 across top-level fields. 58 select-all checks covering 84 source meanings. [587 worked applications with follow-up cases across 709 source meanings](docs/COVERAGE.md#worked-practice-by-field). Eight skills can support recall in selected plans. |
 | [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills with worked examples and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
+
+**Which ideas have worked problems?** We started with concepts that other lessons depend on. All 431 mapped meanings that have prerequisites of their own and support at least three other meanings directly now have worked problems. Excluding foundations, 4,053 of 4,595 direct prerequisite links lead to a meaning with worked practice. [See the remaining gaps by field](docs/COVERAGE.md#worked-practice-by-field).
 
 Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. An explicit concept prerequisite adds a study step or a refresher. Assessed paths follow their own skill requirements. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
-**Depth coverage** includes 5,091 explicitly mapped definitions across 4,378 distinct labels. Of these, 155 are starting points with a concrete task and 4,936 have direct prerequisites. Another 5,517 have estimated depth and 8,640 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+**Depth coverage** includes 5,271 explicitly mapped definitions across 4,545 distinct labels. Of these, 156 are starting points with a concrete task and 5,115 have direct prerequisites. Another 5,396 have estimated depth and 8,581 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
 
 **What counts as progress?** A check can cover a recognition task when the author has specified that a choice is enough. A diagnostic check leaves the independent task open. Completing an application carries over the earlier stages for that meaning. A different application method has its own completion record. The optional scratchpad stays on the page until reload or exit. Use **My answer or notes** on a skill to keep an answer in your profile.
 
-The source links support the definitions. HKO proposes the teaching order and practice tasks. Some related meanings share a prompt, and most applications use self-assessment. The sequences have not been independently reviewed or tested with learners.
+[Corrections and clarifications](docs/SOURCES.md#corrections-and-clarifications) link back to the original wording and the evidence for each change. The source links support the definitions. HKO proposes the teaching order and practice tasks. Some related meanings share a prompt, and most applications use self-assessment. The sequences have not been independently reviewed or tested with learners.
 
 [Sources and reuse terms](docs/SOURCES.md) include author credits, editions, import instructions and licenses. Selected OpenStax material and Open English Wordnet are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The EIA selection uses US public domain material. A term appearing in several sources can have different meanings. Check the original context.
 
@@ -120,7 +132,7 @@ node scripts/swarm.js blind examples/average-speed.json
 node scripts/swarm.js check examples/average-speed.json
 ```
 
-[Setup and worked example](docs/SWARM.md) · [Five skills](.agents/skills/) · [Five specialists](.github/agents/) · [Contribution checklist](.github/pull_request_template.md)
+[How to improve a batch of records](docs/SWARM.md#improving-a-batch-of-records) · [Setup and worked example](docs/SWARM.md) · [Five skills](.agents/skills/) · [Five specialists](.github/agents/) · [Contribution checklist](.github/pull_request_template.md)
 
 ## The two graphs
 

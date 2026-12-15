@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
   const $=s=>document.querySelector(s);
-  const {fields,domains,stats,questions,methods,plans}=JSON.parse($('#index').textContent);
+  const {fields,domains,stats,questions,methods,plans,practice}=JSON.parse($('#index').textContent);
   const entries=new Map(), incoming=new Map(), families=new Map(fields.map(f=>[f.id,f]));
   const map=$('#map'), section=$('#explore'), results=$('#results');
   const fmt=n=>n.toLocaleString('en-US');
@@ -132,8 +132,9 @@
     if(n.key.includes(query)) return 2;
     return n.requires.some(id=>entries.get(id).key.includes(query))?3:-1;
   }
-  function browse(key) {
-    const all=[...entries.values()].filter(n=>Object.hasOwn(plans,n.id));
+  function browse(key,type) {
+    const worked=type==='practice', directory=worked?practice:plans;
+    const all=[...entries.values()].filter(n=>Object.hasOwn(directory,n.id));
     const selectedField=families.has(key)?key:'all';
     const options=element('div','','filters');
     const select=element('select');
@@ -154,7 +155,7 @@
     method.setAttribute('aria-label','Filter by worked activity');
     method.add(new Option('All activities',''));
     for(const [id,title] of Object.entries(methods)){
-      const count=all.filter(n=>plans[n.id].methods?.includes(id)).length;
+      const count=all.filter(n=>directory[n.id].methods?.includes(id)).length;
       if(count) method.add(new Option(title+' · '+fmt(count),id));
     }
     method.value=Object.hasOwn(methods,params.get('method'))?params.get('method'):'';
@@ -163,11 +164,12 @@
     box.checked=params.get('check')==='1';
     label.append(box,'With a quick check');
     options.append(filter,select,method,label);
-    $('#heading').textContent='Study plans';
-    const text='Search titles or direct prerequisites. Choose an activity to see worked problems with a second case to try. All plans here include prior practice beyond optional refreshers.';
+    $('#heading').textContent=worked?'Worked problems':'Study plans';
+    const text=worked?'Choose a meaning to open its plan. The Apply step has a worked answer and a new case to try. Some sources share a problem.':
+      'Search titles or direct prerequisites. Choose an activity to see worked problems with a second case to try. All plans here include prior practice beyond optional refreshers.';
     const catalog=element('div');
     results.append(element('p',text,'sub'),options,catalog);
-    const rank=n=>plans[n.id].check?0:plans[n.id].worked?1:2;
+    const rank=n=>directory[n.id].check?0:directory[n.id].worked?1:2;
     const render=()=>{
       selected=families.has(select.value)?select.value:undefined;
       light(selected);
@@ -175,21 +177,21 @@
       const query=termQuery(filter.value);
       const scores=new Map();
       const items=all.filter(n=>{
-        if((selected && selected!==n.family) || (box.checked && !plans[n.id].check)) return false;
-        if(method.value && !plans[n.id].methods?.includes(method.value)) return false;
+        if((selected && selected!==n.family) || (box.checked && !directory[n.id].check)) return false;
+        if(method.value && !directory[n.id].methods?.includes(method.value)) return false;
         const score=relevance(n,query);
         scores.set(n,score);
         return score>=0;
       });
       items.sort((a,b)=>scores.get(a)-scores.get(b)||rank(a)-rank(b)||a.key.localeCompare(b.key,'en')||a.id.localeCompare(b.id,'en'));
-      $('#results-label').textContent=fmt(items.length)+(items.length===1?' plan':' plans')+' · '+(families.get(selected)?.name || 'All fields');
+      $('#results-label').textContent=fmt(items.length)+(worked?(items.length===1?' meaning':' meanings'):(items.length===1?' plan':' plans'))+' · '+(families.get(selected)?.name || 'All fields');
       if(!items.length) {
         const clear=element('button','Clear all filters','browse');
         clear.onclick=()=>{
           filter.value='';select.value='all';method.value='';box.checked=false;
           update();filter.focus();
         };
-        catalog.append(element('p','No plans match these filters.','sub'),clear);
+        catalog.append(element('p',worked?'No worked problems match these filters.':'No plans match these filters.','sub'),clear);
         if(query) {
           const search=element('a','Search the full atlas →','cta');
           search.href='#search='+encodeURIComponent(filter.value.trim());
@@ -198,19 +200,25 @@
         return;
       }
       pageCards(items,n=>{
-        const link=element('a','','edge'), p=plans[n.id];
-        link.href='HKO.html#plan='+n.id+(method.value?'&method='+method.value:'');
-        link.append(element('span',p.prior+' prior '+(p.prior===1?'activity':'activities')+
-          (p.check?' · Quick check':'')+(p.worked?' · Worked example':'')),
-          element('strong',n.term+' →'),element('small',domains[n.domain].join(' / ')),
-          element('small','Builds on '+n.requires.map(id=>entries.get(id).term).join(' · '),'parents'),
-          element('small',n.why));
-        if(p.methods) link.append(element('small',(method.value?[method.value]:p.methods).map(id=>methods[id]).join(' · '),'parents'));
+        const link=element('a','','edge'), p=directory[n.id];
+        const activity=method.value || (worked?p.methods[0]:'');
+        link.href='HKO.html#plan='+n.id+(activity?'&method='+activity:'');
+        const prior=p.prior?p.prior+' prior '+(p.prior===1?'activity':'activities'):'Start here';
+        link.append(element('span',(worked?methods[activity]+' · ':'')+prior+
+          (p.check?' · Quick check':'')+(!worked && p.worked?' · Worked example':'')),
+          element('strong',n.term+' →'),element('small',domains[n.domain].join(' / ')));
+        if(worked) {
+          link.append(element('small',p.tasks[activity],'parents'),element('small',p.source));
+        } else {
+          link.append(element('small','Builds on '+n.requires.map(id=>entries.get(id).term).join(' · '),'parents'),
+            element('small',n.why));
+          if(p.methods) link.append(element('small',(activity?[activity]:p.methods).map(id=>methods[id]).join(' · '),'parents'));
+        }
         return link;
       },catalog);
     };
     function update(){
-      const hash=new URLSearchParams({plans:select.value});
+      const hash=new URLSearchParams({[type]:select.value});
       if(filter.value.trim()) hash.set('q',filter.value.trim());
       if(method.value) hash.set('method',method.value);
       if(box.checked) hash.set('check','1');
@@ -241,6 +249,8 @@
     if(type==='search') {
       launch('Ask this question in HKO','ask='+encodeURIComponent(key));
       const count=Object.keys(plans).filter(id=>relevance(entries.get(id),query)>=0).length;
+      const worked=Object.keys(practice).filter(id=>relevance(entries.get(id),query)>=0).length;
+      if(worked) launch('Try worked problems','practice=all&q='+encodeURIComponent(key),'');
       if(count) launch('Browse '+fmt(count)+' related '+(count===1?'plan':'plans'),'plans=all&q='+encodeURIComponent(key),'');
     }
     pageCards(match,n=>card(n,fmt(n.links.length)+' linked '+(n.links.length===1?'concept':'concepts')));
@@ -259,7 +269,7 @@
       await load();
       if(serial!==run) return;
       if(type==='node') concept(entries.get(key));
-      else if(type==='plans') browse(key);
+      else if(type==='plans'||type==='practice') browse(key,type);
       else list(type,key);
     } catch {
       if(serial!==run) return;
@@ -285,7 +295,7 @@
   $('#reset').onclick=$('#close').onclick=()=>close();
   function restore(){
     const hash=new URLSearchParams(location.hash.slice(1));
-    for(const type of ['node','field','search','plans'])if(hash.get(type)) return show(type,hash.get(type),false);
+    for(const type of ['node','field','search','plans','practice'])if(hash.get(type)) return show(type,hash.get(type),false);
     if(!location.hash)close(false);
   }
   window.addEventListener('popstate',restore);

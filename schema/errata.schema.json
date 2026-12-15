@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HKO source corrections and clarifications",
+  "type": "object",
+  "propertyNames": {"pattern": "^[a-z][a-z0-9-]{0,62}$"},
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["original", "definition", "note", "evidence"],
+    "properties": {
+      "original": {"type": "string", "minLength": 1},
+      "definition": {"type": "string", "pattern": "\\S"},
+      "note": {"type": "string", "pattern": "\\S"},
+      "evidence": {"type": "string", "format": "uri", "pattern": "^https://[^\\s<>()[\\]\"]+$"}
+    }
+  }
+}

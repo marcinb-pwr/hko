@@ -1,0 +1,158 @@
+{
+  "physics-m54271-00e13ed7af55": {
+    "original": "force multiplied by distance",
+    "definition": "Energy transferred by a force acting through a displacement. For a constant force, multiply its signed component along the displacement by the displacement’s magnitude.",
+    "note": "The short glossary formula assumes the force points along the motion. A perpendicular force does zero work.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58719/index.cnxml#L34"
+  },
+  "physics-m54318-3e0aa7edd444": {
+    "original": "bending of a wave as it passes from one medium to another medium with a different density",
+    "definition": "A change in a wave’s direction as its propagation speed changes. At a flat boundary between uniform media, a wave arriving along the normal continues straight.",
+    "note": "The speed change and incidence angle determine the bending. Density alone is insufficient.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58510/index.cnxml#L30"
+  },
+  "university-physics-volume-2-m58448-da38bb593bb3": {
+    "original": "device that stores electrical charge and electrical energy",
+    "definition": "A device that stores energy in an electric field between conductors. In a charged two-plate capacitor that started neutral, the plates carry equal and opposite charges.",
+    "note": "The separated charges can store energy even when their sum is zero.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58448/index.cnxml#L16-L17"
+  },
+  "university-physics-volume-3-m58599-8d89e481194f": {
+    "original": "solid with a relatively small energy gap between the lowest completely filled band and the next available unfilled band",
+    "definition": "A solid with a relatively small energy gap. In the ideal undoped model at absolute zero, the gap lies between the highest filled band and the next empty band.",
+    "note": "The chapter’s zero-temperature explanation identifies the highest filled band. The glossary says lowest.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58599/index.cnxml#L51"
+  },
+  "university-physics-volume-3-m58600-85ee6acc66fb": {
+    "original": "atom substituted for another in a semiconductor that results in a free electron",
+    "definition": "A dopant atom that can accept an electron from the valence band, leaving a mobile hole in that band.",
+    "note": "The glossary interchanges the carriers. The chapter describes an acceptor in silicon and the hole it leaves behind.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L39"
+  },
+  "university-physics-volume-3-m58600-63fa5cfd8b4d": {
+    "original": "atom substituted for another in a semiconductor that results in a free electron hole",
+    "definition": "A dopant atom that can supply an electron to the conduction band. The ionized donor stays positively charged in the lattice.",
+    "note": "The glossary interchanges the carriers. The chapter traces the extra electron from a donor in silicon.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L31"
+  },
+  "university-physics-volume-3-m58600-39ee45519707": {
+    "original": "unoccupied states in an energy band",
+    "definition": "A vacancy in an otherwise occupied electronic band that behaves as a mobile positive charge.",
+    "note": "The chapter explains how a moving vacancy represents charge transport.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L16-L18"
+  },
+  "university-physics-volume-3-m58600-10cef69a5f86": {
+    "original": "acceptor or donor impurity atom",
+    "definition": "In this doping model, an atom of a different element that occupies a host site in the semiconductor lattice and can donate or accept an electron.",
+    "note": "The glossary names the two roles without explaining what makes the atom an impurity.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L31-L39"
+  },
+  "university-physics-volume-3-m58600-cf944a173fcd": {
+    "original": "new energy band create by semiconductor doping",
+    "definition": "An energy band formed by closely spaced states associated with dopant atoms in a semiconductor.",
+    "note": "The chapter describes how adding more donors can produce a band of impurity states.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L38"
+  },
+  "university-physics-volume-3-m58600-d928bf276fcc": {
+    "original": "free electrons (or holes) contributed by impurity atoms",
+    "definition": "The more numerous type of mobile charge carrier in a region at equilibrium. In n-type material these are electrons. In p-type material they are holes.",
+    "note": "The classification follows carrier concentrations. See the separate donor and acceptor examples in the chapter.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L31-L39"
+  },
+  "university-physics-volume-3-m58600-8ff43927da67": {
+    "original": "free electrons (or holes) produced by thermal excitations across the energy gap",
+    "definition": "The less numerous type of mobile charge carrier in a region at equilibrium. These are holes in n-type material and electrons in p-type material.",
+    "note": "The carrier type depends on the region. The diode example identifies electrons as minority carriers on the p side.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L35-L37"
+  },
+  "university-physics-volume-3-m58600-168276df1b22": {
+    "original": "doped semiconductor that conducts electrons",
+    "definition": "A semiconductor with a higher concentration of conduction electrons than mobile holes at equilibrium.",
+    "note": "Electrons are the majority carriers. Holes can also be present.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L31"
+  },
+  "university-physics-volume-3-m58600-0a8d7c702d7e": {
+    "original": "doped semiconductor that conducts holes",
+    "definition": "A semiconductor with a higher concentration of mobile holes than conduction electrons at equilibrium.",
+    "note": "Holes are the majority carriers. Electrons can also be present.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58600/index.cnxml#L39"
+  },
+  "university-physics-volume-3-m58601-9c476d20babb": {
+    "original": "electrical device that amplifies an electric signal",
+    "definition": "A device that uses energy from a power source to produce a larger output signal controlled by a smaller input signal.",
+    "note": "The microphone example explains what signal amplification accomplishes.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L95"
+  },
+  "university-physics-volume-3-m58601-29fffdae755e": {
+    "original": "current drawn from the base n-type material in a transistor",
+    "definition": "The current through the base terminal of a bipolar junction transistor. In the chapter’s n-p-n example a small base current controls a larger collector current.",
+    "note": "The polarity of the base depends on the transistor type. The chapter illustrates a p-type base.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L85"
+  },
+  "university-physics-volume-3-m58601-7a15ee9bfb9e": {
+    "original": "current drawn from the collector p-type material",
+    "definition": "The current through the collector terminal of a bipolar junction transistor. Its magnitude can be controlled by a much smaller base current in the active region.",
+    "note": "The collector can have either polarity of doping. The chapter illustrates an n-type collector.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L85"
+  },
+  "university-physics-volume-3-m58601-b643571f2c46": {
+    "original": "region near the p-n junction that produces an electric field",
+    "definition": "The region around a p-n junction where mobile carriers are scarce. Exposed ionized donors and acceptors create an electric field.",
+    "note": "The example explains which charges remain after carriers diffuse across the junction.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L22"
+  },
+  "university-physics-volume-3-m58601-09a2a4b60579": {
+    "original": "diode configuration that results in high current",
+    "definition": "A diode bias with the p side at a higher potential than the n side. This lowers the junction barrier and favors current flow.",
+    "note": "The voltage polarity identifies the bias even at low current.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L34"
+  },
+  "university-physics-volume-3-m58601-75a5570b5d34": {
+    "original": "electrical valve based on a p-n-p junction",
+    "definition": "A bipolar junction transistor has three semiconductor regions called emitter, base and collector. The doping pattern can be n-p-n or p-n-p.",
+    "note": "The glossary gives one arrangement. The chapter describes the other.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L85"
+  },
+  "university-physics-volume-3-m58601-2c6d1a02fb55": {
+    "original": "diode configuration that results in low current",
+    "definition": "A diode bias with the n side at a higher potential than the p side. This raises the junction barrier and usually allows only a small current below breakdown.",
+    "note": "Current can rise sharply in reverse breakdown. The polarity still identifies the bias.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L34-L41"
+  },
+  "eia-1c3bcb68188b": {
+    "original": "An increase in the near surface temperature of the Earth. Global warming has occurred in the distant past as the result of natural influences, but the term is today most often used to refer to the warming some scientists predict will occur as a result of increased anthropogenic emissions of greenhouse gases.",
+    "definition": "A long-term increase in Earth’s average surface temperature. Human activities, principally greenhouse gas emissions, have caused the global warming observed since preindustrial times.",
+    "note": "The historical glossary describes a prediction. IPCC AR6 Synthesis Report, Summary for Policymakers A.1, reports observed warming and its causes.",
+    "evidence": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"
+  },
+  "introduction-sociology-3e-m90147-5879092f86c5": {
+    "original": "using a tool makes the measuring more precise.",
+    "definition": "How closely a measured value agrees with an accepted reference value for the same quantity.",
+    "note": "The original description confuses accuracy with precision. Repeated readings may agree with each other and still miss the reference.",
+    "evidence": "https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58274/index.cnxml#L27-L34"
+  },
+  "chemistry-2e-m68690-9019f8058b99": {
+    "original": "estimate of amount by which measurement differs from true value",
+    "definition": "A numerical description of the spread of values that could reasonably be assigned to the quantity being measured, given the available information.",
+    "note": "An uncertainty estimate describes the spread of plausible values. It cannot reveal the exact error of an individual reading.",
+    "evidence": "https://physics.nist.gov/cuu/Uncertainty/glossary.html"
+  },
+  "physics-m54599-9019f8058b99": {
+    "original": "a quantitative measure of how much measured values deviate from a standard or expected value",
+    "definition": "A numerical description of the spread of values that could reasonably be assigned to the quantity being measured, given the available information.",
+    "note": "A discrepancy from a reference is one observed difference. The NIST glossary distinguishes that difference from measurement uncertainty.",
+    "evidence": "https://physics.nist.gov/cuu/Uncertainty/glossary.html"
+  },
+  "university-physics-volume-1-m58274-9019f8058b99": {
+    "original": "a quantitative measure of how much measured values deviate from one another",
+    "definition": "A numerical description of the spread of values that could reasonably be assigned to the quantity being measured, given the available information.",
+    "note": "Repeated readings give one source of information. The NIST glossary also includes contributions from systematic effects and reference standards.",
+    "evidence": "https://physics.nist.gov/cuu/Uncertainty/glossary.html"
+  },
+  "physics-m54287-71a4ad695c49": {
+    "original": "average random kinetic energy of a molecule or an atom",
+    "definition": "Energy associated with random microscopic motion in this particle model. The mean kinetic energy per particle is the total random kinetic energy divided by the number of particles.",
+    "note": "The physics glossary gives a per-particle average. The chemistry chapter distinguishes the energy of a sample from the average energy of its particles.",
+    "evidence": "https://github.com/openstax/osbooks-chemistry-bundle/blob/9928441ef0badc3ff024c6a1fe2842c0048ea858/modules/m68724/index.cnxml#L39"
+  }
+}

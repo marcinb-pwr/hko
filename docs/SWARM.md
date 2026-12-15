@@ -92,6 +92,14 @@ A question can combine several goals. Resolve the parts separately. Add `--also 
 
 `gaps` considers explicitly mapped non-foundations without a worked exercise. It counts direct mandatory dependents in the full graph, then breaks ties by cross-family use and source ID. The field filter limits candidate targets and includes subfields. This estimates reuse. Learner requests and teaching value still matter.
 
+### Improving a batch of records
+
+1. Save a starting count from the [worked practice report](COVERAGE.md#worked-practice-by-field). Rank missing exercises by direct use with `node scripts/swarm.js gaps --limit 50`. Pick disjoint source IDs and include less represented fields. A heavily linked topic is valuable only if the prerequisite is justified.
+2. Check the sense against its source. Verify the field, the direct prerequisites and the learner task. Rebuild the graph and rank the gaps again if those relationships change. A new mapping can make a previously rare prerequisite important.
+3. For each exercise, keep the full answer key apart from the question packet. Have a separate solver attempt both cases and all quiz choices. Resolve missing assumptions and alternative valid answers before combining proposals. Agent agreement is only one check. Human subject review and learner testing are still valuable.
+4. Share a problem only after comparing every source definition and its scope. Inspect the prerequisite chains for duplicate work. Store progress and quiz evidence separately for each source ID.
+5. Run the [review checks](#review-and-contribution) and inspect the [practice directory](https://marcinb-pwr.github.io/hko/#practice=all). Report counts of distinct problems, meanings covered and prerequisite uses separately. A definition used by ten other meanings contributes one covered meaning and ten uses.
+
 ### Worked example
 
 ```sh

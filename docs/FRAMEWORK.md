@@ -53,6 +53,12 @@ A [directory entry](../data/concepts.jsonl) groups definition IDs by normalized 
 | `depth`, `basis` | Number of dependency steps and how the number was obtained. An absent mapping can leave depth unknown. |
 | `links` | Directed pairs of relationship and destination ID. The builder retains one relationship per target, with explicit prerequisites first. Reverse lookups are derived. |
 
+### Correcting a source meaning
+
+Keep the imported record and its ID intact. If a glossary and an explanation disagree, check the exact edition, identify the affected sense and follow the reasoning in the full chapter. For example, the semiconductor glossary swaps the carriers associated with [donors and acceptors](SOURCES.md#corrections-and-clarifications). The chapter traces an electron moving in opposite directions in the two cases.
+
+Add a [correction](../data/errata.json) keyed by source ID. Copy the exact imported wording into `original`, give a scoped replacement in `definition`, explain the change in `note` and supply a precise HTTPS link in `evidence`. The [loader](../lib/errata.js) verifies the original wording before applying the replacement. Check the related prerequisites, examples, comparison tasks and quiz feedback against the corrected meaning. Rebuild the graph and offline app with `npm run refresh`.
+
 ### Computing depth
 
 The value belongs to the source meaning and remains the same for every learner. An explicitly declared starting point has `depth = 0` and `basis = foundation`. Otherwise take one plus the largest depth among its dependencies. Use `mapped` for explicit chains. Use `estimate` if a suggestion leads back to a known starting point. Use `minimum` if a proposed chain reaches a meaning with unknown prerequisites. That number counts visible steps, provisionally treating an unknown end as zero. It is a lower bound **conditional on the proposed edges being correct**. An unmapped node with no proposed prerequisites has `depth = null` and `basis = unknown`. No depth measures intelligence, grade, learning time or personal mastery.
@@ -177,7 +183,7 @@ The five exits on an authored goal describe a broader performance. A concept exe
 
 ### Evidence and checks
 
-The [profile schema](../schema/profile.schema.json) remains compatible with version 1. `study` stores the highest self-assessed stage for a meaning. `checkedTerms` stores a passed check’s versioned ID for that meaning. `reviewTerms` records explicit requests to practice. `applications` stores completed method IDs for each source meaning. A legacy stage-three entry with no method record covers only the default application. `lastPlan` remembers the last target, outcome, method and preparation choice. The app rebuilds the checklist from the current graph when resumed. Quiz selections and skipped concepts are never persisted.
+The [profile schema](../schema/profile.schema.json) remains compatible with version 1. `study` stores the highest self-assessed stage for a meaning. `checkedTerms` stores a passed check’s versioned ID for that meaning. `reviewTerms` records explicit requests to practice. `applications` stores completed method IDs for each source meaning. A legacy stage-three entry with no method record covers the historical default for that source. The frozen `legacyApplications` map records exceptions to the original comparison task. Leave the map unchanged when adding a new problem. This keeps old comparison credit separate from a newly offered calculation or other task. `lastPlan` remembers the last target, outcome, method and preparation choice. The app rebuilds the checklist from the current graph when resumed. Quiz selections and skipped concepts are never persisted.
 
 - A check requires every true statement and no distractor. Success covers recall and distinction only for the chosen meaning. A miss shows feedback without changing existing evidence. Changing the tested claim requires a new check ID.
 - A directly passed or checked skill can support recall only where an explicit [teaching record](../data/teaching.json) names the source entry and explains why. Inferred skills do not transfer. Reopening a concept overrides this shortcut. Concept activity never grants credit in an assessed skill path.

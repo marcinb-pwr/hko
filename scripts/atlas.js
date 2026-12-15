@@ -127,8 +127,17 @@ write('assets/depth.svg',depth+'\n');
 const questions=Object.fromEntries(Object.entries(db.reference.graph.bridges).map(([field,b])=>[field,b.question]));
 const sequences=require('../lib/routes').sequences(db);
 const methods=Object.fromEntries(Object.entries(require('../data/methods.json')).map(([id,m])=>[id,m.label]));
-const payload={fields:data,questions,methods,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
+// A worked problem can be useful with no previous activities. Keep the two
+// directories distinct and send only question text to the atlas.
+const {teaching,concepts}=db.reference;
+const practice=Object.fromEntries([...teaching.applications].map(([id,items])=>{
+  const r=concepts.byId.get(id);
+  const source=r.title+(r.section?' · '+r.context:'');
+  return [id,{source,prior:sequences.get(id)?.prior || 0,check:teaching.checks.has(id),worked:true,
+    methods:[...items.keys()],tasks:Object.fromEntries([...items].map(([key,item])=>[key,item.task]))}];
+}));
+const payload={fields:data,questions,methods,practice,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
 function corePath(id){return require('../lib/core').domainPath(db,id);}
 write('index.html',fs.readFileSync(path.join(__dirname,'..','web','atlas.html'),'utf8')
   .replace('@@MAP@@',()=>chart(true)).replace('@@DATA@@',()=>JSON.stringify(payload).replace(/</g,'\\u003c'))
-  .replaceAll('@@PLANS@@',fmt(sequences.size)).replaceAll('@@TERMS@@',fmt(stats.labels)).replaceAll('@@SOURCES@@',fmt(stats.sources)).replaceAll('@@LINKS@@',fmt(counts.links)));
+  .replaceAll('@@WORKED@@',fmt(teaching.applications.size)).replaceAll('@@PLANS@@',fmt(sequences.size)).replaceAll('@@TERMS@@',fmt(stats.labels)).replaceAll('@@SOURCES@@',fmt(stats.sources)).replaceAll('@@LINKS@@',fmt(counts.links)));

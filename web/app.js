@@ -258,7 +258,9 @@
         }).join('')}</div>${concept?definition(base.reference.concepts.byId.get(id)):sources(s)}${button('close',next?'Next → '+next:'See my progress','','primary')}`);
     };
   }
-  const definition=c=>`<p><b>${esc(c.term)}</b> · ${esc(c.definition)}</p>
+  const clarification=c=>c.correction?`<p class="callout"><strong>HKO clarification</strong> · ${esc(c.correction.note)}
+      <a href="${esc(c.correction.evidence)}" target="_blank" rel="noreferrer">See evidence ↗</a></p>`:'';
+  const definition=c=>`<p><b>${esc(c.term)}</b> · ${esc(c.definition)}</p>${clarification(c)}
       <p class="small">${esc(c.credit)} <a href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.title)} ↗</a>
       · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noreferrer">${esc(c.license)}</a>
       ${c.section?button('read','Read the section',c.section,'toplink'):''}</p>`;
@@ -560,7 +562,7 @@
   }
   function readSection(id) {
     const r=base.reference.sections.get(id), s=r.section, b=base.reference.shelves.get(r.book);
-    const definition=c=>`<details><summary>${esc(c.term)}</summary><p>${esc(c.definition)}</p>
+    const definition=c=>`<details><summary>${esc(c.term)}</summary><p>${esc(c.definition)}</p>${clarification(c)}
       ${button('term','Practice this definition →',Concepts.entryId(id,c),'toplink')}</details>`;
     const exercise=q=>`<div class="task stack"><p>${esc(q.question)}</p>
       ${q.options?'<ol type="A">'+q.options.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ol>':''}
@@ -647,7 +649,7 @@
     const earned = Learner.milestones(db,profile);
     const practice=[...new Set([...Object.keys(profile.study || {}),...Object.keys(profile.checkedTerms || {}),...Object.keys(profile.reviewTerms || {})])].map(id=>base.reference?.concepts?.byId.get(id)).filter(Boolean);
     const practices=r=>{
-      const done=Methods.completed(profile,r.id,base.reference.concepts.preferred(r.id));
+      const done=Methods.completed(profile,r.id,base.reference.concepts.legacyMethod(r.id));
       return termRow(r)+(done.length?`<div class="row"><small>Applied</small>${done.map(method=>
         `<button class="toplink" data-action="route" data-id="${esc(r.id)}" data-method="${method}">${esc(Methods.get(method).label)} →</button>`).join('')}</div>`:'');
     };

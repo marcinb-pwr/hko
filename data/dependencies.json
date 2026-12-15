@@ -845,7 +845,7 @@
     "requires": [
       "physics-m54314-4b125ec99a74"
     ],
-    "why": "Trace the direction of a wave entering a medium where its speed differs."
+    "why": "Trace a wave that crosses a boundary at an oblique angle into a region where it travels more slowly. Compare its direction with the boundary normal."
   },
   "physics-m54369-b767a98a02bc": {
     "requires": [
@@ -919,9 +919,10 @@
   },
   "physics-m54318-355e7539578d": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54318-f2cb73a7b411",
+      "physics-m54321-cbf73350941b"
     ],
-    "why": "Follow waves traveling in opposing directions to explain the fixed pattern."
+    "why": "Superpose two equal-amplitude waves of equal wavelength moving in opposite directions at the same speed. Mark the stationary nodes and compare their spacing with the wavelength."
   },
   "university-physics-volume-1-m58373-355e7539578d": {
     "requires": [
@@ -1317,9 +1318,10 @@
   },
   "chemistry-2e-m68687-469dfc0b18c7": {
     "requires": [
-      "chemistry-2e-m68667-1bf521836de9"
+      "chemistry-2e-m68667-1bf521836de9",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
     ],
-    "why": "Locate this particle within an atom and identify its electric charge."
+    "why": "Identify the positively charged particles inside an atom’s nucleus and state how each contributes to its charge."
   },
   "chemistry-2e-m68687-37e1d3b95593": {
     "requires": [
@@ -1335,9 +1337,10 @@
   },
   "chemistry-2e-m68687-88b1deea6a18": {
     "requires": [
-      "chemistry-2e-m68667-1bf521836de9"
+      "chemistry-2e-m68667-1bf521836de9",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
     ],
-    "why": "Locate this particle within an atom and identify its electric charge."
+    "why": "Locate the negatively charged particles outside an atom’s nucleus. Predict how losing one of these particles changes the atom’s net charge."
   },
   "chemistry-2e-m68692-d6806158f753": {
     "requires": [
@@ -1715,9 +1718,10 @@
   },
   "college-algebra-2e-m51246-61890d2331f4": {
     "requires": [
-      "college-algebra-2e-m51239-3b325109deb0"
+      "college-algebra-2e-m51239-3b325109deb0",
+      "college-algebra-2e-m51239-f8989ab8e00f"
     ],
-    "why": "Check the exponents on the variables in each term."
+    "why": "Read the power of the variable in each term. Which expressions have only nonnegative integer exponents?"
   },
   "college-algebra-2e-m51256-0172d5f04122": {
     "requires": [
@@ -4045,17 +4049,16 @@
   },
   "college-algebra-2e-m51246-ffb640c2b4d8": {
     "requires": [
-      "college-algebra-2e-m51246-3db0548b7d9c",
-      "college-algebra-2e-m51239-f8989ab8e00f"
+      "college-algebra-2e-m51246-3db0548b7d9c"
     ],
-    "why": "Recognize the two squared terms and check that one is subtracted from the other."
+    "why": "Check that the two terms in a binomial are squares with a minus sign between them. Recover the pair of factors with opposite signs."
   },
   "college-algebra-2e-m51246-cabaa163c150": {
     "requires": [
       "college-algebra-2e-m51246-619c48a7dd1f",
-      "college-algebra-2e-m51239-f8989ab8e00f"
+      "college-algebra-2e-m51246-3db0548b7d9c"
     ],
-    "why": "Compare the trinomial with the expansion of a squared binomial."
+    "why": "Square a binomial, then compare the middle term of the resulting trinomial with twice the product of the original terms."
   },
   "college-algebra-2e-m51247-6be54fe92522": {
     "requires": [
@@ -7907,9 +7910,9 @@
   },
   "astronomy-2e-m59803-918d6b6a9b95": {
     "requires": [
-      "oewn-11494354-n"
+      "astronomy-2e-m59792-051d2d9d2b3d"
     ],
-    "why": "Explain how gathering light from a faint distant object helps an observer form its image."
+    "why": "Compare what an optical telescope and a radio telescope collect. Identify the common kind of radiation and explain why the instruments differ."
   },
   "oewn-03714745-n": {
     "requires": [
@@ -11580,10 +11583,9 @@
   },
   "american-government-3e-m90483-4fd40c658aa6": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
       "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Trace goods crossing a national border and explain how “protectionism” summarizes or changes the terms of exchange."
+    "why": "Identify which foreign goods or services a policy excludes or taxes heavily and explain how the restriction protects domestic sellers."
   },
   "american-government-3e-m90483-6220c9ec0e95": {
     "requires": [
@@ -12017,9 +12019,10 @@
   },
   "astronomy-2e-m59798-901587a35502": {
     "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d",
       "astronomy-2e-m59792-cbf73350941b"
     ],
-    "why": "Order the bands of electromagnetic radiation by wavelength."
+    "why": "Order bands of electromagnetic radiation by wavelength and mark where visible light fits between ultraviolet and infrared."
   },
   "astronomy-2e-m59798-3199f346e37a": {
     "requires": [
@@ -12098,9 +12101,10 @@
   },
   "astronomy-2e-m59794-e80ea1910454": {
     "requires": [
-      "chemistry-2e-m68667-1bf521836de9"
+      "chemistry-2e-m68667-1bf521836de9",
+      "physics-m54271-381cfb6e1e42"
     ],
-    "why": "Locate the nucleus and distinguish the energies available to electrons in an atom."
+    "why": "On an atom’s energy diagram, mark the lowest allowed energy and the gap to a higher level. Explain why a value between the two adjacent levels is unavailable."
   },
   "astronomy-2e-m59794-f5f1003bc3e7": {
     "requires": [
@@ -12881,7 +12885,7 @@
     "requires": [
       "astronomy-2e-m59906-9fd72ad3d097"
     ],
-    "why": "Use a repeating light curve to describe a variable star and the length of one cycle."
+    "why": "Identify the period in a star’s light curve. What evidence of a change in radius would help distinguish pulsation from eclipses?"
   },
   "astronomy-2e-m59906-5825d0164e19": {
     "requires": [
@@ -13636,19 +13640,19 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “accuracy” changes the claim you can make."
+    "why": "Compare a reading with an accepted reference for the same quantity. Could a series of identical readings still miss that reference?"
   },
   "chemistry-2e-m68690-e4576bf999ee": {
     "requires": [
-      "oewn-03739416-n"
+      "prealgebra-2e-m81243-f158bc795f69"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “exact number” changes the claim you can make."
+    "why": "Explain why counting every bottle in a sealed tray produces an exact number even when the measured volume in each bottle is uncertain."
   },
   "chemistry-2e-m68690-68c2f9ee3147": {
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “precision” changes the claim you can make."
+    "why": "Compare the spread of repeated readings from two instruments under the same conditions. Which shows greater repeatability?"
   },
   "chemistry-2e-m68690-19d6f9338c22": {
     "requires": [
@@ -13666,7 +13670,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “uncertainty” changes the claim you can make."
+    "why": "Compare the spread of repeated readings with the instrument’s resolution. What other information would help describe the range of plausible values?"
   },
   "chemistry-2e-m68683-509a20dc178e": {
     "requires": [
@@ -13750,9 +13754,9 @@
   },
   "chemistry-2e-m68692-ce3c0a6a6189": {
     "requires": [
-      "chemistry-2e-m68687-b933ef6f1f8c"
+      "chemistry-2e-m68687-469dfc0b18c7"
     ],
-    "why": "Count protons and neutrons in two nuclei and explain what the counts tell you about “atomic number (Z)”."
+    "why": "Compare the proton counts in two nuclei and decide whether the atoms must be the same element even when the neutron counts differ."
   },
   "chemistry-2e-m68692-d3751312849c": {
     "requires": [
@@ -14191,9 +14195,10 @@
   },
   "chemistry-2e-m68729-83bfee47790f": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "prealgebra-2e-m81303-c549779d79e5"
     ],
-    "why": "Draw a disturbance against distance and time. Mark where you can read or recognize “frequency (ν)”."
+    "why": "Count complete wave cycles passing one point and divide by the elapsed time. State the frequency in cycles per second."
   },
   "chemistry-2e-m68729-d0854ad1c7e2": {
     "requires": [
@@ -14215,9 +14220,10 @@
   },
   "chemistry-2e-m68729-545ea5384610": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "chemistry-2e-m68729-355e7539578d",
+      "chemistry-2e-m68729-4fea05be302d"
     ],
-    "why": "Draw a disturbance against distance and time. Mark where you can read or recognize “node”."
+    "why": "Compare the amplitudes at several points on a standing wave. Which points remain at zero displacement throughout a cycle?"
   },
   "chemistry-2e-m68729-00337646bb39": {
     "requires": [
@@ -14233,9 +14239,10 @@
   },
   "chemistry-2e-m68729-9294a63003b2": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "chemistry-2e-m68674-0f82aca66af9"
     ],
-    "why": "Draw a disturbance against distance and time. Mark where you can read or recognize “wavelength (λ)”."
+    "why": "Mark two consecutive troughs and measure the distance between them along the wave."
   },
   "chemistry-2e-m68729-8ca2bf07df7a": {
     "requires": [
@@ -14275,9 +14282,10 @@
   },
   "chemistry-2e-m68733-118da1343448": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18"
+      "chemistry-2e-m68687-88b1deea6a18",
+      "college-algebra-2e-m51261-78f9ac018e55"
     ],
-    "why": "Identify the region described by an electron’s probability distribution around a nucleus."
+    "why": "Treat position as the input to an orbital function. Explain how the squared magnitude of its value helps describe where an electron is likely to be found."
   },
   "chemistry-2e-m68733-7aa39c15da89": {
     "requires": [
@@ -16379,10 +16387,9 @@
   },
   "introduction-business-m67657-2502370ab10c": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63597-cf8322b96839"
     ],
-    "why": "Identify the participating economies and explain the role of “World Bank” in coordinating trade, finance or market access in the period described."
+    "why": "Compare a low-interest development loan with a higher-rate loan for the same amount and period. Identify what the bank supplies in addition to financing."
   },
   "introduction-business-m67657-1ca6c5ac2852": {
     "requires": [
@@ -16393,10 +16400,9 @@
   },
   "introduction-business-m67658-16ab306ab8b4": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "introduction-political-science-m00060-f7a8465f59c4"
     ],
-    "why": "Identify the participating economies and explain the role of “European integration” in coordinating trade, finance or market access in the period described."
+    "why": "Name one decision that member states agree to make jointly and describe what authority they delegate to the European level."
   },
   "introduction-business-m67658-7fe24f2b7ba5": {
     "requires": [
@@ -16421,10 +16427,9 @@
   },
   "introduction-business-m67658-7d964667c5e2": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "introduction-business-m67658-46b31ab1e5ec"
     ],
-    "why": "Identify the participating economies and explain the role of “North American Free Trade Agreement (NAFTA)” in coordinating trade, finance or market access in the period described."
+    "why": "Using the historical agreement among Canada, Mexico and the United States, describe which countries were inside its free-trade zone."
   },
   "introduction-business-m67658-3bf74ad084da": {
     "requires": [
@@ -18550,7 +18555,7 @@
     "requires": [
       "introduction-business-m67759-2a31aefa266d"
     ],
-    "why": "Trace a transaction from its record to a report. Explain who prepares, interprets, regulates or checks the information in “income statement”."
+    "why": "Sort a firm’s records into revenue and expense items for the same period. Compare the totals to decide whether the firm earned a profit or incurred a loss."
   },
   "introduction-business-m67763-bab79b7b0da2": {
     "requires": [
@@ -18566,9 +18571,9 @@
   },
   "introduction-business-m67763-1ca268518934": {
     "requires": [
-      "introduction-business-m67763-1238e2c135ba"
+      "introduction-business-m67763-8061dc175cae"
     ],
-    "why": "Read a simple income statement and show which sales, costs or results enter the calculation of “net sales”."
+    "why": "Start with gross sales. Deduct returns, discounts and allowances to find what remains from sales for the period."
   },
   "introduction-business-m67763-da7cfe494ec3": {
     "requires": [
@@ -18608,21 +18613,26 @@
   },
   "introduction-business-m67765-823fa33454d1": {
     "requires": [
-      "introduction-business-m67762-a75e42db7584"
+      "introduction-business-m67761-72a68be989bd",
+      "oewn-00872590-n"
     ],
-    "why": "Identify the asset, liability or equity amounts to compare in order to interpret “debt-to-equity ratio”."
+    "why": "Compare total liabilities with owners’ equity for the same reporting date. Divide liabilities by positive equity to express the amount owed per dollar of equity."
   },
   "introduction-business-m67765-e1d97d8be516": {
     "requires": [
-      "introduction-business-m67763-1238e2c135ba"
+      "introduction-business-m67763-427879dbc105",
+      "introduction-business-m67779-494be70af2f7",
+      "oewn-00872590-n"
     ],
-    "why": "Use reported earnings or sales and the relevant comparison amount to explain what “earnings per share (EPS)” measures."
+    "why": "For a firm with only common stock and no share changes, divide net profit by the common shares outstanding. Report earnings per share."
   },
   "introduction-business-m67765-ad506de33559": {
     "requires": [
-      "introduction-business-m67763-1238e2c135ba"
+      "introduction-business-m67763-bddda57e2d22",
+      "introduction-business-m67723-b11a85b296a9",
+      "oewn-00872590-n"
     ],
-    "why": "Use reported earnings or sales and the relevant comparison amount to explain what “inventory turnover ratio” measures."
+    "why": "Divide the period’s cost of goods sold by average inventory measured at cost. Interpret the result as turns during that period."
   },
   "introduction-business-m67765-2888e4266821": {
     "requires": [
@@ -18632,15 +18642,19 @@
   },
   "introduction-business-m67765-58b5bef9c921": {
     "requires": [
-      "introduction-business-m67763-1238e2c135ba"
+      "introduction-business-m67763-427879dbc105",
+      "introduction-business-m67763-1ca268518934",
+      "oewn-00872590-n"
     ],
-    "why": "Use reported earnings or sales and the relevant comparison amount to explain what “net profit margin” measures."
+    "why": "For the same reporting period, divide net profit by positive net sales. Express the result as the percentage of each sales dollar remaining after expenses."
   },
   "introduction-business-m67765-a9ad68e51876": {
     "requires": [
-      "introduction-business-m67762-a75e42db7584"
+      "introduction-business-m67762-deba85ac9a19",
+      "introduction-business-m67762-19e286a197c4",
+      "prealgebra-2e-m81245-69ea741e98fd"
     ],
-    "why": "Identify the asset, liability or equity amounts to compare in order to interpret “net working capital”."
+    "why": "Subtract current liabilities from current assets at one reporting date. Explain what a negative difference indicates about the two balances."
   },
   "introduction-business-m67765-9849df5b6e38": {
     "requires": [
@@ -18656,9 +18670,11 @@
   },
   "introduction-business-m67765-e4faefde085e": {
     "requires": [
-      "introduction-business-m67763-1238e2c135ba"
+      "introduction-business-m67763-427879dbc105",
+      "introduction-business-m67761-72a68be989bd",
+      "oewn-00872590-n"
     ],
-    "why": "Use reported earnings or sales and the relevant comparison amount to explain what “return on equity (ROE)” measures."
+    "why": "For a firm with constant positive equity during the period, divide net profit by owners’ equity. Interpret the result per dollar of equity."
   },
   "introduction-business-m67768-466e5b9cd57f": {
     "requires": [
@@ -19142,24 +19158,25 @@
   },
   "introduction-political-science-m00004-4bfc1da6fc16": {
     "requires": [
-      "introduction-political-science-m00002-1a1d1484d3cb",
+      "introduction-political-science-m00004-7beb7f4a5725",
       "physics-m54083-772c6953848b"
     ],
-    "why": "Separate observed political behavior from judgments about how public decisions should be made. Explain the approach used in “scientific method”."
+    "why": "Turn a proposed explanation into a testable prediction and specify what observation would challenge that prediction."
   },
   "introduction-political-science-m00005-648404c8a0c6": {
     "requires": [
       "introduction-political-science-m00002-1a1d1484d3cb",
-      "physics-m54083-772c6953848b"
+      "principles-economics-3e-m63611-05ddfbe4e3a5"
     ],
-    "why": "Separate observed political behavior from judgments about how public decisions should be made. Explain the approach used in “normative political science”."
+    "why": "Consider a claim about how a government ought to allocate scarce resources. Identify the principle being defended and explain what makes the inquiry normative."
   },
   "introduction-political-science-m00006-1f1cb8639517": {
     "requires": [
       "introduction-political-science-m00002-1a1d1484d3cb",
+      "introduction-political-science-m00004-7beb7f4a5725",
       "physics-m54083-772c6953848b"
     ],
-    "why": "Separate observed political behavior from judgments about how public decisions should be made. Explain the approach used in “empirical political science”."
+    "why": "State a testable hypothesis about political behavior and identify an observation that would count against it."
   },
   "introduction-political-science-m00007-8e4f748e19c6": {
     "requires": [
@@ -19744,7 +19761,7 @@
     "requires": [
       "introductory-statistics-2e-m46909-e57e99872603"
     ],
-    "why": "Specify how to record a social characteristic. Explain how “accuracy” bears on whether the measure is consistent and captures the intended meaning."
+    "why": "Choose a measurable social characteristic and an independent reference. Could the recorded values agree with one another yet systematically miss that reference?"
   },
   "introduction-sociology-3e-m90147-d5580747d195": {
     "requires": [
@@ -19820,9 +19837,9 @@
   },
   "introduction-sociology-3e-m90148-a530c507fd89": {
     "requires": [
-      "introduction-sociology-3e-m90142-1f39199d63c4"
+      "introduction-sociology-3e-m90147-7beb7f4a5725"
     ],
-    "why": "Choose a question about a social group. Explain how “experiment” guides the collection, interpretation or responsible use of evidence about it."
+    "why": "Turn a testable sociological prediction into a controlled comparison. Identify what changes between groups and what is held constant."
   },
   "introduction-sociology-3e-m90148-5040c1380b5b": {
     "requires": [
@@ -19856,9 +19873,9 @@
   },
   "introduction-sociology-3e-m90148-dfcdfbecd543": {
     "requires": [
-      "introduction-sociology-3e-m90142-1f39199d63c4"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about a social group. Explain how “primary data” guides the collection, interpretation or responsible use of evidence about it."
+    "why": "Identify which recorded values a researcher collected directly from participants for the current study."
   },
   "introduction-sociology-3e-m90148-c734b4bc2bb0": {
     "requires": [
@@ -19868,33 +19885,33 @@
   },
   "introduction-sociology-3e-m90148-4cf63a5a4e68": {
     "requires": [
-      "introduction-sociology-3e-m90142-1f39199d63c4"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about a social group. Explain how “qualitative data” guides the collection, interpretation or responsible use of evidence about it."
+    "why": "Read a set of interview responses. Identify descriptions that preserve participants’ words and meanings."
   },
   "introduction-sociology-3e-m90148-5074bf318f12": {
     "requires": [
-      "introduction-sociology-3e-m90142-1f39199d63c4"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about a social group. Explain how “quantitative data” guides the collection, interpretation or responsible use of evidence about it."
+    "why": "Choose a measured or counted characteristic and explain what one numerical entry in the data set represents."
   },
   "introduction-sociology-3e-m90148-3a4f11f9b1e5": {
     "requires": [
-      "introduction-sociology-3e-m90148-4f9edc4d3ed0"
+      "introduction-sociology-3e-m90148-24baa7a731ce"
     ],
-    "why": "Describe which members of the population enter the study and how they are selected."
+    "why": "Identify the population of interest and describe a chance procedure for choosing the study sample."
   },
   "introduction-sociology-3e-m90148-fea8ea0bdb74": {
     "requires": [
-      "introduction-sociology-3e-m90142-1f39199d63c4"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about a social group. Explain how “secondary data analysis” guides the collection, interpretation or responsible use of evidence about it."
+    "why": "Identify who collected an existing data set and explain how a second researcher can use it to answer another question."
   },
   "introduction-sociology-3e-m90148-79ea780cdd75": {
     "requires": [
-      "introduction-sociology-3e-m90142-1f39199d63c4"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about a social group. Explain how “surveys” guides the collection, interpretation or responsible use of evidence about it."
+    "why": "Identify the responses a questionnaire records and show how the answers from different participants form a data set."
   },
   "introduction-sociology-3e-m90148-24baa7a731ce": {
     "requires": [
@@ -20573,9 +20590,9 @@
   },
   "physics-m54083-a530c507fd89": {
     "requires": [
-      "physics-m54083-772c6953848b"
+      "physics-m54083-7beb7f4a5725"
     ],
-    "why": "Distinguish a recorded observation from a test, pattern, prediction or explanation. Give an example of “experiment” in the investigation."
+    "why": "Identify a testable claim, choose a condition to vary and explain which measured outcome would count against the claim."
   },
   "physics-m54083-7beb7f4a5725": {
     "requires": [
@@ -20623,7 +20640,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “accuracy” changes the claim you can make."
+    "why": "Compare a reading with an accepted reference for the same quantity. Could a series of identical readings still miss that reference?"
   },
   "physics-m54599-bf158ceabc43": {
     "requires": [
@@ -20735,7 +20752,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “precision” changes the claim you can make."
+    "why": "Compare the spread of repeated readings from two instruments under the same conditions. Which shows greater repeatability?"
   },
   "physics-m54599-e460b7268e9d": {
     "requires": [
@@ -20766,7 +20783,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare repeated readings with a reference value and the instrument’s smallest division. Explain how “uncertainty” changes the claim you can make."
+    "why": "Compare the spread of repeated readings with the instrument’s resolution. What other information would help describe the range of plausible values?"
   },
   "physics-m54599-e24930af3a11": {
     "requires": [
@@ -21546,21 +21563,22 @@
   },
   "physics-m54314-64ceb0f825c4": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-c082456a7766"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “mechanical wave”."
+    "why": "Identify the material whose motion carries a disturbance and predict what happens if the wave encounters a vacuum."
   },
   "physics-m54314-c082456a7766": {
     "requires": [
       "physics-m54314-4b125ec99a74"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “medium”."
+    "why": "Track a moving wave on a rope. Which material moves locally as the disturbance travels along it?"
   },
   "physics-m54314-2c48d7729a5d": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "university-physics-volume-1-m58361-3c479ac8a249"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “periodic wave”."
+    "why": "Watch one point as a wave passes and identify a pattern of oscillation that repeats for several cycles."
   },
   "physics-m54314-038352a449a2": {
     "requires": [
@@ -21576,9 +21594,10 @@
   },
   "physics-m54321-e0d86b094863": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "physics-m54104-bbccb9c002d5"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “wave velocity”."
+    "why": "Track one crest over a measured distance and time. Distinguish the speed of propagation from the motion of the material at one point."
   },
   "physics-m54318-cfaafafd96ee": {
     "requires": [
@@ -21588,21 +21607,21 @@
   },
   "physics-m54318-c67ff718f747": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "astronomy-2e-m59809-e3b1f58e9bd1"
     ],
-    "why": "Draw incident and returning or overlapping waves and predict the resulting displacement at a point to illustrate “constructive interference”."
+    "why": "Sketch two overlapping crests in phase and show how adding their displacements increases the resulting amplitude."
   },
   "physics-m54318-8c0dba409413": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "astronomy-2e-m59809-e3b1f58e9bd1"
     ],
-    "why": "Draw incident and returning or overlapping waves and predict the resulting displacement at a point to illustrate “destructive interference”."
+    "why": "Align a crest with an equal trough. Add the displacements and explain why the result vanishes at their overlap."
   },
   "physics-m54318-418df28d06f4": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54318-f30409c51a78"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “inversion”."
+    "why": "Compare the sign of a pulse’s displacement before and after it reflects from a fixed end."
   },
   "physics-m54318-45978ecb2996": {
     "requires": [
@@ -21697,9 +21716,9 @@
   },
   "physics-m54342-c4f060367237": {
     "requires": [
-      "oewn-11494354-n"
+      "physics-m54314-4b125ec99a74"
     ],
-    "why": "Identify the property of emitted or received light that “electromagnetic radiation (EMR)” describes, controls or measures."
+    "why": "Describe the electric and magnetic fields that oscillate as the wave carries energy, including at frequencies people cannot see."
   },
   "physics-m54342-b40834243303": {
     "requires": [
@@ -21908,9 +21927,9 @@
   },
   "physics-m54371-30c12b1c0c2b": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "astronomy-2e-m59809-e3b1f58e9bd1"
     ],
-    "why": "Sketch a wavefront passing through an optical system and explain how “diffraction grating” affects the visible pattern or detail."
+    "why": "Follow waves from many evenly spaced slits. Explain how reinforcement in some directions and cancellation in others produce a pattern of bright and dark regions."
   },
   "physics-m54371-aed3246b4026": {
     "requires": [
@@ -22029,15 +22048,15 @@
   },
   "physics-m54437-394ecc567254": {
     "requires": [
-      "physics-m54437-e1a0b925fa3b"
+      "physics-m54437-60d6f88fd6a0"
     ],
-    "why": "Trace the chosen current direction and explain how a change in applied voltage affects the current in this case."
+    "why": "Check whether voltage and current remain proportional across several readings taken under the same conditions. Identify evidence that the material departs from Ohm’s law."
   },
   "physics-m54437-c085fe599ad1": {
     "requires": [
-      "physics-m54437-e1a0b925fa3b"
+      "physics-m54437-60d6f88fd6a0"
     ],
-    "why": "Trace the chosen current direction and explain how a change in applied voltage affects the current in this case."
+    "why": "Compare voltage and current at several operating points under fixed conditions. Explain how a constant resistance supports an ohmic model."
   },
   "physics-m54435-7fbe5e974739": {
     "requires": [
@@ -22323,13 +22342,14 @@
     "requires": [
       "principles-economics-3e-m63584-e4d693d24e64"
     ],
-    "why": "Track the direction of a sale across a national border and identify the home country’s role."
+    "why": "Identify the seller and buyer of a domestically produced service. Explain why a sale to a customer abroad counts as an export for the home economy."
   },
   "principles-economics-3e-m63584-1620c063e92e": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5"
+      "principles-economics-3e-m63584-4b4e49dd2de5",
+      "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Explain how repeated cross-border exchanges can increase economic interdependence."
+    "why": "Compare two periods of cross-border buying and selling. Describe how a growing share of exports and imports can connect domestic markets."
   },
   "principles-economics-3e-m63584-ab12699f27bd": {
     "requires": [
@@ -22341,7 +22361,7 @@
     "requires": [
       "principles-economics-3e-m63584-e4d693d24e64"
     ],
-    "why": "Track the direction of a sale across a national border and identify the home country’s role."
+    "why": "Identify the buyer and seller of goods made abroad. Explain why a sale to a domestic buyer counts as an import for the home economy."
   },
   "principles-economics-3e-m63584-e0750e6a1016": {
     "requires": [
@@ -22822,7 +22842,7 @@
     "requires": [
       "principles-economics-3e-m63677-3f62550731d9"
     ],
-    "why": "Identify the resources a firm uses and what it produces from them."
+    "why": "List the flour, labor and equipment a bakery uses. Identify its output and explain which step converts the inputs into something the firm can sell."
   },
   "principles-economics-3e-m63677-371f7e422380": {
     "requires": [
@@ -22841,25 +22861,26 @@
     "requires": [
       "principles-economics-3e-m63677-ab8e18ef4ebe"
     ],
-    "why": "List the resources used to produce one specific good and show what each contributes."
+    "why": "Trace the resources that enter a production process. Distinguish the labor and capital used from the finished goods produced."
   },
   "principles-economics-3e-m63678-ba9832da3661": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63678-926411b6456b"
     ],
-    "why": "Vary one production input while keeping another fixed. Explain how “fixed inputs” describes the resources, time horizon or output relationship."
+    "why": "List a firm’s inputs and identify which it cannot adjust within the next week, even if orders double."
   },
   "principles-economics-3e-m63678-5bdc265c4820": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63677-ab8e18ef4ebe",
+      "college-algebra-2e-m51261-78f9ac018e55"
     ],
-    "why": "Vary one production input while keeping another fixed. Explain how “production function” describes the resources, time horizon or output relationship."
+    "why": "Read a rule that assigns an output quantity to each combination of productive inputs. Hold equipment fixed and compare two labor inputs."
   },
   "principles-economics-3e-m63678-f83bd7a40f3b": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63678-ba9832da3661"
     ],
-    "why": "Vary one production input while keeping another fixed. Explain how “short run” describes the resources, time horizon or output relationship."
+    "why": "A bakery can order more flour but cannot expand its oven capacity this month. Explain how the fixed input determines the relevant planning horizon."
   },
   "principles-economics-3e-m63678-d73539f5b541": {
     "requires": [
@@ -22869,9 +22890,9 @@
   },
   "principles-economics-3e-m63678-f6b3c37619a8": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63678-926411b6456b"
     ],
-    "why": "Vary one production input while keeping another fixed. Explain how “variable inputs” describes the resources, time horizon or output relationship."
+    "why": "Identify the resources a producer could increase or reduce within the next week as orders change."
   },
   "principles-economics-3e-m63679-e86bb5ce2cfa": {
     "requires": [
@@ -22883,9 +22904,10 @@
   "principles-economics-3e-m63679-c97b93cafde1": {
     "requires": [
       "principles-economics-3e-m63679-15b876237e84",
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63678-d73539f5b541",
+      "oewn-00872590-n"
     ],
-    "why": "Compare cost per unit at different output levels and state which inputs can change in the comparison."
+    "why": "Divide the firm’s total cost by the number of units produced in the same period. Give the cost per unit and explain why output must be positive."
   },
   "principles-economics-3e-m63679-f0883f069dcc": {
     "requires": [
@@ -22903,24 +22925,21 @@
   },
   "principles-economics-3e-m63682-e6c2ec9f398e": {
     "requires": [
-      "principles-economics-3e-m63679-15b876237e84",
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63679-c97b93cafde1"
     ],
-    "why": "Compare cost per unit at different output levels and state which inputs can change in the comparison."
+    "why": "Compare two long-run production levels. Show whether the average cost per unit falls as output expands, even if total cost rises."
   },
   "principles-economics-3e-m63682-34c888521643": {
     "requires": [
-      "principles-economics-3e-m63679-15b876237e84",
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63679-c97b93cafde1"
     ],
-    "why": "Compare cost per unit at different output levels and state which inputs can change in the comparison."
+    "why": "Compare two long-run production levels and identify an increase in cost per unit at the higher output."
   },
   "principles-economics-3e-m63682-9e91af6e80b6": {
     "requires": [
-      "principles-economics-3e-m63679-15b876237e84",
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63679-c97b93cafde1"
     ],
-    "why": "Compare cost per unit at different output levels and state which inputs can change in the comparison."
+    "why": "At each positive output level, compare the cost per unit across all feasible plant sizes and plot the lowest value."
   },
   "principles-economics-3e-m63682-b8a53b23fa7e": {
     "requires": [
@@ -22930,10 +22949,10 @@
   },
   "principles-economics-3e-m63682-440a781a98b6": {
     "requires": [
-      "principles-economics-3e-m63679-15b876237e84",
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63679-c97b93cafde1",
+      "principles-economics-3e-m63678-f83bd7a40f3b"
     ],
-    "why": "Compare cost per unit at different output levels and state which inputs can change in the comparison."
+    "why": "Keep plant size fixed, calculate cost per unit at several positive output levels and explain what makes the resulting curve short run."
   },
   "principles-economics-3e-m63837-e88ff2ad240f": {
     "requires": [
@@ -23731,9 +23750,10 @@
   "principles-economics-3e-m63719-9b6ba1720f01": {
     "requires": [
       "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63584-2fcef4b99cb2",
+      "prealgebra-2e-m81245-69ea741e98fd"
     ],
-    "why": "Sort cross-border receipts and payments by direction and type and identify which items enter “trade balance”."
+    "why": "Subtract the value of imports from the value of exports for one economy and period. Interpret the sign of the difference."
   },
   "principles-economics-3e-m63719-1110e839dfb4": {
     "requires": [
@@ -23779,9 +23799,10 @@
   },
   "principles-economics-3e-m64108-7b62da177032": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63677-ab8e18ef4ebe",
+      "principles-economics-3e-m63733-3168c75a86b9"
     ],
-    "why": "Compare the output obtained from workers, equipment and know-how. Explain how “aggregate production function” enters that comparison."
+    "why": "Identify an economy’s labor, capital and technology inputs. Explain how the model summarizes the resulting output per person."
   },
   "principles-economics-3e-m64108-a79a2713c9ac": {
     "requires": [
@@ -23809,9 +23830,10 @@
   },
   "principles-economics-3e-m64108-7bb25ebb9eb7": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m63677-ab8e18ef4ebe",
+      "prealgebra-2e-m81303-c549779d79e5"
     ],
-    "why": "Compare the output obtained from workers, equipment and know-how. Explain how “labor productivity” enters that comparison."
+    "why": "For one production period, divide the value of output by total hours worked. State the units and compare the result with value per worker."
   },
   "principles-economics-3e-m64108-5bdc265c4820": {
     "requires": [
@@ -23827,15 +23849,16 @@
   },
   "principles-economics-3e-m64112-988cc7aaba5c": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m64112-7a5f800606bc",
+      "principles-economics-3e-m64108-ece4809a71e7"
     ],
-    "why": "Compare the output obtained from workers, equipment and know-how. Explain how “capital deepening” enters that comparison."
+    "why": "Compare equipment and workers’ skills per person across two years. Decide whether capital per person rose even if the population also increased."
   },
   "principles-economics-3e-m64112-9fec08e4574b": {
     "requires": [
-      "principles-economics-3e-m63677-ab8e18ef4ebe"
+      "principles-economics-3e-m64112-7a5f800606bc"
     ],
-    "why": "Compare the output obtained from workers, equipment and know-how. Explain how “infrastructure” enters that comparison."
+    "why": "Identify the roads and rail lines used by a firm and explain why these long-lived facilities count as physical capital."
   },
   "principles-economics-3e-m64112-7a5f800606bc": {
     "requires": [
@@ -23998,37 +24021,35 @@
   "principles-economics-3e-m64147-ce3aee8192c1": {
     "requires": [
       "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63584-2fcef4b99cb2",
+      "prealgebra-2e-m81245-69ea741e98fd"
     ],
-    "why": "Sort cross-border receipts and payments by direction and type and identify which items enter “balance of trade (trade balance)”."
+    "why": "Calculate exports minus imports for a single country over the same period. Identify the condition under which the balance is zero."
   },
   "principles-economics-3e-m64147-8fc2f1afb72f": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m64147-ce3aee8192c1",
+      "principles-economics-3e-m64147-b8f4a29c73ed"
     ],
-    "why": "Sort cross-border receipts and payments by direction and type and identify which items enter “current account balance”."
+    "why": "Begin with the balance of trade in goods and services. Add net income from abroad and net one-way transfers, keeping receipts and payments distinct."
   },
   "principles-economics-3e-m64147-1dafa036b3bd": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m64147-ce3aee8192c1"
     ],
-    "why": "Sort cross-border receipts and payments by direction and type and identify which items enter “merchandise trade balance”."
+    "why": "Restrict the trade balance to goods. Explain why an exported machine enters the calculation while a consulting service sold abroad is excluded."
   },
   "principles-economics-3e-m64147-b8f4a29c73ed": {
-    "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
-    ],
-    "why": "Sort cross-border receipts and payments by direction and type and identify which items enter “unilateral transfers”."
+    "requires": [],
+    "scope": "Identify a cross-border gift of money for which the sender receives no goods, services or payment in exchange."
   },
   "principles-economics-3e-m64152-840b8cec339f": {
     "requires": [
       "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63584-ab12699f27bd",
+      "oewn-00872590-n"
     ],
-    "why": "Sort cross-border receipts and payments by direction and type and identify which items enter “exports of goods and services as a percentage of GDP”."
+    "why": "Use export value and positive GDP for the same economy, period and currency. Divide exports by GDP and multiply by 100 to report the percentage."
   },
   "principles-economics-3e-m64155-061d905ccab8": {
     "requires": [
@@ -24705,45 +24726,39 @@
   },
   "principles-economics-3e-m63825-0336695ed653": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63825-e3220ca5f019"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “splitting up the value chain” describes."
+    "why": "Label where each stage of making a product takes place and identify a handoff between two different locations."
   },
   "principles-economics-3e-m63825-e3220ca5f019": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63677-ab8e18ef4ebe"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “value chain” describes."
+    "why": "Trace the stages that turn raw inputs into a finished good. Identify how the output of one stage becomes an input to the next."
   },
   "principles-economics-3e-m63826-3057902be319": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
       "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “tariffs” describes."
+    "why": "Identify the goods entering a country and distinguish a tax on those imports from a limit on the quantity admitted."
   },
   "principles-economics-3e-m63829-be39c7c9fdfc": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
       "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “import quotas” describes."
+    "why": "Compare the quantity a buyer wants to import with the number of units the country permits. Identify which shipments the limit would exclude."
   },
   "principles-economics-3e-m63829-b585507e250a": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
       "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “nontariff barriers” describes."
+    "why": "Trace an incoming shipment through an added inspection. Explain how the rule can increase the cost of importing without imposing a tax."
   },
   "principles-economics-3e-m63829-4fd40c658aa6": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
       "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “protectionism” describes."
+    "why": "Identify the imports affected by a government rule and explain how restricting them could protect domestic producers from foreign competition."
   },
   "principles-economics-3e-m63829-1ca6c5ac2852": {
     "requires": [
@@ -24754,31 +24769,29 @@
   },
   "principles-economics-3e-m63833-1fe9f9b41889": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63833-d894668cb4ee",
+      "principles-economics-3e-m63826-3057902be319"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “anti-dumping laws” describes."
+    "why": "For goods sold abroad below production cost, explain how an additional import tax could narrow the gap between the selling price and that cost."
   },
   "principles-economics-3e-m63833-d894668cb4ee": {
     "requires": [
       "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63679-c97b93cafde1"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “dumping” describes."
+    "why": "Compare the export price per unit with the average production cost per unit. Does the sale meet this source’s below-cost test?"
   },
   "principles-economics-3e-m63833-b416fb86b45d": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
       "principles-economics-3e-m63584-2fcef4b99cb2"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “national interest argument” describes."
+    "why": "Identify a key good bought abroad and explain the concern about relying on those imports if supply is interrupted."
   },
   "principles-economics-3e-m63833-404ee321bcbc": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63677-ab8e18ef4ebe"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “race to the bottom” describes."
+    "why": "Compare two possible production sites with different environmental rules. Explain how moving production to the less regulated site could put pressure on other countries to relax their rules."
   },
   "principles-economics-3e-m63834-9b3e057b2802": {
     "requires": [
@@ -24796,24 +24809,22 @@
   },
   "principles-economics-3e-m63834-0fb05654e970": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "american-government-3e-m90483-ceb41a21d934"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “free trade agreement” describes."
+    "why": "Identify which countries agree to remove restrictions on trade with each other and state what this agreement leaves open about their trade with outsiders."
   },
   "principles-economics-3e-m63834-acb38ed606b0": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63826-3057902be319",
+      "principles-economics-3e-m63829-b585507e250a"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “General Agreement on Tariffs and Trade (GATT)” describes."
+    "why": "Classify a proposed import tax cut and simpler customs paperwork by the kinds of trade barriers negotiators sought to reduce."
   },
   "principles-economics-3e-m63835-81be635e4b18": {
     "requires": [
-      "principles-economics-3e-m63584-4b4e49dd2de5",
-      "principles-economics-3e-m63584-2fcef4b99cb2"
+      "principles-economics-3e-m63584-e4d693d24e64"
     ],
-    "why": "Trace a product across national borders and explain which flow, agreement, incentive or restriction “disruptive market change” describes."
+    "why": "Describe how an innovative seller changes the choices available to buyers in a market. Identify which firms stand to gain and which face lower sales."
   },
   "psychology-2e-m82162-b516be6dc4d1": {
     "requires": [
@@ -24997,17 +25008,15 @@
   },
   "psychology-2e-m82168-43ee89ef4add": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about behavior and identify how “archival research” affects which observations are made or what can be inferred from them."
+    "why": "Identify the values already recorded in an archive and state a question they can answer without collecting new observations."
   },
   "psychology-2e-m82168-ff3ca99b40da": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "psychology-2e-m82168-af2bdbe1aa9b"
     ],
-    "why": "Choose a question about behavior and identify how “attrition” affects which observations are made or what can be inferred from them."
+    "why": "Count how many members of the original sample stop participating before follow-up. Explain how their departure might change the composition of the remaining group."
   },
   "psychology-2e-m82168-c087090b714e": {
     "requires": [
@@ -25018,31 +25027,27 @@
   },
   "psychology-2e-m82168-bd9ba51a4f13": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "psychology-2e-m82168-4f9edc4d3ed0"
     ],
-    "why": "Choose a question about behavior and identify how “cross-sectional research” affects which observations are made or what can be inferred from them."
+    "why": "Choose two segments of one population and compare them during the same time period. Identify why the comparison cannot track changes within each individual."
   },
   "psychology-2e-m82168-230b4397685e": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "psychology-2e-m82168-af2bdbe1aa9b"
     ],
-    "why": "Choose a question about behavior and identify how “generalize” affects which observations are made or what can be inferred from them."
+    "why": "Identify the participants in the sample and the larger population of interest. State an assumption needed to extend the result beyond those participants."
   },
   "psychology-2e-m82168-12563a86c6bb": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "physics-m54083-772c6953848b"
     ],
-    "why": "Choose a question about behavior and identify how “inter-rater reliability” affects which observations are made or what can be inferred from them."
+    "why": "Give two observers the same set of events. Compare their independent classifications and count the agreements."
   },
   "psychology-2e-m82168-8551386f460c": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "psychology-2e-m82168-af2bdbe1aa9b"
     ],
-    "why": "Choose a question about behavior and identify how “longitudinal research” affects which observations are made or what can be inferred from them."
+    "why": "Identify the original sample and the dates when those same people were measured again. Explain why replacing participants would change the comparison."
   },
   "psychology-2e-m82168-8dc8bdff58ea": {
     "requires": [
@@ -25053,10 +25058,9 @@
   },
   "psychology-2e-m82168-db76a1e699d1": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "physics-m54083-772c6953848b"
     ],
-    "why": "Choose a question about behavior and identify how “observer bias” affects which observations are made or what can be inferred from them."
+    "why": "Compare two descriptions of the same event. Identify a detail an observer’s expectations may have influenced and check it against the record."
   },
   "psychology-2e-m82168-4f9edc4d3ed0": {
     "requires": [
@@ -25072,10 +25076,9 @@
   },
   "psychology-2e-m82168-811f2a14b985": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "introductory-statistics-2e-m46909-cec3a9b89b2e"
     ],
-    "why": "Choose a question about behavior and identify how “survey” affects which observations are made or what can be inferred from them."
+    "why": "Write one question that produces a comparable value from each respondent and describe how the answers form a data set."
   },
   "psychology-2e-m82169-efdb35169612": {
     "requires": [
@@ -25092,10 +25095,9 @@
   },
   "psychology-2e-m82169-fd2c46dd8850": {
     "requires": [
-      "physics-m54083-772c6953848b",
-      "psychology-2e-m82162-f054cfcb3f1c"
+      "psychology-2e-m82169-577bf0c4f4ee"
     ],
-    "why": "Choose a question about behavior and identify how “confounding variable” affects which observations are made or what can be inferred from them."
+    "why": "Identify two correlated variables and propose a third factor that could affect both. Explain why the observed association alone cannot establish cause."
   },
   "psychology-2e-m82169-bfb83ec17bb2": {
     "requires": [
@@ -25172,21 +25174,22 @@
   },
   "psychology-2e-m82193-901587a35502": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "astronomy-2e-m59792-051d2d9d2b3d"
     ],
-    "why": "Draw a sound or light wave and show how “electromagnetic spectrum” describes the pattern in space or time."
+    "why": "Place visible light, radio waves and X-rays in one family by identifying what kind of radiation they share."
   },
   "psychology-2e-m82193-2e9089fefc7a": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "prealgebra-2e-m81303-c549779d79e5"
     ],
-    "why": "Draw a sound or light wave and show how “frequency” describes the pattern in space or time."
+    "why": "Count the wave crests passing a fixed point during a timed interval. Express that count as cycles per second."
   },
   "psychology-2e-m82193-4b31b018b84b": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "psychology-2e-m82193-2e9089fefc7a"
     ],
-    "why": "Draw a sound or light wave and show how “hertz (Hz)” describes the pattern in space or time."
+    "why": "Read a tone’s frequency in cycles per second and express the same value in hertz."
   },
   "psychology-2e-m82193-9ee9e606474e": {
     "requires": [
@@ -25208,9 +25211,10 @@
   },
   "psychology-2e-m82193-cbf73350941b": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "chemistry-2e-m68674-0f82aca66af9"
     ],
-    "why": "Draw a sound or light wave and show how “wavelength” describes the pattern in space or time."
+    "why": "Measure the distance from one wave peak to the next along the direction of travel."
   },
   "psychology-2e-m82194-0805ac9f491a": {
     "requires": [
@@ -25789,7 +25793,7 @@
     "requires": [
       "psychology-2e-m82162-f054cfcb3f1c"
     ],
-    "why": "Identify a mental process used to understand information or make a decision."
+    "why": "Separate an observable action, such as selecting a route, from a mental process such as recalling a map or weighing alternatives."
   },
   "psychology-2e-m82205-ba8f2e3079ed": {
     "requires": [
@@ -25847,15 +25851,15 @@
   },
   "psychology-2e-m82207-3cef83d7120e": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82207-bcbb0eeac8d6"
     ],
-    "why": "Compare a judgment with the available evidence. Describe how “availability heuristic” can systematically shift the answer."
+    "why": "Identify the mental shortcut in a judgment based on the first examples that come to mind. Explain why easy recall can distort an estimate of frequency."
   },
   "psychology-2e-m82207-19412f4cc54d": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82207-bcbb0eeac8d6"
     ],
-    "why": "Compare a judgment with the available evidence. Describe how “confirmation bias” can systematically shift the answer."
+    "why": "Trace a shortcut that favors evidence consistent with an existing belief. Identify a contrary observation the person overlooks."
   },
   "psychology-2e-m82207-8fc5ce6583ad": {
     "requires": [
@@ -25889,9 +25893,9 @@
   },
   "psychology-2e-m82207-ef7fad598bce": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82207-bcbb0eeac8d6"
     ],
-    "why": "Compare a judgment with the available evidence. Describe how “representative bias” can systematically shift the answer."
+    "why": "Describe the mental shortcut that treats a resemblance to a stereotype as enough evidence for a judgment. Identify what information is missing."
   },
   "psychology-2e-m82207-cb0bfc66f7dc": {
     "requires": [
@@ -25901,9 +25905,9 @@
   },
   "psychology-2e-m82207-aca8a58bcfd7": {
     "requires": [
-      "psychology-2e-m82207-5d5c41b6bcbc"
+      "psychology-2e-m82207-bcbb0eeac8d6"
     ],
-    "why": "Use a small puzzle to explain how “working backwards” influences the choice, ordering or flexibility of possible solutions."
+    "why": "Start with the desired result of a puzzle and identify the preceding step. Explain how this shortcut narrows the search for a solution."
   },
   "psychology-2e-m82208-5dbbc365daac": {
     "requires": [
@@ -25931,15 +25935,16 @@
   },
   "psychology-2e-m82208-ef8bf06684ad": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82213-c064fbca9d9d"
     ],
-    "why": "Compare a familiar problem with an unfamiliar one and explain which thinking ability “crystallized intelligence” describes or requires."
+    "why": "Explain how retrieving knowledge acquired through earlier experience can help someone answer a vocabulary question."
   },
   "psychology-2e-m82208-568dd23cd938": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82205-ac32f27ba7a1",
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
     ],
-    "why": "Compare a familiar problem with an unfamiliar one and explain which thinking ability “cultural intelligence” describes or requires."
+    "why": "Describe how recognizing a group’s shared expectations can change a person’s interpretation of a gesture and help them respond appropriately."
   },
   "psychology-2e-m82208-15a2b4fa6cf4": {
     "requires": [
@@ -25973,9 +25978,11 @@
   },
   "psychology-2e-m82208-475a9f712fe3": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82208-bf2e92e6204e",
+      "psychology-2e-m82208-df3995c09f4b",
+      "psychology-2e-m82208-5dbbc365daac"
     ],
-    "why": "Compare a familiar problem with an unfamiliar one and explain which thinking ability “triarchic theory of intelligence” describes or requires."
+    "why": "Compare adapting a plan to everyday constraints, inventing a new solution and analyzing a calculation. Match each task to a different facet of Sternberg’s theory."
   },
   "psychology-2e-m82209-b9d1b3688082": {
     "requires": [
@@ -26249,27 +26256,28 @@
   },
   "psychology-2e-m82218-329a39979d47": {
     "requires": [
+      "psychology-2e-m82164-ad2566edf0e5",
       "psychology-2e-m82205-ac32f27ba7a1"
     ],
-    "why": "Compare a mental ability at two ages and explain the pattern of change captured by “cognitive development”."
+    "why": "Track how a mental ability such as memory changes across the lifespan. Explain what makes the change cognitive."
   },
   "psychology-2e-m82218-1519adc8ab6c": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82164-ad2566edf0e5"
     ],
-    "why": "Compare a mental ability at two ages and explain the pattern of change captured by “continuous development”."
+    "why": "Compare successive observations of a developing skill. Identify the gradual gains that would support a cumulative account of development."
   },
   "psychology-2e-m82218-4b33a2277c58": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82164-ad2566edf0e5"
     ],
-    "why": "Compare a mental ability at two ages and explain the pattern of change captured by “developmental milestone”."
+    "why": "Identify a skill children typically acquire around a particular age and explain why the age is approximate."
   },
   "psychology-2e-m82218-42b4e97b5e81": {
     "requires": [
-      "psychology-2e-m82205-ac32f27ba7a1"
+      "psychology-2e-m82164-ad2566edf0e5"
     ],
-    "why": "Compare a mental ability at two ages and explain the pattern of change captured by “discontinuous development”."
+    "why": "Compare descriptions of a skill at different ages. Identify a transition between qualitatively different stages that would support a discontinuous account."
   },
   "university-physics-volume-1-m58269-8f1f74adf658": {
     "requires": [
@@ -26380,7 +26388,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare a group of instrument readings with their spread and a reference. Explain how “accuracy” affects which digits you trust."
+    "why": "Compare a reading with an accepted reference for the same quantity. Could a series of identical readings still miss that reference?"
   },
   "university-physics-volume-1-m58274-10065436b400": {
     "requires": [
@@ -26404,7 +26412,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare a group of instrument readings with their spread and a reference. Explain how “precision” affects which digits you trust."
+    "why": "Compare the spread of repeated readings from two instruments under the same conditions. Which shows greater repeatability?"
   },
   "university-physics-volume-1-m58274-c9472cad920e": {
     "requires": [
@@ -26416,7 +26424,7 @@
     "requires": [
       "oewn-03739416-n"
     ],
-    "why": "Compare a group of instrument readings with their spread and a reference. Explain how “uncertainty” affects which digits you trust."
+    "why": "Compare the spread of repeated readings with the instrument’s resolution. What other information would help describe the range of plausible values?"
   },
   "university-physics-volume-1-m58277-f939fe14770f": {
     "requires": [
@@ -27672,15 +27680,16 @@
   },
   "university-physics-volume-1-m58368-e0d86b094863": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "physics-m54314-4b125ec99a74",
+      "physics-m54104-7d2857159e30"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “wave velocity”."
+    "why": "Follow the displacement of a wave crest during a timed interval. Give the direction and speed at which the disturbance travels."
   },
   "university-physics-volume-1-m58368-8031a3d1235d": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "university-physics-volume-1-m58368-e0d86b094863"
     ],
-    "why": "Sketch how a disturbance propagates and how a point responds over time. Use those two descriptions to explain “wave speed”."
+    "why": "Read the wave’s velocity and report its magnitude. What changes if the wave reverses direction at the same speed?"
   },
   "university-physics-volume-1-m58369-0344d59fa2aa": {
     "requires": [
@@ -27709,15 +27718,15 @@
   },
   "university-physics-volume-1-m58372-c67ff718f747": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "university-physics-volume-1-m58372-e3b1f58e9bd1"
     ],
-    "why": "Draw incident and returning or overlapping waves and predict the resulting displacement at a point to illustrate “constructive interference”."
+    "why": "Add the displacements of two waves whose crests coincide while they overlap. Compare the result with either crest on its own."
   },
   "university-physics-volume-1-m58372-8c0dba409413": {
     "requires": [
-      "physics-m54314-4b125ec99a74"
+      "university-physics-volume-1-m58372-e3b1f58e9bd1"
     ],
-    "why": "Draw incident and returning or overlapping waves and predict the resulting displacement at a point to illustrate “destructive interference”."
+    "why": "Superpose two identical waves half a cycle apart. Show what happens to the combined displacement where a crest meets a trough."
   },
   "university-physics-volume-1-m58372-612ffaf8edc0": {
     "requires": [
@@ -28820,21 +28829,23 @@
   },
   "university-physics-volume-2-m58730-1f9afd542a94": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54437-e1a0b925fa3b",
+      "prealgebra-2e-m81332-4a91ee5f0106"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “current density”."
+    "why": "Compare equal currents distributed uniformly across two different cross-sectional areas. Divide each current by the area it crosses."
   },
   "university-physics-volume-2-m58730-dd5a364ea93d": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54104-7d2857159e30",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “drift velocity”."
+    "why": "Follow the directed motion of charge carriers over a time interval. Explain how random individual motion can yield a small average velocity."
   },
   "university-physics-volume-2-m58731-3ca65ab2ad7e": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54437-e1a0b925fa3b"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “electrical conductivity”."
+    "why": "Compare currents through equal-sized samples under the same electric field. Identify which sample conducts charge more readily."
   },
   "university-physics-volume-2-m58732-7a6c9ccf4494": {
     "requires": [
@@ -28844,21 +28855,22 @@
   },
   "university-physics-volume-2-m58732-c085fe599ad1": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54437-60d6f88fd6a0"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “ohmic”."
+    "why": "Use a table of current and voltage measurements to test whether a single resistance describes every reading at fixed temperature."
   },
   "university-physics-volume-2-m58732-394ecc567254": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54437-60d6f88fd6a0"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “nonohmic”."
+    "why": "Identify a current–voltage curve for which doubling the applied voltage fails to double the current under otherwise fixed conditions."
   },
   "university-physics-volume-2-m58734-6124a674f6fa": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54435-561cf4f6077b",
+      "physics-m54271-381cfb6e1e42"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “electrical power”."
+    "why": "Track the energy transferred by a circuit during a timed interval. Divide by the elapsed time to report average electrical power."
   },
   "university-physics-volume-2-m58453-aa4ea3a4dd7e": {
     "requires": [
@@ -28868,15 +28880,15 @@
   },
   "university-physics-volume-2-m58453-5f480b5dbb2f": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54437-be970d090a9b"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “internal resistance”."
+    "why": "Locate the resistance inside a voltage source. Explain how a larger current affects the voltage lost within the source."
   },
   "university-physics-volume-2-m58453-89296025cb92": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54426-918cd29e81cc"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “potential difference”."
+    "why": "Compare the electric potentials at two points and explain how reversing the order of subtraction changes the sign of the voltage."
   },
   "university-physics-volume-2-m58453-929585f721e4": {
     "requires": [
@@ -28892,27 +28904,30 @@
   },
   "university-physics-volume-2-m58454-06716a17053b": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54435-561cf4f6077b",
+      "physics-m54437-be970d090a9b"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “equivalent resistance”."
+    "why": "Replace several resistors in a circuit with one resistor. Choose its resistance so that the same applied voltage produces the same total current."
   },
   "university-physics-volume-2-m58455-8b110a2d5cd3": {
     "requires": [
       "physics-m54435-561cf4f6077b"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “junction rule”."
+    "why": "At a junction in a steady circuit, compare the total current arriving with the total leaving. Use the balance to find a missing branch current."
   },
   "university-physics-volume-2-m58455-dd20fee0382d": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "university-physics-volume-2-m58455-8b110a2d5cd3",
+      "university-physics-volume-2-m58455-8c75dfcd2acc"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “Kirchhoff’s rules”."
+    "why": "Apply the current balance at a junction and the sum of voltage changes around a loop. Explain the distinct quantity each rule tracks."
   },
   "university-physics-volume-2-m58455-8c75dfcd2acc": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54435-561cf4f6077b",
+      "university-physics-volume-2-m58430-01112e706d9e"
     ],
-    "why": "Mark the current path and compare voltages at two points of a closed circuit. Locate the quantity, component or rule described by “loop rule”."
+    "why": "Trace a closed circuit path and add the signed changes in electric potential. Explain why returning to the starting point gives zero net change."
   },
   "university-physics-volume-2-m58457-94b7f8983e94": {
     "requires": [
@@ -29175,15 +29190,16 @@
   },
   "university-physics-volume-2-m58484-c9a900b2dac3": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "university-physics-volume-2-m58430-01112e706d9e",
+      "physics-m54154-2e9089fefc7a"
     ],
-    "why": "Compare the current and voltage traces over time in a circuit. Explain what “ac voltage” tells you about their variation, timing or power."
+    "why": "Read the voltage at several times during a sinusoidal cycle. Use its repetition rate to predict when the pattern repeats."
   },
   "university-physics-volume-2-m58484-4d4ccb3437f5": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "physics-m54437-e1a0b925fa3b"
     ],
-    "why": "Compare the current and voltage traces over time in a circuit. Explain what “direct current (dc)” tells you about their variation, timing or power."
+    "why": "Follow charge flow past a point over time. Determine whether the current ever reverses direction."
   },
   "university-physics-volume-2-m58485-6731d54fe876": {
     "requires": [
@@ -29205,9 +29221,9 @@
   },
   "university-physics-volume-2-m58485-70461aeae87a": {
     "requires": [
-      "physics-m54435-561cf4f6077b"
+      "university-physics-volume-2-m58430-01112e706d9e"
     ],
-    "why": "Compare the current and voltage traces over time in a circuit. Explain what “rms voltage” tells you about their variation, timing or power."
+    "why": "Square the voltage readings at equally spaced times over a complete cycle, average them and take the square root. Explain why opposite signs cannot cancel."
   },
   "university-physics-volume-2-m58658-43e6e9acbbc6": {
     "requires": [
@@ -29689,9 +29705,9 @@
   },
   "university-physics-volume-3-m58537-e21d98e1afd1": {
     "requires": [
-      "astronomy-2e-m59809-e3b1f58e9bd1"
+      "oewn-11494354-n"
     ],
-    "why": "Compare paths from a pair or array of light sources. Explain how “monochromatic” affects the formation, location or visibility of an interference pattern."
+    "why": "Compare a beam containing a single visible wavelength with one containing two visible wavelengths. Which beam meets this definition?"
   },
   "university-physics-volume-3-m58538-597c35c4899c": {
     "requires": [
@@ -29974,9 +29990,9 @@
   "university-physics-volume-3-m58762-70a94bce1a7e": {
     "requires": [
       "university-physics-volume-3-m58762-db44daf2e965",
-      "chemistry-2e-m68687-88b1deea6a18"
+      "astronomy-2e-m59792-2e9089fefc7a"
     ],
-    "why": "Trace the energy transferred between light and an electron. State which quantity, observation or process “energy of a photon” represents."
+    "why": "Compare photons at two frequencies using E = hf. Predict how doubling frequency affects the energy of one photon."
   },
   "university-physics-volume-3-m58762-86d70fe5a5be": {
     "requires": [
@@ -30171,9 +30187,9 @@
   "university-physics-volume-3-m58765-b1e1b48e22c7": {
     "requires": [
       "chemistry-2e-m68687-88b1deea6a18",
-      "physics-m54314-4b125ec99a74"
+      "physics-m54369-b767a98a02bc"
     ],
-    "why": "Explain how “Davisson–Germer experiment” uses or tests a wave description of particles such as electrons. Identify an observable consequence."
+    "why": "Identify the particles sent toward a crystal and explain why a pattern of diffraction maxima supports their wave behavior."
   },
   "university-physics-volume-3-m58765-e45775c1a083": {
     "requires": [
@@ -30184,17 +30200,16 @@
   },
   "university-physics-volume-3-m58765-7ea54f4d3e6d": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
+      "university-physics-volume-1-m58318-446be308664e",
       "physics-m54314-4b125ec99a74"
     ],
-    "why": "Explain how “de Broglie wave” uses or tests a wave description of particles such as electrons. Identify an observable consequence."
+    "why": "Relate a moving object’s momentum to the wavelength of its matter wave using λ = h/p. Predict how the wavelength changes when momentum doubles."
   },
   "university-physics-volume-3-m58765-9ac1b452e692": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
-      "physics-m54314-4b125ec99a74"
+      "physics-m54321-e0d86b094863"
     ],
-    "why": "Explain how “group velocity” uses or tests a wave description of particles such as electrons. Identify an observable consequence."
+    "why": "Follow the envelope of a group of waves and compare its speed with that of an individual crest inside it."
   },
   "university-physics-volume-3-m58765-c31eaea17967": {
     "requires": [
@@ -30205,10 +30220,9 @@
   },
   "university-physics-volume-3-m58766-d74c315de059": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
-      "physics-m54314-4b125ec99a74"
+      "astronomy-2e-m59809-e3b1f58e9bd1"
     ],
-    "why": "Explain how “double-slit interference experiment” uses or tests a wave description of particles such as electrons. Identify an observable consequence."
+    "why": "Follow waves through two openings and predict how reinforcement and cancellation produce alternating bright and dark fringes."
   },
   "university-physics-volume-3-m58766-15715fb1b582": {
     "requires": [
@@ -30311,9 +30325,10 @@
   },
   "university-physics-volume-3-m58576-2c637a16a692": {
     "requires": [
-      "physics-m54057-c92057f601d9"
+      "physics-m54057-c92057f601d9",
+      "college-algebra-2e-m51261-78f9ac018e55"
     ],
-    "why": "Distinguish a mathematical description of a quantum state from the possible outcomes of a measurement."
+    "why": "Identify the input and output of a wave function at a fixed time. Explain how its values represent a quantum state and inform predictions about measurements."
   },
   "university-physics-volume-3-m58576-ebf1c7d12ddb": {
     "requires": [
@@ -30453,9 +30468,9 @@
   "university-physics-volume-3-m58584-118da1343448": {
     "requires": [
       "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "introductory-statistics-2e-m46909-9c9be01ba212"
     ],
-    "why": "Describe an electron’s allowed state in an atom. Explain how “atomic orbital” labels the state or distinguishes closely spaced energies."
+    "why": "Interpret a boundary enclosing 90% of an electron’s position probability. What chance remains of detecting the electron outside that boundary?"
   },
   "university-physics-volume-3-m58584-71a0cdb5333c": {
     "requires": [
@@ -30487,10 +30502,10 @@
   },
   "university-physics-volume-3-m58585-849865788451": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "astronomy-2e-m59794-e80ea1910454",
+      "physics-m54465-8e923bfc2b23"
     ],
-    "why": "Describe an electron’s allowed state in an atom. Explain how “Zeeman effect” labels the state or distinguishes closely spaced energies."
+    "why": "Compare an atom’s allowed energies in zero field and in an applied magnetic field. Identify a level that separates into distinct energies."
   },
   "university-physics-volume-3-m58586-ccb26e1ddc56": {
     "requires": [
@@ -30565,15 +30580,17 @@
   },
   "university-physics-volume-3-m58590-c6980dbbe31d": {
     "requires": [
-      "astronomy-2e-m59794-e80ea1910454"
+      "chemistry-2e-m68692-ce3c0a6a6189",
+      "astronomy-2e-m59792-2e9089fefc7a"
     ],
-    "why": "Label two allowed energy levels and relate “Moseley’s law” to a possible transition, the emitted light or a condition on the transition."
+    "why": "Compare the frequencies of corresponding characteristic X-ray lines for elements with different atomic numbers. Which two quantities does Moseley’s law relate?"
   },
   "university-physics-volume-3-m58590-6f0d8a3c1e55": {
     "requires": [
-      "astronomy-2e-m59794-e80ea1910454"
+      "university-physics-volume-3-m58590-c6980dbbe31d",
+      "college-algebra-2e-m51252-c1ba371176d5"
     ],
-    "why": "Label two allowed energy levels and relate “Moseley plot” to a possible transition, the emitted light or a condition on the transition."
+    "why": "Place atomic number and the square root of characteristic X-ray frequency on separate axes. Plot each element as an ordered pair."
   },
   "university-physics-volume-3-m58590-35ee460dbfbb": {
     "requires": [
@@ -30583,9 +30600,10 @@
   },
   "university-physics-volume-3-m62593-9aeb29500b56": {
     "requires": [
-      "astronomy-2e-m59794-e80ea1910454"
+      "university-physics-volume-3-m62593-e21d98e1afd1",
+      "university-physics-volume-3-m58537-5f69e14e9749"
     ],
-    "why": "Label two allowed energy levels and relate “coherent light” to a possible transition, the emitted light or a condition on the transition."
+    "why": "Compare waves of a single frequency that stay in phase with waves whose relative phase drifts. Which beam maintains coherence?"
   },
   "university-physics-volume-3-m62593-94d8fe2cffbe": {
     "requires": [
@@ -30601,9 +30619,10 @@
   },
   "university-physics-volume-3-m62593-e21d98e1afd1": {
     "requires": [
-      "astronomy-2e-m59794-e80ea1910454"
+      "university-physics-volume-3-m58762-db44daf2e965",
+      "astronomy-2e-m59792-2e9089fefc7a"
     ],
-    "why": "Label two allowed energy levels and relate “monochromatic” to a possible transition, the emitted light or a condition on the transition."
+    "why": "Compare the frequencies of the photons in two beams. Identify the beam whose photons all share a single frequency."
   },
   "university-physics-volume-3-m62593-bbe2087ca01d": {
     "requires": [
@@ -30729,9 +30748,10 @@
   "university-physics-volume-3-m58596-e460b9eb3350": {
     "requires": [
       "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "chemistry-2e-m68674-62d7a6b1211d",
+      "oewn-00872590-n"
     ],
-    "why": "Explain how the available energies and occupancy of electron states in a solid enter “electron number density”."
+    "why": "Divide the number of electrons in a sample by its volume. Compare two samples with equal electron counts and different volumes."
   },
   "university-physics-volume-3-m58596-c3f239999233": {
     "requires": [
@@ -30750,151 +30770,155 @@
   "university-physics-volume-3-m58596-1b910c0535ad": {
     "requires": [
       "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "chemistry-2e-m68667-2fe840e13244"
     ],
-    "why": "Explain how the available energies and occupancy of electron states in a solid enter “free electron model”."
+    "why": "Explain which particles in a metal the model treats as moving like the particles of a gas and which parts of the metal remain in place."
   },
   "university-physics-volume-3-m58599-bcc72f4dc5ed": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "university-physics-volume-3-m58599-023b4d5c7c9f"
     ],
-    "why": "Explain how the available energies and occupancy of electron states in a solid enter “conduction band”."
+    "why": "On an energy diagram of an ideal undoped semiconductor, mark the filled valence band at absolute zero. Identify the next band an excited electron could enter."
   },
   "university-physics-volume-3-m58599-76e31b77b816": {
     "requires": [
       "chemistry-2e-m68687-88b1deea6a18",
       "astronomy-2e-m59794-e80ea1910454"
     ],
-    "why": "Explain how the available energies and occupancy of electron states in a solid enter “energy band”."
+    "why": "Start with allowed electron energies in isolated atoms. Describe how many closely spaced levels in a solid can form a nearly continuous band."
   },
   "university-physics-volume-3-m58599-48531d494d37": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "university-physics-volume-3-m58599-76e31b77b816"
     ],
-    "why": "Explain how the available energies and occupancy of electron states in a solid enter “energy gap”."
+    "why": "Mark the top of one allowed energy band and the bottom of the next. Identify the interval with no allowed states between them."
   },
   "university-physics-volume-3-m58599-8d89e481194f": {
     "requires": [
-      "university-physics-volume-2-m58731-3ca65ab2ad7e"
+      "university-physics-volume-3-m58599-48531d494d37"
     ],
-    "why": "Compare how readily a conductor, a semiconductor and an insulator carry current."
+    "why": "Compare two solids with a filled band below an empty band. Explain how a smaller energy gap affects the energy needed to move an electron to the higher band."
   },
   "university-physics-volume-3-m58599-023b4d5c7c9f": {
     "requires": [
-      "chemistry-2e-m68687-88b1deea6a18",
-      "astronomy-2e-m59794-e80ea1910454"
+      "university-physics-volume-3-m58599-76e31b77b816"
     ],
-    "why": "Explain how the available energies and occupancy of electron states in a solid enter “valence band”."
+    "why": "In an undoped semiconductor at absolute zero, mark the occupied energy bands. Identify the band whose top is closest to the next empty band."
   },
   "university-physics-volume-3-m58600-85ee6acc66fb": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-6f445fa89046",
+      "university-physics-volume-3-m58600-39ee45519707"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “acceptor impurity”."
+    "why": "Trace a valence electron as it fills an empty acceptor state. Which charge remains fixed and which vacancy can move?"
   },
   "university-physics-volume-3-m58600-63fa5cfd8b4d": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-6f445fa89046",
+      "university-physics-volume-3-m58599-bcc72f4dc5ed"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “donor impurity”."
+    "why": "Follow an extra electron from a dopant into the conduction band. Account for the sign of the fixed ion it leaves behind."
   },
   "university-physics-volume-3-m58600-6f445fa89046": {
     "requires": [
       "university-physics-volume-3-m58599-8d89e481194f"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “doping”."
+    "why": "Compare pure silicon with silicon in which a few atoms have deliberately been replaced. Which change modifies the supply of charge carriers without changing the temperature?"
   },
   "university-physics-volume-3-m58600-dd5a364ea93d": {
     "requires": [
       "university-physics-volume-3-m58599-8d89e481194f"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “drift velocity”."
+    "why": "Average the velocities of particles moving in opposite directions. How can fast random motion coexist with a small net drift?"
   },
   "university-physics-volume-3-m58600-39ee45519707": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58599-023b4d5c7c9f"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “hole”."
+    "why": "Track an empty site in an otherwise full valence band as neighboring electrons fill the vacancy. Compare the directions of electron motion and vacancy motion."
   },
   "university-physics-volume-3-m58600-10cef69a5f86": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-6f445fa89046"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “impurity atom”."
+    "why": "On a diagram of doped silicon, distinguish the substituted atom from a charge carrier that can move through the crystal."
   },
   "university-physics-volume-3-m58600-cf944a173fcd": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-6f445fa89046"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “impurity band”."
+    "why": "Draw many closely spaced states contributed by dopant atoms. How can those states form an extra band in the host crystal’s gap?"
   },
   "university-physics-volume-3-m58600-d928bf276fcc": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58599-8d89e481194f",
+      "university-physics-volume-3-m58600-39ee45519707"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “majority carrier”."
+    "why": "Compare the numbers of mobile electrons and holes per unit volume at equilibrium. Which type is more abundant, and could both still be present?"
   },
   "university-physics-volume-3-m58600-8ff43927da67": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-d928bf276fcc"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “minority carrier”."
+    "why": "Using the same volume and temperature, identify the less abundant carrier. How would the label change if the two populations were exchanged?"
   },
   "university-physics-volume-3-m58600-168276df1b22": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-d928bf276fcc"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “n-type semiconductor”."
+    "why": "Compare the electron and hole concentrations at equilibrium. Identify the majority in n-type material and explain why the other carrier can still occur."
   },
   "university-physics-volume-3-m58600-0a8d7c702d7e": {
     "requires": [
-      "university-physics-volume-3-m58599-8d89e481194f"
+      "university-physics-volume-3-m58600-d928bf276fcc"
     ],
-    "why": "Identify the mobile carriers in a semiconductor and explain how the amount or kind of impurity affects “p-type semiconductor”."
+    "why": "In a region with more holes than conduction electrons at equilibrium, which carriers determine the type? Explain how the material can still be electrically neutral."
   },
   "university-physics-volume-3-m58601-9c476d20babb": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-2-m58430-01112e706d9e"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “amplifier”."
+    "why": "Compare the changing input and output voltages of an audio amplifier. Which feature of the signal grows and where does the added energy come from?"
   },
   "university-physics-volume-3-m58601-29fffdae755e": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-3-m58601-75a5570b5d34",
+      "physics-m54437-e1a0b925fa3b"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “base current”."
+    "why": "Locate the thin middle region of a junction transistor. In the active region, compare a small change in current at its terminal with the resulting change at the collector."
   },
   "university-physics-volume-3-m58601-ec8c8e1fcd4b": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-3-m58601-2c6d1a02fb55"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “breakdown voltage”."
+    "why": "Read a diode’s reverse current against voltage. Identify the point where a small voltage increase produces a steep rise in reverse current."
   },
   "university-physics-volume-3-m58601-7a15ee9bfb9e": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-3-m58601-75a5570b5d34",
+      "physics-m54437-e1a0b925fa3b"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “collector current”."
+    "why": "Trace the current at the collector terminal on a transistor diagram. Compare its size with the current through the base in the active region."
   },
   "university-physics-volume-3-m58601-b643571f2c46": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-3-m58601-fe8361484389",
+      "physics-m54428-1d19f4967106"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “depletion layer”."
+    "why": "At a newly formed junction, mark the fixed charges exposed on either side as mobile carriers diffuse and recombine. Which way does their electric field point?"
   },
   "university-physics-volume-3-m58601-09a2a4b60579": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-3-m58601-b643571f2c46",
+      "university-physics-volume-2-m58430-01112e706d9e"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “forward bias configuration”."
+    "why": "Compare the potentials on the p and n sides. Which polarity narrows the depletion layer and reduces the barrier to charge flow?"
   },
   "university-physics-volume-3-m58601-75a5570b5d34": {
     "requires": [
       "university-physics-volume-3-m58601-fe8361484389"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “junction transistor”."
+    "why": "Draw adjacent n, p and n regions. Mark both junctions and locate the thin base between the emitter and collector. What changes if every doping type is reversed?"
   },
   "university-physics-volume-3-m58601-fe8361484389": {
     "requires": [
@@ -30905,9 +30929,10 @@
   },
   "university-physics-volume-3-m58601-2c6d1a02fb55": {
     "requires": [
-      "university-physics-volume-3-m58601-fe8361484389"
+      "university-physics-volume-3-m58601-b643571f2c46",
+      "university-physics-volume-2-m58430-01112e706d9e"
     ],
-    "why": "Sketch the semiconductor junctions in a device and describe how an applied voltage affects “reverse bias configuration”."
+    "why": "Mark the polarity that widens the depletion layer. How does the higher barrier affect current before breakdown?"
   },
   "university-physics-volume-3-m58768-5bb73dbc432f": {
     "requires": [
@@ -31086,5 +31111,1165 @@
       "physics-m54287-5a2a0ed9aa3a"
     ],
     "why": "Compare heat supplied and temperature changes for samples of the same and different masses."
+  },
+  "college-algebra-2e-m51272-50f37d087c2d": {
+    "requires": [
+      "college-algebra-2e-m51272-3343a03a0dd8"
+    ],
+    "why": "A shop sold 6 units each day last week. It has 20 left and no deliveries due. On which day would the same daily sales projection first exceed the remaining supply? Explain which assumption fails."
+  },
+  "college-algebra-2e-m51275-91e0fd34e5fc": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55"
+    ],
+    "why": "Trace a graph over a single interval of inputs. At each marked input, check whether the function value joins the portions of the graph approaching it from both sides."
+  },
+  "college-algebra-2e-m51279-685dd9e0ff56": {
+    "requires": [
+      "college-algebra-2e-m51275-91e0fd34e5fc"
+    ],
+    "why": "A graph follows y = x + 1 except for a missing point at x = 2. Identify the value that would restore continuity, then explain why filling one point cannot repair a jump."
+  },
+  "college-algebra-2e-m51279-43709076580e": {
+    "requires": [
+      "college-algebra-2e-m51275-7d7f6358fee1"
+    ],
+    "why": "For f(x) = x², write two arrow statements showing how the output behaves as x tends toward positive and negative infinity."
+  },
+  "college-algebra-2e-m49367-037a53648aac": {
+    "requires": [
+      "college-algebra-2e-m51275-7d7f6358fee1"
+    ],
+    "why": "In a logistic model, identify the output level the curve approaches as time increases. Distinguish that limit from the amount at the final observation."
+  },
+  "college-algebra-2e-m49367-5645dfacb49c": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "For a warm drink in a room at constant temperature, label elapsed time as the input and drink temperature as the output. Sketch how the gap from room temperature changes as the drink cools."
+  },
+  "college-algebra-2e-m49367-43d84ded534e": {
+    "requires": [
+      "physics-m54599-e460b7268e9d"
+    ],
+    "why": "Rewrite 42,000 with one nonzero digit before the decimal point. Identify which power of ten gives its order of magnitude under this convention."
+  },
+  "college-algebra-2e-m49431-23b6f8668ce4": {
+    "requires": [
+      "college-algebra-2e-m51252-7df38873b6ee",
+      "college-algebra-2e-m51246-b308a7f43bba"
+    ],
+    "why": "Compare the equations y = x² and y = 2x. Identify the term that makes this system nonlinear and check whether (2, 4) satisfies both equations."
+  },
+  "college-algebra-2e-m49432-738db9827be9": {
+    "requires": [
+      "college-algebra-2e-m51248-453fcb7d7166"
+    ],
+    "why": "Combine 1/x and 1/(x + 1) over a common denominator. Identify each original fraction in the sum and specify the excluded input values."
+  },
+  "college-algebra-2e-m49432-665354552c5e": {
+    "requires": [
+      "college-algebra-2e-m49432-738db9827be9"
+    ],
+    "why": "Write 1/[x(x + 1)] as a difference of two fractions with linear denominators. Recombine the terms to verify the result wherever the original expression is defined."
+  },
+  "college-algebra-2e-m49447-964e2e95e588": {
+    "requires": [
+      "principles-finance-m00047-f9b21c4bda58",
+      "college-algebra-2e-m49444-bf37c7c20871"
+    ],
+    "why": "List the first four payments into an investment account receiving $50 each month. Explain which regularity would be lost if the third payment were skipped."
+  },
+  "college-algebra-2e-m49447-d626e0984dc0": {
+    "requires": [
+      "college-algebra-2e-m49447-84491b6a2e2c"
+    ],
+    "why": "Track the partial sums of 1 + 1 + 1 + … and explain why they cannot approach a finite real total."
+  },
+  "college-algebra-2e-m49449-537b8d1983bc": {
+    "requires": [
+      "college-algebra-2e-m51246-3db0548b7d9c",
+      "college-algebra-2e-m49448-5f3258eaa197"
+    ],
+    "why": "In the product (a + b)⁴, count the choices of two factors that contribute b. Use the count to obtain the coefficient of a²b²."
+  },
+  "oewn-00874578-n": {
+    "requires": [
+      "college-algebra-2e-m49433-923fe53966c6",
+      "prealgebra-2e-m81244-09f5ffef2830"
+    ],
+    "why": "Add the matching entries of two 2 × 3 matrices. Explain why the same rule cannot pair all entries with those of a 3 × 2 matrix."
+  },
+  "oewn-00874664-n": {
+    "requires": [
+      "college-algebra-2e-m49433-634768dae147",
+      "college-algebra-2e-m49433-881d5fb60090",
+      "oewn-00873254-n",
+      "prealgebra-2e-m81244-09f5ffef2830"
+    ],
+    "why": "For a 2 × 3 matrix times a 3 × 2 matrix, pair the first row with the second column. Multiply corresponding entries and add the three products to obtain one output entry."
+  },
+  "oewn-00874762-n": {
+    "requires": [
+      "oewn-00874664-n",
+      "college-algebra-2e-m49435-b716512d1aff"
+    ],
+    "why": "Multiply a proposed inverse by the original square matrix in both orders. Explain why the identity matrix in each product verifies the proposal."
+  },
+  "oewn-00874916-n": {
+    "requires": [
+      "college-algebra-2e-m49433-634768dae147",
+      "college-algebra-2e-m49433-881d5fb60090"
+    ],
+    "why": "Turn each row of a square array into the corresponding column. Track where the entry in row 1, column 3 goes and explain what happens to diagonal entries."
+  },
+  "oewn-00872464-n": {
+    "requires": [
+      "college-algebra-2e-m51263-7ffb454948c5"
+    ],
+    "why": "Compare the output values at the endpoints and all interior peaks of a plotted function on a closed interval. Identify the greatest output and every input that achieves it."
+  },
+  "oewn-00874089-n": {
+    "requires": [
+      "college-algebra-2e-m51239-f8989ab8e00f"
+    ],
+    "why": "Evaluate 3⁴ by multiplying equal factors. Show why interchanging the base and exponent changes the result."
+  },
+  "oewn-05870697-n": {
+    "requires": [
+      "college-algebra-2e-m51246-b308a7f43bba"
+    ],
+    "why": "Collect like terms in x⁵ + 2x⁴ − x⁵ + 3. Identify the highest remaining exponent and decide whether the polynomial has degree four."
+  },
+  "oewn-05870852-n": {
+    "requires": [
+      "prealgebra-2e-m81334-1070f575cae6",
+      "college-algebra-2e-m51246-61890d2331f4"
+    ],
+    "why": "Add the exponents within each term of x² + xy + y² to compare total degrees. Explain why adding x changes whether the polynomial is homogeneous."
+  },
+  "oewn-05871085-n": {
+    "requires": [
+      "college-algebra-2e-m51246-b308a7f43bba"
+    ],
+    "why": "Compare 3x² + 2 with 3x² + 2x³. Decide whether each polynomial is quadratic by finding its highest nonzero power."
+  },
+  "oewn-05871554-n": {
+    "requires": [
+      "college-algebra-2e-m49447-84491b6a2e2c",
+      "college-algebra-2e-m51239-f8989ab8e00f"
+    ],
+    "why": "Identify the successive powers of x in 1 + 2x + 3x² + 4x³ + … and write the next term using that pattern."
+  },
+  "oewn-05871690-n": {
+    "requires": [
+      "college-algebra-2e-m49447-84491b6a2e2c"
+    ],
+    "why": "Calculate the first four partial sums of 1/2 + 1/4 + 1/8 + … and explain how the shrinking remainder identifies the limit."
+  },
+  "oewn-05871886-n": {
+    "requires": [
+      "college-algebra-2e-m49447-84491b6a2e2c"
+    ],
+    "why": "Find the two alternating partial sums of the series 1 − 1 + 1 − 1 + … and explain why these bounded sums fail to approach a single limit."
+  },
+  "oewn-13806749-n": {
+    "requires": [
+      "college-algebra-2e-m51261-015f09e091cd"
+    ],
+    "why": "Reverse the input and output in y = 2x + 3 to recover x. Explain why giving the same output to two different inputs would prevent a unique inverse on the range."
+  },
+  "oewn-13806975-n": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55"
+    ],
+    "why": "Tabulate the outputs for the pairs (1, 1), (1, 2) and (2, 2) when the rule returns one for equal indices and zero otherwise. Explain which feature determines each output."
+  },
+  "oewn-13807348-n": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "college-algebra-2e-m51252-c1ba371176d5"
+    ],
+    "why": "Describe a change of coordinate axes as a rule assigning new coordinates to each point. Check that the same point has one definite output pair in the new frame."
+  },
+  "oewn-13807616-n": {
+    "requires": [
+      "oewn-13807348-n"
+    ],
+    "why": "Reverse the direction of the horizontal axis while keeping the vertical axis fixed. Find the new coordinates of a fixed point originally labeled (3, 2)."
+  },
+  "oewn-13807769-n": {
+    "requires": [
+      "oewn-13807348-n",
+      "prealgebra-2e-m81326-49387897bee2"
+    ],
+    "why": "Turn both coordinate axes 90° counterclockwise about the origin. Determine the new coordinates of a fixed point originally at (1, 0)."
+  },
+  "oewn-13807948-n": {
+    "requires": [
+      "oewn-13807348-n"
+    ],
+    "why": "Move the origin from (0, 0) to (2, 1) without turning the axes. Relabel a fixed point originally at (5, 4) and identify what stays unchanged about the axes."
+  },
+  "oewn-13808399-n": {
+    "requires": [
+      "college-algebra-2e-m51261-015f09e091cd",
+      "college-algebra-2e-m51252-270d43d0b855"
+    ],
+    "why": "Check that the map (x, y) ↦ (x + 2, y − 1) sends distinct points to distinct images. Use the distance formula to show that distances between arbitrary pairs are unchanged."
+  },
+  "oewn-13811493-n": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55"
+    ],
+    "why": "Apply a rule that outputs one for scores above 70 and zero otherwise. Give the outputs at 69, 70 and 71 and explain the boundary case."
+  },
+  "oewn-13811674-n": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "college-algebra-2e-m51239-27189634949e"
+    ],
+    "why": "Compare f(x) = 2ˣ and g(x) = x². Identify the function whose input occupies the exponent and predict how its output changes when the input rises by one."
+  },
+  "oewn-13811839-n": {
+    "requires": [
+      "oewn-13811674-n",
+      "college-algebra-2e-m51239-edfc47701c05"
+    ],
+    "why": "Find the value of x that makes 3ˣ = 27 true. Verify it by substitution and explain why the location of x matters."
+  },
+  "oewn-13812345-n": {
+    "requires": [
+      "prealgebra-2e-m81275-f1dd6683235e",
+      "oewn-00872590-n"
+    ],
+    "why": "Compare the remainders after dividing 7, 9 and 12 by two. Group the integers by parity and explain where zero belongs."
+  },
+  "oewn-13820703-n": {
+    "requires": [
+      "college-algebra-2e-m51261-fc8fbb48a3a1"
+    ],
+    "why": "A relation contains (a, b) and (b, c). Identify the pair transitivity requires, then test a relation that omits that pair."
+  },
+  "oewn-13821026-n": {
+    "requires": [
+      "college-algebra-2e-m51261-fc8fbb48a3a1"
+    ],
+    "why": "For a relation on {1, 2, 3}, list the pairs required for reflexivity and identify a missing pair that would disprove it."
+  },
+  "oewn-92438977-n": {
+    "requires": [
+      "college-algebra-2e-m51261-2269c0be009b"
+    ],
+    "why": "Compare the actual range of a function with its declared target set. Show how adding one unreachable value to the target set changes whether the function is onto."
+  },
+  "oewn-13896141-n": {
+    "requires": [
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Mark a fixed point and trace all points exactly 3 cm from it. Explain why a curve whose distance from the point varies would fail the test."
+  },
+  "prealgebra-2e-m81298-c868a8989eb6": {
+    "requires": [
+      "oewn-13896141-n"
+    ],
+    "why": "Draw a segment from a circle’s center to its edge. Move its endpoint along the circle and explain why the segment keeps its length."
+  },
+  "prealgebra-2e-m81298-df1b2179aa14": {
+    "requires": [
+      "prealgebra-2e-m81298-c868a8989eb6"
+    ],
+    "why": "Extend a radius through the center to the opposite side of the circle. Compare the length of the resulting segment with the original radius."
+  },
+  "prealgebra-2e-m81332-6dc449e2bfbd": {
+    "requires": [
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Trace the complete boundary of a 3 cm by 5 cm rectangle. Add the lengths of the four edges and give the result in units of length."
+  },
+  "prealgebra-2e-m81298-6d26e5aea6a0": {
+    "requires": [
+      "oewn-13896141-n",
+      "prealgebra-2e-m81332-6dc449e2bfbd"
+    ],
+    "why": "Trace one full turn around a circle. Explain how a string wrapped once around a round lid could measure the length of its boundary."
+  },
+  "oewn-13896890-n": {
+    "requires": [
+      "prealgebra-2e-m81298-df1b2179aa14"
+    ],
+    "why": "Draw a diameter and identify the two equal halves it creates. Explain why a segment joining two boundary points off center would yield unequal pieces."
+  },
+  "oewn-13897666-n": {
+    "requires": [
+      "prealgebra-2e-m81298-c868a8989eb6"
+    ],
+    "why": "Draw two radii that meet at a right angle. Identify the shorter connecting arc and shade the region enclosed by that arc and the radii."
+  },
+  "prealgebra-2e-m81326-31df35687433": {
+    "requires": [
+      "oewn-13903208-n"
+    ],
+    "why": "Mark the 90° corner and identify the two sides that meet there. Rotate the triangle and explain how to recognize the same two legs in their new positions."
+  },
+  "prealgebra-2e-m81326-fd7da55cf506": {
+    "requires": [
+      "prealgebra-2e-m81326-49387897bee2",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Compare rectangles measuring 2 by 3, 4 by 6 and 4 by 7 units. Which enlargement keeps all corresponding angles and uses the same scale factor for both lengths?"
+  },
+  "prealgebra-2e-m81326-c6c4025b5aa0": {
+    "requires": [
+      "prealgebra-2e-m81326-49387897bee2"
+    ],
+    "why": "Trace the two rays of an angle back to their shared endpoint. Identify which letter names that point in ∠ABC."
+  },
+  "prealgebra-2e-m81332-8be68c3581ce": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Compare triangles with side lengths 4, 4, 6 and 4, 5, 6. Identify the pair of equal lengths that makes the first triangle isosceles."
+  },
+  "oewn-13901783-n": {
+    "requires": [
+      "oewn-13888765-n"
+    ],
+    "why": "Compare a closed four-sided outline with four connected segments that leave a gap. Explain which outline qualifies as a four-sided polygon."
+  },
+  "prealgebra-2e-m81332-61cb621515d5": {
+    "requires": [
+      "oewn-13901783-n"
+    ],
+    "why": "Mark both pairs of opposite sides of a quadrilateral. Apply this source’s requirement that exactly one pair be parallel to distinguish it from a parallelogram."
+  },
+  "oewn-13889754-n": {
+    "requires": [
+      "oewn-13888765-n",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Compare a square with a rectangle whose adjacent sides have different lengths. Check both the side lengths and interior angles before deciding which polygon is regular."
+  },
+  "oewn-13889247-n": {
+    "requires": [
+      "oewn-13888765-n"
+    ],
+    "why": "Join pairs of points inside a polygon and check where each segment lies. Explain how a single segment passing outside the boundary would disprove convexity."
+  },
+  "oewn-13889448-n": {
+    "requires": [
+      "oewn-13888765-n"
+    ],
+    "why": "Draw a polygon with an inward notch. Pass a straight line through it so that it crosses the boundary four times and mark the gap outside the polygon."
+  },
+  "oewn-13902473-n": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af"
+    ],
+    "why": "Compare triangles with angles 50°, 60°, 70° and 30°, 60°, 90°. Check every interior angle against 90° to identify the acute triangle."
+  },
+  "oewn-13903072-n": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af"
+    ],
+    "why": "Use the angles 25°, 40° and 115° to classify a triangle. Explain why one angle larger than 90° settles the classification."
+  },
+  "oewn-13903361-n": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Compare triangles with side lengths 5, 6, 7 and 5, 6, 6. Identify which triangle has three distinct side lengths."
+  },
+  "oewn-92439921-n": {
+    "requires": [
+      "college-algebra-2e-m51256-37bbe12dd312",
+      "prealgebra-2e-m81275-f1dd6683235e"
+    ],
+    "why": "Check that 5, 12 and 13 are positive integers and that their squares satisfy the right-triangle equation. Explain why halving every side changes the integer test."
+  },
+  "oewn-13809172-n": {
+    "requires": [
+      "oewn-13903208-n",
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "oewn-00872590-n"
+    ],
+    "why": "Fix an acute angle in a right triangle and divide the opposite side length by the hypotenuse. Explain why scaling the triangle preserves the output for that angle."
+  },
+  "oewn-13809591-n": {
+    "requires": [
+      "prealgebra-2e-m81326-eefd68e8c0a2",
+      "oewn-00872590-n"
+    ],
+    "why": "For a marked acute angle, identify the opposite side and the hypotenuse. Divide their lengths in that order and explain why the quotient lies between zero and one."
+  },
+  "oewn-13809935-n": {
+    "requires": [
+      "prealgebra-2e-m81326-eefd68e8c0a2",
+      "oewn-00872590-n"
+    ],
+    "why": "Identify the leg touching the chosen acute angle. Compare its length with the hypotenuse and predict how the quotient changes when the angle gets smaller."
+  },
+  "oewn-13810247-n": {
+    "requires": [
+      "prealgebra-2e-m81326-31df35687433",
+      "oewn-00872590-n"
+    ],
+    "why": "Label the legs opposite and adjacent to an acute angle. With lengths 3 and 4 respectively, find the ratio and explain what changes when the other acute angle is chosen."
+  },
+  "oewn-13809763-n": {
+    "requires": [
+      "oewn-13809591-n",
+      "oewn-13806749-n"
+    ],
+    "why": "Restrict the sine function to acute angles and recover the angle whose sine is 1/2. Check the result using the original ratio."
+  },
+  "oewn-13810065-n": {
+    "requires": [
+      "oewn-13809935-n",
+      "oewn-13806749-n"
+    ],
+    "why": "Start with an adjacent-side to hypotenuse ratio of 1/2. Find the acute angle that produces this cosine and verify it in a right triangle."
+  },
+  "oewn-13810394-n": {
+    "requires": [
+      "oewn-13810247-n",
+      "oewn-13806749-n"
+    ],
+    "why": "Use equal positive leg lengths to find the acute angle whose tangent is one. Explain how the inverse converts the given ratio back into an angle."
+  },
+  "oewn-13810581-n": {
+    "requires": [
+      "prealgebra-2e-m81326-31df35687433",
+      "oewn-00872590-n"
+    ],
+    "why": "From the viewpoint of a marked acute angle, divide the adjacent leg length by the opposite leg length. Explain what happens to the quotient if the two lengths are swapped."
+  },
+  "oewn-13810902-n": {
+    "requires": [
+      "prealgebra-2e-m81326-eefd68e8c0a2",
+      "oewn-00872590-n"
+    ],
+    "why": "For a marked acute angle, compare a hypotenuse of length 5 with an adjacent leg of length 4. Explain why putting the hypotenuse in the numerator yields a value greater than one."
+  },
+  "oewn-13811214-n": {
+    "requires": [
+      "prealgebra-2e-m81326-eefd68e8c0a2",
+      "oewn-00872590-n"
+    ],
+    "why": "In a right triangle divide a hypotenuse of length 5 by an opposite leg of length 3. Keep the hypotenuse fixed and shrink that leg toward zero. What happens to the ratio?"
+  },
+  "prealgebra-2e-m81328-cff179e7721e": {
+    "requires": [
+      "oewn-13896141-n"
+    ],
+    "why": "Compare a solid with a single circular base tapering to a point and a solid with two equal circular ends. Identify the feature that determines which is a cone."
+  },
+  "college-algebra-2e-m49438-2f5289377fb4": {
+    "requires": [
+      "prealgebra-2e-m81328-cff179e7721e"
+    ],
+    "why": "Sketch a plane crossing a right circular cone parallel to its base. Identify the outline where the surfaces meet and predict how tilting the plane can change it."
+  },
+  "college-algebra-2e-m49441-a816dc8927b2": {
+    "requires": [
+      "college-algebra-2e-m49438-2f5289377fb4"
+    ],
+    "why": "Move a cutting plane through the apex of a double cone. Sketch how the intersection can reduce to a point or a pair of intersecting lines."
+  },
+  "college-algebra-2e-m49441-f16e5980e641": {
+    "requires": [
+      "college-algebra-2e-m49438-2f5289377fb4"
+    ],
+    "why": "Draw a plane that cuts both halves of a double cone while missing the apex. Explain why avoiding the apex matters even when the curve has two branches."
+  },
+  "oewn-13900945-n": {
+    "requires": [
+      "college-algebra-2e-m49438-2f5289377fb4"
+    ],
+    "why": "Sketch an oblique plane cutting completely through one half of a circular cone without passing through its apex. Trace the closed, elongated curve of intersection."
+  },
+  "college-algebra-2e-m49438-c301fb6e3842": {
+    "requires": [
+      "oewn-13900945-n"
+    ],
+    "why": "On an elongated ellipse, mark the two symmetry axes. Identify the longer segment through the center joining opposite points of the curve."
+  },
+  "college-algebra-2e-m49438-4986c7edec13": {
+    "requires": [
+      "oewn-13900945-n"
+    ],
+    "why": "Mark the shorter of the two perpendicular symmetry axes of an elongated ellipse. Explain how its length differs from the ellipse’s width in the long direction."
+  },
+  "college-algebra-2e-m49438-26c37e53a76a": {
+    "requires": [
+      "college-algebra-2e-m49438-c301fb6e3842",
+      "college-algebra-2e-m49438-4986c7edec13",
+      "college-algebra-2e-m51252-d9bd82e03b27"
+    ],
+    "why": "Use the endpoints of the major axis to compute its midpoint. Repeat for the minor axis and check that both calculations locate the same center."
+  },
+  "oewn-02711083-n": {
+    "requires": [
+      "oewn-03086983-n"
+    ],
+    "why": "Trace how a continuously changing position or voltage can stand for a numerical input during a calculation. Identify the physical quantity that carries the result."
+  },
+  "oewn-03201008-n": {
+    "requires": [
+      "oewn-03086983-n"
+    ],
+    "why": "Show how a machine represents the number five with binary digits. Explain what information changes when a single digit in 101 is switched."
+  },
+  "oewn-03804762-n": {
+    "requires": [
+      "oewn-02998952-n"
+    ],
+    "why": "Compare two tasks handled by one processor in turn with two processing units working under coordinated control. Identify what makes the second arrangement a multiprocessor."
+  },
+  "oewn-03834880-n": {
+    "requires": [
+      "oewn-03749767-n"
+    ],
+    "why": "Imagine saving a document, switching off a computer and returning the next day. Identify which stored information must persist while power is absent."
+  },
+  "oewn-04547162-n": {
+    "requires": [
+      "oewn-03749767-n"
+    ],
+    "why": "A calculation keeps an intermediate value in memory until the power is removed. Explain why that location cannot serve as the only copy of a saved document."
+  },
+  "oewn-03364282-n": {
+    "requires": [
+      "oewn-03834880-n"
+    ],
+    "why": "Identify which storage property lets a camera retain photographs without a battery. Explain what electrical erasure and rewriting add when the card is reused."
+  },
+  "oewn-04545214-n": {
+    "requires": [
+      "oewn-04059869-n"
+    ],
+    "why": "Trace a program’s address to a location in physical memory. Explain how temporarily keeping less-used data on disk can let a program address more data than fits in RAM."
+  },
+  "oewn-04066410-n": {
+    "requires": [
+      "oewn-04545214-n"
+    ],
+    "why": "On a diagram showing virtual addresses, disk and main memory, identify the physical location occupied by a resident page."
+  },
+  "oewn-04506475-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Trace one instruction that reads a symbol from a tape, writes a new symbol and moves to the next cell. Explain the role of the tape as an unbounded memory in this model."
+  },
+  "oewn-04549063-n": {
+    "requires": [
+      "oewn-03201008-n",
+      "oewn-06592395-n"
+    ],
+    "why": "Follow a stored instruction from a digital computer’s memory to execution. Identify which instruction the program counter selects next in a straight-line sequence."
+  },
+  "oewn-03832647-n": {
+    "requires": [
+      "introduction-business-m67753-0fb594f8904f"
+    ],
+    "why": "Sketch three computers joined by communication links. Label one computer as a node and show how it differs from the line connecting two computers."
+  },
+  "oewn-03342439-n": {
+    "requires": [
+      "oewn-04182208-n"
+    ],
+    "why": "Identify the computer that stores a shared folder and describe which resource it supplies when another computer requests a file."
+  },
+  "oewn-92467010-n": {
+    "requires": [
+      "oewn-06581154-n",
+      "introduction-business-m67753-0fb594f8904f"
+    ],
+    "why": "Identify the program running on a user’s computer and trace its request for a data record to a remote computer on the network."
+  },
+  "introduction-business-m67753-6c99af3031e8": {
+    "requires": [
+      "oewn-04182208-n",
+      "oewn-06578068-n"
+    ],
+    "why": "A company hosts a scheduling application and charges subscribers monthly for network access. Identify who maintains the software and where it runs."
+  },
+  "introduction-business-m67753-5771c2e8fb18": {
+    "requires": [
+      "introduction-business-m67753-6c99af3031e8"
+    ],
+    "why": "Compare a hosted application subscription with a contract that also covers customizing workflows and managing servers. Identify the extra responsibilities the provider takes on."
+  },
+  "introduction-business-m67754-fedd220c628d": {
+    "requires": [
+      "introduction-business-m67752-3549b0028b75",
+      "introduction-business-m67754-2664d0d49ed9",
+      "introduction-business-m67754-41b2194d011e"
+    ],
+    "why": "Trace a sale from a checkout record into a database. Compare updating the records at each sale with collecting them for an end-of-day batch."
+  },
+  "oewn-05856280-n": {
+    "requires": [
+      "oewn-05855965-n",
+      "oewn-06187758-n"
+    ],
+    "why": "Remove -s and -ed where they mark endings in “play”, “plays” and “played”. Why should the same rule leave “bed” intact?"
+  },
+  "oewn-06590236-n": {
+    "requires": [
+      "oewn-06581154-n",
+      "oewn-03749767-n"
+    ],
+    "why": "Draw two possible memory layouts for a program loaded at different starting addresses. Identify what must remain the same for its instructions to produce the same result."
+  },
+  "oewn-06593042-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Follow three instructions in a short calculation and record the value after each one. Explain how the ordered record can reveal the first unexpected result."
+  },
+  "oewn-06591768-n": {
+    "requires": [
+      "oewn-06593042-n"
+    ],
+    "why": "From a trace of a loop, select only the states in which the counter equals three. Explain what the resulting snapshot retains and what it leaves out."
+  },
+  "oewn-06596552-n": {
+    "requires": [
+      "oewn-06594579-n"
+    ],
+    "why": "Sketch a main routine that calls a reader, a calculator and a formatter. Identify the routine that decides the order of those calls."
+  },
+  "oewn-06601633-n": {
+    "requires": [
+      "oewn-06601066-n"
+    ],
+    "why": "Connect three stored text records with links. Trace two different reading paths from the first record and explain how the system retrieves the linked text."
+  },
+  "oewn-06911748-n": {
+    "requires": [
+      "oewn-05855965-n",
+      "oewn-06911128-n"
+    ],
+    "why": "Express a rule for finding the larger of two inputs with a comparison and two possible outputs. Identify how the language records the steps of the algorithm."
+  },
+  "oewn-06911570-n": {
+    "requires": [
+      "oewn-06911748-n",
+      "college-algebra-2e-m51239-78c292e13e5a"
+    ],
+    "why": "Translate the instruction ‘multiply the price by the quantity, then add a fee’ into an assignment. Explain how the algebraic expression encodes the calculation."
+  },
+  "oewn-06912086-n": {
+    "requires": [
+      "oewn-06911128-n"
+    ],
+    "why": "Pair a short symbolic instruction such as ADD with its corresponding machine operation. Explain why writing a mnemonic still requires translation before execution."
+  },
+  "oewn-06913460-n": {
+    "requires": [
+      "oewn-06911128-n",
+      "oewn-06594579-n"
+    ],
+    "why": "Group an account balance with routines for deposits and withdrawals. Explain how associating those procedures with the account type organizes the program."
+  },
+  "oewn-92460937-n": {
+    "requires": [
+      "oewn-06911128-n",
+      "oewn-06588108-n"
+    ],
+    "why": "Describe how an interpreter can run a short script that repeats a sequence of formatting tasks. Identify which steps the user would otherwise carry out individually."
+  },
+  "oewn-92463236-n": {
+    "requires": [
+      "oewn-05855965-n"
+    ],
+    "why": "Write an explicit rule for assigning short messages to one of two topic labels. Trace which input feature determines the result for a borderline message."
+  },
+  "oewn-92463237-n": {
+    "requires": [
+      "oewn-92463236-n",
+      "principles-finance-m00082-ba3bcd04551d"
+    ],
+    "why": "Compare a single class label with a prediction assigning probabilities 0.6, 0.3 and 0.1 to three classes. Identify the most likely class and explain what the other probabilities add."
+  },
+  "oewn-92463243-n": {
+    "requires": [
+      "oewn-92463236-n",
+      "college-algebra-2e-m51252-c1ba371176d5"
+    ],
+    "why": "Plot class A at (0, 0) and (0, 2) and class B at (4, 0) and (4, 2). Choose a straight separator that maximizes the distance to the nearest point. Which points constrain this margin?"
+  },
+  "introduction-anthropology-m00039-c5f35beb8cbf": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a",
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Compare two communities’ beliefs about what counts as ‘proper’ speech. Identify a shared cultural judgment and separate it from a description of how people actually speak."
+  },
+  "introduction-anthropology-m00040-f1e09614b512": {
+    "requires": [
+      "oewn-06189208-n"
+    ],
+    "why": "Compare ‘I promise to help’ with ‘She promised to help’. Explain how the speaker’s use of the first utterance can itself create a commitment."
+  },
+  "oewn-06142954-n": {
+    "requires": [
+      "oewn-03086983-n",
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Identify the source language, target language and computer’s role when a written weather report is translated. Explain why copying the text unchanged would fail the task."
+  },
+  "oewn-06178268-n": {
+    "requires": [
+      "oewn-03086983-n",
+      "oewn-06182505-n"
+    ],
+    "why": "Pose a question about word order and describe how a computer could count relevant patterns in a collection of sentences to help answer it."
+  },
+  "oewn-06178419-n": {
+    "requires": [
+      "introduction-anthropology-m00039-f3606d0cfb08"
+    ],
+    "why": "Map two regional forms of a word across several towns. Explain what the geographic pattern suggests about dialect boundaries and what evidence is still missing."
+  },
+  "oewn-06178766-n": {
+    "requires": [
+      "oewn-06182505-n"
+    ],
+    "why": "Compare two dated samples of a language. Identify a change in pronunciation or word order that could be investigated across time."
+  },
+  "oewn-06178571-n": {
+    "requires": [
+      "oewn-06178766-n"
+    ],
+    "why": "Trace one word through a dated sequence of spellings and meanings. Distinguish evidence about its origin from evidence about later changes in use."
+  },
+  "oewn-06364852-n": {
+    "requires": [
+      "oewn-06509450-n"
+    ],
+    "why": "Arrange letters to write a familiar word using an accepted convention. Explain how swapping two letters can change whether the spelling is recognized."
+  },
+  "oewn-06365060-n": {
+    "requires": [
+      "oewn-06364852-n"
+    ],
+    "why": "Compare ‘receive’ with ‘recieve’ in the same sentence. Locate the transposed letters and check the correction against an accepted spelling."
+  },
+  "oewn-06373177-n": {
+    "requires": [
+      "oewn-06363020-n"
+    ],
+    "why": "In a sample script, one sign represents ‘ka’ and another ‘ki’. Identify the unit each sign encodes and explain why writing ‘kaki’ needs two signs under this rule."
+  },
+  "oewn-06374035-n": {
+    "requires": [
+      "oewn-06363020-n"
+    ],
+    "why": "Describe how the positions of raised dots can encode a written symbol that a reader identifies by touch. Explain why dot arrangement matters."
+  },
+  "oewn-06374199-n": {
+    "requires": [
+      "oewn-06374035-n"
+    ],
+    "why": "Using a braille key, compare two raised-dot cells that differ by one dot. Identify their letters and explain why orientation matters when reading them."
+  },
+  "oewn-07146074-n": {
+    "requires": [
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Take “sea” and “see”, words of different origins. Compare their phonemes and explain how their pronunciations can coincide."
+  },
+  "oewn-07147437-n": {
+    "requires": [
+      "oewn-06187166-n"
+    ],
+    "why": "Compare a three-syllable and a two-syllable pronunciation of ‘family’. Locate the missing sound and show that the loss occurs inside the word."
+  },
+  "oewn-13827946-n": {
+    "requires": [
+      "oewn-06329506-n",
+      "oewn-06342007-n"
+    ],
+    "why": "Underline the helping verb and the -ing form in the English sentence ‘They are painting’. Explain how the pair presents the activity as ongoing."
+  },
+  "oewn-13828186-n": {
+    "requires": [
+      "oewn-13827946-n",
+      "oewn-06340727-n"
+    ],
+    "why": "In ‘I am waiting here now’, identify what places the action in the present and what shows that it is still in progress."
+  },
+  "oewn-13829176-n": {
+    "requires": [
+      "oewn-13827946-n",
+      "oewn-06341255-n"
+    ],
+    "why": "Place ‘We were cooking when the bell rang’ on a timeline. Mark which activity was already in progress at the past reference point."
+  },
+  "oewn-13829615-n": {
+    "requires": [
+      "oewn-13827946-n",
+      "oewn-06341394-n"
+    ],
+    "why": "Rewrite ‘They are traveling now’ so the journey is in progress at noon tomorrow. Identify the words that carry the future time and the ongoing action."
+  },
+  "oewn-13828947-n": {
+    "requires": [
+      "oewn-06341255-n",
+      "oewn-06342147-n"
+    ],
+    "why": "Compare ‘The train had left before we arrived’ with ‘The train left when we arrived’. Use the past participle with ‘had’ to show which event finished earlier."
+  },
+  "oewn-13829390-n": {
+    "requires": [
+      "oewn-06341394-n",
+      "oewn-06342147-n"
+    ],
+    "why": "Use ‘will have finished’ to describe a task completed by next Friday. Mark the future reference point and identify the participle that expresses completion."
+  },
+  "oewn-06813556-n": {
+    "requires": [
+      "oewn-06877775-n"
+    ],
+    "why": "Mark the boundary between two complete measures in a score. Explain which beat immediately follows the vertical line."
+  },
+  "oewn-06829193-n": {
+    "requires": [
+      "oewn-06827728-n"
+    ],
+    "why": "Read a string-and-fret diagram alongside conventional notes. Identify the symbols that tell the player where to place a finger."
+  },
+  "oewn-06870172-n": {
+    "requires": [
+      "oewn-06869618-n"
+    ],
+    "why": "Trace a rapid ascent along a scale and a rapid descent back down. Explain how the order of the pitches determines the direction of the glissando."
+  },
+  "oewn-06873227-n": {
+    "requires": [
+      "oewn-06872225-n"
+    ],
+    "why": "For the semitone trill described here, alternate E and F rapidly. Identify the interval and distinguish the pattern from repeating E alone."
+  },
+  "oewn-06882865-n": {
+    "requires": [
+      "oewn-06875855-n"
+    ],
+    "why": "On a treble staff, start at G on the second line from the bottom. Count down through the intervening spaces and lines to the first ledger line below the staff. Which C do you reach?"
+  },
+  "oewn-06883487-n": {
+    "requires": [
+      "oewn-06883001-n"
+    ],
+    "why": "Over a sustained C–E–G chord, sing C–D–E. Identify the note outside the chord that connects two chord tones by step."
+  },
+  "oewn-07043661-n": {
+    "requires": [
+      "oewn-07041860-n",
+      "oewn-06871829-n"
+    ],
+    "why": "Trace a melody that rises a third, then falls a step. Reverse each interval’s direction while preserving its size and compare the two contours."
+  },
+  "oewn-07043863-n": {
+    "requires": [
+      "oewn-07042734-n",
+      "oewn-06878395-n"
+    ],
+    "why": "Rewrite a theme with no rests so each note lasts twice as long while the pitches and tempo stay fixed. Explain how its duration changes."
+  },
+  "oewn-07044036-n": {
+    "requires": [
+      "oewn-07042734-n",
+      "oewn-06878395-n"
+    ],
+    "why": "Compress a theme by replacing half notes with quarter notes and quarter notes with eighth notes. Identify what makes the original theme recognizable."
+  },
+  "oewn-07045513-n": {
+    "requires": [
+      "oewn-07045239-n"
+    ],
+    "why": "Trace a main melody and a separate decorative line above it. Explain how the higher line supports the tune even when it attracts attention."
+  },
+  "oewn-07045779-n": {
+    "requires": [
+      "oewn-07044205-n",
+      "psychology-2e-m82193-4502846f2b07"
+    ],
+    "why": "Follow the simultaneous parts of a short passage. Compare their pitches to locate the lowest line, even when it is carried by an unexpected instrument."
+  },
+  "oewn-06871724-n": {
+    "requires": [
+      "oewn-07045779-n"
+    ],
+    "why": "Mark a low note that continues while the parts above it change. Compare its sustained pitch with a bass line that moves at each chord."
+  },
+  "oewn-07045913-n": {
+    "requires": [
+      "oewn-07045779-n"
+    ],
+    "why": "Identify the shortest repeating melody in the lowest part of a passage. Mark the boundaries of each repetition while the upper parts vary."
+  },
+  "oewn-07046043-n": {
+    "requires": [
+      "oewn-07045779-n",
+      "oewn-06883001-n"
+    ],
+    "why": "Read a written bass note with the figures 5 and 3. Identify the intervals above the bass that complete the chord."
+  },
+  "oewn-92441675-n": {
+    "requires": [
+      "oewn-06869618-n",
+      "oewn-06872106-n"
+    ],
+    "why": "Build a scale by alternating whole tones and semitones. Count the distinct pitches before the starting pitch returns an octave higher."
+  },
+  "oewn-92463901-n": {
+    "requires": [
+      "oewn-07040667-n"
+    ],
+    "why": "Trace three lines through a sequence of chords. Identify the note each line contributes at every change of harmony."
+  },
+  "oewn-07111327-n": {
+    "requires": [
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Read the line endings ‘light’, ‘night’ and ‘near’ aloud. Compare the sounds from the last stressed vowel onward and identify the rhyming pair."
+  },
+  "oewn-07111661-n": {
+    "requires": [
+      "oewn-07111327-n"
+    ],
+    "why": "Read ‘The bright kite crossed the sky’. Locate the two words that rhyme and explain why their positions make the rhyme internal."
+  },
+  "oewn-07112759-n": {
+    "requires": [
+      "oewn-07111327-n",
+      "oewn-06364852-n"
+    ],
+    "why": "Compare the spellings and spoken endings of ‘love’ and ‘move’. Explain why the resemblance on the page suggests a rhyme that the sounds fail to deliver."
+  },
+  "oewn-07111760-n": {
+    "requires": [
+      "oewn-07099567-n",
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Mark the stressed syllables in “Bright birds beat the breeze”. Which consonant sound begins each of them, and why does unstressed “the” preserve the pattern?"
+  },
+  "oewn-07112012-n": {
+    "requires": [
+      "oewn-07099567-n",
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Read ‘slow boats float’ aloud. Isolate the repeated vowel in the stressed syllables and compare the consonants surrounding it."
+  },
+  "oewn-07121485-n": {
+    "requires": [
+      "oewn-07120141-n"
+    ],
+    "why": "In ‘The deadline is a wall’, identify what is being described and the quality borrowed from a wall. Explain why the sentence invites a figurative reading."
+  },
+  "oewn-07122967-n": {
+    "requires": [
+      "oewn-07120141-n"
+    ],
+    "why": "In ‘Her idea spread like ripples’, identify the two things being compared and the feature that makes the resemblance meaningful."
+  },
+  "introduction-philosophy-m00007-fe610461f56d": {
+    "requires": [
+      "psychology-2e-m82207-5d5c41b6bcbc"
+    ],
+    "why": "Estimate the number of seats in a hall by multiplying a typical row length by the row count. Identify the time saved and explain which irregular seating pattern could spoil the estimate."
+  },
+  "introduction-philosophy-m00008-1784697ab263": {
+    "requires": [
+      "introduction-philosophy-m00029-ae5b8a4c6ac9"
+    ],
+    "why": "Trace how someone reaches a conclusion from a set of facts. Identify a repeated pattern in the reasoning that skews judgments in the same direction across several cases."
+  },
+  "introduction-philosophy-m00008-875d34ea7446": {
+    "requires": [
+      "introduction-philosophy-m00007-fe610461f56d",
+      "psychology-2e-m82213-c064fbca9d9d"
+    ],
+    "why": "Explain how easily recalling a vivid travel delay could become a shortcut for judging how often delays occur. Identify the records needed to check that judgment."
+  },
+  "introduction-philosophy-m00008-e935784c4526": {
+    "requires": [
+      "college-algebra-2e-m49450-3955f8fd92cd",
+      "introduction-philosophy-m00045-00a5cf0709cd"
+    ],
+    "why": "After four heads on independent tosses of a fair coin, evaluate the claim that tails is now due. Find the probability of tails on the next toss and identify the error in the reasoning."
+  },
+  "introduction-philosophy-m00009-d2f0d8abffe3": {
+    "requires": [
+      "introduction-philosophy-m00028-481da3a767b1"
+    ],
+    "why": "Identify the premises and conclusion of an opposing argument. Strengthen its weakest support while preserving the original conclusion, then state the best objection that remains."
+  },
+  "introduction-philosophy-m00045-2d1614b410cb": {
+    "requires": [
+      "introduction-philosophy-m00045-b08898a494ba",
+      "introduction-philosophy-m00045-3a8908b747d3"
+    ],
+    "why": "Compare ‘The park closes at six’ with ‘The park should close later’. Identify which claim reports an arrangement and which evaluates it."
+  },
+  "introduction-philosophy-m00045-57838c2e431b": {
+    "requires": [
+      "introduction-philosophy-m00045-2d1614b410cb",
+      "introduction-philosophy-m00028-481da3a767b1"
+    ],
+    "why": "A town has few trees, so someone concludes that it ought to plant more. Identify the factual premise and supply a value premise that would connect it to the recommendation."
+  },
+  "introduction-sociology-3e-m90216-3b28f3c00134": {
+    "requires": [
+      "introduction-sociology-3e-m90215-00163733e20a"
+    ],
+    "why": "Explain how learning an unwritten convention such as when to ask a teacher for advice can help a newcomer use opportunities at school."
+  },
+  "oewn-00887717-n": {
+    "requires": [
+      "oewn-00888377-n"
+    ],
+    "why": "Compare a university class open to local residents with one restricted to enrolled degree students. Identify the feature that makes the first offering an extension opportunity."
+  },
+  "oewn-00892621-n": {
+    "requires": [
+      "oewn-00887717-n",
+      "oewn-00886144-n"
+    ],
+    "why": "Design a three-meeting university short course that local residents can attend without joining a degree program. State what makes it both a course and an extension offering."
+  },
+  "oewn-00892751-n": {
+    "requires": [
+      "introduction-sociology-3e-m90215-1141822df6f6"
+    ],
+    "why": "Label the periods of paid employment and formal study on a student’s calendar. Explain how alternating them changes the structure of the educational program."
+  },
+  "oewn-00893530-n": {
+    "requires": [
+      "oewn-00886144-n"
+    ],
+    "why": "Choose material from a previously completed course that returning learners need to update. Explain which knowledge the review assumes and which change the new lessons address."
+  },
+  "oewn-00893825-n": {
+    "requires": [
+      "oewn-00886144-n"
+    ],
+    "why": "Adapt a course to a small group of advanced students. Specify what prior study participants need and how each meeting builds on the previous one."
+  },
+  "oewn-00894093-n": {
+    "requires": [
+      "oewn-00886144-n"
+    ],
+    "why": "Plan two brief sessions in which a small group solves one shared problem. Identify the product participants should complete by the end."
+  },
+  "eia-87109f963b33": {
+    "requires": [
+      "eia-abbd64e0f7c2"
+    ],
+    "why": "Use 1 W = 1 joule per second. Compare the power in watts of two devices transferring one and two joules per second. Which draws twice as much power?"
+  },
+  "eia-475761835357": {
+    "requires": [
+      "eia-87109f963b33"
+    ],
+    "why": "Calculate the energy a 5 W lamp uses in three hours at constant power. Keep the watt rating separate from the watt-hours accumulated."
+  },
+  "eia-9ad1bf967191": {
+    "requires": [
+      "oewn-03739416-n",
+      "eia-abbd64e0f7c2"
+    ],
+    "why": "Choose an instrument to compare the power drawn by two appliances. Identify the measured quantity and explain why a reading in watts does not give the total energy used over a day."
+  },
+  "eia-8cc5844fe37b": {
+    "requires": [
+      "eia-abbd64e0f7c2"
+    ],
+    "why": "Compare the power required to serve a group of customers at noon and at dusk. Explain why the readings describe the rate of delivery at those times."
+  },
+  "eia-71387ebb4832": {
+    "requires": [
+      "eia-8cc5844fe37b",
+      "college-algebra-2e-m51252-c1ba371176d5"
+    ],
+    "why": "Place time on the horizontal axis and supplied power on the vertical axis. Plot four consecutive hourly readings of 3, 5, 4 and 8 MW. Identify the interval with the steepest increase."
+  },
+  "eia-cd7f2f2f2d4b": {
+    "requires": [
+      "eia-8cc5844fe37b"
+    ],
+    "why": "Read a full day of electricity demand. Find the minimum level sustained over the day and explain why a brief rise does not increase this baseline."
+  },
+  "eia-fb2114e3d131": {
+    "requires": [
+      "eia-8cc5844fe37b"
+    ],
+    "why": "Identify the greatest demand recorded during a specified week. Explain how the answer can change when the observation window expands to a month."
+  },
+  "eia-e838912ee3d8": {
+    "requires": [
+      "eia-fb2114e3d131"
+    ],
+    "why": "Two buildings reach their maximum demands in the same half hour. Add those readings and explain why checking the time stamps matters."
+  },
+  "eia-4728c68b38e2": {
+    "requires": [
+      "eia-fb2114e3d131"
+    ],
+    "why": "A shop reaches its daily maximum at noon and an office at 4 p.m. Add the separate maxima and explain why the result may exceed the greatest simultaneous demand."
+  },
+  "eia-dbac26ad60fc": {
+    "requires": [
+      "eia-fb2114e3d131",
+      "principles-finance-m00078-844f4895f721"
+    ],
+    "why": "Average four consecutive hourly mean loads and divide by the highest hourly mean for the same period. Explain why the ratio reaches one for a constant positive load."
+  },
+  "eia-32b29b03ec1e": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Trace the change from moving water to electrical energy at a hydroelectric plant. Identify the output accumulated during a day and give an appropriate unit of energy."
+  },
+  "eia-f560e7cf984f": {
+    "requires": [
+      "eia-32b29b03ec1e"
+    ],
+    "why": "At a generating station, identify the total electrical energy measured as it leaves the generating units, before any is used by the station itself."
+  },
+  "eia-7b35f3541165": {
+    "requires": [
+      "eia-f560e7cf984f",
+      "prealgebra-2e-m81245-69ea741e98fd"
+    ],
+    "why": "A plant generates 500 MWh and uses 20 MWh on site during the same period. Subtract the station’s own use to determine net generation."
+  },
+  "eia-e9eb38584d97": {
+    "requires": [
+      "eia-abbd64e0f7c2"
+    ],
+    "why": "Compare the maximum power a generator can supply on two days with different ambient conditions. Explain why its capacity is expressed in megawatts."
+  },
+  "eia-112f360450b5": {
+    "requires": [
+      "eia-32b29b03ec1e",
+      "eia-e9eb38584d97",
+      "oewn-00872590-n"
+    ],
+    "why": "For a generator with constant available capacity over a day, multiply full power by 24 hours. Divide actual energy produced by this reference value and interpret the fraction."
+  },
+  "eia-33fbbbd12a0e": {
+    "requires": [
+      "eia-cf7241c723b6",
+      "physics-m54287-5a2a0ed9aa3a"
+    ],
+    "why": "Trace sunlight absorbed by a collector and identify how energy passes to cooler water. Explain what changes when the collector and water reach the same temperature."
   }
 }

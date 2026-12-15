@@ -28,6 +28,12 @@ sources.push('| **Total** | '+[counts.chapters,counts.sections,counts.concepts,c
   '## What changed','',
   'HKO selects chapters, headings, objectives, glossary definitions, summaries or short explanatory paragraphs, and some exercises with answers. It normalizes spacing and strips markup, omits figures, tables, formulas, footnotes and some sensitive material, and converts letter answers into zero-based indices. A summary may be a single paragraph or bullet. '+
   'These are extracts. A missing qualifier or context can change the meaning. The original book and module remain the authority for checking an excerpt. Repeated terms retain their separate meanings and source locations.','',
+  '## Corrections and clarifications','',
+  'The [correction records](../data/errata.json) follow a [schema](../schema/errata.schema.json) and preserve the original wording, a replacement, a reason and a link to the relevant evidence. HKO applies each correction before building the study materials and graph. The raw imports remain unchanged. A change to an original definition stops the build until the correction is checked again.','',
+  '| Meaning | Imported source | HKO clarification | Evidence |',
+  '|---|---|---|---|',
+  ...[...concepts.byId.values()].filter(r=>r.correction).map(r=>
+    '| '+r.term+' | ['+r.title+']('+r.url+') | '+r.correction.note+' | [Read]('+r.correction.evidence+') |'),'',
   '## Reproduce the selection','',
   'Use [the lock file](../scripts/books.lock.json) to check out each repository at its recorded commit. Put the files under a local source directory with the prefix openstax/osbooks- removed from each folder name. The two history volumes share one checkout. For example, the astronomy collection should be at SOURCE_DIR/astronomy/collections/astronomy-2e.collection.xml.','',
   '```sh','python3 scripts/import_books.py SOURCE_DIR regenerated.local.books',
@@ -58,6 +64,19 @@ const methods=require('../lib/methods');
 const exercises=teaching.data.practice.flatMap(e=>[e,...(e.variants||[])]);
 const multi=[...teaching.applications.values()].filter(m=>m.size>1).length;
 const skills=[...db.skills.values()];
+// Weight by actual prerequisite uses, excluding optional links and foundations.
+const uses=new Map();
+for(const n of rows) for(const id of n.requires) uses.set(id,(uses.get(id)||0)+1);
+const targets=rows.filter(n=>n.basis==='mapped');
+const covered=n=>teaching.practice.has(n.id);
+const weight=nodes=>nodes.reduce((sum,n)=>sum+(uses.get(n.id)||0),0);
+function practiceSummary(nodes) {
+  const withPractice=nodes.filter(covered);
+  return [nodes.length,withPractice.length,nodes.length-withPractice.length,
+    weight(nodes),weight(withPractice)].join(' | ');
+}
+const missing=targets.filter(n=>!covered(n));
+const maxUses=missing.reduce((max,n)=>Math.max(max,uses.get(n.id)||0),0);
 const lines=['# Coverage by field','',
   'The [concept directory](../data/concepts.jsonl) groups '+stats.definitions+' source definitions into '+stats.labels+' distinct normalized labels from '+stats.sources+' sources. '+stats.multiSource+' labels occur in multiple sources, including '+stats.multiProvider+' across publishers. A shared spelling can hide different meanings. These counts do not measure independent confirmation.','',
   'The [graph](../data/graph/) contains '+graph.links+' directed links. '+graph.crossField+' go between different field IDs, including '+graph.crossFamily+' crossing top-level families. '+graph.crossFieldNodes+' definitions have at least one link to another field. The links include '+graph.byKind.requires+' mapped prerequisite edges and '+graph.byKind.application+' cross-field exercises. A source and target pair is counted once per direction.','',
@@ -65,11 +84,21 @@ const lines=['# Coverage by field','',
   '## Personalized study plans','',
   'Every source meaning supports a three-stage self-study plan. '+basis.mapped+' have explicit prerequisites and '+basis.foundation+' are mapped starting points. For '+((basis.estimate || 0)+(basis.minimum || 0))+' others the learner may opt into preparation using broader source categories. '+basis.unknown+' have no established prerequisite depth. Links inferred from wording stay outside depth calculations.','',
   'The [teaching material](../data/teaching.json) includes '+teaching.data.checks.length+' optional checks covering '+teaching.checks.size+' meanings, '+exercises.length+' worked applications for '+teaching.practice.size+' meanings, and '+teaching.data.skills.length+' links from authored skills to '+teaching.skills.size+' meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).','',
+  '## Worked practice by field','',
+  '[Browse worked problems](https://marcinb-pwr.github.io/hko/#practice=all) by field, activity and quick check. Each row counts source meanings with explicit prerequisites. The last two columns count how many times other meanings directly require one of these targets, grouped by the field of the prerequisite. A single prerequisite can support many plans. Foundations, optional reading and inferred links are excluded.','',
+  '| Field | Mapped targets | With worked practice | Missing practice | Direct uses | Uses with practice |',
+  '|---|---:|---:|---:|---:|---:|',
+  ...children(undefined).map(d=>'| ['+d.label+'](https://marcinb-pwr.github.io/hko/#practice='+d.id+') | '+
+    practiceSummary(targets.filter(n=>concepts.byId.get(n.id).path[0]===d.label))+' |'),
+  '| **Total** | '+practiceSummary(targets)+' |','',
+  (missing.length?'Of the '+missing.length+' targets still missing worked practice, '+missing.filter(n=>uses.has(n.id)).length+
+    ' serve as prerequisites. The most frequently required gap has '+maxUses+' direct dependents. Run `node scripts/swarm.js gaps --limit 10` to see which additions would support the most other meanings. ':'')+
+    'These counts measure the availability of exercises. Learner outcomes require separate evaluation.','',
   '## Teaching methods','',
   'The '+skills.length+' skill examples and '+exercises.length+' concept problems are separate collections. Every concept problem includes another case with feedback. '+multi+' source meanings offer more than one worked method. The rightmost column counts meanings in the plan directory. A meaning can appear in more than one row. General practice prompts are excluded. [How methods work](FRAMEWORK.md#teaching-methods).','',
   '| Method | Skill examples | Concept problems | Source meanings | Plans in directory |',
   '|---|---:|---:|---:|---:|',
-  ...methods.ids.map(id=>'| ['+methods.get(id).label+'](https://marcinb-pwr.github.io/hko/#plans=all&method='+id+') | '+
+  ...methods.ids.map(id=>'| ['+methods.get(id).label+'](https://marcinb-pwr.github.io/hko/#practice=all&method='+id+') | '+
     [skills.filter(s=>s.method===id).length,exercises.filter(e=>e.method===id).length,
      [...teaching.applications.values()].filter(m=>m.has(id)).length,
      [...lessons.values()].filter(p=>p.methods?.includes(id)).length].join(' | ')+' |'),'',

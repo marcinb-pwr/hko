@@ -80,6 +80,17 @@ test('the directory, graph shards and atlas agree with the source records',()=>{
   assert.deepEqual(payload.counts,counts);
   const plans=require('../lib/routes').sequences(db);
   assert.deepEqual(payload.plans,Object.fromEntries(plans));
+  assert.equal(Object.keys(payload.practice).length,db.reference.teaching.applications.size);
+  assert.ok(html.includes('href="#practice=all"'));
+  for(const [id,index] of db.reference.teaching.applications) {
+    const p=payload.practice[id];
+    assert.deepEqual(p.methods,[...index.keys()]);
+    assert.equal(p.prior,plans.get(id)?.prior || 0);
+    assert.equal(p.check,db.reference.teaching.checks.has(id));
+    assert.ok(p.source.includes(concepts.byId.get(id).title));
+    for(const [key,activity] of index) assert.equal(p.tasks[key],activity.task);
+  }
+  assert.ok(Object.values(payload.practice).some(p=>!p.prior));
   assert.ok(html.includes('Browse '+plans.size.toLocaleString('en-US')+' plans with prerequisites'));
   let total=0, links=0;
   for(const field of payload.fields) {
@@ -122,4 +133,50 @@ test('scoped foundations and minimal direct links survive validation',()=>{
   assert.throws(()=>check(base,{...parent,scope:base.scope},child),/foundation task/);
   assert.throws(()=>check(base,parent,{...child,requires:['a','b']}),/Redundant/);
   assert.throws(()=>check(base,parent,{...child,term:'BETA'}),/same-label/);
+});
+
+test('a correction is bound to the exact imported meaning before indexing',async()=>{
+  const {applyErrata}=require('../lib/errata');
+  const errata=require('../data/errata.json');
+  const {lesson}=require('../lib/tutor');
+  const {brief}=require('../scripts/swarm');
+  for(const [id,{original,definition,note,evidence}] of Object.entries(errata)) {
+    const r=concepts.byId.get(id);
+    assert.equal(r.definition,definition);
+    assert.deepEqual(r.correction,{note,evidence});
+    assert.deepEqual(brief(db,id).source.correction,r.correction);
+    const context=lesson(db,id,'Can you explain this meaning?');
+    assert.equal(JSON.parse(context.input).material[0].definition,definition);
+    assert.ok(context.sources.some(s=>s.url===evidence));
+    if(r.section) {
+      const row=db.reference.sections.get(r.section).section.concepts.find(x=>id.endsWith('-'+x.id));
+      assert.equal(row.definition,definition);
+      const raw=JSON.parse(read('data/books/'+r.source+'.json'));
+      const section=raw.chapters.flatMap(ch=>ch.sections).find(s=>s.id===r.section.split('/')[1]);
+      assert.equal(section.concepts.find(x=>x.id===row.id).definition,original);
+    }
+    assert.ok((await run(['study',id])).includes(evidence));
+  }
+  const correction={original:'first',definition:'updated',note:'Reason',evidence:'https://example.org/source'};
+  const a={id:'a',definition:'first'}, b={id:'b',definition:'changed upstream'};
+  const runFix=data=>applyErrata([],[{entries:[a,b]}],data);
+  assert.throws(()=>runFix({a:correction,b:correction}),/Stale/);
+  assert.equal(a.definition,'first');
+  assert.throws(()=>runFix({missing:correction}),/Unknown/);
+  assert.throws(()=>runFix({a:{...correction,evidence:'http://example.org'}}),/Invalid/);
+});
+
+test('classification and semiconductor carrier roles follow the selected sense',()=>{
+  const sound=concepts.byId.get('psychology-2e-m82206-42e0313d8f0b');
+  assert.equal(sound.domain,'linguistics');
+  assert.equal(sound.source,'psychology-2e');
+  const [donor]=concepts.exact('donor impurity'), [acceptor]=concepts.exact('acceptor impurity');
+  assert.match(donor.definition,/supply an electron/);
+  assert.match(acceptor.definition,/leaving a mobile hole/);
+  const parents=id=>nodes.get(id).requires.map(k=>nodes.get(k).term);
+  assert.ok(parents(acceptor.id).includes('hole'));
+  assert.ok(parents(donor.id).includes('conduction band'));
+  assert.deepEqual(parents(concepts.exact('p-n junction')[0].id),['n-type semiconductor','p-type semiconductor']);
+  const routes=require('../lib/routes');
+  assert.ok(routes.markdown(db,routes.plan(db,donor.id)).includes(donor.correction.evidence));
 });

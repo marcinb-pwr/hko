@@ -60,8 +60,8 @@
     "question": "What would be a fair way to check what someone remembers a week later?"
   },
   "meteorology": {
-    "id": "biology-2e-m66419-10db699812d0",
-    "question": "How might long-term weather patterns affect an example of this?"
+    "id": "biology-2e-m66701-570dd38dc5ba",
+    "question": "How could these conditions affect water or sunlight available to a local ecosystem?"
   },
   "hydrology": {
     "id": "biology-2e-m66419-10db699812d0",
@@ -368,20 +368,20 @@
     "question": "Where might this shape or relationship constrain a designer?"
   },
   "statistics": {
-    "id": "psychology-2e-m82168-af2bdbe1aa9b",
-    "question": "How would this idea affect your interpretation of a sample in psychology?"
+    "id": "psychology-2e-m82168-811f2a14b985",
+    "question": "How would this idea affect your interpretation of a survey in psychology?"
   },
   "probability": {
-    "id": "psychology-2e-m82168-af2bdbe1aa9b",
-    "question": "How would this idea affect your interpretation of a sample in psychology?"
+    "id": "psychology-2e-m82168-811f2a14b985",
+    "question": "How would this idea affect your interpretation of a survey in psychology?"
   },
   "descriptive": {
-    "id": "psychology-2e-m82168-af2bdbe1aa9b",
-    "question": "How would this idea affect your interpretation of a sample in psychology?"
+    "id": "psychology-2e-m82168-811f2a14b985",
+    "question": "How would this idea affect your interpretation of a survey in psychology?"
   },
   "inference": {
-    "id": "psychology-2e-m82168-af2bdbe1aa9b",
-    "question": "How would this idea affect your interpretation of a sample in psychology?"
+    "id": "psychology-2e-m82168-811f2a14b985",
+    "question": "How would this idea affect your interpretation of a survey in psychology?"
   },
   "physics": {
     "id": "prealgebra-2e-m81303-c549779d79e5",

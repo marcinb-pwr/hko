@@ -61,9 +61,10 @@ function load(file, extra, unlinked=false) {
   if (!reference) {
     const books = fs.readdirSync(here('data/books')).filter(f=>f.endsWith('.json')).sort()
       .map(f=>json(here('data/books/'+f)));
-    reference = Books.index(books,db.domains,json(here('data/classification.json')));
     const references=fs.readdirSync(here('data/references')).filter(f=>f.endsWith('.json')).sort()
       .map(f=>json(here('data/references/'+f)));
+    require('./lib/errata').applyErrata(books,references,json(here('data/errata.json')));
+    reference = Books.index(books,db.domains,json(here('data/classification.json')));
     reference.concepts=Concepts.index(reference,references,db.domains,json(here('data/comparisons.json')));
   }
   if (!unlinked && !reference.graph) {
@@ -194,7 +195,8 @@ async function run(args) {
       (t.transfer?'\n  - New case · '+t.transfer.task+'\n  - '+t.transfer.answer:'')+
       (t.compareWith?[t.compareWith,...(t.compareAlso || [])].map(ref=>
         '\n  - '+ref.term+' · '+ref.definition+' ('+ref.url+')').join(''):'')),
-      '',r.definition,r.title+' · '+r.credit+' '+r.url+' · '+r.licenseUrl].join('\n');
+      '',r.definition,...(r.correction?['HKO clarification · '+r.correction.note+' '+r.correction.evidence]:[]),
+      r.title+' · '+r.credit+' '+r.url+' · '+r.licenseUrl].join('\n');
   }
   if (cmd === 'find') {
     const rows=db.reference.search(query,12).map(({section,...r})=>r);
