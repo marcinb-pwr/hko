@@ -125,8 +125,9 @@ fs.mkdirSync(path.join(__dirname,'..','assets'),{recursive:true});
 write('assets/atlas.svg',hero+'\n');
 write('assets/depth.svg',depth+'\n');
 const questions=Object.fromEntries(Object.entries(db.reference.graph.bridges).map(([field,b])=>[field,b.question]));
-const payload={fields:data,questions,domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
+const sequences=require('../lib/routes').sequences(db);
+const payload={fields:data,questions,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
 function corePath(id){return require('../lib/core').domainPath(db,id);}
 write('index.html',fs.readFileSync(path.join(__dirname,'..','web','atlas.html'),'utf8')
   .replace('@@MAP@@',()=>chart(true)).replace('@@DATA@@',()=>JSON.stringify(payload).replace(/</g,'\\u003c'))
-  .replaceAll('@@TERMS@@',fmt(stats.labels)).replaceAll('@@SOURCES@@',fmt(stats.sources)).replaceAll('@@LINKS@@',fmt(counts.links)));
+  .replaceAll('@@PLANS@@',fmt(sequences.size)).replaceAll('@@TERMS@@',fmt(stats.labels)).replaceAll('@@SOURCES@@',fmt(stats.sources)).replaceAll('@@LINKS@@',fmt(counts.links)));

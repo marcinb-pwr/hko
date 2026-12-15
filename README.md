@@ -4,7 +4,7 @@
 
 **Start with a question. Find the next thing you can learn, skip what you already know and check your understanding.**
 
-[Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
+[Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Browse plans](https://marcinb-pwr.github.io/hko/#plans=all) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
 
 ## Build your own plan
 
@@ -13,6 +13,18 @@ Try the [violin plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-04544
 1. Choose how far to go. **Recall** the idea, **Distinguish** it from a neighboring idea, or **Apply** it in a new situation.
 2. Start with the suggested task. Basic definitions are optional refreshers. When you already understand a topic, jump ahead or try a quick check where available.
 3. See what changes. Passing the violin check moves you to a problem about a plucked violin and a bowed cello. Skipped foundations remain available for review. Export your checklist or resume in the same browser.
+
+### When a question crosses fields
+
+Why does a computer label “book” differently in “book a room” and “a good book”? Open the [part-of-speech tagger plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-06590092-n). It brings together what a tagging program does and how to identify a word’s grammatical role. Choose **Distinguish** to compare the definitions, or pass the optional check to try a fresh sentence with “paint.”
+
+[Browse 1,047 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 911 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
+
+| Try this question | Ideas you’ll combine |
+|---|---|
+| [Could a survey of 500 people still be biased?](https://marcinb-pwr.github.io/hko/HKO.html#plan=introduction-philosophy-m00030-f0a76ccfaa15) | Sampling bias and the strength of an argument |
+| [Why can savings grow while buying power falls?](https://marcinb-pwr.github.io/hko/HKO.html#plan=principles-finance-m00050-aa424fbf2100) | Quoted interest rates and inflation |
+| [What turns a triad into a seventh chord?](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-06883399-n) | Building a chord and counting musical intervals |
 
 The [planner](lib/routes.js) works offline. Every definition supports a short practice sequence. Longer plans depend on the mapped prerequisites and any optional preparation you select. An open question can still need a new lesson.
 
@@ -39,17 +51,17 @@ The nine example paths cover quantum key distribution, fusion energy, Fermat’s
 | Layer | Contents |
 |---|---|
 | [Term directory](data/concepts.jsonl) | 16,620 normalized terms across 34 reference sources. 1,473 terms occur in more than one source. |
-| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 40,371 directed links, including 6,657 across top-level fields. |
+| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 41,061 directed links, including 6,734 across top-level fields. |
 | [Field hierarchy](data/packs/fields.json) | 133 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
 | [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
 | [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
 | [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
-| [Personalized plans](data/teaching.json) | 597 explicit prerequisite links with explanations. 18 new select-all checks, 26 worked applications and links from eight existing skills. |
+| [Personalized plans](data/teaching.json) | [1,772 explicit prerequisite links](data/dependencies.json) with explanations, including 200 across top-level fields. 26 select-all checks, 45 worked applications and links from eight existing skills. |
 | [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
 
 Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. An explicit concept prerequisite adds a study step or a refresher. Assessed paths follow their own skill requirements. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
-**Depth coverage** includes 512 mapped definitions, 5,849 estimates or provisional lower bounds and 12,887 unknowns. Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+**Depth coverage** includes 1,523 explicitly mapped definitions. Of these, 136 are starting points with a concrete task and 1,387 have direct prerequisites. Another 5,518 have estimated depth and 12,207 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
 
 [Sources and reuse terms](docs/SOURCES.md) include author credits, editions, import instructions and licenses. Selected OpenStax material and Open English Wordnet are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The EIA selection uses US public domain material. A term appearing in several sources can have different meanings. Check the original context.
 
@@ -83,6 +95,7 @@ node hko.js concepts memory
 node hko.js graph violin --json
 node hko.js study violin
 node hko.js route violin --level 3 --json
+node hko.js route "part-of-speech tagger"
 node hko.js route Amati --prepare
 node hko.js route memory
 node hko.js books

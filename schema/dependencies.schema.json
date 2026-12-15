@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HKO explicit concept prerequisites",
+  "type": "object",
+  "propertyNames": {
+    "type": "string",
+    "pattern": "^[a-z][a-z0-9-]{0,62}$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "requires"
+    ],
+    "properties": {
+      "requires": {
+        "$ref": "#/$defs/ids"
+      },
+      "scope": {
+        "type": "string",
+        "minLength": 16,
+        "description": "An observable task defining the boundary of this foundation."
+      },
+      "why": {
+        "type": "string",
+        "minLength": 16,
+        "description": "Reason to study the mapped prerequisites before this definition."
+      }
+    },
+    "if": {
+      "properties": {
+        "requires": {
+          "maxItems": 0
+        }
+      }
+    },
+    "then": {
+      "required": [
+        "scope"
+      ],
+      "properties": {
+        "why": false
+      }
+    },
+    "else": {
+      "required": [
+        "why"
+      ],
+      "properties": {
+        "scope": false
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,62}$"
+    },
+    "ids": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "uniqueItems": true
+    }
+  }
+}

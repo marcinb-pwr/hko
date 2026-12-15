@@ -2,15 +2,38 @@
 
 The [concept directory](../data/concepts.jsonl) groups 19248 source definitions into 16620 distinct normalized labels from 34 sources. 1473 labels occur in multiple sources, including 366 across publishers. A shared spelling can hide different meanings. These counts do not measure independent confirmation.
 
-The [graph](../data/graph/) contains 40371 directed links. 12239 go between different field IDs, including 6657 crossing top-level families. 8961 definitions have at least one link to another field. The links include 597 mapped prerequisite edges and 3740 cross-field exercises. A source and target pair is counted once per direction.
+The [graph](../data/graph/) contains 41061 directed links. 12545 go between different field IDs, including 6734 crossing top-level families. 9104 definitions have at least one link to another field. The links include 1772 mapped prerequisite edges and 3697 cross-field exercises. A source and target pair is counted once per direction.
 
-**Depth coverage** · 68 scoped foundations, 444 other mapped definitions, 667 estimates, 5182 provisional lower bounds and 12887 unknown. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).
+**Depth coverage** · 136 scoped foundations, 1387 other mapped definitions, 5518 estimates, 0 provisional lower bounds and 12207 unknown. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).
 
 ## Personalized study plans
 
-Every source meaning supports a three-stage self-study plan. 444 have explicit prerequisites and 68 are mapped starting points. For 5849 others the learner may opt into preparation using broader source categories. 12887 have no established prerequisite depth. Links inferred from wording stay outside depth calculations.
+Every source meaning supports a three-stage self-study plan. 1387 have explicit prerequisites and 136 are mapped starting points. For 5518 others the learner may opt into preparation using broader source categories. 12207 have no established prerequisite depth. Links inferred from wording stay outside depth calculations.
 
-The [teaching material](../data/teaching.json) includes 18 optional checks covering 43 meanings, 26 worked applications for 55 meanings, and 8 links from authored skills to 25 meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).
+The [teaching material](../data/teaching.json) includes 26 optional checks covering 52 meanings, 45 worked applications for 76 meanings, and 8 links from authored skills to 25 meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).
+
+## Prerequisites by field
+
+**1047 plans** include at least one prerequisite activity before the target for a new learner. These span 911 distinct labels. They add 2692 activities across all default plans. Shared lessons count once per plan. Your progress can shorten a plan.
+
+Each definition belongs to one of four groups. Foundations specify a starting task. Mapped targets list required concepts. Optional targets propose a broader category. Unknowns have no recorded starting point. The “With prior activity” column is a subset of mapped targets, excluding those with only inline refreshers. The last column counts direct prerequisite links to a different top-level field.
+
+| Field | Definitions | Foundations | Mapped targets | With prior activity | Optional targets | Unknowns | Cross-field prerequisites |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Agriculture, food and forestry | 899 | 7 | 23 | 16 | 867 | 2 | 6 |
+| Arts | 1313 | 10 | 118 | 103 | 1151 | 34 | 11 |
+| Computing | 213 | 2 | 100 | 92 | 103 | 8 | 8 |
+| Education and learning | 82 | 2 | 36 | 34 | 39 | 5 | 10 |
+| Engineering | 2540 | 4 | 47 | 36 | 789 | 1700 | 47 |
+| Evidence and inference | 10 | 0 | 8 | 8 | 0 | 2 | 5 |
+| Health and wellbeing | 205 | 3 | 19 | 13 | 183 | 0 | 4 |
+| Humanities | 1303 | 5 | 26 | 15 | 146 | 1126 | 14 |
+| Language | 196 | 1 | 111 | 99 | 71 | 13 | 19 |
+| Mathematics | 722 | 32 | 375 | 268 | 225 | 90 | 8 |
+| Natural sciences | 4375 | 33 | 208 | 152 | 1125 | 3009 | 27 |
+| Practical skills | 843 | 8 | 16 | 8 | 819 | 0 | 2 |
+| Society and decisions | 6547 | 29 | 300 | 203 | 0 | 6218 | 39 |
+| **Total** | 19248 | 136 | 1387 | 1047 | 5518 | 12207 | 200 |
 
 ## Field breakdown
 
@@ -40,7 +63,7 @@ There are 5976 explicit broader-term links. Counts below include descendants. Te
 | ↳ ↳ Programming | 73 | 135 | 134 | 0 | 0 |
 | **Education and learning** | 42 | 82 | 79 | 0 | 0 |
 | ↳ Teaching and learning | 29 | 68 | 66 | 0 | 0 |
-| **Engineering** | 7 | 2539 | 2517 | 4 | 1 |
+| **Engineering** | 7 | 2540 | 2518 | 4 | 1 |
 | ↳ Electrical engineering | 0 | 255 | 253 | 0 | 0 |
 | ↳ Energy systems | 0 | 1692 | 1689 | 4 | 1 |
 | ↳ ↳ Electricity supply and demand | 0 | 180 | 180 | 0 | 0 |
@@ -49,7 +72,7 @@ There are 5976 explicit broader-term links. Counts below include descendants. Te
 | ↳ ↳ Fossil energy resources | 0 | 220 | 220 | 0 | 0 |
 | ↳ ↳ Renewable energy | 0 | 53 | 53 | 0 | 0 |
 | ↳ Machines and mechanisms | 0 | 223 | 219 | 0 | 0 |
-| ↳ Measurement and instrumentation | 7 | 341 | 338 | 0 | 0 |
+| ↳ Measurement and instrumentation | 7 | 342 | 339 | 0 | 0 |
 | **Evidence and inference** | 0 | 10 | 10 | 3 | 4 |
 | ↳ Environmental assessment | 0 | 10 | 10 | 1 | 1 |
 | ↳ Systems thinking | 0 | 0 | 0 | 1 | 3 |
@@ -57,41 +80,41 @@ There are 5976 explicit broader-term links. Counts below include descendants. Te
 | ↳ Medicine and care | 0 | 0 | 0 | 0 | 0 |
 | ↳ Movement and sport | 0 | 205 | 201 | 0 | 0 |
 | ↳ ↳ Sports and exercise | 0 | 205 | 201 | 0 | 0 |
-| **Humanities** | 314 | 1305 | 1208 | 0 | 0 |
+| **Humanities** | 314 | 1303 | 1206 | 0 | 0 |
 | ↳ History and archaeology | 258 | 807 | 750 | 0 | 0 |
 | ↳ ↳ Early civilizations | 32 | 101 | 101 | 0 | 0 |
 | ↳ ↳ Global history | 44 | 130 | 122 | 0 | 0 |
 | ↳ ↳ Modern world history | 40 | 151 | 151 | 0 | 0 |
 | ↳ ↳ US history | 136 | 395 | 392 | 0 | 0 |
-| ↳ Literature | 0 | 158 | 158 | 0 | 0 |
+| ↳ Literature | 0 | 156 | 156 | 0 | 0 |
 | ↳ Philosophy and ethics | 48 | 274 | 248 | 0 | 0 |
 | ↳ ↳ Ethics | 14 | 125 | 117 | 0 | 0 |
 | ↳ ↳ Knowledge and reasoning | 11 | 41 | 41 | 0 | 0 |
 | ↳ Religion and belief | 8 | 66 | 64 | 0 | 0 |
-| **Language** | 132 | 194 | 194 | 14 | 2 |
+| **Language** | 132 | 196 | 196 | 14 | 2 |
 | ↳ Discourse and editing | 127 | 0 | 0 | 2 | 1 |
-| ↳ Linguistics | 5 | 194 | 194 | 12 | 2 |
+| ↳ Linguistics | 5 | 196 | 196 | 12 | 2 |
 | ↳ ↳ English grammar | 0 | 0 | 0 | 5 | 1 |
 | ↳ ↳ Writing systems | 0 | 0 | 0 | 6 | 1 |
 | ↳ ↳ ↳ Chinese characters | 0 | 0 | 0 | 4 | 1 |
-| **Mathematics** | 286 | 726 | 669 | 17 | 5 |
-| ↳ Algebra | 29 | 45 | 40 | 0 | 0 |
+| **Mathematics** | 286 | 722 | 665 | 17 | 5 |
+| ↳ Algebra | 29 | 60 | 55 | 0 | 0 |
 | ↳ Discrete mathematics | 27 | 31 | 31 | 0 | 0 |
-| ↳ Functions and equations | 48 | 137 | 132 | 0 | 0 |
-| ↳ Geometry | 19 | 93 | 87 | 0 | 0 |
+| ↳ Functions and equations | 48 | 112 | 109 | 0 | 0 |
+| ↳ Geometry | 19 | 106 | 100 | 0 | 0 |
 | ↳ Logic and proof | 12 | 49 | 49 | 3 | 1 |
 | ↳ Number theory | 11 | 0 | 0 | 9 | 1 |
 | ↳ ↳ Elliptic curves and modular forms | 0 | 0 | 0 | 5 | 1 |
 | ↳ Probability | 26 | 22 | 21 | 2 | 1 |
-| ↳ Quantitative reasoning | 44 | 40 | 40 | 3 | 5 |
+| ↳ Quantitative reasoning | 44 | 33 | 33 | 3 | 5 |
 | ↳ Statistics and data analysis | 61 | 105 | 92 | 0 | 0 |
 | ↳ ↳ Descriptive statistics | 10 | 58 | 55 | 0 | 0 |
 | ↳ ↳ Statistical inference | 25 | 13 | 10 | 0 | 0 |
-| **Natural sciences** | 621 | 4376 | 3864 | 13 | 3 |
-| ↳ Astronomy and space | 145 | 378 | 353 | 0 | 0 |
+| **Natural sciences** | 621 | 4375 | 3863 | 13 | 3 |
+| ↳ Astronomy and space | 145 | 377 | 352 | 0 | 0 |
 | ↳ ↳ Galaxies and cosmology | 26 | 51 | 49 | 0 | 0 |
 | ↳ ↳ Observational astronomy | 20 | 75 | 74 | 0 | 0 |
-| ↳ ↳ Planetary science | 44 | 72 | 69 | 0 | 0 |
+| ↳ ↳ Planetary science | 44 | 71 | 68 | 0 | 0 |
 | ↳ ↳ Stellar physics | 45 | 88 | 87 | 0 | 0 |
 | ↳ Biology | 92 | 1184 | 1167 | 7 | 1 |
 | ↳ ↳ Animal anatomy and physiology | 34 | 550 | 545 | 0 | 0 |
@@ -100,12 +123,12 @@ There are 5976 explicit broader-term links. Counts below include descendants. Te
 | ↳ ↳ Metabolism | 0 | 0 | 0 | 1 | 1 |
 | ↳ ↳ Photosynthesis | 3 | 37 | 35 | 6 | 1 |
 | ↳ ↳ Plant science | 13 | 162 | 161 | 0 | 0 |
-| ↳ Chemistry | 63 | 413 | 405 | 1 | 1 |
+| ↳ Chemistry | 63 | 412 | 404 | 1 | 1 |
 | ↳ ↳ Atomic structure and bonding | 22 | 166 | 159 | 0 | 0 |
 | ↳ ↳ Physical chemistry | 19 | 123 | 123 | 0 | 0 |
 | ↳ ↳ Solutions and equilibria | 16 | 75 | 75 | 0 | 0 |
-| ↳ Earth and environmental sciences | 0 | 823 | 809 | 0 | 0 |
-| ↳ ↳ Geology and landforms | 0 | 584 | 576 | 0 | 0 |
+| ↳ Earth and environmental sciences | 0 | 824 | 810 | 0 | 0 |
+| ↳ ↳ Geology and landforms | 0 | 585 | 577 | 0 | 0 |
 | ↳ ↳ Water and ice | 0 | 71 | 68 | 0 | 0 |
 | ↳ ↳ Weather and atmosphere | 0 | 168 | 166 | 0 | 0 |
 | ↳ Physics | 321 | 1578 | 1333 | 5 | 2 |
@@ -123,7 +146,7 @@ There are 5976 explicit broader-term links. Counts below include descendants. Te
 | ↳ Home, travel and services | 0 | 327 | 323 | 0 | 0 |
 | ↳ Spatial reasoning | 0 | 0 | 0 | 9 | 1 |
 | ↳ ↳ Cube solving | 0 | 0 | 0 | 8 | 1 |
-| **Society and decisions** | 1222 | 6543 | 5393 | 7 | 1 |
+| **Society and decisions** | 1222 | 6547 | 5396 | 7 | 1 |
 | ↳ Business and management | 477 | 2421 | 2053 | 0 | 0 |
 | ↳ ↳ Accounting and reporting | 27 | 112 | 94 | 0 | 0 |
 | ↳ ↳ Business ethics | 57 | 181 | 162 | 0 | 0 |
@@ -141,7 +164,7 @@ There are 5976 explicit broader-term links. Counts below include descendants. Te
 | ↳ ↳ Political science | 83 | 495 | 432 | 0 | 0 |
 | ↳ ↳ US government and institutions | 69 | 364 | 361 | 0 | 0 |
 | ↳ Media and communication | 21 | 91 | 87 | 0 | 0 |
-| ↳ Personal finance | 39 | 83 | 81 | 7 | 1 |
+| ↳ Personal finance | 39 | 87 | 85 | 7 | 1 |
 | ↳ ↳ Portfolio decisions | 9 | 39 | 38 | 3 | 1 |
 | ↳ Psychology | 154 | 1296 | 1167 | 0 | 0 |
 | ↳ ↳ Cognition and learning | 25 | 278 | 278 | 0 | 0 |

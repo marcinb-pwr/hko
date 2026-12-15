@@ -254,6 +254,10 @@
       · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noreferrer">${esc(c.license)}</a>
       ${c.section?button('read','Read the section',c.section,'toplink'):''}</p>`;
 
+  const comparisons=t=>t?.compareWith ? [t.compareWith,...(t.compareAlso || [])]
+    .map(c=>'<hr>'+definition(c)).join(''):'';
+  const refresher=c=>definition(c)+'<p class="callout">'+esc(base.reference.graph.nodes.get(c.id).scope)+'</p>';
+
   // A concept plan is rebuilt from the shared graph and local evidence.
   // Only the last target and options are saved. An old plan cannot override
   // a corrected dependency or carry a guess into another subject.
@@ -355,9 +359,9 @@
       ${s.detail?`<p class="small">${esc(s.detail)}</p>`:''}
       ${!inactive?`<div class="task"><p class="eyebrow">Try it</p>${esc(t.task)}</div>`:''}
       ${!inactive && s.refreshers.length?`<details class="refreshers"><summary>Need a refresher? · ${s.refreshers.map(k=>esc(concepts.byId.get(k).term)).join(', ')}</summary>
-        ${s.refreshers.map(k=>definition(concepts.byId.get(k))).join('<hr>')}</details>`:''}
+        ${s.refreshers.map(k=>refresher(concepts.byId.get(k))).join('<hr>')}</details>`:''}
       <details class="definition" ${inactive?'open':''}><summary>${inactive?'Review the definition':t.compareWith?'Compare the definitions':stage===3?'Check your answer':'Reveal the definition'}</summary>
-        ${definition(r)}${!inactive && t.compareWith?'<hr>'+definition(t.compareWith):''}
+        ${inactive && s.scope?refresher(r):definition(r)}${inactive?'':comparisons(t)}
         ${inactive?'':'<p class="callout">'+esc(t.check)+'</p>'}</details>
       <div class="row">${action}${back}${button('term','Explore connections',s.id,'plain')}</div>
       ${tutor(s.id)}
@@ -423,7 +427,7 @@
       <div class="stages">${tasks.map((t,i)=>`<span class="${done===i?'current':done>i?'finished':''}">${done>i?'✓':i+1} ${t.title}</span>`).join('')}</div>
       ${next?`<div class="task"><p class="eyebrow">${next.title}</p>${esc(next.task)}</div>`:'<p class="callout">All three practice steps are complete for this definition.</p>'}
       <details class="definition" ${next?'':'open'}><summary>${next?.compareWith?'Compare the definitions':done===2?'Check your answer':done===3?'Definition':'Reveal the definition'}</summary>
-        ${definition(r)}${next?.compareWith?'<hr>'+definition(next.compareWith):''}
+        ${definition(r)}${comparisons(next)}
         ${next?`<p>${esc(next.check)}</p>`:''}</details>
       <div class="row">${next?button('advance','I can do this ✓',r.id,'primary'):''}${done?button('restart','Start again',id):''}
       ${button('term-path','Draft a custom path',id,'plain')}</div>

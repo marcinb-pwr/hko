@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
   const $=s=>document.querySelector(s);
-  const {fields,domains,stats,questions}=JSON.parse($('#index').textContent);
+  const {fields,domains,stats,questions,plans}=JSON.parse($('#index').textContent);
   const entries=new Map(), incoming=new Map(), families=new Map(fields.map(f=>[f.id,f]));
   const map=$('#map'), section=$('#explore'), results=$('#results');
   const fmt=n=>n.toLocaleString('en-US');
@@ -65,10 +65,10 @@
     link.href='HKO.html#'+hash;
     results.append(link);
   }
-  function pageCards(items,render){
+  function pageCards(items,render,container=results){
     const grid=element('div','','cards');
     const more=element('button','Load more ↓','more');
-    results.append(grid,more);
+    container.append(grid,more);
     let offset=0;
     more.onclick=()=>{
       for(const item of items.slice(offset,offset+12)) grid.append(render(item));
@@ -101,7 +101,7 @@
       }
       results.append(row);
     }
-    if(n.why) results.append(element('p',n.why,'sub'));
+    if(n.why || n.scope) results.append(element('p',n.why || n.scope,'sub'));
     launch('Study this meaning','term='+encodeURIComponent(n.id));
     launch('Build my plan','plan='+encodeURIComponent(n.id));
     results.append(element('h3','Connected concepts'));
@@ -120,6 +120,53 @@
       pageCards(back,({kind,row})=>card(row,kind==='requires'?'Requires this concept':'Linked from · '+families.get(row.family).name));
     }
   }
+  function browse(key) {
+    const all=[...entries.values()].filter(n=>Object.hasOwn(plans,n.id));
+    const selectedField=families.has(key)?key:'all';
+    const options=element('div','','filters');
+    const select=element('select');
+    select.setAttribute('aria-label','Filter plans by field');
+    select.add(new Option('All fields · '+fmt(all.length),'all'));
+    for(const f of [...fields].sort((a,b)=>a.label.localeCompare(b.label,'en'))) {
+      const count=all.filter(n=>n.family===f.id).length;
+      if(count) select.add(new Option(f.label+' · '+fmt(count),f.id));
+    }
+    select.value=selectedField;
+    const label=element('label'), box=element('input');
+    box.type='checkbox';
+    box.checked=new URLSearchParams(location.hash.slice(1)).get('check')==='1';
+    label.append(box,'With a quick check');
+    options.append(select,label);
+    $('#heading').textContent='Study plans';
+    const text='Each plan starts with at least one prerequisite activity. Counts exclude optional refreshers. Your progress can shorten the plan.';
+    const catalog=element('div');
+    results.append(element('p',text,'sub'),options,catalog);
+    const rank=n=>plans[n.id].check?0:plans[n.id].worked?1:2;
+    const render=()=>{
+      selected=families.has(select.value)?select.value:undefined;
+      light(selected);
+      catalog.replaceChildren();
+      const items=all.filter(n=>(!selected || selected===n.family) && (!box.checked || plans[n.id].check));
+      items.sort((a,b)=>rank(a)-rank(b)||a.key.localeCompare(b.key,'en')||a.id.localeCompare(b.id,'en'));
+      $('#results-label').textContent=fmt(items.length)+(items.length===1?' plan':' plans')+' · '+(families.get(selected)?.name || 'All fields');
+      if(!items.length) return catalog.append(element('p','No quick checks in this field yet. Clear the filter to see all its plans.','sub'));
+      pageCards(items,n=>{
+        const link=element('a','','edge'), p=plans[n.id];
+        link.href='HKO.html#plan='+n.id;
+        link.append(element('span',p.prior+' prior '+(p.prior===1?'activity':'activities')+
+          (p.check?' · Quick check':'')+(p.worked?' · Worked example':'')),
+          element('strong',n.term+' →'),element('small',domains[n.domain].join(' / ')),
+          element('small','Builds on '+n.requires.map(id=>entries.get(id).term).join(' · '),'parents'),
+          element('small',n.why));
+        return link;
+      },catalog);
+    };
+    select.onchange=box.onchange=()=>{
+      history.replaceState(null,'','#plans='+select.value+(box.checked?'&check=1':''));
+      render();
+    };
+    render();
+  }
   function list(type,key) {
     const q=normalize(key);
     const query=q.replace(/^(?:(?:what|who) (?:is|are)|explain|define|help me understand|i want to understand|meaning of|definition of|how (?:does|do)) (?:an? |the )?/,'').replace(/ works?$/,'') || q;
@@ -131,6 +178,14 @@
     $('#heading').textContent=type==='field'?f.label:'“'+key+'”';
     $('#results-label').textContent=fmt(match.length)+' matching definitions';
     if (!match.length) results.append(element('p','No term matched exactly. Open the question in HKO to look for readings or draft a learning path.','sub'));
+    if(type==='field') {
+      const count=match.filter(n=>Object.hasOwn(plans,n.id)).length;
+      if(count) {
+        const link=element('a','Browse '+fmt(count)+' plans with prerequisites →','browse');
+        link.href='#plans='+key;
+        results.append(link);
+      }
+    }
     if(type==='search') launch('Ask this question in HKO','ask='+encodeURIComponent(key));
     pageCards(match,n=>card(n,fmt(n.links.length)+' linked '+(n.links.length===1?'concept':'concepts')));
   }
@@ -147,7 +202,9 @@
     try {
       await load();
       if(serial!==run) return;
-      if(type==='node') concept(entries.get(key)); else list(type,key);
+      if(type==='node') concept(entries.get(key));
+      else if(type==='plans') browse(key);
+      else list(type,key);
     } catch {
       if(serial!==run) return;
       $('#heading').textContent='Open the self-contained library';
@@ -172,7 +229,7 @@
   $('#reset').onclick=$('#close').onclick=()=>close();
   function restore(){
     const hash=new URLSearchParams(location.hash.slice(1));
-    for(const type of ['node','field','search'])if(hash.get(type)) return show(type,hash.get(type),false);
+    for(const type of ['node','field','search','plans'])if(hash.get(type)) return show(type,hash.get(type),false);
     if(!location.hash)close(false);
   }
   window.addEventListener('popstate',restore);

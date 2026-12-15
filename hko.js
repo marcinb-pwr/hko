@@ -170,6 +170,7 @@ async function run(args) {
     const node=db.reference.graph.read(id);
     if (cmd==='graph') return v.json ? pretty(node) : [node.term+' · '+node.summary,
       node.path.join(' / '),node.chain.map(id=>index.byId.get(id).term).join(' → '),
+      ...(node.scope || node.why?[node.scope || node.why]:[]),
       ...node.links.map(l=>Graph.kinds[l.kind]+' · '+l.term+' · '+l.id+(l.question?' · '+l.question:''))].join('\n');
     const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty();
     const result=index.study(id,{study:{[id]:Routes.progress(db,p,id).done}}), relations=index.related(id);
@@ -177,7 +178,8 @@ async function run(args) {
     const r=result.entry;
     return ['# '+r.term+' · '+r.context,node.path.join(' / ')+' · '+node.summary, ...result.tasks.map((t,i)=>
       '- ['+(i<result.done?'x':' ')+'] '+t.title+' · '+t.task+' '+t.check+
-      (t.compareWith?'\n  - '+t.compareWith.term+' · '+t.compareWith.definition+' ('+t.compareWith.url+')':'')),
+      (t.compareWith?[t.compareWith,...(t.compareAlso || [])].map(ref=>
+        '\n  - '+ref.term+' · '+ref.definition+' ('+ref.url+')').join(''):'')),
       '',r.definition,r.title+' · '+r.credit+' '+r.url+' · '+r.licenseUrl].join('\n');
   }
   if (cmd === 'find') {

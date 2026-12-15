@@ -80,6 +80,11 @@
       "type": "string",
       "minLength": 16,
       "description": "Reason to study the mapped prerequisites before this definition."
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 16,
+      "description": "An observable task defining the boundary of this foundation."
     }
   },
   "$defs": {
@@ -114,7 +119,9 @@
           },
           "suggested": {
             "maxItems": 0
-          }
+          },
+          "scope": false,
+          "why": false
         }
       }
     },
@@ -136,8 +143,12 @@
           },
           "suggested": {
             "maxItems": 0
-          }
-        }
+          },
+          "why": false
+        },
+        "required": [
+          "scope"
+        ]
       }
     },
     {
@@ -159,7 +170,8 @@
           },
           "suggested": {
             "maxItems": 0
-          }
+          },
+          "scope": false
         },
         "required": [
           "why"
@@ -188,7 +200,9 @@
           },
           "suggested": {
             "minItems": 1
-          }
+          },
+          "scope": false,
+          "why": false
         }
       }
     }

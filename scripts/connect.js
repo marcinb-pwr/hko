@@ -40,14 +40,17 @@ function compute(db) {
     if (ch) add(chapters,r.source+'/'+ch.chapterId,r);
     nodes.set(id,{id,term:r.term,domain:r.domain,depth:null,basis:'unknown',
       requires:authored[id]?.requires || [],suggested:[],links:[],
-      ...(authored[id]?.why?{why:authored[id].why}:{})});
+      ...(authored[id] || {})});
   }
-  for(const [id,{requires:parents,why}] of Object.entries(authored)) {
+  for(const [id,record] of Object.entries(authored)) {
+    const parents=record.requires;
+    assert(Object.keys(record).every(k=>['requires','why','scope'].includes(k)),'Unexpected field at '+id);
     assert(Array.isArray(parents) && nodes.has(id) && new Set(parents).size===parents.length,'Invalid authored dependencies for '+id);
-    assert(parents.length ? typeof why==='string' && why.trim().length>=16 : why===undefined,'Explain the dependencies for '+id);
+    if(!parents.length) nodes.get(id).basis='foundation';
     for(const parent of parents) assert(Object.hasOwn(authored,parent),'Unscoped foundation '+parent);
   }
   core.acyclic(nodes,n=>n.requires,'concept dependency');
+  require('../lib/graph').validateMapping(nodes);
   function link(node,kind,id) {
     if (id===node.id || !id || node.links.some(l=>l[1]===id)) return;
     assert(nodes.has(id),'Unknown target '+id);

@@ -531,6 +531,239 @@
           "feedback": "One of the pitches, and therefore an interval in the chord, has changed."
         }
       ]
+    },
+    {
+      "id": "word-class-v1",
+      "entries": [
+        "oewn-06590092-n"
+      ],
+      "question": "A program labels “play” in “We play outside” and “We saw a play.” Which statements about part-of-speech tagging are correct?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The first “play” functions as a verb.",
+          "feedback": "It describes what the subject “we” does."
+        },
+        {
+          "correct": false,
+          "text": "The spelling forces both labels to match.",
+          "feedback": "The same spelling can have different functions in different contexts."
+        },
+        {
+          "correct": true,
+          "text": "The second “play” functions as a noun.",
+          "feedback": "The article “a” introduces a noun phrase naming a performance."
+        },
+        {
+          "correct": false,
+          "text": "A label for the topic of the whole text is enough.",
+          "feedback": "The requested label describes the grammatical job of a word."
+        }
+      ]
+    },
+    {
+      "id": "biased-sample-v1",
+      "entries": [
+        "introduction-philosophy-m00030-f0a76ccfaa15"
+      ],
+      "question": "A library asks only visitors between 9 and 10 a.m. on weekdays whether it should cut evening hours. Which conclusions are justified?",
+      "options": [
+        {
+          "correct": false,
+          "text": "Asking every visitor in that hour guarantees an unbiased citywide result.",
+          "feedback": "People who only visit in the evening are still missing."
+        },
+        {
+          "correct": true,
+          "text": "The selection method can exclude people who depend on evening hours.",
+          "feedback": "Work and school schedules can systematically prevent attendance at that time."
+        },
+        {
+          "correct": true,
+          "text": "More answers from that same hour can leave the bias in place.",
+          "feedback": "Increasing the number of responses within one group does not repair the missing coverage."
+        },
+        {
+          "correct": false,
+          "text": "The result proves that most residents want evening hours.",
+          "feedback": "The gap limits what can be inferred in either direction."
+        }
+      ]
+    },
+    {
+      "id": "phonics-v1",
+      "entries": [
+        "oewn-00890087-n"
+      ],
+      "question": "A reader is learning how the letters “sh” work together. Which activities practice phonics?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Point to “sh” in “ship” while producing its initial sound.",
+          "feedback": "The written letter group is linked to a speech sound."
+        },
+        {
+          "correct": false,
+          "text": "Choose a picture of a ship after hearing its name, with no text shown.",
+          "feedback": "This can check spoken vocabulary without using print."
+        },
+        {
+          "correct": false,
+          "text": "Sort pictures by color.",
+          "feedback": "Color sorting does not connect letters and sounds."
+        },
+        {
+          "correct": true,
+          "text": "Use the same letter–sound link to begin reading the unfamiliar word “shed.”",
+          "feedback": "The reader transfers the spelling pattern to another word."
+        }
+      ]
+    },
+    {
+      "id": "seventh-chord-v1",
+      "entries": [
+        "oewn-06883399-n"
+      ],
+      "question": "Start with the C major triad C–E–G. Which additions produce a seventh chord rooted on C?",
+      "options": [
+        {
+          "correct": false,
+          "text": "Add the C an octave above.",
+          "feedback": "That doubles the root and leaves the same three pitch classes."
+        },
+        {
+          "correct": true,
+          "text": "Add B.",
+          "feedback": "B is a major seventh above C. The result is C major seventh."
+        },
+        {
+          "correct": true,
+          "text": "Add B-flat.",
+          "feedback": "B-flat gives the minor seventh above C used in C dominant seventh."
+        },
+        {
+          "correct": false,
+          "text": "Add A.",
+          "feedback": "A is a sixth above C. Keeping C as root gives an added sixth."
+        }
+      ]
+    },
+    {
+      "id": "purchasing-power-v1",
+      "entries": [
+        "principles-finance-m00050-aa424fbf2100"
+      ],
+      "question": "A savings balance grows 5% in one year while the price of an unchanged basket rises 8%. Ignore taxes and fees. Which statements hold?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The balance has grown in nominal terms.",
+          "feedback": "The number of currency units is 1.05 times the starting amount."
+        },
+        {
+          "correct": false,
+          "text": "The saver can now buy 5% more of the basket.",
+          "feedback": "Buying power depends on both the balance and prices."
+        },
+        {
+          "correct": true,
+          "text": "Purchasing power has fallen.",
+          "feedback": "The ratio 1.05 divided by 1.08 is below one."
+        },
+        {
+          "correct": false,
+          "text": "The exact real rate is −3%.",
+          "feedback": "Subtracting the rates gives an approximation. The exact change is about −2.78%."
+        }
+      ]
+    },
+    {
+      "id": "compound-return-v1",
+      "entries": [
+        "principles-finance-m00093-4c6ed1201150"
+      ],
+      "question": "An investment rises 50% in year one and falls 50% in year two. No money enters or leaves. Which statements hold?",
+      "options": [
+        {
+          "correct": true,
+          "text": "A starting value of 100 ends at 75.",
+          "feedback": "The factors multiply. First 100 becomes 150, then 150 becomes 75."
+        },
+        {
+          "correct": true,
+          "text": "The arithmetic mean annual return is zero.",
+          "feedback": "The two signed yearly rates add to zero."
+        },
+        {
+          "correct": false,
+          "text": "The geometric mean annual return is zero.",
+          "feedback": "A zero compound rate would leave the starting amount unchanged."
+        },
+        {
+          "correct": false,
+          "text": "A constant −25% each year has the same result.",
+          "feedback": "That would leave only 56.25 after two years. The total loss over both years is 25%."
+        }
+      ]
+    },
+    {
+      "id": "table-counts-v1",
+      "entries": [
+        "introductory-statistics-2e-m46935-480c4640eec1",
+        "introductory-statistics-2e-m47077-e27dee9357a5"
+      ],
+      "question": "A table groups 40 commuters by route and travel mode. On route A, 12 cycle and 8 walk. On route B, 5 cycle and 15 walk. Which readings are correct?",
+      "options": [
+        {
+          "correct": false,
+          "text": "There are 20 cyclists in total.",
+          "feedback": "The cycling cells sum to 12 + 5 = 17."
+        },
+        {
+          "correct": true,
+          "text": "The route A row has 20 commuters.",
+          "feedback": "Add the two modes for that route."
+        },
+        {
+          "correct": false,
+          "text": "The table proves the choice of route causes people to cycle.",
+          "feedback": "An association in observed counts does not establish a causal effect."
+        },
+        {
+          "correct": true,
+          "text": "Among route A commuters, the cycling share is 12 out of 20.",
+          "feedback": "Conditioning on A uses only the total for route A."
+        }
+      ]
+    },
+    {
+      "id": "residual-v1",
+      "entries": [
+        "principles-finance-m00087-864ab12b1858"
+      ],
+      "question": "A fitted line predicts a delivery time of 30 minutes. The actual delivery takes 36 minutes. Which statements hold?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The residual is positive six minutes.",
+          "feedback": "The signed residual is observed minus predicted."
+        },
+        {
+          "correct": false,
+          "text": "The residual is negative six minutes.",
+          "feedback": "This reverses the order of subtraction."
+        },
+        {
+          "correct": true,
+          "text": "The point is above the fitted line when time is the vertical axis.",
+          "feedback": "At this input, the observed value exceeds the fitted one."
+        },
+        {
+          "correct": false,
+          "text": "Every later delivery must be six minutes late.",
+          "feedback": "The residual describes this observation alone."
+        }
+      ]
     }
   ],
   "practice": [
@@ -744,6 +977,141 @@
       ],
       "task": "A pianist plays C, E and G together, then G, C and E together in another register. What remains the same? What changes?",
       "answer": "The pitch classes form a C major triad in both cases. The order and spacing of the pitches change, and the second voicing has G in the bass."
+    },
+    {
+      "entries": [
+        "oewn-06590092-n"
+      ],
+      "task": "A tool assigns “noun” to both occurrences of “paint” in “They paint the gate with blue paint.” Which label should change? Would replacing “blue” with “green” reverse the answer?",
+      "answer": "Change the first label to verb. It says what they do. The second names the material they use. A different color changes the description of the material, leaving the two grammatical roles intact."
+    },
+    {
+      "entries": [
+        "introduction-philosophy-m00030-f0a76ccfaa15"
+      ],
+      "task": "A principal surveys 500 members of school sports teams and announces that most students love competitive sports. Identify the gap in the argument and propose a better sampling method.",
+      "answer": "Team membership selects for participation and may overrepresent enthusiasm. Draw from the full enrollment list, for example by randomly sampling within each grade in proportion to its size. Check for differences in response rates as well."
+    },
+    {
+      "entries": [
+        "oewn-00890087-n"
+      ],
+      "task": "A child recognizes “shop” on one familiar sign. How could you test whether the child can use the spelling pattern in a new word?",
+      "answer": "Show an unfamiliar printed word such as “sham” without a picture. Ask for the sound of the first two letters and how it blends with the rest. The familiar sign alone could have been recognized by its appearance."
+    },
+    {
+      "entries": [
+        "oewn-06883399-n"
+      ],
+      "task": "A player holds G–B–D and adds F. A second player adds a higher G instead. Which player creates a seventh chord? Explain the interval from the root.",
+      "answer": "The first player does. Counting G, A, B, C, D, E, F makes F the seventh above G. The second player doubles the root an octave higher and keeps the original triad."
+    },
+    {
+      "entries": [
+        "principles-finance-m00021-aa424fbf2100"
+      ],
+      "task": "The quoted annual rate is 20% and prices rise 10%. Use the subtraction rule in the glossary, then compare it with the exact percentage change in purchasing power.",
+      "answer": "Subtraction gives an estimate of 10%. The same money grows by a factor of 1.20 while the basket price grows by 1.10. The exact change is 1.20/1.10 − 1, about 9.09%. The approximation is less accurate at high rates."
+    },
+    {
+      "entries": [
+        "principles-finance-m00050-aa424fbf2100"
+      ],
+      "task": "A year starts with 100 units of savings. At year end you have 110 units. A basket that cost 100 now costs 105. By what percentage did purchasing power change?",
+      "answer": "The savings now buy 110/105 baskets instead of one. The real change is 110/105 − 1, about 4.76%. Subtracting the two percentage changes gives a rough estimate of 5%."
+    },
+    {
+      "entries": [
+        "principles-finance-m00093-4c6ed1201150"
+      ],
+      "task": "A portfolio gains 25% in one year and loses 20% in the next, without deposits or withdrawals. Which constant annual rate produces the same ending balance? Compare it with the arithmetic mean.",
+      "answer": "Multiplying 1.25 by 0.80 gives 1. The compound annual rate is √(1.25 × 0.80) − 1 = 0%. The arithmetic average of +25% and −20% is +2.5%."
+    },
+    {
+      "entries": [
+        "introductory-statistics-2e-m46935-480c4640eec1",
+        "introductory-statistics-2e-m47077-e27dee9357a5"
+      ],
+      "task": "Of 30 students with a library card, 18 borrowed a book. Of 20 without a card, 4 borrowed one as guests. Build a two-by-two table. What fraction of borrowers had a card?",
+      "answer": "The card row has 18 borrowers and 12 nonborrowers. The no-card row has 4 and 16. Of the 22 borrowers, 18 had a card, so the answer is 18/22 or 9/11. The fraction 18/30 answers a different question."
+    },
+    {
+      "entries": [
+        "principles-finance-m00087-864ab12b1858"
+      ],
+      "task": "Two observations have predicted values of 15 and 22 and observed values of 12 and 25. Find both residuals. Why might the sum of residuals hide poor predictions?",
+      "answer": "Observed minus predicted gives −3 and +3. Their sum is zero even though neither prediction was exact. Squaring each and adding gives 18, avoiding cancellation."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m64154-457798932308"
+      ],
+      "task": "A price index keeps the same amounts of apples and pears even after apple prices double. Shoppers can replace some apples with unchanged-price pears. Why might the original basket overstate their cost increase?",
+      "answer": "The fixed basket still prices the full quantity of expensive apples. Shoppers who can make an equally satisfactory substitution spend less than that basket implies. The size of the difference depends on how easily they can substitute."
+    },
+    {
+      "entries": [
+        "principles-finance-m00061-1aeae78b8ffa"
+      ],
+      "task": "A bond pays 105 in one year, including principal and interest, with no earlier payments. Assume full repayment. Compare its price at annual discount rates of 5% and 10%.",
+      "answer": "At 5% the present value is 105/1.05 = 100. At 10% it is 105/1.10, about 95.45. A higher required return lowers the price of this unchanged payment."
+    },
+    {
+      "entries": [
+        "chemistry-2e-m68750-18a270eea689",
+        "oewn-02797179-n"
+      ],
+      "task": "One display reads 1012 hPa, another reads 68% relative humidity. Which instrument is the barometer? Would a decline on that display alone prove rain is coming?",
+      "answer": "The pressure reading in hectopascals belongs to the barometer. The second instrument measures humidity. Falling pressure can inform a forecast but alone cannot establish that rain will occur."
+    },
+    {
+      "entries": [
+        "oewn-06882660-n"
+      ],
+      "task": "Two recordings use C, E and G. In one, all three begin together. In the other, the notes begin one after another in a quick upward sweep and ring together. Which is an arpeggio?",
+      "answer": "The second recording. The notes of the chord enter in succession. Overlapping sustain does not undo the order of their attacks."
+    },
+    {
+      "entries": [
+        "eia-33639cbd575c"
+      ],
+      "task": "A hypothetical gas has a 100-year global warming potential of 25. Compare a release of 2 kg of this gas with 40 kg of carbon dioxide over that horizon.",
+      "answer": "The first release is 2 × 25 = 50 kg of carbon dioxide equivalent, above 40 kg for the second. This compares integrated effects over 100 years. A different horizon can give another factor."
+    },
+    {
+      "entries": [
+        "oewn-04056697-n"
+      ],
+      "task": "Two straight-sided rain gauges collect the same storm in an open field without losses. One has twice the collecting area. Which one reports greater rainfall depth?",
+      "answer": "Both report the same depth. Twice the area collects twice the volume. Dividing the collected volume by the matching area gives the same rainfall depth."
+    },
+    {
+      "entries": [
+        "oewn-07768758-n"
+      ],
+      "task": "A shop sells dried fruit made from grapes with no seeds and from grapes with seeds intact. Which product fits the name “seedless raisin,” and which step makes both products raisins?",
+      "answer": "The first product fits. Both are grapes preserved by drying. The presence of seeds distinguishes these two kinds of raisins."
+    },
+    {
+      "entries": [
+        "oewn-00450153-n"
+      ],
+      "task": "Two skating events take place on the same rink. One ranks athletes by elapsed time over a set distance. The other awards marks for the execution of a routine. Which performance data would you request for speed skating?",
+      "answer": "Use times over the same distance. The fastest valid time wins that contest. The judges’ routine scores answer a different question about execution."
+    },
+    {
+      "entries": [
+        "oewn-00609736-n"
+      ],
+      "task": "A room plan changes the paint color and adds a desk, a reading chair and a shelf. Identify the furnishing decisions and explain how one serves a practical need.",
+      "answer": "The desk, chair and shelf are furniture choices. For example, the shelf provides storage and the desk gives a work surface. Wall color affects the room’s appearance without supplying furniture."
+    },
+    {
+      "entries": [
+        "oewn-00891649-n"
+      ],
+      "task": "A music teacher wants a learner to hear the difference between bowing and plucking. Design a violin lesson that changes one thing and give a way to check if the learner can tell the difference.",
+      "answer": "Compare recordings of the same violin playing the same pitch, once bowed and once plucked. Ask the learner to describe the attack and sustain, then identify the technique in new clips without seeing the player."
     }
   ]
 }

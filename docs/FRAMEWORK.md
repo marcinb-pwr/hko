@@ -47,6 +47,7 @@ A [directory entry](../data/concepts.jsonl) groups definition IDs by normalized 
 | `id`, `term` | Stable source locator and display label. OpenStax combines book, module and local concept IDs. Additional references use prefixed entry IDs. |
 | `domain` | Primary field ID from the [hierarchy](../data/packs/fields.json). [Classification](../data/classification.json) assigns every book chapter a field and allows entry-level overrides. Reference entries carry their own fields. |
 | `requires`, `why` | IDs of explicitly mapped conceptual prerequisites and the reason they help with the task. An author records them in [dependencies](../data/dependencies.json). These are independent of assessed skill requirements. |
+| `scope` | A short, observable task for an explicit foundation. It sets a boundary for this plan and is available as an optional refresher. |
 | `suggested` | The source’s first broader category, only if the comparison exercise uses it. This preparation is optional. Mentions stay outside the dependency graph. The builder rejects cycles. |
 | `depth`, `basis` | Number of dependency steps and how the number was obtained. An absent mapping can leave depth unknown. |
 | `links` | Directed pairs of relationship and destination ID. The builder retains one relationship per target, with explicit prerequisites first. Reverse lookups are derived. |
@@ -62,9 +63,33 @@ For skills the same longest-chain rule applies, taking the minimum depth within 
 ### Reviewing a new connection
 
 1. Check the definition in its original source. Resolve ambiguous terms first. Look at [memory in two domains](https://marcinb-pwr.github.io/hko/#search=memory). Correct an exceptional entry in `classification.entries` when its chapter is too broad.
-2. Ask whether the learner could explain the target without the candidate prerequisite. If they could, choose a reading, comparison or application. For an explicit dependency, add the target and its parents to `data/dependencies.json`. Use `{"requires":[]}` only for an intentional starting point. For a dependent concept provide both `requires` and `why`. A single explanation should justify every member of the group.
+2. Ask whether the learner could explain the target without the candidate prerequisite. If they could, choose a reading, comparison or application. For an explicit dependency, add the target and its parents to `data/dependencies.json`. For a starting point use an empty `requires` array and a `scope` task. For a dependent concept provide both `requires` and `why`. Write a concrete exercise that needs each direct parent. Check the [input schema](../schema/dependencies.schema.json).
 3. Inspect the kind. `broader` and `narrower` record lexical relations. `mentions`, `same-label`, `same-section`, `same-chapter` and `referenced-by` help discovery. `compare` points to a [worked source pair](../data/comparisons.json). An `application` uses an [exercise shared by a field](../data/bridges.json). A generic exercise or automatic mention can be a poor fit for a particular entry. Test it with concrete examples before using it as a lesson.
 4. Run `npm run refresh` and `node --test`. The [builder](../scripts/connect.js) and [validator](../lib/graph.js) check target IDs, prerequisites, depth and links. Review the diff, the generated atlas and the study task. Link coverage is a structural check. It cannot verify the relevance of every connection.
+
+### A worked prerequisite review
+
+Consider a [part-of-speech tagger](https://marcinb-pwr.github.io/hko/#node=oewn-06590092-n). A learner needs both the idea of attaching labels to text and the idea of a word class. The following entries are excerpts from the dependency file. The two intermediate parent entries are in that file too.
+
+```json
+{
+  "oewn-03086983-n": {
+    "requires": [],
+    "scope": "Recognize a machine that processes information by following instructions."
+  },
+  "oewn-06590092-n": {
+    "requires": ["oewn-06589761-n", "oewn-06328457-n"],
+    "why": "Tag “book” in “book a room” and “a good book” and explain why the program should assign different word classes."
+  }
+}
+```
+
+- **Remove one parent at a time.** Knowing tagging alone leaves the label type unspecified. Knowing word classes alone leaves the program’s job unexplained. Keep both. A nearby sense tagger assigns meanings instead and belongs outside this required sequence.
+- **Check the full route.** Run `node hko.js route "part-of-speech tagger"`. Grammar appears on a shared branch exactly once. Adding grammar again as a direct parent would duplicate an existing path. The validator rejects these redundant links, circular dependencies, missing tasks and links between identical normalized labels.
+- **Check the learner view.** For an ordinary mapped comparison, the first source is available as `compareWith` and any other direct sources as `compareAlso`. An explicit two-source comparison retains its own question and answer. The full checklist includes all prerequisite branches in either case.
+- **Try a near miss.** Test the task with a word that keeps the same class in two contexts. Decide whether the explanation and answer still work. Record progress only for the chosen meaning.
+
+The [plan directory](https://marcinb-pwr.github.io/hko/#plans=all) and [coverage table](COVERAGE.md#prerequisites-by-field) use the same calculation. Build each default plan with an empty learner profile, then count the activities before the three goal activities. A positive count qualifies the plan. A depth-one target with only optional refreshers stays available through normal search. Counts describe the curriculum structure. Establishing that it improves learning requires trials with learners.
 
 Self-assessed concept practice stores a stage from one to three in `profile.study[entryId]`. Recall the idea, distinguish it from a neighbor, then apply it to a new case. Other senses of the word keep their own progress. Completing a practice sequence leaves the skill evidence unchanged.
 

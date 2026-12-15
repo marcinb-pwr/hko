@@ -183,3 +183,77 @@ test('stored outcomes and exports respect the source meaning and contain no priv
   await assert.rejects(run(['route','violin','--level','4']),/outcome/);
   await assert.rejects(run(['route','violin','--known','leaf']),/Unknown concept/);
 });
+
+test('all direct sources are visible together and covered branches leave other work intact',()=>{
+  const target=id('part-of-speech tagger'), program=id('program','programming');
+  const tagger=id('tagger'), pos=id('part of speech');
+  const p=Learner.empty(), fresh=Routes.plan(db,target,p);
+  assert.deepEqual(graph.nodes.get(target).requires,[tagger,pos]);
+  assert.equal(fresh.steps.filter(r=>r.id===id('grammatical category')).length,1);
+  assert.equal(fresh.recommendation.id,program);
+  Routes.complete(db,p,pos,1);
+  const partial=Routes.plan(db,target,p);
+  assert.equal(partial.recommendation.id,program);
+  const shared=partial.steps.find(r=>r.id===id('grammatical category'));
+  assert.ok(['waiting','ready'].includes(shared.state));
+  assert.equal(partial.remaining,fresh.remaining-1);
+  const task=concepts.study(target).tasks[1];
+  assert.deepEqual([task.compareWith,...task.compareAlso].map(r=>r.id),[tagger,pos]);
+  const activity=partial.sessions.flat().find(a=>a.id===target && a.stage===2);
+  assert.deepEqual([activity.compareWith,...activity.compareAlso],[tagger,pos]);
+  const md=Routes.markdown(db,partial);
+  assert.ok(md.includes('Compare with [tagger]') && md.includes('Compare with [part of speech]'));
+  const root=partial.steps.find(r=>r.term==='computer');
+  assert.equal(root.state,'reference');
+  assert.equal(concepts.study(root.id).tasks[0].task,root.scope);
+  assert.ok(md.includes(root.scope));
+  assert.equal(Routes.grade(db,p,target,[0,2]),true);
+  assert.equal(Routes.plan(db,target,p).recommendation.stage,3);
+  assert.equal(Routes.progress(db,p,program).done,0);
+  assert.equal(Routes.progress(db,p,id('sense tagger')).done,0);
+});
+
+test('the plan directory counts only default routes with prior work',()=>{
+  const sequences=Routes.sequences(db);
+  assert.ok(sequences.size>1000);
+  assert.ok(!sequences.has(strings) && !sequences.has(id('Amati')));
+  assert.equal(sequences.get(violin).prior,2);
+  const covered=new Set();
+  for(const n of graph.nodes.values()) {
+    assert.equal(sequences.has(n.id),n.basis==='mapped' && n.depth>1,n.id);
+    if(!sequences.has(n.id)) continue;
+    const seq=sequences.get(n.id);
+    const fresh=Routes.plan(db,n.id);
+    const work=fresh.steps.filter(r=>r.id!==n.id && ['ready','waiting'].includes(r.state));
+    assert.equal(seq.prior,work.length);
+    assert.equal(seq.check,teaching.checks.has(n.id));
+    assert.equal(seq.worked,teaching.practice.has(n.id));
+    covered.add(concepts.byId.get(n.id).path[0]);
+  }
+  assert.equal(covered.size,[...db.domains.values()].filter(d=>!d.parent).length);
+});
+
+test('source meanings separate nearby concepts in the new paths',()=>{
+  const names=(term,field)=>Routes.plan(db,id(term,field)).steps.map(s=>s.term.toLowerCase());
+  const biased=names('biased sample');
+  assert.ok(biased.includes('sampling bias') && biased.includes('fallacy of weak induction'));
+  const phonics=names('phonics');
+  assert.ok(phonics.includes('teaching reading') && phonics.includes('phoneme'));
+  for(const field of ['macroeconomics','personal-finance']) {
+    const rates=names('real interest rate',field);
+    assert.ok(rates.includes('inflation') && rates.includes('nominal interest rate'));
+    assert.ok(!rates.includes('stock'));
+  }
+  const estimate=id('real interest rate','macroeconomics'), exact=id('real interest rate','personal-finance');
+  const profile=Learner.empty();
+  assert.equal(Routes.grade(db,profile,exact,[0,2]),true);
+  assert.equal(Routes.progress(db,profile,estimate).done,0);
+  assert.match(concepts.study(estimate).tasks[2].check,/approximation/);
+  const music=names('seventh chord');
+  assert.ok(music.includes('common chord') && music.includes('seventh'));
+  for(const n of graph.nodes.values()) {
+    if(!n.requires.length || concepts.exercises.has(n.id)) continue;
+    const t=concepts.study(n.id).tasks[1];
+    assert.deepEqual([t.compareWith,...(t.compareAlso || [])].map(r=>r.id),n.requires);
+  }
+});

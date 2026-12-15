@@ -44,13 +44,28 @@ sources.push('Open English Wordnet is a lexical reference. The broader-term link
   '```sh','python3 -B scripts/import_references.py SOURCE_DIR regenerated.local.references','diff -qr data/references regenerated.local.references','npm run refresh','node --test','```');
 write('SOURCES.md',sources);
 const graph=db.reference.graph.counts, basis=graph.byBasis, teaching=db.reference.teaching;
+const rows=[...db.reference.graph.nodes.values()];
+const lessons=require('../lib/routes').sequences(db);
+const sequences=rows.filter(n=>lessons.has(n.id));
+const across=n=>n.requires.filter(id=>concepts.byId.get(id).path[0]!==concepts.byId.get(n.id).path[0]).length;
+const summarize=nodes=>[nodes.length,nodes.filter(n=>n.basis==='foundation').length,
+  nodes.filter(n=>n.requires.length).length,nodes.filter(n=>lessons.has(n.id)).length,
+  nodes.filter(n=>n.suggested.length).length,nodes.filter(n=>n.basis==='unknown').length,
+  nodes.reduce((sum,n)=>sum+across(n),0)].join(' | ');
 const lines=['# Coverage by field','',
   'The [concept directory](../data/concepts.jsonl) groups '+stats.definitions+' source definitions into '+stats.labels+' distinct normalized labels from '+stats.sources+' sources. '+stats.multiSource+' labels occur in multiple sources, including '+stats.multiProvider+' across publishers. A shared spelling can hide different meanings. These counts do not measure independent confirmation.','',
   'The [graph](../data/graph/) contains '+graph.links+' directed links. '+graph.crossField+' go between different field IDs, including '+graph.crossFamily+' crossing top-level families. '+graph.crossFieldNodes+' definitions have at least one link to another field. The links include '+graph.byKind.requires+' mapped prerequisite edges and '+graph.byKind.application+' cross-field exercises. A source and target pair is counted once per direction.','',
-  '**Depth coverage** · '+basis.foundation+' scoped foundations, '+basis.mapped+' other mapped definitions, '+basis.estimate+' estimates, '+basis.minimum+' provisional lower bounds and '+basis.unknown+' unknown. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).','',
+  '**Depth coverage** · '+basis.foundation+' scoped foundations, '+basis.mapped+' other mapped definitions, '+basis.estimate+' estimates, '+(basis.minimum || 0)+' provisional lower bounds and '+basis.unknown+' unknown. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).','',
   '## Personalized study plans','',
-  'Every source meaning supports a three-stage self-study plan. '+basis.mapped+' have explicit prerequisites and '+basis.foundation+' are mapped starting points. For '+(basis.estimate+basis.minimum)+' others the learner may opt into preparation using broader source categories. '+basis.unknown+' have no established prerequisite depth. Links inferred from wording stay outside depth calculations.','',
+  'Every source meaning supports a three-stage self-study plan. '+basis.mapped+' have explicit prerequisites and '+basis.foundation+' are mapped starting points. For '+((basis.estimate || 0)+(basis.minimum || 0))+' others the learner may opt into preparation using broader source categories. '+basis.unknown+' have no established prerequisite depth. Links inferred from wording stay outside depth calculations.','',
   'The [teaching material](../data/teaching.json) includes '+teaching.data.checks.length+' optional checks covering '+teaching.checks.size+' meanings, '+teaching.data.practice.length+' worked applications for '+teaching.practice.size+' meanings, and '+teaching.data.skills.length+' links from authored skills to '+teaching.skills.size+' meanings. Some definitions use the same exercise. Other applications are general prompts with a self-check. [How a plan works](FRAMEWORK.md#personalized-concept-plans).','',
+  '## Prerequisites by field','',
+  '**'+sequences.length+' plans** include at least one prerequisite activity before the target for a new learner. These span '+new Set(sequences.map(n=>require('../lib/core').normalize(n.term))).size+' distinct labels. They add '+[...lessons.values()].reduce((a,b)=>a+b.prior,0)+' activities across all default plans. Shared lessons count once per plan. Your progress can shorten a plan.','',
+  'Each definition belongs to one of four groups. Foundations specify a starting task. Mapped targets list required concepts. Optional targets propose a broader category. Unknowns have no recorded starting point. The “With prior activity” column is a subset of mapped targets, excluding those with only inline refreshers. The last column counts direct prerequisite links to a different top-level field.','',
+  '| Field | Definitions | Foundations | Mapped targets | With prior activity | Optional targets | Unknowns | Cross-field prerequisites |',
+  '|---|---:|---:|---:|---:|---:|---:|---:|',
+  ...children(undefined).map(d=>'| '+d.label+' | '+summarize(rows.filter(n=>concepts.byId.get(n.id).path[0]===d.label))+' |'),
+  '| **Total** | '+summarize(rows)+' |','',
   '## Field breakdown','',
   'There are '+stats.broader+' explicit broader-term links. Counts below include descendants. Terms may occur in multiple domains. Skills and paths count authored curricula only. A zero indicates a gap.','',
   '| Domain | Book sections | All definitions | Distinct labels | Skills | Paths using a skill |','|---|---:|---:|---:|---:|---:|'];

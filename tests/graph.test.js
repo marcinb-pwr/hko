@@ -42,9 +42,6 @@ test('the mapped violin chain excludes the application to sound',async()=>{
   assert.deepEqual(n.chain.map(id=>nodes.get(id).term),[
     'musical instrument','stringed instrument','bowed stringed instrument','violin']);
   assert.ok(n.links.some(l=>l.term==='sound' && l.crossField && l.kind==='application'));
-  const provisional=[...nodes.values()].find(x=>x.basis==='minimum' && x.depth===1);
-  assert.ok(provisional.suggested.some(k=>nodes.get(k).depth===null));
-  assert.equal(provisional.requires.length,0);
   for(const s of db.skills.values()) {
     const depths=s.requires.map(dep=>Math.min(...[dep.id,...(dep.alternatives||[])].map(id=>db.skills.get(id).depth)));
     assert.equal(s.depth,depths.length?1+Math.max(...depths):0);
@@ -81,6 +78,9 @@ test('the directory, graph shards and atlas agree with the source records',()=>{
   assert.equal(payload.fields.length,Object.keys(shards).length);
   assert.deepEqual(payload.stats,concepts.counts);
   assert.deepEqual(payload.counts,counts);
+  const plans=require('../lib/routes').sequences(db);
+  assert.deepEqual(payload.plans,Object.fromEntries(plans));
+  assert.ok(html.includes('Browse '+plans.size.toLocaleString('en-US')+' plans with prerequisites'));
   let total=0, links=0;
   for(const field of payload.fields) {
     assert.equal(field.count,shards[field.id+'.jsonl'].trim().split('\n').length);
@@ -93,4 +93,33 @@ test('the directory, graph shards and atlas agree with the source records',()=>{
     assert.ok(read('README.md').includes('assets/'+name+'.svg'));
     assert.ok(read('assets/'+name+'.svg').startsWith('<svg'));
   }
+});
+
+test('an optional comparison with an unknown endpoint has provisional depth',()=>{
+  const {index}=require('../lib/graph');
+  const domains=new Map([['test',{id:'test',label:'Example'}]]);
+  const rows=[
+    {id:'root',basis:'unknown',depth:null,suggested:[],links:[['narrower','child']]},
+    {id:'child',basis:'minimum',depth:1,suggested:['root'],links:[['broader','root']]},
+    {id:'leaf',basis:'minimum',depth:2,suggested:['child'],links:[['broader','child']]}
+  ].map(n=>({...n,term:n.id,domain:'test',requires:[]}));
+  const byId=new Map(rows.map(n=>[n.id,{...n,broader:n.suggested}]));
+  const fixture={concepts:{byId,exercises:new Map()}};
+  const graph=index(fixture,domains,rows,{});
+  assert.equal(graph.read('leaf').summary,'Provisional depth ≥ 2');
+  assert.deepEqual(graph.read('leaf').chain,['root','child','leaf']);
+  assert.throws(()=>index(fixture,domains,[rows[0],{...rows[1],basis:'estimate'},rows[2]],{}),/dependency basis/);
+});
+
+test('scoped foundations and minimal direct links survive validation',()=>{
+  const {validateMapping}=require('../lib/graph');
+  const base={id:'a',term:'Alpha',requires:[],basis:'foundation',scope:'Recognize one example.'};
+  const parent={id:'b',term:'Beta',requires:['a'],why:'Identify the first change.'};
+  const child={id:'c',term:'Gamma',requires:['b'],why:'Identify the second change.'};
+  const check=(a,b,c)=>validateMapping(new Map([a,b,c].map(n=>[n.id,n])));
+  check(base,parent,child);
+  assert.throws(()=>check({...base,scope:undefined},parent,child),/foundation task/);
+  assert.throws(()=>check(base,{...parent,scope:base.scope},child),/foundation task/);
+  assert.throws(()=>check(base,parent,{...child,requires:['a','b']}),/Redundant/);
+  assert.throws(()=>check(base,parent,{...child,term:'BETA'}),/same-label/);
 });
