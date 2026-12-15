@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "readings": {
+    "81A": {
+      "title": "Matthew S. Dryer · WALS 81A, Order of Subject, Object and Verb",
+      "url": "https://wals.info/chapter/81"
+    },
+    "87A": {
+      "title": "Matthew S. Dryer · WALS 87A, Order of Adjective and Noun",
+      "url": "https://wals.info/chapter/87"
+    },
+    "89A": {
+      "title": "Matthew S. Dryer · WALS 89A, Order of Numeral and Noun",
+      "url": "https://wals.info/chapter/89"
+    },
+    "85A": {
+      "title": "Matthew S. Dryer · WALS 85A, Order of Adposition and Noun Phrase",
+      "url": "https://wals.info/chapter/85"
+    },
+    "33A": {
+      "title": "Matthew S. Dryer · WALS 33A, Coding of Nominal Plurality",
+      "url": "https://wals.info/chapter/33"
+    },
+    "116A": {
+      "title": "Matthew S. Dryer · WALS 116A, Polar Questions",
+      "url": "https://wals.info/chapter/116"
+    },
+    "13A": {
+      "title": "Ian Maddieson · WALS 13A, Tone",
+      "url": "https://wals.info/chapter/13"
+    },
+    "129A": {
+      "title": "Cecil H. Brown · WALS 129A, Hand and Arm",
+      "url": "https://wals.info/chapter/129"
+    },
+    "131A": {
+      "title": "Bernard Comrie · WALS 131A, Numeral Bases",
+      "url": "https://wals.info/chapter/131"
+    },
+    "139A": {
+      "title": "Ulrike Zeshan · WALS 139A, Irregular Negatives in Sign Languages",
+      "url": "https://wals.info/chapter/139"
+    },
+    "writing": {
+      "title": "Unicode 16 · East Asia, Han",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/"
+    },
+    "korea": {
+      "title": "Unicode 16 · Hangul",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/"
+    },
+    "indic": {
+      "title": "Unicode 16 · South and Central Asia I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/"
+    },
+    "arabic": {
+      "title": "Unicode 16 · Middle East I",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/"
+    },
+    "africa": {
+      "title": "Unicode 16 · Africa",
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/"
+    },
+    "verbs": {
+      "title": "British Council · Present perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+    },
+    "org": {
+      "title": "Purdue OWL · On Paragraphs",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html"
+    },
+    "maori2": {
+      "title": "Te Ara · Kōhanga reo",
+      "url": "https://teara.govt.nz/en/maori-education-matauranga/page-5"
+    },
+    "aus": {
+      "title": "AIATSIS · Map of Indigenous Australia",
+      "url": "https://aiatsis.gov.au/explore/map-indigenous-australia"
+    },
+    "oceania": {
+      "title": "UNESCO · Chief Roi Mata’s Domain",
+      "url": "https://whc.unesco.org/en/list/1280/"
+    },
+    "west2": {
+      "title": "Library of Congress · Ancient Manuscripts from the Desert Libraries of Timbuktu",
+      "url": "https://www.loc.gov/exhibits/mali/"
+    },
+    "swahili": {
+      "title": "UNESCO · Stone Town of Zanzibar",
+      "url": "https://whc.unesco.org/en/list/173/"
+    },
+    "quipu": {
+      "title": "UNESCO · Qhapaq Ñan, Andean Road System",
+      "url": "https://whc.unesco.org/en/list/1459/"
+    },
+    "indonesia": {
+      "title": "UNESCO · Cultural Landscape of Bali Province",
+      "url": "https://whc.unesco.org/en/list/1194/"
+    },
+    "china": {
+      "title": "UNESCO · Cultural Landscape of Honghe Hani Rice Terraces",
+      "url": "https://whc.unesco.org/en/list/1111/"
+    },
+    "arch": {
+      "title": "UNESCO · Great Zimbabwe National Monument",
+      "url": "https://whc.unesco.org/en/list/364/"
+    },
+    "persian": {
+      "title": "UNESCO · The Persian Qanat",
+      "url": "https://whc.unesco.org/en/list/1506/"
+    },
+    "south": {
+      "title": "UNESCO · Rani-ki-Vav, the Queen’s Stepwell",
+      "url": "https://whc.unesco.org/en/list/922/"
+    },
+    "poland": {
+      "title": "UNESCO · Historic Centre of Warsaw",
+      "url": "https://whc.unesco.org/en/list/30/"
+    },
+    "mod": {
+      "title": "Wolfram MathWorld · Congruence",
+      "url": "https://mathworld.wolfram.com/Congruence.html"
+    },
+    "mit": {
+      "title": "MIT · Elliptic Curves, 18.783",
+      "url": "https://math.mit.edu/classes/18.783/2025/lectures.html"
+    },
+    "calc": {
+      "title": "OpenStax · Calculus Volume 1, Defining the Derivative",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative"
+    },
+    "ml": {
+      "title": "Google · Machine Learning Crash Course, Accuracy, precision, and recall",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+    },
+    "notation": {
+      "title": "World Cube Association · Article 12, Notation",
+      "url": "https://www.worldcubeassociation.org/regulations/#article-12-notation"
+    },
+    "care": {
+      "title": "CDC · What Is Health Literacy?",
+      "url": "https://www.cdc.gov/health-literacy/php/about/index.html"
+    },
+    "stock": {
+      "title": "Aronson and Angelakis · Step-by-step stocks and flows",
+      "url": "https://thesystemsthinker.com/step-by-step-stocks-and-flows-converting-from-causal-loop-diagrams/"
+    },
+    "gain": {
+      "title": "ITER · What will ITER do?",
+      "url": "https://www.iter.org/fusion-energy/what-will-iter-do"
+    },
+    "resp": {
+      "title": "OpenStax · Biology 2e, Oxidative phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+    },
+    "qubit": {
+      "title": "IBM Quantum Learning · Single systems, quantum information",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information"
+    },
+    "bb84": {
+      "title": "Bennett and Brassard · Quantum cryptography",
+      "url": "https://arxiv.org/abs/2003.06557"
+    },
+    "verse": {
+      "title": "Open Music Theory · Verse-Chorus Form",
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+    },
+    "audio": {
+      "title": "Audacity · Digital audio",
+      "url": "https://manual.audacityteam.org/man/digital_audio.html"
+    },
+    "mix": {
+      "title": "Audacity · Mixing",
+      "url": "https://manual.audacityteam.org/man/mixing.html"
+    }
+  },
+  "entries": [
+    {
+      "id": "hko-clause-order",
+      "term": "Dominant clause order",
+      "domain": "typology",
+      "definition": "A common ordering of subject (S), object (O) and verb (V) in declarative clauses with two full noun phrases. Some varieties have no single dominant order. Other orders may occur in special contexts.",
+      "reading": "81A"
+    },
+    {
+      "id": "hko-adjective-order",
+      "term": "Adjective and noun order",
+      "domain": "typology",
+      "definition": "The relative position of a descriptive adjective and the noun it modifies in a noun phrase. A description may distinguish a dominant order, no dominant order or a different construction.",
+      "reading": "87A"
+    },
+    {
+      "id": "hko-numeral-order",
+      "term": "Numeral and noun order",
+      "domain": "typology",
+      "definition": "A comparison of where a cardinal numeral occurs relative to the counted noun. Other words such as classifiers may occur between them.",
+      "reading": "89A"
+    },
+    {
+      "id": "hko-adpositions",
+      "term": "Adposition placement",
+      "domain": "typology",
+      "definition": "An adposition marks a relation such as location. One preceding its noun phrase is a preposition and one following the phrase is a postposition. Some systems use more than one placement.",
+      "reading": "85A"
+    },
+    {
+      "id": "hko-nominal-plural",
+      "term": "Nominal plural marking",
+      "domain": "typology",
+      "definition": "Ways of marking more than one on nouns include prefixes, suffixes, changes to the stem and separate words. A language may convey quantity without a dedicated plural marker on the noun.",
+      "reading": "33A"
+    },
+    {
+      "id": "hko-polar-question",
+      "term": "Polar question",
+      "domain": "typology",
+      "definition": "A question asking whether a proposition holds. Languages can mark it with a particle, verb form, word order, intonation or another device.",
+      "reading": "116A"
+    },
+    {
+      "id": "hko-linguistic-tone",
+      "term": "Lexical tone",
+      "domain": "typology",
+      "definition": "Pitch patterns can distinguish words or grammatical forms that otherwise have the same sound segments. Tone systems differ in the number and kinds of contrasts they make.",
+      "reading": "13A"
+    },
+    {
+      "id": "hko-lexical-distinction",
+      "term": "Hand and arm vocabulary",
+      "domain": "typology",
+      "definition": "A lexical comparison asks whether a language uses the same basic term for two referents, here the hand and the arm. Context or modifiers may still specify either part.",
+      "reading": "129A"
+    },
+    {
+      "id": "hko-numeral-base",
+      "term": "Numeral base in language",
+      "domain": "typology",
+      "definition": "A recurring grouping unit used to build number expressions. A pattern like two twenties plus three uses twenty as a grouping unit. A language can combine several grouping strategies.",
+      "reading": "131A"
+    },
+    {
+      "id": "hko-signed-negation",
+      "term": "Irregular negation in sign languages",
+      "domain": "typology",
+      "definition": "A particular sign can have a special negative form that cannot be predicted using a general negation rule. WALS groups the documented number of such exceptions into ranges for a sample of sign languages.",
+      "reading": "139A"
+    },
+    {
+      "id": "hko-han-character",
+      "term": "Chinese character",
+      "domain": "hanzi",
+      "definition": "A written sign in the Chinese writing system, often representing one syllable and a meaning-bearing unit. A word can contain one or more characters. Related Han forms also occur in other writing traditions.",
+      "reading": "writing"
+    },
+    {
+      "id": "hko-hangul-block",
+      "term": "Hangul syllable block",
+      "domain": "script-design",
+      "definition": "A compact arrangement of Korean alphabetic letters into a written syllable. A block combines an initial and a vowel with an optional final consonant. A block and a letter are different counting units.",
+      "reading": "korea"
+    },
+    {
+      "id": "hko-vowel-sign",
+      "term": "Devanagari vowel sign",
+      "domain": "script-design",
+      "definition": "A dependent mark that changes the vowel read with a consonant. In कि the sign for short i appears to the left of the consonant क even though the vowel is pronounced after it.",
+      "reading": "indic"
+    },
+    {
+      "id": "hko-arabic-vowels",
+      "term": "Arabic short vowel marks",
+      "domain": "script-design",
+      "definition": "Arabic can show short vowels with marks above or below a base letter. In many ordinary texts these marks are omitted. Grammatical and lexical context then help a reader choose a reading.",
+      "reading": "arabic"
+    },
+    {
+      "id": "hko-ethiopic-series",
+      "term": "Ethiopic consonant–vowel series",
+      "domain": "script-design",
+      "definition": "Ethiopic writing organizes related signs into series. Forms within a series typically pair the same consonant with different vowel values, with details depending on the language being written.",
+      "reading": "africa"
+    },
+    {
+      "id": "hko-present-perfect",
+      "term": "English present perfect",
+      "domain": "english-grammar",
+      "definition": "A construction with present have or has plus a past participle. It can connect an earlier event or continuing state to now, for example in “We have lived here since May.”",
+      "reading": "verbs"
+    },
+    {
+      "id": "hko-coherence",
+      "term": "Paragraph coherence",
+      "domain": "discourse",
+      "definition": "A reader can follow how the sentences of a paragraph fit together. A writer can make the connection clearer with a consistent subject, clear references and explicit transitions.",
+      "reading": "org"
+    },
+    {
+      "id": "hko-kohanga",
+      "term": "Kōhanga reo",
+      "domain": "language-community",
+      "definition": "A Māori-led early childhood language nest in Aotearoa New Zealand, with whānau participating in education through te reo Māori. The first opened at Wainuiomata in 1982.",
+      "reading": "maori2"
+    },
+    {
+      "id": "hko-country-map",
+      "term": "Reading a map of Indigenous Australia",
+      "domain": "language-community",
+      "definition": "The AIATSIS map depicts general locations of larger Aboriginal and Torres Strait Islander language, social or nation groups using published sources. The lines are approximate and the names and areas do not settle boundaries or rights.",
+      "reading": "aus"
+    },
+    {
+      "id": "hko-roi-mata",
+      "term": "Chief Roi Mata’s Domain",
+      "domain": "oral-history",
+      "definition": "Three connected places in Vanuatu are associated with the life, death and burial of Chief Roi Mata. Oral traditions, archaeological investigations and the present landscape offer different kinds of evidence for their history.",
+      "reading": "oceania"
+    },
+    {
+      "id": "hko-timbuktu",
+      "term": "Timbuktu manuscript collections",
+      "domain": "oral-history",
+      "definition": "Manuscripts preserved in libraries in Timbuktu, Mali, document scholarship and written exchanges in West Africa. A manuscript’s text, the date of the surviving copy and its present collection answer different historical questions.",
+      "reading": "west2"
+    },
+    {
+      "id": "hko-zanzibar",
+      "term": "Stone Town of Zanzibar",
+      "domain": "exchange",
+      "definition": "A Swahili trading town on the coast of East Africa. Its buildings and street pattern preserve evidence of long Indian Ocean connections involving African, Arab, Indian and European communities.",
+      "reading": "swahili"
+    },
+    {
+      "id": "hko-qhapaq",
+      "term": "Qhapaq Ñan",
+      "domain": "exchange",
+      "definition": "The Andean road system integrated earlier routes into an extensive Inka network. Roads, storage facilities and relay points helped move goods, people and messages across varied terrain in western South America.",
+      "reading": "quipu"
+    },
+    {
+      "id": "hko-subak",
+      "term": "Balinese subak",
+      "domain": "landscapes",
+      "definition": "In Bali, subak associations coordinate irrigation through canals and weirs connected with rice terraces and water temples. Water allocation, farming and ritual life are intertwined in this landscape.",
+      "reading": "indonesia"
+    },
+    {
+      "id": "hko-hani",
+      "term": "Honghe Hani rice terraces",
+      "domain": "landscapes",
+      "definition": "In Yunnan, China, forests above villages help supply water to channels feeding cultivated terraces below. The landscape reflects long-term Hani knowledge of managing slopes, water and rice production.",
+      "reading": "china"
+    },
+    {
+      "id": "hko-great-zimbabwe",
+      "term": "Great Zimbabwe stone enclosures",
+      "domain": "architecture",
+      "definition": "At Great Zimbabwe in southern Africa, builders formed substantial enclosures and passages with carefully arranged granite blocks. Dry stone construction here joins stones without mortar.",
+      "reading": "arch"
+    },
+    {
+      "id": "hko-qanat",
+      "term": "Persian qanat",
+      "domain": "hydrology",
+      "definition": "A gently sloping underground channel conveys groundwater from a higher source to a lower outlet by gravity. Vertical shafts along its route give access to the tunnel.",
+      "reading": "persian"
+    },
+    {
+      "id": "hko-patan",
+      "term": "Rani-ki-Vav stepwell",
+      "domain": "landscapes",
+      "definition": "At Patan in Gujarat, India, a stepped descent leads toward water through a sequence of sculpted levels. Architecture, imagery and water access can each be studied in the same structure.",
+      "reading": "south"
+    },
+    {
+      "id": "hko-warsaw",
+      "term": "Warsaw Old Town reconstruction",
+      "domain": "modern-history",
+      "definition": "After the devastation of the Second World War, Warsaw’s residents rebuilt the historic centre. The age of a design, the date of a surviving structure and the history of the reconstruction can differ.",
+      "reading": "poland"
+    },
+    {
+      "id": "hko-congruence",
+      "term": "Modular congruence",
+      "domain": "modular",
+      "definition": "Integers a and b are congruent modulo a positive integer n when their difference is a multiple of n. They give the same remainder on division by n.",
+      "reading": "mod"
+    },
+    {
+      "id": "hko-prime-field",
+      "term": "Arithmetic modulo a prime",
+      "domain": "modular",
+      "definition": "Residues modulo a prime form a finite field. Every nonzero residue has a multiplicative inverse. With a composite modulus, nonzero factors can multiply to zero instead.",
+      "reading": "mit"
+    },
+    {
+      "id": "hko-derivative",
+      "term": "Derivative at a point",
+      "domain": "calculus",
+      "definition": "The limiting value of the average rate of change as the input interval shrinks to the point, when a finite limit exists. For an interior point both sides must agree.",
+      "reading": "calc"
+    },
+    {
+      "id": "hko-recall",
+      "term": "Classifier recall",
+      "domain": "machine-learning",
+      "definition": "For a chosen positive class, recall is the share of actual positive cases correctly identified. With no actual positives the ratio is undefined.",
+      "reading": "ml"
+    },
+    {
+      "id": "hko-face-turn",
+      "term": "Cube face turn notation",
+      "domain": "cubing",
+      "definition": "With a fixed cube orientation, R turns the right face a quarter turn clockwise while looking directly at that face. R′ reverses it and R2 denotes a half turn.",
+      "reading": "notation"
+    },
+    {
+      "id": "hko-plain-health",
+      "term": "Organizational health literacy",
+      "domain": "care",
+      "definition": "How well an organization enables people to find, understand and use information and services for health decisions. The design of a service can lower or raise barriers for its users.",
+      "reading": "care"
+    },
+    {
+      "id": "hko-balance",
+      "term": "Stock and flow balance",
+      "domain": "systems",
+      "definition": "A stock is an amount at an instant. Flows add to or remove from that stock over time. Within a chosen boundary, the change in stock equals total additions minus total removals.",
+      "reading": "stock"
+    },
+    {
+      "id": "hko-fusion-gain",
+      "term": "Plasma energy gain",
+      "domain": "plasma",
+      "definition": "For a steady fusion plasma, Q compares fusion power with the external heating power delivered to the plasma. This boundary excludes other plant loads and conversion to useful electricity.",
+      "reading": "gain"
+    },
+    {
+      "id": "hko-respiration",
+      "term": "Oxygen in aerobic respiration",
+      "domain": "metabolism",
+      "definition": "In the mitochondrial electron transport chain oxygen accepts electrons at the end of the chain and participates in the formation of water. This step supports energy transfer during aerobic respiration.",
+      "reading": "resp"
+    },
+    {
+      "id": "hko-qubit",
+      "term": "Qubit measurement basis",
+      "domain": "quantum-states",
+      "definition": "A measurement basis for a qubit specifies two orthogonal states as the possible readouts. In an ideal measurement a state prepared as a member of that basis gives its corresponding outcome with certainty.",
+      "reading": "qubit"
+    },
+    {
+      "id": "hko-sifting",
+      "term": "Basis sifting in BB84",
+      "domain": "cryptography",
+      "definition": "In this quantum key distribution protocol the participants compare their measurement and preparation bases over an authenticated public channel. They retain compatible positions for later checks and processing. The sifted string alone is not a finished secret key.",
+      "reading": "bb84"
+    },
+    {
+      "id": "hko-chorus",
+      "term": "Verse and chorus form",
+      "domain": "songwriting",
+      "definition": "A song can alternate changing verses with a returning chorus that repeats a distinct musical section and often the same words. A short repeated line inside each verse can serve as a refrain without forming a separate chorus.",
+      "reading": "verse"
+    },
+    {
+      "id": "hko-clipping",
+      "term": "Digital audio clipping",
+      "domain": "production",
+      "definition": "When an audio signal exceeds the range a recording or output can represent, its peaks can be cut off. Different original values can then have the same recorded value, creating distortion.",
+      "reading": "audio"
+    },
+    {
+      "id": "hko-mix",
+      "term": "Summing audio tracks",
+      "domain": "production",
+      "definition": "A simple linear mix adds the instantaneous signed values of the tracks at each sample. Peaks can reinforce or cancel. An output with limited range can clip even when each input fits.",
+      "reading": "mix"
+    },
+    {
+      "id": "hko-stock-delay",
+      "term": "Time to change a stock",
+      "domain": "systems",
+      "definition": "With a constant nonzero net flow in the desired direction, dividing a desired change in stock by the net flow gives the time needed. A varying flow requires tracking the changes over successive intervals.",
+      "reading": "stock"
+    }
+  ]
+}

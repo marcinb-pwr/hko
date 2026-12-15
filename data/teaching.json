@@ -8853,6 +8853,1062 @@
         "task": "A designer puts four dots 3 cm north, east, south and west of O and joins consecutive dots with straight lines. Each corner is 3 cm from O. Does the resulting outline form a circle centered at O? How could you test a point between corners?",
         "answer": "The straight edges cut inside the circle. Set a compass to the distance from O to a corner and sweep an arc toward the next corner. The midpoint of the straight edge lies inside that arc, less than 3 cm from O. Matching the distance at four points alone is insufficient."
       }
+    },
+    {
+      "entries": [
+        "hko-clause-order"
+      ],
+      "method": "distinguish",
+      "task": "Two languages give literal sequences CHILD BREAD EATS and EATS CHILD BREAD. The child does the eating. Label both orders.",
+      "answer": "The child is S and bread is O. The orders are SOV and VSO. Each label describes the example. Establishing dominance takes a wider sample.",
+      "transfer": {
+        "task": "A text has 3 SVO and 3 SOV clauses. Can you code the language as having no dominant order?",
+        "answer": "No. A short balanced sample may reflect genre or context. Check other texts and a descriptive grammar before assigning a language-wide code."
+      }
+    },
+    {
+      "entries": [
+        "hko-adjective-order"
+      ],
+      "method": "distinguish",
+      "task": "WALS codes Swahili as Noun-Adjective and Hindi as Adjective-Noun. Which template describes the property large following the thing house?",
+      "answer": "HOUSE LARGE follows the Swahili template. LARGE HOUSE follows the Hindi template. These are glosses, not translations.",
+      "transfer": {
+        "task": "Can a language with both patterns receive a dominant-order code?",
+        "answer": "Yes. The ordinary pattern may dominate even if emphasis or adjective type licenses a different one."
+      }
+    },
+    {
+      "entries": [
+        "hko-numeral-order"
+      ],
+      "method": "distinguish",
+      "task": "Classify THREE CLASSIFIER BOAT by the relative positions of the numeral and noun.",
+      "answer": "THREE precedes BOAT. The intervening classifier does not change this order.",
+      "transfer": {
+        "task": "In BOAT LARGE THREE, does the order of adjectives predict the numeral position in other languages?",
+        "answer": "Here both modifiers follow BOAT. They need separate evidence elsewhere. Hawaiian in WALS has Noun-Adjective but Numeral-Noun."
+      }
+    },
+    {
+      "entries": [
+        "hko-adpositions"
+      ],
+      "method": "distinguish",
+      "task": "Compare UNDER THE BIG TREE with THE BIG TREE UNDER. In each, UNDER marks location.",
+      "answer": "The first marker precedes its entire noun phrase and the second follows it. These illustrate a preposition and a postposition.",
+      "transfer": {
+        "task": "A location marker is inside the phrase. Must you choose one of those two labels?",
+        "answer": "No. Check the phrase boundary and consider an inposition. Two familiar categories need not exhaust the possibilities."
+      }
+    },
+    {
+      "entries": [
+        "hko-nominal-plural"
+      ],
+      "method": "distinguish",
+      "task": "In an invented set, ta-lu means one bird, ki-lu many birds, ta-mo one tree and ki-mo many trees. What is the plural pattern?",
+      "answer": "The stems lu and mo stay fixed. The recurring plural prefix is ki-, contrasting with ta-.",
+      "transfer": {
+        "task": "A different sample gives lu and lu lu for one and many. What additional data would support full reduplication?",
+        "answer": "Find several distinct nouns whose whole form repeats in plural contexts, and check that repetition is not simply emphasis."
+      }
+    },
+    {
+      "entries": [
+        "hko-polar-question"
+      ],
+      "method": "distinguish",
+      "task": "The declarative is LINA ARRIVES. Its question is LINA ARRIVES KA. Which feature is a candidate question marker?",
+      "answer": "KA is the only added element. Test whether it is a separate question particle by checking other predicates and uses.",
+      "transfer": {
+        "task": "The words stay identical, but the speaker uses a distinctive final pitch contour. Does this show a question particle?",
+        "answer": "No separate word is visible. The pitch pattern suggests intonation. Compare recordings in matching contexts."
+      }
+    },
+    {
+      "entries": [
+        "hko-linguistic-tone"
+      ],
+      "method": "evaluate",
+      "task": "An invented language uses high-pitched ma for river and low-pitched ma for cloth in the same frame. What contrast is supported?",
+      "answer": "With the same segments and context, a change in pitch accompanies a change in lexical meaning. This supports a tonal contrast.",
+      "transfer": {
+        "task": "A speaker raises pitch at the end of every question. Does that establish lexical tone?",
+        "answer": "No. This could mark a sentence type. Seek word-level contrasts in matched contexts, allowing for speaker differences."
+      }
+    },
+    {
+      "entries": [
+        "hko-lexical-distinction"
+      ],
+      "method": "evaluate",
+      "task": "WALS records Identical for Swahili and Different for English on feature 129A. What can this establish?",
+      "answer": "It records a contrast in basic terms for this pair of body parts. It says nothing about the speakers’ ability to point to either part.",
+      "transfer": {
+        "task": "A speaker adds a modifier to specify only the hand. Is this inconsistent with a shared basic term?",
+        "answer": "No. A shared basic term can support a more specific expression. Compare basic terms and modified phrases separately."
+      }
+    },
+    {
+      "entries": [
+        "hko-numeral-base"
+      ],
+      "method": "calculate",
+      "task": "Interpret THREE TWENTIES PLUS SEVEN as a number. Which grouping unit appears?",
+      "answer": "3 × 20 + 7 gives 67. The unit is twenty. One expression cannot establish an entire counting system.",
+      "transfer": {
+        "task": "FOUR TENS PLUS NINE and TWO TWENTIES PLUS NINE name what quantities?",
+        "answer": "Both equal 49. The groupings differ, so recording the quantity alone loses the linguistic distinction."
+      }
+    },
+    {
+      "entries": [
+        "hko-signed-negation"
+      ],
+      "method": "evaluate",
+      "task": "A description lists four exceptional negative signs. Which WALS 139A category fits, and what does it count?",
+      "answer": "Some (2–5). It counts documented exceptional forms, independent of how often people use them.",
+      "transfer": {
+        "task": "Compare a row coded None with an empty cell. May both be counted as zero exceptions?",
+        "answer": "No. None records a classification. A missing observation provides no such finding."
+      }
+    },
+    {
+      "entries": [
+        "hko-han-character"
+      ],
+      "method": "distinguish",
+      "task": "The word 火车 huǒchē means train. 火 means fire and 车 means vehicle. How many words, written characters and spoken syllables are in this example?",
+      "answer": "One compound word, two characters and two Mandarin syllables. Counting each character as a separate word would change the result.",
+      "transfer": {
+        "task": "In 火车站 huǒchēzhàn, the word for railway station, 站 adds station. Does one more character force a second word?",
+        "answer": "No. All three characters can form a single compound. Use the reading and meaning in this context to segment it."
+      }
+    },
+    {
+      "entries": [
+        "hko-hangul-block"
+      ],
+      "method": "distinguish",
+      "task": "In 한 the letters are ㅎ, ㅏ and ㄴ. Count blocks and letters.",
+      "answer": "One syllable block contains three letters. The final consonant is below the initial and vowel.",
+      "transfer": {
+        "task": "한국 combines 한 with 국, made of ㄱ, ㅜ and ㄱ. How many blocks and letter occurrences?",
+        "answer": "Two blocks and six letter occurrences. Counting distinct letters instead would merge the two instances of ㄱ."
+      }
+    },
+    {
+      "entries": [
+        "hko-vowel-sign"
+      ],
+      "method": "explain",
+      "task": "Compare क ka with कि ki. What changed and which sound comes first in ki?",
+      "answer": "A vowel sign replaces the inherent vowel. The consonant k is still pronounced first even though the mark appears on the left.",
+      "transfer": {
+        "task": "Compare क ka with कु ku. Is the lower mark a second consonant?",
+        "answer": "No. It changes the vowel to u. Mark position on the page and sequence of sounds are separate properties."
+      }
+    },
+    {
+      "entries": [
+        "hko-arabic-vowels"
+      ],
+      "method": "explain",
+      "task": "Compare كَ ka and كُ ku. Which part stays fixed?",
+      "answer": "The base letter kāf stays fixed. The mark above it changes the short vowel.",
+      "transfer": {
+        "task": "A text gives only ك. Can the missing mark by itself establish the reading ku?",
+        "answer": "No. The bare letter alone cannot select that vowel. Use the surrounding word and sentence."
+      }
+    },
+    {
+      "entries": [
+        "hko-ethiopic-series"
+      ],
+      "method": "distinguish",
+      "task": "Given ሙ mu and ሚ mi, identify the recurring sound and the changing sound.",
+      "answer": "The recurring consonant is m and the vowel changes from u to i. These are forms in one series.",
+      "transfer": {
+        "task": "Compare ሙ mu and ሱ su. Would you group them in the same consonant series?",
+        "answer": "No. Here the vowel matches but the consonants m and s differ."
+      }
+    },
+    {
+      "entries": [
+        "hko-present-perfect"
+      ],
+      "method": "create",
+      "task": "It is July. You arrived in May and still live here. Complete “I ___ here since May” using live.",
+      "answer": "“I have lived here since May.” The starting point is past and the state continues to now.",
+      "transfer": {
+        "task": "You moved away in June. Rewrite with May and June as a finished interval.",
+        "answer": "“I lived there from May to June.” The past simple fits a completed interval."
+      }
+    },
+    {
+      "entries": [
+        "hko-coherence"
+      ],
+      "method": "create",
+      "task": "“The library cut opening hours. It made studying harder.” Rewrite so the cause is explicit.",
+      "answer": "“The library cut opening hours. The shorter schedule made studying harder.” The new subject identifies the change.",
+      "transfer": {
+        "task": "“Asha told Mai that she had won.” Make Mai the unambiguous winner.",
+        "answer": "“Asha told Mai, ‘You won.’” Direct speech identifies the winner. “Asha told Mai about Mai’s victory” also removes ambiguity."
+      }
+    },
+    {
+      "entries": [
+        "hko-kohanga"
+      ],
+      "method": "evaluate",
+      "task": "One account counts Māori words on signs. Another documents children and whānau using te reo Māori together each morning. Which bears more directly on transmission?",
+      "answer": "The second observes interaction across generations. Signs document visibility and may help, but they alone cannot show what children use.",
+      "transfer": {
+        "task": "Enrolment doubles. Does that establish continued language use outside the centre?",
+        "answer": "No. It shows participation. Evidence of continued use should come from community-led follow-up in settings families choose."
+      }
+    },
+    {
+      "entries": [
+        "hko-country-map"
+      ],
+      "method": "evaluate",
+      "task": "Two differently named groups appear beside one line on the AIATSIS map. Can the line identify the language a particular family uses?",
+      "answer": "No. The map shows general locations of groups. It cannot determine a family’s language practices or where a boundary lies precisely.",
+      "transfer": {
+        "task": "A class cannot find a smaller community name on the map. Does that mean it did not exist?",
+        "answer": "No. Selection and scale matter. Seek guidance and appropriate public resources from the community itself."
+      }
+    },
+    {
+      "entries": [
+        "hko-roi-mata"
+      ],
+      "method": "evaluate",
+      "task": "In Vanuatu an oral account identifies a place of burial. Archaeology locates a burial there. Which part of the account gains support?",
+      "answer": "The match supports the location claim. The excavation alone cannot establish every name, event or value in the account.",
+      "transfer": {
+        "task": "Two later books repeat one recording. How many independent oral accounts do the books establish?",
+        "answer": "One recorded account. Trace how each book used it and ask which other accounts custodians have chosen to share publicly."
+      }
+    },
+    {
+      "entries": [
+        "hko-timbuktu"
+      ],
+      "method": "evaluate",
+      "task": "A library entry dates a surviving copy to 1800 and attributes the composition to 1500. Which date describes the physical witness?",
+      "answer": "1800 dates the copy. A claim about the earlier composition needs its own chain of evidence.",
+      "transfer": {
+        "task": "A catalogue lists one collection. Can its subject proportions describe everything people studied in Timbuktu?",
+        "answer": "No. Survival, collecting and cataloguing all select material. Compare other collections and forms of learning."
+      }
+    },
+    {
+      "entries": [
+        "hko-zanzibar"
+      ],
+      "method": "evaluate",
+      "task": "A carved doorway in Zanzibar resembles a doorway at another Indian Ocean port. What would help distinguish exchange from independent invention?",
+      "answer": "Compare dates, materials and craft techniques with records of travel or trade. Similarity alone cannot identify who made it or which way an idea moved.",
+      "transfer": {
+        "task": "A ledger shows imported wood. Does that establish the carver’s origin?",
+        "answer": "No. It supports movement of material. Investigate workshops, commissions and makers’ accounts separately."
+      }
+    },
+    {
+      "entries": [
+        "hko-qhapaq"
+      ],
+      "method": "explain",
+      "task": "Why would an Andean relay station and a storage facility leave different evidence of how the road worked?",
+      "answer": "A relay station can support the handoff of messages. Storage space can support the movement and provisioning of goods. Test either interpretation against finds and context.",
+      "transfer": {
+        "task": "Two settlements share an object style. Is that enough to reconstruct a direct road between them?",
+        "answer": "No. Goods or designs can move through intermediaries. Look for route traces and related sites in between."
+      }
+    },
+    {
+      "entries": [
+        "hko-subak"
+      ],
+      "method": "explain",
+      "task": "Two rice terraces share a channel. Why do the channel dimensions alone tell us too little about which terrace receives water?",
+      "answer": "The channel constrains capacity. People also coordinate timing and allocation. Subak associations make that social part of the landscape visible.",
+      "transfer": {
+        "task": "An aerial photograph shows canals but no meeting. What evidence could clarify how timing was decided?",
+        "answer": "Seek accounts from members and locally available schedules or agreements. The channel alone cannot identify decision makers."
+      }
+    },
+    {
+      "entries": [
+        "hko-hani"
+      ],
+      "method": "explain",
+      "task": "A diagram shows only the cultivated terraces. What should a student add to explain where the water comes from?",
+      "answer": "Add the forested catchment above, the settlements and the channels that route water downslope. Trace the flow to the terraces.",
+      "transfer": {
+        "task": "Another hillside has terraced fields. May you infer the same institutions and history?",
+        "answer": "No. The shape suggests questions about water and slopes. Establish its history and local organization independently."
+      }
+    },
+    {
+      "entries": [
+        "hko-great-zimbabwe"
+      ],
+      "method": "evaluate",
+      "task": "A site sketch shows curved stone walls and narrow entrances. Which claim is better supported, a pattern of access or the precise role of every visitor?",
+      "answer": "The plan constrains routes through the enclosures. Knowing a visitor’s role needs additional archaeological, oral or historical evidence.",
+      "transfer": {
+        "task": "A second site also uses dry stone. Does the technique establish that the same community built it?",
+        "answer": "No. Compare chronology, local materials, settlement patterns and other evidence before inferring connections."
+      }
+    },
+    {
+      "entries": [
+        "hko-warsaw"
+      ],
+      "method": "evaluate",
+      "task": "A street façade built in 1952 follows a painting from 1770. Which object documents the rebuilding directly?",
+      "answer": "The façade is a physical result of the rebuilding. The painting can inform the earlier appearance and may have guided the reconstruction.",
+      "transfer": {
+        "task": "A photograph shows a square in 1960. Can it alone date every visible wall to before 1939?",
+        "answer": "No. A photograph establishes appearance by 1960. Construction records and earlier evidence are needed to distinguish surviving and rebuilt fabric."
+      }
+    },
+    {
+      "entries": [
+        "hko-congruence"
+      ],
+      "method": "prove",
+      "task": "Are −2 and 13 congruent modulo 5? Justify without choosing a sign convention for remainders.",
+      "answer": "Their difference is 15, which equals 3 × 5. Divisibility proves congruence.",
+      "transfer": {
+        "task": "If a and b are congruent modulo 5, show that adding 7 to both preserves it.",
+        "answer": "(a + 7) − (b + 7) = a − b. The difference is still a multiple of 5."
+      }
+    },
+    {
+      "entries": [
+        "hko-prime-field"
+      ],
+      "method": "calculate",
+      "task": "Which residue undoes multiplication by 3 modulo 7?",
+      "answer": "5, because 3 × 5 = 15 is congruent to 1 modulo 7.",
+      "transfer": {
+        "task": "Why can no residue undo multiplication by 3 modulo 6?",
+        "answer": "Every product is divisible by 3 and so has remainder 0 or 3 modulo 6, never 1."
+      }
+    },
+    {
+      "entries": [
+        "hko-derivative"
+      ],
+      "method": "calculate",
+      "task": "For f(x) = x², simplify the average rate from 3 to 3 + h, h ≠ 0, and let h approach zero.",
+      "answer": "((3 + h)² − 9) / h = (6h + h²) / h = 6 + h. Its limit is 6.",
+      "transfer": {
+        "task": "Does the same reasoning give a derivative of |x| at 0?",
+        "answer": "The quotient |h| / h is 1 from the right and −1 from the left. The limits disagree, so the derivative does not exist there."
+      }
+    },
+    {
+      "entries": [
+        "hko-recall"
+      ],
+      "method": "calculate",
+      "task": "Of 50 pictures with boats, a classifier flags 40. It also flags 10 images without boats. Find recall for boats.",
+      "answer": "Recall is 40 / 50 = 80%. Those 10 false alarms are outside the set of actual boat images.",
+      "transfer": {
+        "task": "A second set contains no boats. The classifier flags none. What is boat recall?",
+        "answer": "The denominator is zero. Report it as undefined on this set and include cases with boats before comparing recall."
+      }
+    },
+    {
+      "entries": [
+        "hko-face-turn"
+      ],
+      "method": "perform",
+      "task": "On a cube with the same front throughout, undo R U, where U is a clockwise upper-face turn.",
+      "answer": "Undo U with U′, then undo R with R′. Check that the original sticker pattern returns.",
+      "transfer": {
+        "task": "What undoes R2 U′? Why does one symbol stay unchanged?",
+        "answer": "U R2 reverses the order and inverts each move. A half turn is its own inverse."
+      }
+    },
+    {
+      "entries": [
+        "hko-plain-health"
+      ],
+      "method": "evaluate",
+      "task": "A clinic posts a translated directory. What observation would give stronger evidence of access than counting translations?",
+      "answer": "Ask willing users to find a named service and explain the next administrative step. Observe where navigation or wording still creates barriers.",
+      "transfer": {
+        "task": "The directory is readable online but the booking number appears only in an image. What improvement could you test?",
+        "answer": "Provide the number as selectable, labelled text. Test navigation with screen-reader users and people using a small display."
+      }
+    },
+    {
+      "entries": [
+        "hko-balance"
+      ],
+      "method": "calculate",
+      "task": "A library starts with 70 books on its shelves. Each day 12 are returned and 17 borrowed. How many are on the shelves after three days?",
+      "answer": "Net flow is −5 books per day. After three days, 70 − 15 = 55 remain, assuming no other changes.",
+      "transfer": {
+        "task": "Borrowing and returns now both reach 30 a day. How does the stock change over two days?",
+        "answer": "It stays at 55 at the end of each day. Large flows can cancel."
+      }
+    },
+    {
+      "entries": [
+        "hko-fusion-gain"
+      ],
+      "method": "evaluate",
+      "task": "A hypothetical plasma releases 200 units of fusion power for 40 units of external heating power. What does Q establish?",
+      "answer": "Q = 200 / 40 = 5 for this boundary. It does not establish net electricity or overall sustainability.",
+      "transfer": {
+        "task": "A plant reports the same plasma Q but doubles electricity use for cooling. Does the unchanged Q imply unchanged net output?",
+        "answer": "No. Cooling electricity lies outside that ratio. With constant gross generation and other loads, net output falls."
+      }
+    },
+    {
+      "entries": [
+        "hko-respiration"
+      ],
+      "method": "explain",
+      "task": "Why can a living leaf take up oxygen at night even when photosynthesis has stopped?",
+      "answer": "Cells continue aerobic respiration. Oxygen accepts electrons near the end of the respiratory chain and water forms.",
+      "transfer": {
+        "task": "A lit leaf produces 9 units of oxygen while respiration consumes 4 over the same interval. What would a net exchange measurement show?",
+        "answer": "5 units released if those are the only flows. The net value hides the simultaneous consumption."
+      }
+    },
+    {
+      "entries": [
+        "hko-qubit"
+      ],
+      "method": "calculate",
+      "task": "An ideal qubit state gives outcome 0 with probability 0.75. What is the probability of outcome 1 and the expected count of ones in 80 fresh trials?",
+      "answer": "The complementary probability is 0.25. The expected count is 20. Actual counts fluctuate.",
+      "transfer": {
+        "task": "If the state is instead the 0 basis state and you measure in the same basis, how many ones do you expect?",
+        "answer": "Zero for the ideal measurement. The preparation already fixes the basis outcome."
+      }
+    },
+    {
+      "entries": [
+        "hko-sifting"
+      ],
+      "method": "distinguish",
+      "task": "Given preparation bases Z X Z X and measurement bases Z Z X X, which positions match?",
+      "answer": "Positions 1 and 4 match. This gives possible raw key positions and tells us nothing yet about the observed error rate.",
+      "transfer": {
+        "task": "All bases match on another exchange. Does that certify the key?",
+        "answer": "No. Matching bases is only one step. The security analysis also depends on authentication, checking errors and subsequent processing."
+      }
+    },
+    {
+      "entries": [
+        "hko-chorus"
+      ],
+      "method": "create",
+      "task": "Sketch a four-section outline in which a changing story leads twice to the same chorus.",
+      "answer": "Verse 1 describes the departure, chorus asks “Which way home?”, verse 2 describes the return, and the same chorus changes meaning on its second appearance.",
+      "transfer": {
+        "task": "Keep only the question at the end of each verse, with no separate musical section. How has the form changed?",
+        "answer": "The repeated line now works as a refrain inside each verse. Repetition by itself does not establish a separate chorus."
+      }
+    },
+    {
+      "entries": [
+        "hko-mix"
+      ],
+      "method": "diagnose",
+      "task": "A fixed-range output accepts −1 to +1. Two tracks contribute +0.7 and +0.6 together. Why might the mix distort?",
+      "answer": "Their sum is +1.3, beyond the output range. Reduce the levels before this output stage to leave room for peaks.",
+      "transfer": {
+        "task": "At another instant the tracks give +0.7 and −0.6. Does the same problem occur?",
+        "answer": "No. Their sum is +0.1. You need the timing and signs of samples to predict each combined peak."
+      }
+    },
+    {
+      "entries": [
+        "hko-stock-delay"
+      ],
+      "method": "calculate",
+      "task": "A lending library needs 80 more books. It receives 12 and retires 4 each week. How long will it take?",
+      "answer": "The net inflow is 8 books per week. At that rate the gap closes in 80 / 8 = 10 weeks.",
+      "transfer": {
+        "task": "After five weeks it receives only 9 each week and still retires 4. When does it reach the goal?",
+        "answer": "40 more are needed at 5 per week. That adds 8 weeks, for 13 weeks in total."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06379765-n"
+      ],
+      "method": "create",
+      "task": "Write a clue a reader can use before a detective explains a missing letter.",
+      "answer": "“The red wax seal lay whole on the desk. Everything else in the room had melted in the heat.” A reader can suspect the seal arrived later.",
+      "transfer": {
+        "task": "A draft reveals the only clue in the last speech. How could a revision let readers test the solution earlier?",
+        "answer": "Mention the clue during the first visit and give it a plausible everyday use. Let a later event change its significance."
+      }
+    },
+    {
+      "entries": [
+        "introduction-anthropology-m00076-a7dfca3ac043"
+      ],
+      "method": "evaluate",
+      "task": "A museum label names three figures in a festival scene. Does this alone show belief in several deities?",
+      "answer": "No. They could be people, different depictions of one deity or distinct deities. Look for how participants describe them.",
+      "transfer": {
+        "task": "An account explicitly recognizes several distinct deities but focuses on one festival. What can we infer?",
+        "answer": "It supports a polytheistic description for that account. A single event need not display every belief or represent all participants."
+      }
+    },
+    {
+      "entries": [
+        "introduction-political-science-m00067-c74c28207396"
+      ],
+      "method": "distinguish",
+      "task": "A newsroom receives forty local reports, chooses two, then describes a rent increase as a housing shortage. Identify selection and framing.",
+      "answer": "Choosing the two reports is gatekeeping. Presenting the increase through a shortage is a frame that gives the event context.",
+      "transfer": {
+        "task": "Two outlets cover exactly the same event with different headlines. Does that alone show different story selection?",
+        "answer": "No. It shows a possible framing difference. Compare the pool of available stories with what each outlet actually published."
+      }
+    },
+    {
+      "entries": [
+        "oewn-03005231-n"
+      ],
+      "method": "decide",
+      "task": "A reader wants a seat for one with back support. A stool, a long bench and a chair are available. Which fits the described requirements?",
+      "answer": "A chair in this sense provides one seat and a back. Verify the actual dimensions with the user.",
+      "transfer": {
+        "task": "The user must rotate between two desks without moving the base. Which extra property matters?",
+        "answer": "Look for a swivel seat. The ordinary chair description does not guarantee rotation."
+      }
+    },
+    {
+      "entries": [
+        "biology-2e-m66518-42dd086e7bb5"
+      ],
+      "method": "explain",
+      "task": "In a dry year, birds with deeper beaks raise more young. What further evidence would support evolution by natural selection?",
+      "answer": "Check that beak depth varies, that the difference is inherited and that reproductive differences predict a shift across generations. One season alone gives partial evidence.",
+      "transfer": {
+        "task": "Every bird develops stronger muscles from cracking seeds. Is that observation alone evidence of inherited change?",
+        "answer": "No. Individual change can reflect use. Look for heritable variation associated with differences in reproductive success."
+      }
+    },
+    {
+      "entries": [
+        "biology-2e-m66524-7ece86c13185"
+      ],
+      "method": "evaluate",
+      "task": "A storm randomly leaves five trees on an island. A formerly rare gene variant becomes common among the survivors. Is a growth advantage required?",
+      "answer": "No. A small chance sample can change variant frequencies by genetic drift. A growth advantage needs separate evidence.",
+      "transfer": {
+        "task": "The same variant repeatedly increases in many independent dry regions. What would help distinguish drift from selection?",
+        "answer": "Compare reproduction by variant in matched environments and ask how often random samples of these sizes would give such consistent changes."
+      }
+    },
+    {
+      "entries": [
+        "business-ethics-m66942-f11561ccae60"
+      ],
+      "method": "evaluate",
+      "task": "A factory reports a donation but omits the noise residents experience. Which stakeholder impact would you add to the review?",
+      "answer": "Include residents’ accounts and measurements of noise before and after the change. A donation alone cannot establish the effect of normal operations.",
+      "transfer": {
+        "task": "A new schedule reduces noise but moves late shifts to staff. What else should be examined?",
+        "answer": "Compare staff time, safety, compensation and preferences with the effect on residents. Document both benefits and costs."
+      }
+    },
+    {
+      "entries": [
+        "entrepreneurship-m71127-c2fca2aa3a97"
+      ],
+      "method": "distinguish",
+      "task": "A team has a new logo, an original manual and a machine design. Which most directly illustrates copyright in an authored text?",
+      "answer": "The manual’s original expression. The logo may also involve rights, and the machine’s function raises a different question.",
+      "transfer": {
+        "task": "A second manual describes the same public facts in original wording. Does sharing facts alone settle whether expression was copied?",
+        "answer": "No. Distinguish facts from expressive choices. The details and applicable law matter for any real dispute."
+      }
+    },
+    {
+      "entries": [
+        "introduction-anthropology-m00003-83c2323df4ba"
+      ],
+      "method": "evaluate",
+      "task": "An ethnography describes a market using interviews with stallholders in the morning. Who may be missing from its account?",
+      "answer": "Evening traders, buyers and workers without stalls may have different experiences. State the time and participant limits before generalizing.",
+      "transfer": {
+        "task": "A second account disagrees and covers festival days. Must one author be wrong?",
+        "answer": "No. Compare dates, roles, methods and local explanations. Different settings can produce genuinely different observations."
+      }
+    },
+    {
+      "entries": [
+        "lifespan-development-m00018-1519adc8ab6c"
+      ],
+      "method": "evaluate",
+      "task": "A class measures vocabulary only in September and June. Scores rise. Can the two observations show smooth development?",
+      "answer": "No. A gradual increase and one or more jumps can lead to the same endpoints. Seek repeated comparable observations.",
+      "transfer": {
+        "task": "Monthly class averages rise smoothly. Can every child be assumed to have followed the average?",
+        "answer": "No. Individual changes at different times can produce a smooth group average. Check individual trajectories with proper consent."
+      }
+    },
+    {
+      "entries": [
+        "psychology-2e-m82273-361f818f8a7d"
+      ],
+      "method": "diagnose",
+      "task": "A classmate arrives late. Someone calls them careless without knowing that the bus broke down. What part of the explanation is missing?",
+      "answer": "The situational constraint. The attribution emphasizes a personal trait before considering the transport failure.",
+      "transfer": {
+        "task": "Everyone on a delayed train misses the meeting. How would that change your assessment?",
+        "answer": "The shared circumstance offers a strong common explanation. One delay provides little evidence about an individual’s usual punctuality."
+      }
+    },
+    {
+      "entries": [
+        "psychology-2e-m82259-d79ec386fcb2"
+      ],
+      "method": "distinguish",
+      "task": "A student asks “How much does this deadline matter?” and “Can I ask for more time?” Which question examines coping options?",
+      "answer": "The second is a secondary appraisal of available action. The first examines what is at stake.",
+      "transfer": {
+        "task": "The deadline stays put, but a study group offers help. Which part of the appraisal might change?",
+        "answer": "Available resources have changed. The student might reassess their options even if the consequences of missing the deadline stay the same."
+      }
+    },
+    {
+      "entries": [
+        "introduction-philosophy-m00045-57838c2e431b"
+      ],
+      "method": "evaluate",
+      "task": "“Most residents drive, so the city ought to spend all its transport budget on roads.” What is missing?",
+      "answer": "A value premise connecting current use to the entire budget. The observation alone does not establish how to weigh need, access or alternatives.",
+      "transfer": {
+        "task": "Suppose everyone drives. Is the value premise still required?",
+        "answer": "Yes. The fact is stronger, but a rule is still needed to get from present behavior to what the city should do."
+      }
+    },
+    {
+      "entries": [
+        "us-history-m50036-058abf7c69bb"
+      ],
+      "method": "distinguish",
+      "task": "A 1788 pamphlet supports ratifying the US Constitution to strengthen the national government. Which position does that support?",
+      "answer": "It supports the Federalist position in the ratification debate. The date and proposal give the label its meaning.",
+      "transfer": {
+        "task": "A later speech favors a federal system in another country. Does that make the speaker a member of this US movement?",
+        "answer": "No. A general arrangement of government and membership in a historical movement are different claims."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-1-m00090-2b779e2b875b"
+      ],
+      "method": "evaluate",
+      "task": "A settlement contains grain stores, cultivated seed remains and wild animal bones. Does the evidence require an abrupt end to hunting?",
+      "answer": "No. Cultivation and hunting can coexist. Compare the proportions and dates of remains across layers to study changing dependence.",
+      "transfer": {
+        "task": "Another region adopts cultivation millennia later. Must both shifts share a single calendar date?",
+        "answer": "No. Compare local sequences and drivers. A shared analytical category need not mean simultaneous events."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00064-be6d1faf1a92"
+      ],
+      "method": "evaluate",
+      "task": "Two ports exchange goods. A third party claims this proves one controlled the other. Which evidence would test the claim?",
+      "answer": "Look for imposed officials, control of land or constrained political choices. Exchange alone does not demonstrate colonial rule.",
+      "transfer": {
+        "task": "A distant authority appoints governors and collects compulsory payments. Why is that stronger evidence?",
+        "answer": "It identifies mechanisms of control. Investigate how authority was exercised and contested using records from several perspectives."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00064-5d2edec8d646"
+      ],
+      "method": "evaluate",
+      "task": "A royal grant describes tribute due under an encomienda. Can it alone show what a community actually delivered?",
+      "answer": "It records a colonial claim. Compare it with local testimony, petitions and accounts of collection to examine what happened.",
+      "transfer": {
+        "task": "An account lists tribute received but omits conditions. Does that prove consent?",
+        "answer": "No. A record of transfer alone cannot establish consent. Look for evidence of coercion and community responses."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00025-0d67a0c57c2d"
+      ],
+      "method": "explain",
+      "task": "Why could making salt become a political statement in India in 1930?",
+      "answer": "British rules controlled who could make salt. Gandhi and fellow marchers publicly challenged that authority through a familiar necessity.",
+      "transfer": {
+        "task": "A photograph shows people collecting salt with no caption. What is needed before calling it part of the Salt March?",
+        "answer": "Check its date, place, provenance and contemporary accounts. The activity could also be ordinary work."
+      }
+    },
+    {
+      "entries": [
+        "oewn-07063554-n"
+      ],
+      "method": "distinguish",
+      "task": "In an opera, the full cast sings, one character performs an elaborate solo, then two characters sing together. Which passage best fits an aria?",
+      "answer": "The elaborate solo is the strongest candidate. A chorus and a duet have different distributions of voices.",
+      "transfer": {
+        "task": "A solo singer speaks three lines between musical numbers. Is one voice sufficient?",
+        "answer": "No. An aria is a musical number. Look for sustained solo singing and musical development."
+      }
+    },
+    {
+      "entries": [
+        "oewn-09290508-n"
+      ],
+      "method": "diagnose",
+      "task": "On a river map a branch splits away, carries water to the coast and never returns. Which feature establishes a distributary?",
+      "answer": "The direction of flow away from the main channel and the separate outlet support the identification.",
+      "transfer": {
+        "task": "The same shape appears on another map, but the arrows point toward the junction. What changes?",
+        "answer": "The smaller channel now joins the main stream as a tributary. Shape without direction was ambiguous."
+      }
+    },
+    {
+      "entries": [
+        "oewn-00923103-n"
+      ],
+      "method": "distinguish",
+      "task": "Two gardeners grow beans. One grows only for household use. The other plans harvests for weekly sales. Which is market gardening?",
+      "answer": "The second garden is organized to supply buyers. Crop type alone cannot distinguish the two.",
+      "transfer": {
+        "task": "A household sometimes sells unexpected surplus. What would you ask before classifying it?",
+        "answer": "Ask what guides planting, scale and harvest timing. A small incidental sale may not describe the main purpose."
+      }
+    },
+    {
+      "entries": [
+        "us-history-m49986-65b64348800d"
+      ],
+      "method": "evaluate",
+      "task": "A visitor describes Xochimilco’s chinampas as drifting barges. What would a cross-section need to show to test that claim?",
+      "answer": "Trace the raised beds of sediment and organic material between canals. Their built-up planting surface explains why the popular nickname can mislead.",
+      "transfer": {
+        "task": "A photograph shows people in boats beside crops. What can it establish on its own?",
+        "answer": "The photo supports water access. It cannot show whether the beds float or how their foundations were made."
+      }
+    },
+    {
+      "entries": [
+        "oewn-04127687-n"
+      ],
+      "method": "perform",
+      "task": "Using a pencil and a strip of paper, diagram a running stitch through six equally spaced holes numbered 1 to 6. Begin on the front at 1.",
+      "answer": "Draw solid lines for 1–2, 3–4 and 5–6. Show 2–3 and 4–5 as dashed lines behind the strip. Each passage alternates sides.",
+      "transfer": {
+        "task": "What changes if you begin on the back of the strip?",
+        "answer": "The solid and dashed segments exchange roles. Their spacing and the alternating path remain the same."
+      }
+    },
+    {
+      "entries": [
+        "eia-9aa907f01f1c"
+      ],
+      "method": "distinguish",
+      "task": "Two stations deliver electricity. One burns fossil gas and the other uses flowing water. Which counts as a fossil fuel plant?",
+      "answer": "The gas station uses a fossil input. The output alone cannot tell you the primary source.",
+      "transfer": {
+        "task": "A household buys electricity but has no fuel-mix information. Can its meter reading identify the share from coal?",
+        "answer": "No. A meter measures energy delivered. A generation mix for the relevant time and system is needed."
+      }
+    },
+    {
+      "entries": [
+        "eia-45bd778f76dd"
+      ],
+      "method": "calculate",
+      "task": "Use daily mean temperatures of 61°F, 70°F and 75°F with a 65°F base. Find cooling degree days.",
+      "answer": "Count 0, 5 and 10 degrees above the base. The total is 15°F-days. A cool day contributes zero.",
+      "transfer": {
+        "task": "Repeat with a 70°F base. Does the new value directly measure electricity use?",
+        "answer": "0 + 0 + 5 = 5°F-days. This index describes weather. Building design and equipment also affect use."
+      }
+    },
+    {
+      "entries": [
+        "oewn-03665135-n"
+      ],
+      "method": "calculate",
+      "task": "An ideal lever has a 60 cm effort arm and a 20 cm load arm. With perpendicular forces, what effort balances a 90 N load?",
+      "answer": "The force advantage is 60 / 20 = 3. Balancing the moments gives 90 / 3 = 30 N.",
+      "transfer": {
+        "task": "The effort arm is reduced to 30 cm. What changes?",
+        "answer": "The advantage becomes 1.5. The same load needs 60 N of effort under the same assumptions."
+      }
+    },
+    {
+      "entries": [
+        "oewn-00530261-n"
+      ],
+      "method": "distinguish",
+      "task": "A ballet program lists a solo entrance, an extended dance by two partners and an ensemble finale. Where is the pas de deux?",
+      "answer": "The partners’ dance is the duet. Identify the section by the roles of the two featured dancers.",
+      "transfer": {
+        "task": "One dancer pauses while the other turns. Does a single still image showing one person moving rule out a duet?",
+        "answer": "No. Look at the whole section and how the partners interact over time."
+      }
+    },
+    {
+      "entries": [
+        "oewn-00938921-n"
+      ],
+      "method": "evaluate",
+      "task": "A catalogue labels every wall painting a true fresco. What evidence should you request?",
+      "answer": "Ask whether pigment was applied to fresh, damp plaster. Location on a wall alone does not establish the technique.",
+      "transfer": {
+        "task": "A conservator identifies later details painted onto a dry layer. Must the original wet-plaster work be reclassified completely?",
+        "answer": "No. Distinguish the original layer from additions using a different technique."
+      }
+    },
+    {
+      "entries": [
+        "introduction-anthropology-m00068-29fe41168bb5"
+      ],
+      "method": "explain",
+      "task": "In a hypothetical matrilineal group, siblings N and M have the same mother. N is a father and M is a mother. Which sibling passes this group membership to their child under this rule?",
+      "answer": "M passes it through the maternal line. N belongs to the group too, but his child takes membership from that child’s mother.",
+      "transfer": {
+        "task": "Can you infer who controls political decisions from this descent rule?",
+        "answer": "No. Tracing membership through mothers says little by itself about authority or residence. Those require separate evidence."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06186038-n"
+      ],
+      "method": "distinguish",
+      "task": "“Dogs chase cats” becomes “Cats chase dogs.” What changed despite an unchanged vocabulary?",
+      "answer": "The subjects and objects exchanged positions. In these English clauses that changes who performs the action.",
+      "transfer": {
+        "task": "Can the first noun always identify the actor across languages?",
+        "answer": "No. Check the grammar of the variety, including case markers, voice and word order. The English example is insufficient."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06328855-n"
+      ],
+      "method": "distinguish",
+      "task": "In “They paint with paint”, which occurrence of paint names a material?",
+      "answer": "The second paint is a noun after with. The first paint functions as a verb.",
+      "transfer": {
+        "task": "In “A light glowed” and “a light suitcase”, which light functions as a noun?",
+        "answer": "The first heads the subject phrase. The second describes the suitcase. The shared spelling cannot identify its function alone."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06329506-n"
+      ],
+      "method": "distinguish",
+      "task": "In “They have eaten” and “They have lunch”, where is have an auxiliary?",
+      "answer": "It helps form the perfect with eaten in the first. In the second it is the main verb.",
+      "transfer": {
+        "task": "Compare “We are leaving” and “We are ready.” Which illustrates the progressive auxiliary?",
+        "answer": "The first uses are with leaving. In the second, are links the subject with the description ready."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06342147-n"
+      ],
+      "method": "create",
+      "task": "Use the past participle of write to complete “She has ___ a song.”",
+      "answer": "“She has written a song.” Wrote is the simple past form.",
+      "transfer": {
+        "task": "Complete “They have ___ the train” with take and give the simple past equivalent.",
+        "answer": "“They have taken the train.” The simple past form is “They took the train.” Context determines which time reference fits."
+      }
+    },
+    {
+      "entries": [
+        "oewn-92463236-n"
+      ],
+      "method": "distinguish",
+      "task": "A tool predicts tomorrow’s temperature in degrees. Another predicts whether it will freeze. Which directly returns a class?",
+      "answer": "The freeze or no-freeze decision is a class. A temperature is a numerical prediction.",
+      "transfer": {
+        "task": "A service converts its predicted temperature to a freeze warning below a threshold. Which step creates the class?",
+        "answer": "The threshold rule assigns a class to a number. The numerical prediction and the warning can be evaluated separately."
+      }
+    },
+    {
+      "entries": [
+        "us-history-m49986-387dc0e6e06e"
+      ],
+      "method": "evaluate",
+      "task": "A researcher photographs an Inka khipu and counts a group of knots. Which part can another observer check directly, the knot count or the goods it might refer to?",
+      "answer": "The observer can compare counts and positions if the cords are visible. Assigning a type of goods requires further interpretation and contextual evidence.",
+      "transfer": {
+        "task": "Two objects have the same number of knots in different positions. Is the information necessarily identical?",
+        "answer": "No. Position and cord group can matter. Document the structure before assigning numerical or other meanings."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00009-0eb0d631364c"
+      ],
+      "method": "evaluate",
+      "task": "A maritime code from Melaka states a rule about conduct aboard a ship. What is the simplest claim a historian can support from that passage?",
+      "answer": "The text sets out an expected practice. Establishing what happened aboard particular voyages needs other evidence, such as accounts of disputes.",
+      "transfer": {
+        "task": "Two copies from different periods disagree. What should the historian check before treating one as the original rule?",
+        "answer": "Compare dates, provenance and transmission of each text. A later copy can preserve an older reading, so age alone does not settle the question."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-1-m00127-67392da47878"
+      ],
+      "method": "distinguish",
+      "task": "One chronicle lists a new ruler’s accession. Another claims the previous dynasty lost Heaven’s favor. How do the accounts differ?",
+      "answer": "The first reports a change of ruler. The second offers a justification for that change through a claim about legitimacy.",
+      "transfer": {
+        "task": "A text written after the change says everyone supported the new ruler. Does invoking the mandate establish that?",
+        "answer": "No. Check the author’s position, audience and date, and seek accounts from people whose interests differed."
+      }
+    },
+    {
+      "entries": [
+        "introduction-anthropology-m00067-e7af6a948fee"
+      ],
+      "method": "explain",
+      "task": "In one community a child’s parents and godparents expect reciprocal obligations after a ceremony. How does compadrazgo help describe the relationship?",
+      "answer": "It draws attention to a socially recognized tie created by godparenthood, including between adults. The obligations must be established locally.",
+      "transfer": {
+        "task": "Can a researcher infer the same duties from the translated word godparent in another place?",
+        "answer": "No. Ask how participants describe the tie, its creation and their expectations. A shared translation may conceal local differences."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-1-m00095-304668f7a264"
+      ],
+      "method": "evaluate",
+      "task": "Several communities speak related Bantu languages. Can that observation alone date when their ancestors moved or specify a single migration route?",
+      "answer": "No. Linguistic relationships can support a history of dispersal. Timing and routes require additional evidence with appropriate dates and geographic context.",
+      "transfer": {
+        "task": "Two groups share a word for a traded good. Why is that weaker evidence of shared linguistic descent?",
+        "answer": "Words can travel through contact. Compare systematic correspondences across a wider vocabulary and check what is known of trade."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-1-m00115-53521efd17d5"
+      ],
+      "method": "evaluate",
+      "task": "Aerial images of the Nasca and Palpa landscape show lines that form a figure. What can the image establish without additional sources?",
+      "answer": "It can document the visible arrangement, scale if calibrated, and relation to nearby features. It cannot by itself identify a maker or purpose.",
+      "transfer": {
+        "task": "A later account proposes a ritual function. What would let you evaluate this interpretation?",
+        "answer": "Check the date, authorship and basis of the account. Compare it with archaeological context and other accounts that address the same features."
+      }
+    },
+    {
+      "entries": [
+        "hko-patan"
+      ],
+      "method": "distinguish",
+      "task": "At Rani-ki-Vav, a survey traces descending steps and an art catalogue records sculptures. Which addresses access to water more directly?",
+      "answer": "The survey records the route and changes in level. The catalogue addresses a different question about the imagery encountered on that route.",
+      "transfer": {
+        "task": "What would you need to connect a particular sculpture with how visitors experienced the descent?",
+        "answer": "Locate it on the route and compare its visibility from different levels. Separate physical visibility from claims about what visitors believed."
+      }
+    },
+    {
+      "entries": [
+        "hko-qanat"
+      ],
+      "method": "explain",
+      "task": "An underground water channel has shafts at intervals. How could you test whether the flow depends on gravity using a profile drawing?",
+      "answer": "Trace the elevations of the source and outlet and the slope of the channel. The shafts can provide access without providing the driving force.",
+      "transfer": {
+        "task": "A surface road rises over one part of the tunnel. Must the water flow uphill there?",
+        "answer": "No. The surface and the channel have different profiles. Compare the elevations along the water route itself."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00042-ef13b74e5743"
+      ],
+      "method": "evaluate",
+      "task": "A list of words in Kiswahili contains terms borrowed from Arabic. Does this alone determine the language’s family?",
+      "answer": "No. Contact can introduce words. Compare systematic correspondences and grammatical patterns. Kiswahili is a Bantu language with a long history of contact.",
+      "transfer": {
+        "task": "Can a shared language establish that two speakers come from the same region?",
+        "answer": "No. People may use a language across regions, learn it later in life or use several languages in different settings."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06374199-n"
+      ],
+      "method": "distinguish",
+      "task": "A label appears in ink and in raised Braille dots. Is the second necessarily a translation into another language?",
+      "answer": "No. The same language can be represented in a tactile writing system. Check the actual content before deciding whether a translation was made.",
+      "transfer": {
+        "task": "Two labels use six-dot cells. Must the signs follow the same conventions everywhere?",
+        "answer": "No. Braille codes can vary between languages and specialized uses. Compare the applicable code tables."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-1-m00128-423e11c89728"
+      ],
+      "method": "explain",
+      "task": "A piece of silk reaches a distant market through four exchanges. Why can it document a network without showing that one merchant traveled the entire distance?",
+      "answer": "Each transfer can move the material onward. Its origin and destination place bounds on the route of the goods, not on the travels of any one person.",
+      "transfer": {
+        "task": "Two markets have similar fabrics made of local materials. Does that prove direct contact?",
+        "answer": "No. Consider independent production or intermediate transmission of techniques. Look for dated evidence of exchange."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00025-c3c97c699f02"
+      ],
+      "method": "evaluate",
+      "task": "Two Pan-African organizers both argue for cooperation but propose different political institutions. Does agreement on the first point imply agreement on the second?",
+      "answer": "No. A shared aim can coexist with different priorities and proposals. Compare the speakers, contexts and intended audiences.",
+      "transfer": {
+        "task": "A newspaper quotes one organizer. Can it establish what all participants in different places wanted?",
+        "answer": "No. Compare statements from other organizations and regions, including diasporic communities, and identify whose accounts are absent."
+      }
+    },
+    {
+      "entries": [
+        "world-history-volume-2-m00036-bc6a445461fa"
+      ],
+      "method": "evaluate",
+      "task": "A state in the Non-Aligned Movement accepts a trade agreement with a major power. Does the agreement alone contradict a policy of non-alignment?",
+      "answer": "No. Economic cooperation alone does not establish subordination to a bloc. Examine obligations, dates and the state’s own account of its policy.",
+      "transfer": {
+        "task": "Two members vote differently on one resolution. Does that establish that one has left the movement?",
+        "answer": "No. A movement can include different positions. Check membership records and stated policies before drawing a conclusion."
+      }
     }
   ],
   "legacyApplications": {

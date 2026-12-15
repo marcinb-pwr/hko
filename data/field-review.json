@@ -1,0 +1,481 @@
+{
+  "source": "Eurostat · ISCED-F 2013 (ISCEDF13), English labels",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/ISCEDF13?format=TSV&lang=en",
+  "sha256": "90e20596221666ec16d76e3f34716dacb31fca5386ebc5b686fd42e17811fd4e",
+  "broad": {
+    "00": "Generic programmes and qualifications",
+    "01": "Education",
+    "02": "Arts and humanities",
+    "03": "Social sciences, journalism and information",
+    "04": "Business, administration and law",
+    "05": "Natural sciences, mathematics and statistics",
+    "06": "Information and communication technologies",
+    "07": "Engineering, manufacturing and construction",
+    "08": "Agriculture, forestry, fisheries and veterinary",
+    "09": "Health and welfare",
+    "10": "Services"
+  },
+  "fields": {
+    "0011": {
+      "name": "Basic programmes and qualifications",
+      "example": "oewn-00886144-n",
+      "status": "example",
+      "next": "Plan a sequence that integrates reading, mathematics and civic reasoning."
+    },
+    "0021": {
+      "name": "Literacy and numeracy",
+      "example": "oewn-00889962-n",
+      "status": "example",
+      "next": "Compare strategies for understanding a short notice and its numerical quantities."
+    },
+    "0031": {
+      "name": "Personal skills and development",
+      "example": "introduction-business-m67683-423614833cbd",
+      "status": "example",
+      "next": "Apply a planning cycle to personal goals and revise it after feedback."
+    },
+    "0111": {
+      "name": "Education science",
+      "example": "oewn-00888759-n",
+      "status": "example",
+      "next": "Compare two accounts of how feedback improves learning."
+    },
+    "0112": {
+      "name": "Training for pre-school teachers",
+      "example": "hko-kohanga",
+      "status": "example",
+      "next": "Design a language-rich preschool activity with input from families."
+    },
+    "0113": {
+      "name": "Teacher training without subject specialisation",
+      "example": "oewn-00891150-n",
+      "status": "example",
+      "next": "Adapt a lesson for mixed prior knowledge and evaluate its outcome."
+    },
+    "0114": {
+      "name": "Teacher training with subject specialisation",
+      "example": "oewn-00891438-n",
+      "status": "example",
+      "next": "Diagnose a learner’s misconception in a subject lesson."
+    },
+    "0211": {
+      "name": "Audio-visual techniques and media production",
+      "example": "hko-mix",
+      "status": "example",
+      "next": "Balance dialogue and background sound in an audiovisual scene."
+    },
+    "0212": {
+      "name": "Fashion, interior and industrial design",
+      "example": "oewn-00609469-n",
+      "status": "example",
+      "next": "Evaluate a layout for accessibility and everyday use."
+    },
+    "0213": {
+      "name": "Fine arts",
+      "example": "oewn-00938921-n",
+      "status": "example",
+      "next": "Compare pigments and surfaces using a documented catalogue entry."
+    },
+    "0214": {
+      "name": "Handicrafts",
+      "example": "oewn-00608890-n",
+      "status": "example",
+      "next": "Interpret a traditional joint in a documented craft object."
+    },
+    "0215": {
+      "name": "Music and performing arts",
+      "example": "oewn-00530261-n",
+      "status": "example",
+      "next": "Compare staging and movement across two performance traditions."
+    },
+    "0221": {
+      "name": "Religion and theology",
+      "example": "introduction-anthropology-m00076-a7dfca3ac043",
+      "status": "example",
+      "next": "Compare community accounts of a practice in their own terms."
+    },
+    "0222": {
+      "name": "History and archaeology",
+      "example": "hko-roi-mata",
+      "status": "example",
+      "next": "Compare oral, archaeological and documentary evidence in another period."
+    },
+    "0223": {
+      "name": "Philosophy and ethics",
+      "example": "introduction-philosophy-m00045-57838c2e431b",
+      "status": "example",
+      "next": "Test a moral argument against a competing value premise."
+    },
+    "0231": {
+      "name": "Language acquisition",
+      "example": "introduction-anthropology-m00039-7fe422b22101",
+      "status": "example",
+      "next": "Use comprehensible input to develop and assess a new language skill."
+    },
+    "0232": {
+      "name": "Literature and linguistics",
+      "example": "hko-clause-order",
+      "status": "example",
+      "next": "Compare the grammatical choices of two translations of a poem."
+    },
+    "0311": {
+      "name": "Economics",
+      "example": "principles-economics-3e-m63601-43136a6b3dca",
+      "status": "example",
+      "next": "Model a change in supply and test its assumptions."
+    },
+    "0312": {
+      "name": "Political sciences and civics",
+      "example": "introduction-political-science-m00002-eb9a7650cd53",
+      "status": "example",
+      "next": "Compare two constitutional arrangements outside the US."
+    },
+    "0313": {
+      "name": "Psychology",
+      "example": "psychology-2e-m82273-361f818f8a7d",
+      "status": "example",
+      "next": "Distinguish competing explanations in a replicated psychology study."
+    },
+    "0314": {
+      "name": "Sociology and cultural studies",
+      "example": "introduction-anthropology-m00003-83c2323df4ba",
+      "status": "example",
+      "next": "Compare ethnographies using a second account from the community."
+    },
+    "0321": {
+      "name": "Journalism and reporting",
+      "example": "introduction-political-science-m00067-c74c28207396",
+      "status": "example",
+      "next": "Verify a claim through independent reporting and source tracing."
+    },
+    "0322": {
+      "name": "Library, information and archival studies",
+      "example": "hko-timbuktu",
+      "status": "example",
+      "next": "Describe provenance and create a finding aid for a small collection."
+    },
+    "0411": {
+      "name": "Accounting and taxation",
+      "example": "introduction-business-m67762-a75e42db7584",
+      "status": "example",
+      "next": "Reconcile a transaction with the relevant local tax categories."
+    },
+    "0412": {
+      "name": "Finance, banking and insurance",
+      "example": "principles-finance-m00094-8c4b981006ce",
+      "status": "example",
+      "next": "Explain diversification under different household constraints."
+    },
+    "0413": {
+      "name": "Management and administration",
+      "example": "introduction-business-m67691-50b1aabf15c9",
+      "status": "example",
+      "next": "Analyze decision rights in a cooperative and a public agency."
+    },
+    "0414": {
+      "name": "Marketing and advertising",
+      "example": "introduction-business-m67733-c0df69214f90",
+      "status": "example",
+      "next": "Evaluate whether a segment is supported by actual research."
+    },
+    "0415": {
+      "name": "Secretarial and office work",
+      "example": "oewn-06592128-n",
+      "status": "example",
+      "next": "Prepare an accessible spreadsheet and verify a change of records."
+    },
+    "0416": {
+      "name": "Wholesale and retail sales",
+      "example": "introduction-business-m67740-7c858628b30f",
+      "status": "example",
+      "next": "Compare retail inventory decisions under seasonal demand."
+    },
+    "0417": {
+      "name": "Work skills",
+      "example": "introduction-business-m67703-4395694eebe2",
+      "status": "example",
+      "next": "Practice a workplace handover and check that responsibilities are clear."
+    },
+    "0421": {
+      "name": "Law",
+      "example": "entrepreneurship-m71127-c2fca2aa3a97",
+      "status": "example",
+      "next": "Compare the legal treatment of original expression in two jurisdictions."
+    },
+    "0511": {
+      "name": "Biology",
+      "example": "biology-2e-m66518-42dd086e7bb5",
+      "status": "example",
+      "next": "Explain inheritance and selection with a second ecological example."
+    },
+    "0512": {
+      "name": "Biochemistry",
+      "example": "hko-respiration",
+      "status": "example",
+      "next": "Relate electron transfer to energy accounting in cells."
+    },
+    "0521": {
+      "name": "Environmental sciences",
+      "example": "biology-2e-m66419-2c4e580c1d49",
+      "status": "example",
+      "next": "Interpret uncertainty in a regional climate projection."
+    },
+    "0522": {
+      "name": "Natural environments and wildlife",
+      "example": "biology-2e-m66701-570dd38dc5ba",
+      "status": "example",
+      "next": "Compare two habitat surveys without conflating area and biodiversity."
+    },
+    "0531": {
+      "name": "Chemistry",
+      "example": "chemistry-2e-m68782-5594db8f8222",
+      "status": "example",
+      "next": "Explain how the amount dissolved changes with conditions."
+    },
+    "0532": {
+      "name": "Earth sciences",
+      "example": "astronomy-2e-m59826-7325dbb748f4",
+      "status": "example",
+      "next": "Read a geological sequence from field observations."
+    },
+    "0533": {
+      "name": "Physics",
+      "example": "physics-m54274-bc5ee618ced3",
+      "status": "example",
+      "next": "Explain the trade-off between force and displacement."
+    },
+    "0541": {
+      "name": "Mathematics",
+      "example": "hko-derivative",
+      "status": "example",
+      "next": "Relate local rates to accumulation."
+    },
+    "0542": {
+      "name": "Statistics",
+      "example": "introductory-statistics-2e-m47077-e27dee9357a5",
+      "status": "example",
+      "next": "Interpret a contingency table under alternative sampling designs."
+    },
+    "0611": {
+      "name": "Computer use",
+      "example": "oewn-06580310-n",
+      "status": "example",
+      "next": "Compare file management on two platforms."
+    },
+    "0612": {
+      "name": "Database and network design and administration",
+      "example": "oewn-06601066-n",
+      "status": "example",
+      "next": "Design a small relational schema and explain its constraints."
+    },
+    "0613": {
+      "name": "Software and applications development and analysis",
+      "example": "oewn-06585776-n",
+      "status": "example",
+      "next": "Trace a simple program from source to output."
+    },
+    "0711": {
+      "name": "Chemical engineering and processes",
+      "example": "chemistry-2e-m68797-43136a6b3dca",
+      "status": "example",
+      "next": "Relate a process flow diagram to a material balance."
+    },
+    "0712": {
+      "name": "Environmental protection technology",
+      "example": "eia-d94b415519da",
+      "status": "example",
+      "next": "Compare treatment options using a public environmental report."
+    },
+    "0713": {
+      "name": "Electricity and energy",
+      "example": "eia-abbd64e0f7c2",
+      "status": "example",
+      "next": "Reconcile power, time and an energy bill."
+    },
+    "0714": {
+      "name": "Electronics and automation",
+      "example": "oewn-02958683-n",
+      "status": "example",
+      "next": "Interpret a block diagram of a feedback controller."
+    },
+    "0715": {
+      "name": "Mechanics and metal trades",
+      "example": "oewn-03665135-n",
+      "status": "example",
+      "next": "Compare manufacturing tolerances on two drawings."
+    },
+    "0716": {
+      "name": "Motor vehicles, ships and aircraft",
+      "status": "unmatched",
+      "next": "Explain transport design choices for different accessibility needs."
+    },
+    "0721": {
+      "name": "Food processing",
+      "example": "oewn-00247208-n",
+      "status": "example",
+      "next": "Compare how ingredients affect the structure of a loaf."
+    },
+    "0722": {
+      "name": "Materials (glass, paper, plastic and wood)",
+      "example": "oewn-15122728-n",
+      "status": "example",
+      "next": "Compare paper, wood and glass by lifecycle and repairability."
+    },
+    "0723": {
+      "name": "Textiles (clothes, footwear and leather)",
+      "example": "oewn-04127687-n",
+      "status": "example",
+      "next": "Compare two textiles by fiber, construction and use."
+    },
+    "0724": {
+      "name": "Mining and extraction",
+      "example": "eia-c6fb9e76feb9",
+      "status": "example",
+      "next": "Interpret a public mine closure and restoration report."
+    },
+    "0731": {
+      "name": "Architecture and town planning",
+      "example": "hko-great-zimbabwe",
+      "status": "example",
+      "next": "Read a city plan across successive periods."
+    },
+    "0732": {
+      "name": "Building and civil engineering",
+      "example": "oewn-00610164-n",
+      "status": "example",
+      "next": "Distinguish the roles of structural and decorative elements."
+    },
+    "0811": {
+      "name": "Crop and livestock production",
+      "example": "us-history-m49986-65b64348800d",
+      "status": "example",
+      "next": "Compare water constraints on two documented cropping systems."
+    },
+    "0812": {
+      "name": "Horticulture",
+      "example": "oewn-00923103-n",
+      "status": "example",
+      "next": "Explain plant selection in a community garden."
+    },
+    "0821": {
+      "name": "Forestry",
+      "example": "oewn-08455525-n",
+      "status": "example",
+      "next": "Interpret an inventory of forest age classes."
+    },
+    "0831": {
+      "name": "Fisheries",
+      "status": "unmatched",
+      "next": "Interpret species and season in a sustainable fisheries survey."
+    },
+    "0841": {
+      "name": "Veterinary",
+      "status": "unmatched",
+      "next": "Distinguish animal welfare indicators in published observations."
+    },
+    "0911": {
+      "name": "Dental studies",
+      "status": "unmatched",
+      "next": "Explain how tooth structure relates to function."
+    },
+    "0912": {
+      "name": "Medicine",
+      "example": "hko-plain-health",
+      "status": "example",
+      "next": "Distinguish population evidence from clinical decisions."
+    },
+    "0913": {
+      "name": "Nursing and midwifery",
+      "status": "unmatched",
+      "next": "Explain the roles in a consent-based care handover."
+    },
+    "0914": {
+      "name": "Medical diagnostic and treatment technology",
+      "status": "unmatched",
+      "next": "Explain false positives in a nonclinical screening example."
+    },
+    "0915": {
+      "name": "Therapy and rehabilitation",
+      "status": "unmatched",
+      "next": "Explain how accessible design supports participation in daily life."
+    },
+    "0916": {
+      "name": "Pharmacy",
+      "status": "unmatched",
+      "next": "Read public medicine information and identify its limits."
+    },
+    "0917": {
+      "name": "Traditional and complementary medicine and therapy",
+      "status": "unmatched",
+      "next": "Distinguish accounts of a tradition from evidence for health outcomes."
+    },
+    "0921": {
+      "name": "Care of the elderly and of disabled adults",
+      "status": "unmatched",
+      "next": "Compare ways to preserve autonomy and access when planning support."
+    },
+    "0922": {
+      "name": "Child care and youth services",
+      "status": "unmatched",
+      "next": "Compare youth programme designs with feedback from young people."
+    },
+    "0923": {
+      "name": "Social work and counselling",
+      "status": "unmatched",
+      "next": "Explain the purpose and boundaries of a social-service referral."
+    },
+    "1011": {
+      "name": "Domestic services",
+      "status": "unmatched",
+      "next": "Compare approaches to managing a shared household schedule."
+    },
+    "1012": {
+      "name": "Hair and beauty services",
+      "status": "unmatched",
+      "next": "Explain accessibility and consent in a personal care consultation."
+    },
+    "1013": {
+      "name": "Hotel, restaurants and catering",
+      "example": "oewn-00244785-n",
+      "status": "example",
+      "next": "Compare menu and service planning under dietary constraints."
+    },
+    "1014": {
+      "name": "Sports",
+      "example": "oewn-00446336-n",
+      "status": "example",
+      "next": "Compare two rowing techniques and their effects on timing."
+    },
+    "1015": {
+      "name": "Travel, tourism and leisure",
+      "status": "unmatched",
+      "next": "Develop an accessible itinerary with attention to local communities."
+    },
+    "1021": {
+      "name": "Community sanitation",
+      "example": "eia-2eb7ab5b56c3",
+      "status": "example",
+      "next": "Interpret a municipal collection and recycling report."
+    },
+    "1022": {
+      "name": "Occupational health and safety",
+      "status": "unmatched",
+      "next": "Interpret an anonymized report about workplace ergonomics."
+    },
+    "1031": {
+      "name": "Military and defence",
+      "status": "outside",
+      "scope": "Outside this educational collection’s scope."
+    },
+    "1032": {
+      "name": "Protection of persons and property",
+      "status": "unmatched",
+      "next": "Compare nonviolent community support and safeguarding roles."
+    },
+    "1041": {
+      "name": "Transport services",
+      "status": "unmatched",
+      "next": "Interpret a transit timetable and compare service reliability."
+    }
+  }
+}

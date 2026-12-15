@@ -473,6 +473,51 @@
       "id": "athletics",
       "label": "Sports and exercise",
       "parent": "sport"
+    },
+    {
+      "id": "calculus",
+      "label": "Calculus",
+      "parent": "math"
+    },
+    {
+      "id": "machine-learning",
+      "label": "AI and machine learning",
+      "parent": "computing"
+    },
+    {
+      "id": "typology",
+      "label": "Language typology",
+      "parent": "linguistics"
+    },
+    {
+      "id": "language-community",
+      "label": "Language and community",
+      "parent": "language"
+    },
+    {
+      "id": "script-design",
+      "label": "Scripts and sound systems",
+      "parent": "writing"
+    },
+    {
+      "id": "oral-history",
+      "label": "Oral traditions and historical evidence",
+      "parent": "history"
+    },
+    {
+      "id": "exchange",
+      "label": "Migration and exchange",
+      "parent": "history"
+    },
+    {
+      "id": "kinship",
+      "label": "Kinship and social organization",
+      "parent": "community"
+    },
+    {
+      "id": "landscapes",
+      "label": "Cultural landscapes",
+      "parent": "humanities"
     }
   ],
   "sources": [],

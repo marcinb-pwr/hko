@@ -75,7 +75,9 @@ The [correction records](../data/errata.json) follow a [schema](../schema/errata
 | forward bias configuration | [University Physics Volume 3](https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml) | The voltage polarity identifies the bias even at low current. | [Read](https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L34) |
 | junction transistor | [University Physics Volume 3](https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml) | The glossary gives one arrangement. The chapter describes the other. | [Read](https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L85) |
 | reverse bias configuration | [University Physics Volume 3](https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml) | Current can rise sharply in reverse breakdown. The polarity still identifies the bias. | [Read](https://github.com/openstax/osbooks-university-physics-bundle/blob/9364cbc32511afea3d4695e70a88687ffc1a3696/modules/m58601/index.cnxml#L34-L41) |
+| chinampas | [U.S. History](https://github.com/openstax/osbooks-us-history/blob/60bc23d9e2ee7cff48135c3b71c106643fb1ffb7/modules/m49986/index.cnxml) | The expression “floating gardens” can be misleading. The planted beds are built up in shallow water and stay in place. | [Read](https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampas-agricultural-system/en) |
 | Global warming | [Energy Glossary](https://www.eia.gov/tools/glossary/index.php?id=G#global_warm) | The historical glossary describes a prediction. IPCC AR6 Synthesis Report, Summary for Policymakers A.1, reports observed warming and its causes. | [Read](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/) |
+| Devanagari | [Open English Wordnet 2026](https://en-word.net/id/06364189-n) | Calling Devanagari a syllabary obscures how consonant letters combine with vowel signs. | [Read](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/) |
 
 ## Reproduce the selection
 
@@ -114,3 +116,83 @@ diff -qr data/references regenerated.local.references
 npm run refresh
 node --test
 ```
+
+## Field notes
+
+The 44 [original HKO explanations](../data/field-notes.json) form one editorial collection. Their links point to background reading. The examples, prerequisites and exercises are HKO judgments. A linked reading does not imply review, endorsement or independent confirmation. The licenses on imported extracts do not extend to these notes.
+
+- [Matthew S. Dryer · WALS 81A, Order of Subject, Object and Verb](https://wals.info/chapter/81)
+- [Matthew S. Dryer · WALS 87A, Order of Adjective and Noun](https://wals.info/chapter/87)
+- [Matthew S. Dryer · WALS 89A, Order of Numeral and Noun](https://wals.info/chapter/89)
+- [Matthew S. Dryer · WALS 85A, Order of Adposition and Noun Phrase](https://wals.info/chapter/85)
+- [Matthew S. Dryer · WALS 33A, Coding of Nominal Plurality](https://wals.info/chapter/33)
+- [Matthew S. Dryer · WALS 116A, Polar Questions](https://wals.info/chapter/116)
+- [Ian Maddieson · WALS 13A, Tone](https://wals.info/chapter/13)
+- [Cecil H. Brown · WALS 129A, Hand and Arm](https://wals.info/chapter/129)
+- [Bernard Comrie · WALS 131A, Numeral Bases](https://wals.info/chapter/131)
+- [Ulrike Zeshan · WALS 139A, Irregular Negatives in Sign Languages](https://wals.info/chapter/139)
+- [Unicode 16 · East Asia, Han](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/)
+- [Unicode 16 · Hangul](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/)
+- [Unicode 16 · South and Central Asia I](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/)
+- [Unicode 16 · Middle East I](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/)
+- [Unicode 16 · Africa](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/)
+- [British Council · Present perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect)
+- [Purdue OWL · On Paragraphs](https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html)
+- [Te Ara · Kōhanga reo](https://teara.govt.nz/en/maori-education-matauranga/page-5)
+- [AIATSIS · Map of Indigenous Australia](https://aiatsis.gov.au/explore/map-indigenous-australia)
+- [UNESCO · Chief Roi Mata’s Domain](https://whc.unesco.org/en/list/1280/)
+- [Library of Congress · Ancient Manuscripts from the Desert Libraries of Timbuktu](https://www.loc.gov/exhibits/mali/)
+- [UNESCO · Stone Town of Zanzibar](https://whc.unesco.org/en/list/173/)
+- [UNESCO · Qhapaq Ñan, Andean Road System](https://whc.unesco.org/en/list/1459/)
+- [UNESCO · Cultural Landscape of Bali Province](https://whc.unesco.org/en/list/1194/)
+- [UNESCO · Cultural Landscape of Honghe Hani Rice Terraces](https://whc.unesco.org/en/list/1111/)
+- [UNESCO · Great Zimbabwe National Monument](https://whc.unesco.org/en/list/364/)
+- [UNESCO · The Persian Qanat](https://whc.unesco.org/en/list/1506/)
+- [UNESCO · Rani-ki-Vav, the Queen’s Stepwell](https://whc.unesco.org/en/list/922/)
+- [UNESCO · Historic Centre of Warsaw](https://whc.unesco.org/en/list/30/)
+- [Wolfram MathWorld · Congruence](https://mathworld.wolfram.com/Congruence.html)
+- [MIT · Elliptic Curves, 18.783](https://math.mit.edu/classes/18.783/2025/lectures.html)
+- [OpenStax · Calculus Volume 1, Defining the Derivative](https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative)
+- [Google · Machine Learning Crash Course, Accuracy, precision, and recall](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)
+- [World Cube Association · Article 12, Notation](https://www.worldcubeassociation.org/regulations/#article-12-notation)
+- [CDC · What Is Health Literacy?](https://www.cdc.gov/health-literacy/php/about/index.html)
+- [Aronson and Angelakis · Step-by-step stocks and flows](https://thesystemsthinker.com/step-by-step-stocks-and-flows-converting-from-causal-loop-diagrams/)
+- [ITER · What will ITER do?](https://www.iter.org/fusion-energy/what-will-iter-do)
+- [OpenStax · Biology 2e, Oxidative phosphorylation](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation)
+- [IBM Quantum Learning · Single systems, quantum information](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information)
+- [Bennett and Brassard · Quantum cryptography](https://arxiv.org/abs/2003.06557)
+- [Open Music Theory · Verse-Chorus Form](https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/)
+- [Audacity · Digital audio](https://manual.audacityteam.org/man/digital_audio.html)
+- [Audacity · Mixing](https://manual.audacityteam.org/man/mixing.html)
+
+## Language comparisons
+
+Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. [The World Atlas of Language Structures Online](https://wals.info/). Leipzig, Max Planck Institute for Evolutionary Anthropology. [CLDF release v2020.6](https://doi.org/10.5281/zenodo.23010827) · [Pinned source](https://github.com/cldf-datasets/wals/tree/81298aa26d01fdc11b769bcc7fa87ad9e43d7ccd) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The [comparison data](../data/languages.json) select ten features and keep the WALS variety names and macroareas as published. An entry can be a particular variety. Names reflect the source edition, including historical terms. Geographical labels are broad groupings for this dataset. They are unsuitable for assigning identities to people.
+
+Each feature links to a teaching concept, chapter author and code key. Each variety retains its WALS ID, label, area, Glottocode where supplied and recorded values. Each value array contains the code, the original bibliographic keys if supplied, and an optional comment. The WALS value link joins the feature ID and variety ID with a hyphen. The [source bibliography](https://github.com/cldf-datasets/wals/blob/81298aa26d01fdc11b769bcc7fa87ad9e43d7ccd/cldf/sources.bib) resolves the keys. The underlying data may use working categories or omit references for some entries.
+
+A missing value may reflect scope, applicability or missing evidence. Read each chapter’s sampling and coding rules. The signed-language feature uses its own sample. Counts of observations are separate from dictionary definitions and do not estimate numbers of speakers.
+
+- Matthew S. Dryer · [81A Order of Subject, Object and Verb](https://wals.info/chapter/81)
+- Matthew S. Dryer · [87A Order of Adjective and Noun](https://wals.info/chapter/87)
+- Matthew S. Dryer · [89A Order of Numeral and Noun](https://wals.info/chapter/89)
+- Matthew S. Dryer · [85A Order of Adposition and Noun Phrase](https://wals.info/chapter/85)
+- Matthew S. Dryer · [33A Coding of Nominal Plurality](https://wals.info/chapter/33)
+- Matthew S. Dryer · [116A Polar Questions](https://wals.info/chapter/116)
+- Ian Maddieson · [13A Tone](https://wals.info/chapter/13)
+- Cecil H. Brown · [129A Hand and Arm](https://wals.info/chapter/129)
+- Bernard Comrie · [131A Numeral Bases](https://wals.info/chapter/131)
+- Ulrike Zeshan · [139A Irregular Negatives in Sign Languages](https://wals.info/chapter/139)
+
+To reproduce from the pinned checkout, use the exact CSV bytes including line endings. The importer verifies each SHA-256 digest and needs only the Python standard library.
+
+```sh
+python3 -B scripts/import_languages.py PATH_TO_WALS > languages.local.json
+diff -u data/languages.json languages.local.json
+```
+
+## Education categories
+
+Source of the [field names and codes](../data/field-review.json) is [Eurostat, ISCED-F 2013](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/ISCEDF13?format=TSV&lang=en). The [selection and interpretation](BREADTH.md#external-review) are HKO’s own. See [Eurostat copyright and reuse](https://ec.europa.eu/eurostat/about-us/policies/copyright).

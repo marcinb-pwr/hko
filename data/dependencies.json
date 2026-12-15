@@ -32271,5 +32271,995 @@
       "physics-m54287-5a2a0ed9aa3a"
     ],
     "why": "Trace sunlight absorbed by a collector and identify how energy passes to cooler water. Explain what changes when the collector and water reach the same temperature."
+  },
+  "oewn-06023090-n": {
+    "requires": [
+      "oewn-13806028-n"
+    ],
+    "why": "Use the input and output of a function to describe local change and accumulation."
+  },
+  "oewn-06142654-n": {
+    "requires": [
+      "oewn-06138021-n"
+    ],
+    "why": "Identify which parts of an apparently intelligent task can be represented as computations."
+  },
+  "oewn-92463238-n": {
+    "requires": [
+      "introductory-statistics-2e-m46909-cec3a9b89b2e",
+      "oewn-05855965-n"
+    ],
+    "why": "Separate the learning algorithm from the observations that change its predictions."
+  },
+  "prealgebra-2e-m81328-4f3c4172a4fe": {
+    "requires": [
+      "oewn-13901273-n"
+    ],
+    "why": "Check the shape of each face and compare its sides with the adjacent faces."
+  },
+  "lifespan-development-m00075-3f2b01597ce0": {
+    "requires": [
+      "oewn-11458582-n"
+    ],
+    "why": "Track chemical energy when food molecules are transformed in this introductory energy example."
+  },
+  "oewn-07059411-n": {
+    "requires": [
+      "oewn-07034009-n"
+    ],
+    "why": "Identify a bounded passage within the sound of a musical work."
+  },
+  "oewn-07059695-n": {
+    "requires": [
+      "oewn-07059411-n"
+    ],
+    "why": "Locate the end of one phrase before deciding whether the next passage repeats it."
+  },
+  "oewn-07062058-n": {
+    "requires": [
+      "oewn-07034009-n"
+    ],
+    "why": "Listen for the relationship between the words and the musical setting."
+  },
+  "oewn-07063554-n": {
+    "requires": [
+      "oewn-07062058-n"
+    ],
+    "why": "Identify the vocal number before asking who sings the elaborate solo line."
+  },
+  "oewn-06379765-n": {
+    "requires": [
+      "oewn-06379324-n"
+    ],
+    "why": "Identify the fictional narrative before considering the puzzle offered to its reader."
+  },
+  "introduction-anthropology-m00076-139d14b61cae": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Recognize shared practices and meanings in a community before examining a system of belief."
+  },
+  "introduction-anthropology-m00076-be15cffe7328": {
+    "requires": [],
+    "scope": "Identify a being described by participants in a particular story as divine."
+  },
+  "introduction-anthropology-m00076-5872bd7751a1": {
+    "requires": [
+      "introduction-anthropology-m00076-139d14b61cae",
+      "introduction-anthropology-m00076-be15cffe7328"
+    ],
+    "why": "Use a tradition’s own account of divinity to identify a belief in one deity."
+  },
+  "introduction-anthropology-m00076-a7dfca3ac043": {
+    "requires": [
+      "introduction-anthropology-m00076-139d14b61cae",
+      "introduction-anthropology-m00076-be15cffe7328"
+    ],
+    "why": "Look for several distinct deities in the community’s description of its beliefs."
+  },
+  "introduction-anthropology-m00003-79e8e50045a0": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify cultural practices and shared meanings as objects of study."
+  },
+  "introduction-anthropology-m00003-0efca4bd1b21": {
+    "requires": [
+      "introduction-anthropology-m00003-79e8e50045a0"
+    ],
+    "why": "Situate observation and participation within a study of how people live."
+  },
+  "introduction-anthropology-m00003-83c2323df4ba": {
+    "requires": [
+      "introduction-anthropology-m00003-79e8e50045a0"
+    ],
+    "why": "Recognize an account of social life as a situated description of a culture."
+  },
+  "introduction-anthropology-m00066-517d44570506": {
+    "requires": [
+      "introduction-sociology-3e-m90165-ad936fcbed63"
+    ],
+    "why": "Identify a social group, then ask which ties count as being related there."
+  },
+  "introduction-anthropology-m00067-bec4ffaa14c6": {
+    "requires": [
+      "introduction-anthropology-m00066-517d44570506"
+    ],
+    "why": "Follow socially recognized kin ties across generations."
+  },
+  "introduction-anthropology-m00068-31722ee5f32d": {
+    "requires": [
+      "introduction-anthropology-m00067-bec4ffaa14c6"
+    ],
+    "why": "Trace descent first, then restrict the line through which membership is reckoned."
+  },
+  "introduction-anthropology-m00068-29fe41168bb5": {
+    "requires": [
+      "introduction-anthropology-m00068-31722ee5f32d"
+    ],
+    "why": "In this descent rule the one line used to trace membership runs through mothers."
+  },
+  "introduction-anthropology-m00068-70e8cac59102": {
+    "requires": [
+      "introduction-anthropology-m00068-31722ee5f32d"
+    ],
+    "why": "Here the one line used to trace membership runs through fathers."
+  },
+  "introduction-anthropology-m00068-3eff750276c4": {
+    "requires": [
+      "introduction-anthropology-m00067-bec4ffaa14c6"
+    ],
+    "why": "Trace connections on both parental sides in the same kindred."
+  },
+  "introduction-anthropology-m00067-e7af6a948fee": {
+    "requires": [
+      "introduction-anthropology-m00066-517d44570506"
+    ],
+    "why": "Distinguish a socially created kin relationship from a genealogical tie."
+  },
+  "introduction-anthropology-m00112-635eeddd6ba1": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb",
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Identify the cultural knowledge and how people transmit it by telling or performing it."
+  },
+  "introduction-anthropology-m00112-ddf9e47df0de": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Listen for a spoken account of events that someone remembers or recounts."
+  },
+  "world-history-volume-1-m00055-4c3f03bb6251": {
+    "requires": [],
+    "scope": "Put the creation date and creator of a source alongside the event being studied."
+  },
+  "world-history-volume-1-m00055-130ab3f910de": {
+    "requires": [
+      "world-history-volume-1-m00055-4c3f03bb6251"
+    ],
+    "why": "Identify the evidence a later analysis interprets and distinguish it from that analysis."
+  },
+  "world-history-volume-1-m00088-faf07e66794b": {
+    "requires": [
+      "oewn-00918295-n"
+    ],
+    "why": "Contrast obtaining wild foods with cultivation and herding to compare ways of subsisting."
+  },
+  "world-history-volume-1-m00090-2b779e2b875b": {
+    "requires": [
+      "world-history-volume-1-m00088-faf07e66794b"
+    ],
+    "why": "Compare the importance of hunting and gathering before and after the shift to farming."
+  },
+  "world-history-volume-1-m00127-67392da47878": {
+    "requires": [
+      "introduction-political-science-m00003-07d715edb696",
+      "introduction-political-science-m00003-4ba69735ca53"
+    ],
+    "why": "Distinguish who exercises political power from a claim that legitimizes rule over a state."
+  },
+  "world-history-volume-1-m00128-423e11c89728": {
+    "requires": [
+      "oewn-00607485-n"
+    ],
+    "why": "Identify the movement of goods between traders to reconstruct a network of routes."
+  },
+  "world-history-volume-1-m00095-304668f7a264": {
+    "requires": [
+      "introduction-anthropology-m00039-8d1abb1d98b5"
+    ],
+    "why": "Understand what a language community is before interpreting the expansion of related languages."
+  },
+  "world-history-volume-1-m00153-c86f1d8bd13a": {
+    "requires": [
+      "oewn-00607485-n"
+    ],
+    "why": "Follow the needs of merchants moving goods on long-distance routes to explain these stopping places."
+  },
+  "world-history-volume-2-m00008-41e013546eb8": {
+    "requires": [
+      "oewn-00607485-n",
+      "introduction-sociology-3e-m90165-ad936fcbed63"
+    ],
+    "why": "Distinguish a group of resident merchants from the traffic in goods that brought them there."
+  },
+  "world-history-volume-2-m00009-0eb0d631364c": {
+    "requires": [
+      "introduction-political-science-m00002-6c621d1a0513",
+      "oewn-00607485-n"
+    ],
+    "why": "Identify the rules that structured maritime commerce between ports."
+  },
+  "world-history-volume-2-m00042-ef13b74e5743": {
+    "requires": [
+      "introduction-anthropology-m00039-8d1abb1d98b5"
+    ],
+    "why": "Separate the speech community using Kiswahili from broader labels for places and peoples."
+  },
+  "world-history-volume-2-m00064-be6d1faf1a92": {
+    "requires": [
+      "introduction-political-science-m00003-07d715edb696",
+      "introduction-sociology-3e-m90165-ad936fcbed63"
+    ],
+    "why": "Look for unequal power as one group extends control over another."
+  },
+  "world-history-volume-2-m00064-5d2edec8d646": {
+    "requires": [
+      "world-history-volume-2-m00064-be6d1faf1a92"
+    ],
+    "why": "Identify the colonial relationship first, then ask which rights the Spanish Crown purported to grant."
+  },
+  "world-history-volume-2-m00025-c3c97c699f02": {
+    "requires": [
+      "world-history-volume-2-m00064-be6d1faf1a92"
+    ],
+    "why": "In the anticolonial context, relate shared political goals to colonial systems of control."
+  },
+  "world-history-volume-2-m00025-0d67a0c57c2d": {
+    "requires": [
+      "world-history-volume-2-m00064-be6d1faf1a92"
+    ],
+    "why": "Identify the colonial authority setting the salt rules that protesters challenged."
+  },
+  "world-history-volume-2-m00036-bc6a445461fa": {
+    "requires": [
+      "introduction-political-science-m00003-4ba69735ca53",
+      "introduction-political-science-m00003-07d715edb696"
+    ],
+    "why": "Distinguish a state’s political agency from the influence of a rival bloc."
+  },
+  "us-history-m50036-058abf7c69bb": {
+    "requires": [
+      "american-government-3e-m90386-405194f98006"
+    ],
+    "why": "Use the division of power between states and the center to understand the 1787 ratification debate."
+  },
+  "world-history-volume-2-m00018-bdc9ef6f00a7": {
+    "requires": [
+      "introduction-political-science-m00003-07d715edb696"
+    ],
+    "why": "Ask who controls an exchange of ideas and where public discussion can take place."
+  },
+  "world-history-volume-2-m00018-1a26b7dee6fc": {
+    "requires": [
+      "world-history-volume-2-m00018-bdc9ef6f00a7"
+    ],
+    "why": "Identify the wider sphere of debate before examining the social setting of one gathering."
+  },
+  "world-history-volume-2-m00010-426a03b880ee": {
+    "requires": [
+      "oewn-06509450-n"
+    ],
+    "why": "Distinguish an alphabet from the language written with it before grouping Korean letters into blocks."
+  },
+  "oewn-06364189-n": {
+    "requires": [
+      "oewn-06363020-n"
+    ],
+    "why": "Identify a writing system independently of the several languages it can represent."
+  },
+  "astronomy-2e-m59989-7a76cd147e30": {
+    "requires": [
+      "chemistry-2e-m68667-cd282cd375dc"
+    ],
+    "why": "Identify the molecule that stores inherited information."
+  },
+  "astronomy-2e-m59989-5ac52c67c10a": {
+    "requires": [
+      "astronomy-2e-m59989-7a76cd147e30"
+    ],
+    "why": "Locate units of inherited information within DNA for this example."
+  },
+  "biology-2e-m66518-819b60bb250f": {
+    "requires": [
+      "astronomy-2e-m59989-5ac52c67c10a",
+      "introductory-statistics-2e-m46909-5b828861aec1"
+    ],
+    "why": "Compare inherited differences among members of a defined population."
+  },
+  "biology-2e-m66518-42dd086e7bb5": {
+    "requires": [
+      "biology-2e-m66518-819b60bb250f"
+    ],
+    "why": "Contrast inherited variants and ask which leave more descendants in that environment."
+  },
+  "biology-2e-m66518-2fe1d615f7fb": {
+    "requires": [
+      "biology-2e-m66518-42dd086e7bb5"
+    ],
+    "why": "Explain how differential reproductive success can make a helpful inherited feature common."
+  },
+  "psychology-2e-m82172-9c3b7a306398": {
+    "requires": [
+      "astronomy-2e-m59989-5ac52c67c10a"
+    ],
+    "why": "Distinguish versions of the same gene from different genes."
+  },
+  "biology-2e-m66523-16ce5b7dc86d": {
+    "requires": [
+      "psychology-2e-m82172-9c3b7a306398",
+      "introductory-statistics-2e-m46909-62198ed6f007"
+    ],
+    "why": "Count copies of one version as a share of all copies of the gene in a sample."
+  },
+  "biology-2e-m66524-7ece86c13185": {
+    "requires": [
+      "biology-2e-m66523-16ce5b7dc86d",
+      "introductory-statistics-2e-m46909-9c9be01ba212"
+    ],
+    "why": "Consider how chance sampling can shift a variant’s share between generations."
+  },
+  "oewn-00920197-n": {
+    "requires": [
+      "oewn-00918295-n"
+    ],
+    "why": "Identify the cultivation of plants within the broader practice of farming."
+  },
+  "oewn-00923103-n": {
+    "requires": [
+      "oewn-00920197-n",
+      "principles-economics-3e-m63584-e4d693d24e64"
+    ],
+    "why": "Distinguish gardening for a household from growing produce for buyers."
+  },
+  "oewn-00920790-n": {
+    "requires": [
+      "oewn-00920197-n",
+      "biology-2e-m66604-e93d59a02163"
+    ],
+    "why": "Contrast the usual role of soil in cultivation with the support provided by a nutrient solution."
+  },
+  "oewn-00921015-n": {
+    "requires": [
+      "oewn-00920790-n"
+    ],
+    "why": "Identify the soil-free method before distinguishing how the solution reaches the roots."
+  },
+  "oewn-00938436-n": {
+    "requires": [
+      "oewn-00935235-n"
+    ],
+    "why": "Recognize picture making as an artistic practice and identify the role of paint."
+  },
+  "oewn-00938921-n": {
+    "requires": [
+      "oewn-00938436-n"
+    ],
+    "why": "Distinguish the wet plaster surface used in this kind of painting."
+  },
+  "oewn-00529704-n": {
+    "requires": [
+      "oewn-00429255-n"
+    ],
+    "why": "Observe rhythmic movement before considering the conventions of a staged ballet."
+  },
+  "oewn-00530261-n": {
+    "requires": [
+      "oewn-00529704-n"
+    ],
+    "why": "Recognize the ballet setting and count the performers in this dance."
+  },
+  "oewn-04169042-n": {
+    "requires": [
+      "oewn-03410635-n"
+    ],
+    "why": "Identify sitting as a function of an item of furniture."
+  },
+  "oewn-03005231-n": {
+    "requires": [
+      "oewn-04169042-n"
+    ],
+    "why": "Check the single seat for back support."
+  },
+  "oewn-04107063-n": {
+    "requires": [
+      "oewn-03005231-n"
+    ],
+    "why": "Inspect how the base of this chair allows it to move."
+  },
+  "oewn-04380791-n": {
+    "requires": [
+      "oewn-03005231-n"
+    ],
+    "why": "Determine how the seat turns relative to the chair’s fixed base."
+  },
+  "oewn-04328376-n": {
+    "requires": [
+      "oewn-04186446-n"
+    ],
+    "why": "Identify the path of a thread through cloth in a sewing example."
+  },
+  "oewn-04127687-n": {
+    "requires": [
+      "oewn-04328376-n"
+    ],
+    "why": "Follow successive stitches to recognize their spacing and alternating path."
+  },
+  "oewn-02901103-n": {
+    "requires": [
+      "oewn-14810638-n"
+    ],
+    "why": "Identify fired clay as the building material in a masonry unit."
+  },
+  "oewn-03047678-n": {
+    "requires": [
+      "oewn-02901103-n"
+    ],
+    "why": "Check what makes this particular hard brick suitable for paving."
+  },
+  "eia-ad55074e7b59": {
+    "requires": [
+      "chemistry-2e-m68724-381cfb6e1e42"
+    ],
+    "why": "Connect an energy source to the stored energy of ancient organic matter."
+  },
+  "eia-6e27d955a414": {
+    "requires": [
+      "eia-ad55074e7b59"
+    ],
+    "why": "Place the rock within the energy sources formed from ancient organic material."
+  },
+  "eia-9aa907f01f1c": {
+    "requires": [
+      "eia-ad55074e7b59"
+    ],
+    "why": "Classify the plant by the energy source it uses, independently of its output."
+  },
+  "eia-45bd778f76dd": {
+    "requires": [
+      "introductory-statistics-2e-m46909-b38ae2c5b845",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Compare the daily mean temperature with the base and count only degrees above that base."
+  },
+  "eia-d8177b2f0ebb": {
+    "requires": [
+      "introductory-statistics-2e-m46909-b38ae2c5b845",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Compare the daily mean temperature with the base and count only degrees below that base."
+  },
+  "oewn-03665135-n": {
+    "requires": [
+      "physics-m54274-bc5ee618ced3"
+    ],
+    "why": "Explain how changing where the force is applied on this machine changes its force advantage."
+  },
+  "oewn-04026692-n": {
+    "requires": [
+      "physics-m54274-bda849ee89df"
+    ],
+    "why": "Distinguish redirection of a force from multiplication by several supporting strands."
+  },
+  "oewn-09351810-n": {
+    "requires": [
+      "oewn-09248053-n"
+    ],
+    "why": "Identify an inland water body surrounded by land."
+  },
+  "oewn-04085859-n": {
+    "requires": [
+      "oewn-09351810-n"
+    ],
+    "why": "Ask whether a lake serves a storage function for a community."
+  },
+  "oewn-09471510-n": {
+    "requires": [
+      "oewn-09248053-n"
+    ],
+    "why": "Look for flowing water in a natural channel."
+  },
+  "oewn-09434308-n": {
+    "requires": [
+      "oewn-09471510-n"
+    ],
+    "why": "Compare the channel with smaller streams in the same catchment."
+  },
+  "oewn-09290508-n": {
+    "requires": [
+      "oewn-09434308-n"
+    ],
+    "why": "Follow water away from the main river to identify this kind of branch."
+  },
+  "oewn-09297406-n": {
+    "requires": [
+      "oewn-09434308-n"
+    ],
+    "why": "Trace the river to where fresh water mixes with seawater."
+  },
+  "business-ethics-m66941-86cced7c1d3e": {
+    "requires": [
+      "principles-economics-3e-m63677-3f62550731d9",
+      "introduction-business-m67648-b40a48df0d98"
+    ],
+    "why": "Apply a moral standard to the conduct of a firm."
+  },
+  "business-ethics-m66941-bcd52b8126ec": {
+    "requires": [
+      "principles-economics-3e-m63677-3f62550731d9"
+    ],
+    "why": "Identify a firm’s decision and the people or groups it affects."
+  },
+  "business-ethics-m66942-f11561ccae60": {
+    "requires": [
+      "business-ethics-m66941-86cced7c1d3e",
+      "business-ethics-m66941-bcd52b8126ec"
+    ],
+    "why": "Consider the firm’s ethical responsibilities to groups affected by its decisions."
+  },
+  "lifespan-development-m00017-2b9161b62bd3": {
+    "requires": [
+      "psychology-2e-m82162-f054cfcb3f1c"
+    ],
+    "why": "Identify changes in thinking and behavior as one part of a broader study across the lifespan."
+  },
+  "lifespan-development-m00018-1519adc8ab6c": {
+    "requires": [
+      "lifespan-development-m00017-2b9161b62bd3"
+    ],
+    "why": "Look for gradual changes within a developmental trajectory."
+  },
+  "lifespan-development-m00018-42b4e97b5e81": {
+    "requires": [
+      "lifespan-development-m00017-2b9161b62bd3"
+    ],
+    "why": "Look for changes in kind across observations of development."
+  },
+  "psychology-2e-m82273-3ee591fcb25f": {
+    "requires": [
+      "biology-2e-m66699-08bf2418cca9"
+    ],
+    "why": "Separate an observed action from the reason an observer offers for it."
+  },
+  "psychology-2e-m82273-361f818f8a7d": {
+    "requires": [
+      "psychology-2e-m82273-3ee591fcb25f"
+    ],
+    "why": "Inspect a proposed cause of behavior for an overemphasis on personal traits."
+  },
+  "psychology-2e-m82259-f43dc8790ed6": {
+    "requires": [],
+    "scope": "Identify a reported sense that the demands of a situation exceed available resources."
+  },
+  "psychology-2e-m82259-119af2f4cf08": {
+    "requires": [
+      "psychology-2e-m82259-f43dc8790ed6"
+    ],
+    "why": "Separate a potentially demanding event from the stress response it may elicit."
+  },
+  "psychology-2e-m82259-ee472430f548": {
+    "requires": [
+      "psychology-2e-m82259-119af2f4cf08"
+    ],
+    "why": "Identify the event before judging what may be at stake."
+  },
+  "psychology-2e-m82259-d79ec386fcb2": {
+    "requires": [
+      "psychology-2e-m82259-119af2f4cf08"
+    ],
+    "why": "Identify the demand before considering available ways to handle it."
+  },
+  "introduction-political-science-m00067-9037cc1faff1": {
+    "requires": [
+      "american-government-3e-m90429-205128c6f99a"
+    ],
+    "why": "Trace who first reported an event and which outlet relayed it."
+  },
+  "introduction-political-science-m00067-c74c28207396": {
+    "requires": [
+      "introduction-political-science-m00067-9037cc1faff1"
+    ],
+    "why": "Trace an account through an intermediary to see which information was selected."
+  },
+  "introduction-sociology-3e-m90181-d89407e92177": {
+    "requires": [
+      "american-government-3e-m90429-205128c6f99a"
+    ],
+    "why": "Identify the outlets before comparing their ownership over time."
+  },
+  "entrepreneurship-m71122-4cd6b391db6a": {
+    "requires": [
+      "principles-economics-3e-m63913-6e15fdcb4bdd"
+    ],
+    "why": "Identify what kind of intellectual property can protect an invention."
+  },
+  "entrepreneurship-m71127-c2fca2aa3a97": {
+    "requires": [
+      "principles-economics-3e-m63913-6e15fdcb4bdd"
+    ],
+    "why": "Identify the original creative expression to which these rights apply."
+  },
+  "entrepreneurship-m71127-40f41af6e6a8": {
+    "requires": [
+      "principles-economics-3e-m63913-6e15fdcb4bdd"
+    ],
+    "why": "Identify the sign distinguishing the commercial origin of goods or services."
+  },
+  "entrepreneurship-m71192-c2fca2aa3a97": {
+    "requires": [
+      "principles-economics-3e-m63913-6e15fdcb4bdd"
+    ],
+    "why": "Consider how an author’s rights relate to an original work."
+  },
+  "entrepreneurship-m71192-40f41af6e6a8": {
+    "requires": [
+      "principles-economics-3e-m63913-6e15fdcb4bdd"
+    ],
+    "why": "Check what identifies the source of a product or service."
+  },
+  "us-history-m49986-65b64348800d": {
+    "requires": [
+      "oewn-00918295-n",
+      "biology-2e-m66604-e93d59a02163"
+    ],
+    "why": "Connect cultivation to the creation of planting soil in a wetland."
+  },
+  "introduction-anthropology-m00037-d4e16994df90": {
+    "requires": [],
+    "scope": "Identify a sender, a message and a recipient in an exchange."
+  },
+  "us-history-m49986-387dc0e6e06e": {
+    "requires": [
+      "world-history-volume-1-m00055-4c3f03bb6251"
+    ],
+    "why": "Read a surviving cord record as evidence and distinguish observable knots and positions from later interpretations."
+  },
+  "us-history-m49986-ed1f2bf5bdf4": {
+    "requires": [
+      "introduction-anthropology-m00037-d4e16994df90"
+    ],
+    "why": "Trace how a message passes between runners on the way to its recipient."
+  },
+  "us-history-m49986-ad913fe2c78a": {
+    "requires": [
+      "introduction-political-science-m00003-4ba69735ca53"
+    ],
+    "why": "Ask what obligation an imperial authority could impose on households."
+  },
+  "world-history-volume-1-m00150-d873be638bf1": {
+    "requires": [
+      "oewn-14810638-n"
+    ],
+    "why": "Consider stone as a building material and identify what holds adjacent pieces in place."
+  },
+  "world-history-volume-1-m00115-53521efd17d5": {
+    "requires": [
+      "oewn-00935235-n"
+    ],
+    "why": "Examine how removing surface material on a landscape can create a figure."
+  },
+  "world-history-volume-1-m00114-f63e04bdd776": {
+    "requires": [
+      "oewn-00918295-n"
+    ],
+    "why": "Relate settled communities to the farming they practiced in coastal Peru."
+  },
+  "world-history-volume-1-m00085-be9fc98db515": {
+    "requires": [
+      "biology-2e-m66701-570dd38dc5ba"
+    ],
+    "why": "Compare neighboring environments to understand what a transition zone connects."
+  },
+  "world-history-volume-2-m00042-cca20389375d": {
+    "requires": [
+      "oewn-00607485-n"
+    ],
+    "why": "In this historical account, identify the vessel carrying traded goods across sea routes."
+  },
+  "hko-clause-order": {
+    "requires": [
+      "oewn-06342274-n",
+      "oewn-06186038-n"
+    ],
+    "why": "Identify the verb, its object and the subject before comparing the order of the three units."
+  },
+  "hko-adjective-order": {
+    "requires": [
+      "oewn-06330022-n"
+    ],
+    "why": "Identify the word expressing a property and the noun it describes."
+  },
+  "hko-numeral-order": {
+    "requires": [
+      "oewn-06328855-n",
+      "prealgebra-2e-m81243-f158bc795f69"
+    ],
+    "why": "Separate the quantity from the noun for the things counted."
+  },
+  "hko-adpositions": {
+    "requires": [
+      "oewn-06328855-n",
+      "oewn-06186038-n"
+    ],
+    "why": "Locate the whole noun phrase before deciding where the relation marker sits."
+  },
+  "hko-nominal-plural": {
+    "requires": [
+      "oewn-06328855-n",
+      "psychology-2e-m82206-2c52a7f126bc"
+    ],
+    "why": "Isolate a noun and a recurring unit of meaning before comparing forms for one and many."
+  },
+  "hko-polar-question": {
+    "requires": [
+      "introduction-philosophy-m00027-6171b2a46120",
+      "oewn-06186038-n"
+    ],
+    "why": "Hold the proposition fixed and look for the grammatical cue that asks whether it holds."
+  },
+  "hko-linguistic-tone": {
+    "requires": [
+      "psychology-2e-m82206-42e0313d8f0b",
+      "physics-m54333-4502846f2b07"
+    ],
+    "why": "Hold the sound segments constant while listening for a contrast in pitch."
+  },
+  "hko-lexical-distinction": {
+    "requires": [
+      "psychology-2e-m82206-2c52a7f126bc"
+    ],
+    "why": "Separate the form that carries meaning from the body part a speaker points to."
+  },
+  "hko-numeral-base": {
+    "requires": [
+      "prealgebra-2e-m81244-09f5ffef2830",
+      "oewn-00873254-n",
+      "psychology-2e-m82206-2c52a7f126bc"
+    ],
+    "why": "Identify repeated numerical meanings in the words and reconstruct the addition or multiplication they express."
+  },
+  "hko-signed-negation": {
+    "requires": [
+      "oewn-06186038-n"
+    ],
+    "why": "Describe the usual grammatical pattern in a signed language before identifying an exceptional negative form."
+  },
+  "hko-han-character": {
+    "requires": [
+      "oewn-06363020-n",
+      "psychology-2e-m82206-2c52a7f126bc"
+    ],
+    "why": "Compare a unit of writing with a unit of meaning before counting characters and words."
+  },
+  "hko-hangul-block": {
+    "requires": [
+      "world-history-volume-2-m00010-426a03b880ee"
+    ],
+    "why": "Distinguish a letter of the Korean alphabet from the spatial unit containing several letters."
+  },
+  "hko-vowel-sign": {
+    "requires": [
+      "oewn-06364189-n"
+    ],
+    "why": "Recognize the inherent vowel before interpreting a change in vowel marking."
+  },
+  "hko-arabic-vowels": {
+    "requires": [
+      "oewn-06363020-n",
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Separate the sound a reader supplies from the marks present in the script."
+  },
+  "hko-ethiopic-series": {
+    "requires": [
+      "oewn-06363020-n",
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Compare the consonant shared by related signs with the changing vowel."
+  },
+  "hko-present-perfect": {
+    "requires": [
+      "oewn-06329506-n",
+      "oewn-06342147-n"
+    ],
+    "why": "Identify the auxiliary and past participle separately before interpreting the time span."
+  },
+  "hko-coherence": {
+    "requires": [
+      "oewn-06388195-n",
+      "oewn-06186038-n"
+    ],
+    "why": "Check each sentence’s structure, then follow how ideas in the prose connect across sentence boundaries."
+  },
+  "hko-kohanga": {
+    "requires": [
+      "introduction-anthropology-m00121-831fbba8299f"
+    ],
+    "why": "Connect everyday intergenerational use with the aim of language revitalization."
+  },
+  "hko-country-map": {
+    "requires": [
+      "introduction-anthropology-m00039-8d1abb1d98b5",
+      "introduction-sociology-3e-m90165-ad936fcbed63"
+    ],
+    "why": "Distinguish a community sharing linguistic practices from other ways people define a group."
+  },
+  "hko-roi-mata": {
+    "requires": [
+      "introduction-anthropology-m00112-635eeddd6ba1",
+      "world-history-volume-1-m00055-4c3f03bb6251"
+    ],
+    "why": "Distinguish a transmitted narrative from the physical evidence associated with its places."
+  },
+  "hko-timbuktu": {
+    "requires": [
+      "world-history-volume-1-m00055-130ab3f910de"
+    ],
+    "why": "Distinguish what the object attests from what a later catalogue or history says about it."
+  },
+  "hko-zanzibar": {
+    "requires": [
+      "world-history-volume-2-m00008-41e013546eb8"
+    ],
+    "why": "Ask how merchants who stayed in port communities could sustain long-distance exchanges over generations."
+  },
+  "hko-qhapaq": {
+    "requires": [
+      "us-history-m49986-ed1f2bf5bdf4",
+      "oewn-00607485-n"
+    ],
+    "why": "Compare the requirements of passing on a message with the logistics of moving goods along the same route."
+  },
+  "hko-subak": {
+    "requires": [
+      "oewn-00918295-n",
+      "introduction-sociology-3e-m90165-ad936fcbed63"
+    ],
+    "why": "Separate the needs of fields from the decisions a group must make about shared water."
+  },
+  "hko-hani": {
+    "requires": [
+      "oewn-00918295-n",
+      "oewn-09471510-n"
+    ],
+    "why": "Follow the path of flowing water into cultivated fields on a slope."
+  },
+  "hko-great-zimbabwe": {
+    "requires": [
+      "world-history-volume-1-m00150-d873be638bf1"
+    ],
+    "why": "Identify the construction method before interpreting how stone walls shape the site."
+  },
+  "hko-qanat": {
+    "requires": [
+      "oewn-09248053-n",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Locate the water source and compare elevations along the route to understand the direction of flow."
+  },
+  "hko-patan": {
+    "requires": [
+      "oewn-14810638-n",
+      "oewn-02746552-n"
+    ],
+    "why": "Distinguish the physical elements that allow descent from the visual works encountered along it."
+  },
+  "hko-warsaw": {
+    "requires": [
+      "world-history-volume-1-m00055-130ab3f910de"
+    ],
+    "why": "Distinguish evidence for an earlier townscape from later interpretations used in rebuilding it."
+  },
+  "hko-congruence": {
+    "requires": [
+      "prealgebra-2e-m81275-f1dd6683235e",
+      "prealgebra-2e-m81256-039d927ee7a9"
+    ],
+    "why": "Compare integer differences and test whether the modulus divides that difference."
+  },
+  "hko-prime-field": {
+    "requires": [
+      "hko-congruence",
+      "prealgebra-2e-m81272-309031fa47e3"
+    ],
+    "why": "Compare the role of prime factors when solving a multiplication equation between residue classes."
+  },
+  "hko-derivative": {
+    "requires": [
+      "college-algebra-2e-m51263-57751640f8cc"
+    ],
+    "why": "Compute the change quotient before considering what happens to it on shorter intervals."
+  },
+  "hko-recall": {
+    "requires": [
+      "oewn-92463236-n",
+      "introductory-statistics-2e-m46909-62198ed6f007"
+    ],
+    "why": "Use the classifier’s predicted labels and measure a proportion within the actual positives."
+  },
+  "hko-face-turn": {
+    "requires": [
+      "prealgebra-2e-m81328-4f3c4172a4fe"
+    ],
+    "why": "Distinguish a square face from the whole cube and fix the viewpoint before reading a direction."
+  },
+  "hko-plain-health": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a",
+      "introduction-anthropology-m00007-50ded8b31a0c"
+    ],
+    "why": "Consider how language and cultural context affect whether a service is understandable to its intended users."
+  },
+  "hko-balance": {
+    "requires": [
+      "prealgebra-2e-m81303-c549779d79e5",
+      "prealgebra-2e-m81245-69ea741e98fd"
+    ],
+    "why": "Turn rates into amounts over the same interval before subtracting outflows from inflows."
+  },
+  "hko-fusion-gain": {
+    "requires": [
+      "physics-m54292-0c4ac837abc0",
+      "astronomy-2e-m59886-f5d36c673cea",
+      "oewn-00872590-n"
+    ],
+    "why": "Identify what is being heated and where fusion releases energy before taking the ratio of powers."
+  },
+  "hko-respiration": {
+    "requires": [
+      "lifespan-development-m00075-3f2b01597ce0",
+      "chemistry-2e-m68687-88b1deea6a18"
+    ],
+    "why": "Track where electrons go during a process that makes chemical energy available to cells."
+  },
+  "hko-qubit": {
+    "requires": [
+      "introductory-statistics-2e-m46909-9c9be01ba212"
+    ],
+    "why": "Distinguish a certain outcome from a probability distribution over the two available results."
+  },
+  "hko-sifting": {
+    "requires": [
+      "hko-qubit"
+    ],
+    "why": "Recognize when the chosen measurement matches the preparation basis before comparing positions."
+  },
+  "hko-chorus": {
+    "requires": [
+      "oewn-07062058-n",
+      "oewn-07043169-n"
+    ],
+    "why": "Compare what recurs in a song at the level of a short idea and at the level of a whole section."
+  },
+  "hko-clipping": {
+    "requires": [
+      "physics-m54333-4fea05be302d"
+    ],
+    "why": "Compare the height of a signal peak with the maximum value the output can retain."
+  },
+  "hko-mix": {
+    "requires": [
+      "hko-clipping",
+      "prealgebra-2e-m81244-09f5ffef2830"
+    ],
+    "why": "Calculate the sum at one instant and compare it with the available output range."
+  },
+  "hko-stock-delay": {
+    "requires": [
+      "hko-balance",
+      "oewn-00872590-n"
+    ],
+    "why": "Find net change per time interval before dividing the remaining gap by it."
   }
 }

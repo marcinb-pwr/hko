@@ -31,7 +31,7 @@ function stage(db,draft) {
   // Rebuild the concept closures so exercises and depth cannot leak back
   // into the cached reference library after a preview or a rejected draft.
   const ref={...bank}, preview={...db,reference:ref};
-  ref.concepts=Concepts.index(ref,ref.concepts.references,db.domains,ref.concepts.comparisons);
+  ref.concepts=Concepts.index(ref,ref.concepts.references,db.domains,ref.concepts.comparisons,ref.concepts.notes);
   let rows=bank.graph.nodes;
   if(dependency!==undefined) {
     fields(dependency,['requires','scope','why'],'dependency');

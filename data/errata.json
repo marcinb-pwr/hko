@@ -154,5 +154,17 @@
     "definition": "Energy associated with random microscopic motion in this particle model. The mean kinetic energy per particle is the total random kinetic energy divided by the number of particles.",
     "note": "The physics glossary gives a per-particle average. The chemistry chapter distinguishes the energy of a sample from the average energy of its particles.",
     "evidence": "https://github.com/openstax/osbooks-chemistry-bundle/blob/9928441ef0badc3ff024c6a1fe2842c0048ea858/modules/m68724/index.cnxml#L39"
+  },
+  "us-history-m49986-65b64348800d": {
+    "original": "floating Aztec gardens consisting of a large barge woven from reeds, filled with dirt and floating on the water, allowing for irrigation",
+    "definition": "Raised agricultural plots built from wetland sediments and organic matter between canals. Farming communities still tend chinampas in Xochimilco, Mexico City.",
+    "note": "The expression “floating gardens” can be misleading. The planted beds are built up in shallow water and stay in place.",
+    "evidence": "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampas-agricultural-system/en"
+  },
+  "oewn-06364189-n": {
+    "original": "a syllabic script used in writing Sanskrit and Hindi",
+    "definition": "A writing system used for Hindi, Sanskrit, Marathi and other languages. A consonant letter normally carries an inherent vowel that other signs can change or suppress.",
+    "note": "Calling Devanagari a syllabary obscures how consonant letters combine with vowel signs.",
+    "evidence": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/"
   }
 }

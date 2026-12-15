@@ -11,7 +11,7 @@
     const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
     const corpus=await new Response(stream).json();
     base.reference=Books.index(corpus.books,base.domains,corpus.classification);
-    base.reference.concepts=Concepts.index(base.reference,corpus.references,base.domains,corpus.comparisons);
+    base.reference.concepts=Concepts.index(base.reference,corpus.references,base.domains,corpus.comparisons,corpus.notes);
     base.reference.graph=Graph.index(base.reference,base.domains,corpus.graph,corpus.bridges);
     base.reference.teaching=Routes.index(base,corpus.teaching);
     db.reference=base.reference;
@@ -261,7 +261,7 @@
   const clarification=c=>c.correction?`<p class="callout"><strong>HKO clarification</strong> · ${esc(c.correction.note)}
       <a href="${esc(c.correction.evidence)}" target="_blank" rel="noreferrer">See evidence ↗</a></p>`:'';
   const definition=c=>`<p><b>${esc(c.term)}</b> · ${esc(c.definition)}</p>${clarification(c)}
-      <p class="small">${esc(c.credit)} <a href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.title)} ↗</a>
+      <p class="small">${esc(c.credit)} <a href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.source==='hko-notes'?c.context:c.title)} ↗</a>
       · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noreferrer">${esc(c.license)}</a>
       ${c.section?button('read','Read the section',c.section,'toplink'):''}</p>`;
 
@@ -532,7 +532,7 @@
       <div id="results" class="stack"></div>
       <h2>Books</h2><div class="collection">${bank.books.map(b =>
         `<button class="tile" data-action="book" data-id="${b.slug}"><span>${esc(b.title)}<small>${esc(base.domains.get(b.domain).label)} · ${b.chapters.length} chapters</small></span><i>→</i></button>`).join('')}</div>
-      <p class="small">Selected dictionary entries from <a href="https://en-word.net/" target="_blank" rel="noreferrer">Open English Wordnet</a> (CC BY 4.0) and the <a href="https://www.eia.gov/tools/glossary/" target="_blank" rel="noreferrer">U.S. Energy Information Administration</a> (public domain). Selected text adapted from OpenStax, Rice University and credited authors under <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a>. Excerpts omit figures, math markup and some material. Check the original context before relying on an answer.</p></section>`;
+      <p class="small">Original HKO field notes link to background reading. Selected dictionary entries from <a href="https://en-word.net/" target="_blank" rel="noreferrer">Open English Wordnet</a> (CC BY 4.0) and the <a href="https://www.eia.gov/tools/glossary/" target="_blank" rel="noreferrer">U.S. Energy Information Administration</a> (public domain). Selected text adapted from OpenStax, Rice University and credited authors under <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a>. Excerpts omit figures, math markup and some material. Check the original context before relying on an answer.</p></section>`;
     function lookup() {
       bookQuery = $('#lookup input').value.trim();
       try {

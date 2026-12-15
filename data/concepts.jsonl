@@ -181,6 +181,7 @@
 {"key":"adiabatic process","entries":["university-physics-volume-2-m58399-1cb30dbe6e91"]}
 {"key":"adiabaticity","entries":["oewn-92422925-n"]}
 {"key":"adjective","entries":["oewn-06330022-n"]}
+{"key":"adjective and noun order","entries":["hko-adjective-order"]}
 {"key":"adjustable rate mortgage arm","entries":["principles-economics-3e-m64138-09c054a07c29"]}
 {"key":"adjustable speed drives","entries":["eia-fe30396d75a4"]}
 {"key":"adjusted electricity","entries":["eia-f76070ee7024"]}
@@ -192,6 +193,7 @@
 {"key":"adobe","entries":["oewn-02684246-n"]}
 {"key":"adolescence","entries":["lifespan-development-m00051-bba397637be8"]}
 {"key":"adolescent egocentrism","entries":["lifespan-development-m00053-02243376f5a6"]}
+{"key":"adposition placement","entries":["hko-adpositions"]}
 {"key":"adrenal cortex","entries":["biology-2e-m66631-1f4c785ceaf7"]}
 {"key":"adrenal gland","entries":["biology-2e-m66631-82961275dfb1","psychology-2e-m82176-82961275dfb1"]}
 {"key":"adrenal medulla","entries":["biology-2e-m66631-054ccfadb416"]}
@@ -642,6 +644,7 @@
 {"key":"aquifer","entries":["oewn-09224876-n"]}
 {"key":"arab spring","entries":["introduction-anthropology-m00054-50630faf2e0d","introduction-political-science-m00107-50630faf2e0d","introduction-political-science-m00075-50630faf2e0d","world-history-volume-2-m00082-50630faf2e0d"]}
 {"key":"arabic alphabet","entries":["oewn-06512053-n"]}
+{"key":"arabic short vowel marks","entries":["hko-arabic-vowels"]}
 {"key":"arachnoid mater","entries":["biology-2e-m66622-6b45ad505ae2"]}
 {"key":"aragonite","entries":["oewn-14690937-n"]}
 {"key":"aramaic","entries":["oewn-06363295-n"]}
@@ -690,6 +693,7 @@
 {"key":"arithmetic","entries":["oewn-06013397-n"]}
 {"key":"arithmetic average return","entries":["principles-finance-m00093-3ea0588b420d"]}
 {"key":"arithmetic mean","entries":["principles-finance-m00078-844f4895f721"]}
+{"key":"arithmetic modulo a prime","entries":["hko-prime-field"]}
 {"key":"arithmetic operation","entries":["oewn-00874219-n"]}
 {"key":"arithmetic sequence","entries":["college-algebra-2e-m49445-0481c32925b2"]}
 {"key":"arithmetic series","entries":["college-algebra-2e-m49447-c604e7c4894f"]}
@@ -1000,6 +1004,7 @@
 {"key":"bald cypress","entries":["oewn-83153902-n"]}
 {"key":"baldwin","entries":["oewn-07755899-n"]}
 {"key":"balfour declaration","entries":["world-history-volume-2-m00025-5f7f1c854604"]}
+{"key":"balinese subak","entries":["hko-subak"]}
 {"key":"balkan league","entries":["world-history-volume-2-m00029-abb89259301f"]}
 {"key":"ball and socket joint","entries":["biology-2e-m66639-119c1d6c6dbb"]}
 {"key":"ball game","entries":["oewn-00472512-n"]}
@@ -1098,6 +1103,7 @@
 {"key":"basil","entries":["oewn-07832140-n"]}
 {"key":"basilar membrane","entries":["biology-2e-m66407-570595b2b716","psychology-2e-m82195-570595b2b716"]}
 {"key":"basin","entries":["oewn-09238344-n"]}
+{"key":"basis sifting in bb84","entries":["hko-sifting"]}
 {"key":"basket of goods and services","entries":["principles-economics-3e-m64146-759bd378638c"]}
 {"key":"basket weave","entries":["oewn-02806156-n"]}
 {"key":"basketball","entries":["oewn-00482004-n"]}
@@ -2239,6 +2245,7 @@
 {"key":"chief financial officer cfo","entries":["principles-finance-m00003-c7c896c8ebd5"]}
 {"key":"chief information officer cio","entries":["introduction-business-m67752-160fcf414fa3"]}
 {"key":"chief justice","entries":["american-government-3e-m90463-45baa7baea55"]}
+{"key":"chief roi mata domain","entries":["hko-roi-mata"]}
 {"key":"chiefdoms","entries":["introduction-anthropology-m00052-a0302259e2c0"]}
 {"key":"chiffon","entries":["oewn-03020522-n"]}
 {"key":"chiffonier","entries":["oewn-03020607-n"]}
@@ -2252,6 +2259,7 @@
 {"key":"chincapin","entries":["oewn-07788389-n"]}
 {"key":"chinchilla","entries":["oewn-03022268-n"]}
 {"key":"chinese cabbage","entries":["oewn-07730032-n"]}
+{"key":"chinese character","entries":["hko-han-character"]}
 {"key":"chino","entries":["oewn-03022958-n"]}
 {"key":"chinoiserie","entries":["oewn-03023218-n"]}
 {"key":"chinook","entries":["oewn-11458726-n"]}
@@ -2419,6 +2427,7 @@
 {"key":"classical style","entries":["oewn-04705859-n"]}
 {"key":"classicism","entries":["oewn-06164248-n"]}
 {"key":"classifier","entries":["oewn-92463236-n"]}
+{"key":"classifier recall","entries":["hko-recall"]}
 {"key":"classroom climate","entries":["lifespan-development-m00048-9b635f4460df"]}
 {"key":"clathrates","entries":["biology-2e-m66419-15fab992c280"]}
 {"key":"clausius clapeyron equation","entries":["chemistry-2e-m68768-6499537ae1dd"]}
@@ -3457,6 +3466,7 @@
 {"key":"csardas","entries":["oewn-92460975-n","oewn-92460977-n"]}
 {"key":"ctenidium","entries":["biology-2e-m66397-695c19761e46"]}
 {"key":"cube","entries":["prealgebra-2e-m81328-4f3c4172a4fe"]}
+{"key":"cube face turn notation","entries":["hko-face-turn"]}
 {"key":"cubic closest packing ccp","entries":["chemistry-2e-m68773-39d44def203c"]}
 {"key":"cubic foot cf natural gas","entries":["eia-c0f4a7aeaa24"]}
 {"key":"cubic kilometer","entries":["oewn-13646496-n"]}
@@ -3889,6 +3899,7 @@
 {"key":"deregulation","entries":["principles-economics-3e-m63913-e1bfdd4f14bf","eia-ce848db09328"]}
 {"key":"derivational morphology","entries":["oewn-06188096-n"]}
 {"key":"derivative","entries":["principles-finance-m00129-1c7ed7db6364"]}
+{"key":"derivative at a point","entries":["hko-derivative"]}
 {"key":"derived characteristics","entries":["introduction-anthropology-m00027-b3980c70affc"]}
 {"key":"derived demand","entries":["principles-marketing-m00021-ed04ea9a38f2"]}
 {"key":"derived quantity","entries":["physics-m54599-3c730cc641c5","university-physics-volume-1-m58270-3c730cc641c5"]}
@@ -3928,6 +3939,7 @@
 {"key":"deuterium","entries":["astronomy-2e-m59978-9669a25f0b1d"]}
 {"key":"devaluation","entries":["introduction-business-m67654-ffe8097ba79b"]}
 {"key":"devanagari","entries":["oewn-06364189-n"]}
+{"key":"devanagari vowel sign","entries":["hko-vowel-sign"]}
 {"key":"develop","entries":["entrepreneurship-m71140-947726dd6318"]}
 {"key":"development","entries":["eia-d15185818c9f","oewn-07082671-n"]}
 {"key":"development well","entries":["eia-b6bf0d107157"]}
@@ -4022,6 +4034,7 @@
 {"key":"diffusion of responsibility","entries":["psychology-2e-m82251-aa56bdea02fc"]}
 {"key":"diffusive transport","entries":["eia-27ff6a3da578"]}
 {"key":"digestion","entries":["biology-2e-m66617-6c165a933df0"]}
+{"key":"digital audio clipping","entries":["hko-clipping"]}
 {"key":"digital clock","entries":["oewn-03200901-n"]}
 {"key":"digital computer","entries":["oewn-03201008-n"]}
 {"key":"digital divide","entries":["introduction-sociology-3e-m90172-421485cee830"]}
@@ -4264,6 +4277,7 @@
 {"key":"dominance","entries":["principles-management-m70622-2f13fcedc4b2"]}
 {"key":"dominant","entries":["oewn-06871316-n"]}
 {"key":"dominant allele","entries":["psychology-2e-m82172-c23d6e4dd0b2"]}
+{"key":"dominant clause order","entries":["hko-clause-order"]}
 {"key":"dominant group","entries":["introduction-sociology-3e-m90192-846319811603"]}
 {"key":"dominion of new england","entries":["us-history-m50014-712d12977688"]}
 {"key":"domino theory","entries":["us-history-m50185-335d67421a0d","world-history-volume-2-m00034-335d67421a0d"]}
@@ -4874,6 +4888,7 @@
 {"key":"english horn","entries":["oewn-03293653-n"]}
 {"key":"english interregnum","entries":["us-history-m50016-03dcb2bc5d47"]}
 {"key":"english muffin","entries":["oewn-07698222-n"]}
+{"key":"english present perfect","entries":["hko-present-perfect"]}
 {"key":"english units","entries":["university-physics-volume-1-m58270-aa02b13e2416"]}
 {"key":"english walnut","entries":["oewn-07787515-n"]}
 {"key":"engram","entries":["psychology-2e-m82214-450dcf23e621"]}
@@ -5055,6 +5070,7 @@
 {"key":"ethical naturalism","entries":["introduction-philosophy-m00047-44a3aead4ce9"]}
 {"key":"ethical relativism","entries":["business-ethics-m66943-52ff5701c0da","principles-management-m70628-52ff5701c0da"]}
 {"key":"ethics","entries":["business-ethics-m66941-b40a48df0d98","entrepreneurship-m71127-b40a48df0d98","introduction-business-m67648-b40a48df0d98","introduction-philosophy-m00057-b40a48df0d98","principles-management-m70626-b40a48df0d98"]}
+{"key":"ethiopic consonant vowel series","entries":["hko-ethiopic-series"]}
 {"key":"ethnic racial identity development","entries":["lifespan-development-m00003-3c22637fc7bc"]}
 {"key":"ethnicity","entries":["introduction-sociology-3e-m90192-78d733c8223c","lifespan-development-m00020-78d733c8223c"]}
 {"key":"ethnobotany","entries":["introduction-anthropology-m00002-63b6e47d7361"]}
@@ -6434,6 +6450,7 @@
 {"key":"great seal","entries":["oewn-03462126-n"]}
 {"key":"great society","entries":["us-history-m50181-b020782fc4ab"]}
 {"key":"great western schism","entries":["world-history-volume-1-m00157-3c8b97d26898"]}
+{"key":"great zimbabwe stone enclosures","entries":["hko-great-zimbabwe"]}
 {"key":"greatest common factor","entries":["college-algebra-2e-m51247-6be54fe92522","prealgebra-2e-m81347-6be54fe92522"]}
 {"key":"greatest happiness principle","entries":["introduction-philosophy-m00053-b0a76f823d41"]}
 {"key":"greco roman wrestling","entries":["oewn-00448942-n"]}
@@ -6623,6 +6640,7 @@
 {"key":"hammerhead","entries":["oewn-03487211-n"]}
 {"key":"hammock","entries":["oewn-03487335-n"]}
 {"key":"hammurabi","entries":["principles-management-m70617-aa465fea4413"]}
+{"key":"hand and arm vocabulary","entries":["hko-lexical-distinction"]}
 {"key":"hand cheese","entries":["oewn-07869828-n"]}
 {"key":"hand glass","entries":["oewn-03490014-n"]}
 {"key":"hand held computer","entries":["oewn-03490490-n"]}
@@ -6644,6 +6662,7 @@
 {"key":"handstand","entries":["oewn-00437127-n"]}
 {"key":"handwheel","entries":["oewn-03495750-n"]}
 {"key":"hangul","entries":["world-history-volume-2-m00010-426a03b880ee"]}
+{"key":"hangul syllable block","entries":["hko-hangul-block"]}
 {"key":"haplorrhini","entries":["introduction-anthropology-m00028-bf13e072cb37"]}
 {"key":"happiness","entries":["psychology-2e-m82263-42f38c12577b"]}
 {"key":"harappan","entries":["world-history-volume-1-m00107-b7b35d662e6f"]}
@@ -6952,6 +6971,7 @@
 {"key":"honey bun","entries":["oewn-07708968-n"]}
 {"key":"honey cake","entries":["oewn-07649915-n"]}
 {"key":"honeydew","entries":["oewn-07772301-n"]}
+{"key":"honghe hani rice terraces","entries":["hko-hani"]}
 {"key":"hook","entries":["oewn-03537852-n"]}
 {"key":"hooke law","entries":["university-physics-volume-1-m58300-a7b62c85abca"]}
 {"key":"hoover","entries":["oewn-03539956-n"]}
@@ -7781,6 +7801,7 @@
 {"key":"irregular bone","entries":["biology-2e-m66638-1a071dbfc083"]}
 {"key":"irregular figure","entries":["prealgebra-2e-m81327-b3ccfbe3e198"]}
 {"key":"irregular galaxy","entries":["astronomy-2e-m59958-4dac3dbac904"]}
+{"key":"irregular negation in sign languages","entries":["hko-signed-negation"]}
 {"key":"irreversibility","entries":["university-physics-volume-2-m58403-dca6271b36bc"]}
 {"key":"irreversible process","entries":["university-physics-volume-2-m58403-f0fc325c59b2"]}
 {"key":"is ought problem","entries":["introduction-philosophy-m00045-57838c2e431b"]}
@@ -8057,6 +8078,7 @@
 {"key":"knowledge management km","entries":["introduction-business-m67755-67ce0f456f6a"]}
 {"key":"knowledge worker","entries":["introduction-business-m67752-7d0af0943f36"]}
 {"key":"knowledge workers","entries":["introduction-business-m67639-741f4d148f3e"]}
+{"key":"kohanga reo","entries":["hko-kohanga"]}
 {"key":"kohlrabi","entries":["oewn-07749543-n"]}
 {"key":"kola nut","entries":["oewn-12218118-n"]}
 {"key":"konimeter","entries":["oewn-92459300-n"]}
@@ -8335,6 +8357,7 @@
 {"key":"lewis structure","entries":["chemistry-2e-m68739-417843b4fc6a"]}
 {"key":"lewis symbol","entries":["chemistry-2e-m68739-7a38399277c2"]}
 {"key":"lexical semantics","entries":["oewn-06190128-n"]}
+{"key":"lexical tone","entries":["hko-linguistic-tone"]}
 {"key":"lexicon","entries":["psychology-2e-m82206-239aec50c94b"]}
 {"key":"lexicostatistics","entries":["oewn-06189290-n"]}
 {"key":"lgbtq","entries":["introduction-political-science-m00038-7c6517d23915"]}
@@ -9435,6 +9458,7 @@
 {"key":"modernization theory","entries":["introduction-political-science-m00095-a5a3f095c537","introduction-sociology-3e-m90190-a5a3f095c537","introduction-sociology-3e-m90205-a5a3f095c537"]}
 {"key":"modified internal rate of return mirr","entries":["principles-finance-m00102-0cb989358c7b"]}
 {"key":"modified rebuy","entries":["principles-marketing-m00022-fdfc8377f8de"]}
+{"key":"modular congruence","entries":["hko-congruence"]}
 {"key":"module","entries":["oewn-03784350-n"]}
 {"key":"modules","entries":["eia-c8652f31d5d4"]}
 {"key":"mohair","entries":["oewn-03784661-n"]}
@@ -10001,6 +10025,7 @@
 {"key":"nominal dollars","entries":["eia-593d1930eac5"]}
 {"key":"nominal group technique","entries":["entrepreneurship-m71200-9e72848142a1"]}
 {"key":"nominal interest rate","entries":["principles-finance-m00021-564522013644"]}
+{"key":"nominal plural marking","entries":["hko-nominal-plural"]}
 {"key":"nominal price","entries":["eia-13df14ad7d00"]}
 {"key":"nominal rate","entries":["college-algebra-2e-m49361-ad5c905effec"]}
 {"key":"nominal value","entries":["principles-economics-3e-m63724-90d907ba34ed"]}
@@ -10143,6 +10168,8 @@
 {"key":"number line","entries":["prealgebra-2e-m81243-4f1860d2eb5f"]}
 {"key":"number of mines","entries":["eia-3b22d042455b"]}
 {"key":"number of mining operations","entries":["eia-2d6cbae8702b"]}
+{"key":"numeral and noun order","entries":["hko-numeral-order"]}
+{"key":"numeral base in language","entries":["hko-numeral-base"]}
 {"key":"numerical analysis","entries":["oewn-06016991-n"]}
 {"key":"numerical variable","entries":["introductory-statistics-2e-m46909-5212c5ad9124"]}
 {"key":"nuremberg laws","entries":["world-history-volume-2-m00045-2f54fef349bd"]}
@@ -10467,6 +10494,7 @@
 {"key":"organizational culture","entries":["principles-marketing-m00009-cdb03b287d4d","psychology-2e-m82256-cdb03b287d4d"]}
 {"key":"organizational design","entries":["principles-management-m70658-79c05484b0ae"]}
 {"key":"organizational development od","entries":["principles-management-m70660-40be9cb98766"]}
+{"key":"organizational health literacy","entries":["hko-plain-health"]}
 {"key":"organizational learning","entries":["principles-management-m70718-aee5477d4876"]}
 {"key":"organizational psychology","entries":["psychology-2e-m82254-3f6972d024d8"]}
 {"key":"organizational structure","entries":["principles-management-m70658-7294fe28c205"]}
@@ -10606,6 +10634,7 @@
 {"key":"oxyanion","entries":["chemistry-2e-m68696-d378103a5c50"]}
 {"key":"oxygen carrying capacity","entries":["biology-2e-m66648-b9b891f71f33"]}
 {"key":"oxygen dissociation curve","entries":["biology-2e-m66648-ff90de2824f2"]}
+{"key":"oxygen in aerobic respiration","entries":["hko-respiration"]}
 {"key":"oxygenates","entries":["eia-c02913d26345"]}
 {"key":"oxymoron","entries":["oewn-07122695-n"]}
 {"key":"oxytocin","entries":["biology-2e-m66629-ddd789a86b90"]}
@@ -10683,6 +10712,7 @@
 {"key":"parafollicular cell","entries":["biology-2e-m66631-6af4d1773d11"]}
 {"key":"paragneiss","entries":["oewn-92430993-n"]}
 {"key":"paragonite","entries":["oewn-14713387-n"]}
+{"key":"paragraph coherence","entries":["hko-coherence"]}
 {"key":"parallax","entries":["astronomy-2e-m59763-25d3e422e9a0","astronomy-2e-m59905-25d3e422e9a0","oewn-11548676-n"]}
 {"key":"parallel axis","entries":["university-physics-volume-1-m58330-3295349f1702"]}
 {"key":"parallel axis theorem","entries":["university-physics-volume-1-m58330-04929efb3853"]}
@@ -11007,6 +11037,7 @@
 {"key":"perpetuity","entries":["principles-finance-m00052-772f7639a7e9","principles-finance-m00068-772f7639a7e9"]}
 {"key":"persian gulf","entries":["eia-fb50d4ae79be"]}
 {"key":"persian melon","entries":["oewn-07772475-n"]}
+{"key":"persian qanat","entries":["hko-qanat"]}
 {"key":"persimmon","entries":["oewn-07762162-n"]}
 {"key":"persistence","entries":["psychology-2e-m82215-0d2a4d0e13a3"]}
 {"key":"persistent depressive disorder","entries":["psychology-2e-m82275-ae361a958a0c"]}
@@ -11280,6 +11311,7 @@
 {"key":"planuliform","entries":["biology-2e-m66396-886adf3880f7"]}
 {"key":"plaque","entries":["oewn-05251582-n"]}
 {"key":"plasma","entries":["astronomy-2e-m59877-0c4ac837abc0","biology-2e-m66651-0c4ac837abc0","chemistry-2e-m68667-0c4ac837abc0","physics-m54292-0c4ac837abc0","oewn-15016732-n"]}
+{"key":"plasma energy gain","entries":["hko-fusion-gain"]}
 {"key":"plasma membrane hormone receptor","entries":["biology-2e-m66628-75c994032ec7"]}
 {"key":"plaster","entries":["oewn-15016854-n"]}
 {"key":"plaster printing","entries":["oewn-92448721-n"]}
@@ -11345,6 +11377,7 @@
 {"key":"polar covalent bond","entries":["chemistry-2e-m68738-57dab8fae8a7"]}
 {"key":"polar glacier","entries":["oewn-09419483-n"]}
 {"key":"polar molecule","entries":["chemistry-2e-m68742-c58220887835"]}
+{"key":"polar question","entries":["hko-polar-question"]}
 {"key":"polarizability","entries":["chemistry-2e-m68761-6d3abe6e0042"]}
 {"key":"polarization","entries":["introduction-political-science-m00050-8d671a110013","introduction-sociology-3e-m90226-8d671a110013","physics-m54410-8d671a110013","university-physics-volume-2-m58413-8d671a110013","university-physics-volume-3-m58525-8d671a110013","oewn-11512414-n"]}
 {"key":"polarization feedback loop","entries":["introduction-political-science-m00071-9d9986c870b9"]}
@@ -12129,6 +12162,7 @@
 {"key":"pythagorean theorem","entries":["college-algebra-2e-m51256-37bbe12dd312"]}
 {"key":"pythagorean triangle","entries":["oewn-92439921-n"]}
 {"key":"python","entries":["oewn-83541804-n"]}
+{"key":"qhapaq nan","entries":["hko-qhapaq"]}
 {"key":"quadball","entries":["oewn-82439697-n"]}
 {"key":"quadrant","entries":["college-algebra-2e-m51252-55aebb54660c","oewn-04037322-n"]}
 {"key":"quadraphony","entries":["oewn-04037441-n"]}
@@ -12196,6 +12230,7 @@
 {"key":"quasar","entries":["astronomy-2e-m59962-24a86a184ecd","oewn-09425245-n"]}
 {"key":"quasi experimental design","entries":["lifespan-development-m00021-0c9e879edcb3"]}
 {"key":"quasi static process","entries":["university-physics-volume-2-m58396-787ed1b2dd62"]}
+{"key":"qubit measurement basis","entries":["hko-qubit"]}
 {"key":"question mark","entries":["oewn-06857090-n"]}
 {"key":"question wording effects","entries":["introduction-political-science-m00027-86f06c513b44"]}
 {"key":"questionnaire","entries":["principles-marketing-m00036-ba8850dcf4bd"]}
@@ -12324,6 +12359,7 @@
 {"key":"range of reaction","entries":["psychology-2e-m82172-b7d56fbe4090","psychology-2e-m82211-b7d56fbe4090"]}
 {"key":"rangefinder","entries":["oewn-04060620-n"]}
 {"key":"rangeland","entries":["oewn-09427953-n"]}
+{"key":"rani ki vav stepwell","entries":["hko-patan"]}
 {"key":"rank order stability","entries":["lifespan-development-m00069-18290d91b3b9"]}
 {"key":"rankine cycle","entries":["eia-8b6bc4dc6509"]}
 {"key":"rankine cycle engine","entries":["eia-3074db8df921"]}
@@ -12396,6 +12432,7 @@
 {"key":"reactive aggression","entries":["lifespan-development-m00047-e6d4156b63db"]}
 {"key":"reactive system","entries":["principles-management-m70610-31fd217f2b1a"]}
 {"key":"read only memory","entries":["oewn-04065351-n"]}
+{"key":"reading a map of indigenous australia","entries":["hko-country-map"]}
 {"key":"reading lamp","entries":["oewn-04065093-n"]}
 {"key":"reaganomics","entries":["us-history-m50200-dafc7fad4116"]}
 {"key":"real culture","entries":["introduction-sociology-3e-m90152-ed59a13edc9c"]}
@@ -14504,6 +14541,7 @@
 {"key":"stipule","entries":["biology-2e-m66599-c94ee4795975"]}
 {"key":"stitch","entries":["oewn-04328376-n"]}
 {"key":"stock","entries":["principles-economics-3e-m63861-08c4242b5f58","oewn-04329525-n"]}
+{"key":"stock and flow balance","entries":["hko-balance"]}
 {"key":"stock change","entries":["eia-c177abf0161a"]}
 {"key":"stock corporation","entries":["principles-finance-m00011-7e36934a5919"]}
 {"key":"stock dividends","entries":["introduction-business-m67779-d89ae9704720"]}
@@ -14525,6 +14563,7 @@
 {"key":"stomach pump","entries":["oewn-04333106-n"]}
 {"key":"stomp","entries":["oewn-00534728-n"]}
 {"key":"stone","entries":["oewn-04333222-n"]}
+{"key":"stone town of zanzibar","entries":["hko-zanzibar"]}
 {"key":"stonewall inn","entries":["american-government-3e-m90416-9c7a67a001d5"]}
 {"key":"stony iron meteorite","entries":["astronomy-2e-m59872-6667a90ef5d2"]}
 {"key":"stony meteorite","entries":["astronomy-2e-m59872-5c7cff2a6d96"]}
@@ -14736,6 +14775,7 @@
 {"key":"summer and winter peaking","entries":["eia-2d6a2345bdbd"]}
 {"key":"summer savory","entries":["oewn-07836936-n"]}
 {"key":"summer squash","entries":["oewn-07731466-n"]}
+{"key":"summing audio tracks","entries":["hko-mix"]}
 {"key":"sumo","entries":["oewn-00449217-n"]}
 {"key":"sump pump","entries":["oewn-04361565-n"]}
 {"key":"sun","entries":["oewn-09473603-n"]}
@@ -15367,6 +15407,7 @@
 {"key":"timbale","entries":["oewn-07640810-n"]}
 {"key":"timbre","entries":["psychology-2e-m82193-a1b8112c63f6","university-physics-volume-1-m58377-a1b8112c63f6"]}
 {"key":"timbrel","entries":["oewn-04443676-n"]}
+{"key":"timbuktu manuscript collections","entries":["hko-timbuktu"]}
 {"key":"time clock","entries":["oewn-04444410-n"]}
 {"key":"time clocks or timed switches","entries":["eia-828b4ae9d53b"]}
 {"key":"time delay measuring instrument","entries":["oewn-04444514-n"]}
@@ -15380,6 +15421,7 @@
 {"key":"time series graph","entries":["principles-finance-m00083-0af56044704f"]}
 {"key":"time signature","entries":["oewn-06877574-n"]}
 {"key":"time space compression","entries":["introduction-anthropology-m00047-ff78ac91ec1e"]}
+{"key":"time to change a stock","entries":["hko-stock-delay"]}
 {"key":"time to ship","entries":["principles-marketing-m00113-ea67b01a2fc4"]}
 {"key":"time utility","entries":["principles-marketing-m00007-9f59f5c1433d"]}
 {"key":"time value of money tmv","entries":["principles-finance-m00047-092128d1abca"]}
@@ -16053,6 +16095,7 @@
 {"key":"vermiculite","entries":["oewn-15112053-n"]}
 {"key":"vernacular","entries":["introduction-anthropology-m00039-85c59fad57d7"]}
 {"key":"vernier caliper","entries":["oewn-04536263-n"]}
+{"key":"verse and chorus form","entries":["hko-chorus"]}
 {"key":"versicle","entries":["oewn-06396887-n"]}
 {"key":"versification","entries":["oewn-07108269-n"]}
 {"key":"verstehen","entries":["introduction-sociology-3e-m90143-bd001d4ba948"]}
@@ -16231,6 +16274,7 @@
 {"key":"warranty contracts","entries":["eia-2c2793e52f37"]}
 {"key":"warren","entries":["oewn-09497895-n"]}
 {"key":"warring states period","entries":["introduction-philosophy-m00057-149736033488"]}
+{"key":"warsaw old town reconstruction","entries":["hko-warsaw"]}
 {"key":"warsaw pact","entries":["world-history-volume-2-m00034-52a1bb70d89b"]}
 {"key":"wash","entries":["oewn-04560531-n","oewn-09498025-n"]}
 {"key":"wash and wear","entries":["oewn-04560847-n"]}

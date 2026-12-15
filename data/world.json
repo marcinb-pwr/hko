@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "explanationLanguage": "en",
+  "inquiries": [
+    {
+      "id": "memory",
+      "question": "How do communities record the past?",
+      "compare": "Compare what survives in an object, an oral account and a reconstruction. What would count as independent evidence for the same claim?",
+      "cases": [
+        {
+          "concept": "hko-roi-mata",
+          "context": "Vanuatu · Efate and nearby islands",
+          "period": "Chief Roi Mata’s legacy",
+          "focus": "Compare oral accounts with archaeology at three connected places."
+        },
+        {
+          "concept": "hko-timbuktu",
+          "context": "Mali · Timbuktu",
+          "period": "Manuscript traditions",
+          "focus": "Separate a text’s date of composition from the date of the surviving copy."
+        },
+        {
+          "concept": "us-history-m49986-387dc0e6e06e",
+          "context": "Andes · Inka",
+          "period": "Inka period",
+          "focus": "Which observations can you make about knots and cords before interpreting a record?"
+        },
+        {
+          "concept": "hko-warsaw",
+          "context": "Poland · Warsaw",
+          "period": "After 1945",
+          "focus": "Compare a surviving street, a historic image and a rebuilt façade."
+        },
+        {
+          "concept": "world-history-volume-1-m00115-53521efd17d5",
+          "context": "Peru · Nasca and Palpa",
+          "period": "Pre-Hispanic Andes",
+          "focus": "What does the outline of a geoglyph establish about its makers’ intentions?"
+        }
+      ]
+    },
+    {
+      "id": "exchange",
+      "question": "What travels along a trade route?",
+      "compare": "Trace goods, messages, institutions and people separately. Which kinds of evidence would establish contact, migration or political control?",
+      "cases": [
+        {
+          "concept": "hko-qhapaq",
+          "context": "Andes · Qhapaq Ñan",
+          "period": "Earlier routes and Inka expansion",
+          "focus": "Compare carrying goods with handing off messages across mountainous terrain."
+        },
+        {
+          "concept": "world-history-volume-1-m00128-423e11c89728",
+          "context": "Central, South and East Asia",
+          "period": "Overland Silk Roads",
+          "focus": "How could a commodity travel much farther than any one merchant?"
+        },
+        {
+          "concept": "hko-zanzibar",
+          "context": "Tanzania · Zanzibar",
+          "period": "Indian Ocean trade",
+          "focus": "What evidence would distinguish the movement of wood from the movement of craftspeople?"
+        },
+        {
+          "concept": "world-history-volume-2-m00009-0eb0d631364c",
+          "context": "Malay Peninsula · Melaka",
+          "period": "Melaka Sultanate",
+          "focus": "What does a maritime code reveal about expectations among people aboard a vessel?"
+        },
+        {
+          "concept": "world-history-volume-1-m00095-304668f7a264",
+          "context": "West, Central, Eastern and Southern Africa",
+          "period": "Long-term dispersal",
+          "focus": "Why is the spread of related languages alone insufficient to reconstruct everyone’s ancestry?"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "question": "How do people share and manage water?",
+      "compare": "Sketch a source, a route and a user in each case. What part of the arrangement can a physical diagram explain, and where would you need local testimony?",
+      "cases": [
+        {
+          "concept": "us-history-m49986-65b64348800d",
+          "context": "Mexico · Xochimilco",
+          "period": "Historic and continuing cultivation",
+          "focus": "Examine how raised beds and canals work together."
+        },
+        {
+          "concept": "hko-subak",
+          "context": "Indonesia · Bali",
+          "period": "Continuing irrigation traditions",
+          "focus": "Which water decisions require cooperation upstream and downstream?"
+        },
+        {
+          "concept": "hko-hani",
+          "context": "China · Honghe, Yunnan",
+          "period": "Hani rice terraces",
+          "focus": "Follow water from a forested slope to agricultural terraces."
+        },
+        {
+          "concept": "hko-qanat",
+          "context": "Iran · Iranian plateau",
+          "period": "Long-standing water systems",
+          "focus": "How can water reach an outlet without a powered pump?"
+        },
+        {
+          "concept": "hko-patan",
+          "context": "India · Gujarat",
+          "period": "11th century",
+          "focus": "Read a stepped structure as access to water and as a space of visual art."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "question": "What does a written sign represent?",
+      "compare": "A unit on the page might correspond to a sound, a syllable or a unit of meaning. Compare two examples before deciding what to count.",
+      "cases": [
+        {
+          "concept": "hko-arabic-vowels",
+          "context": "Arabic writing",
+          "period": "Vowel marking",
+          "focus": "Which sounds must readers sometimes supply from context?"
+        },
+        {
+          "concept": "hko-ethiopic-series",
+          "context": "Ethiopia and Eritrea · Ethiopic script",
+          "period": "Consonant and vowel series",
+          "focus": "Compare signs with a shared consonant."
+        },
+        {
+          "concept": "hko-hangul-block",
+          "context": "Korean · 한글",
+          "period": "Letter arrangement",
+          "focus": "Count letters and blocks separately."
+        },
+        {
+          "concept": "hko-vowel-sign",
+          "context": "South Asia · देवनागरी",
+          "period": "Vowel signs",
+          "focus": "Compare where a sign is placed with when its sound is pronounced."
+        },
+        {
+          "concept": "hko-han-character",
+          "context": "Written Chinese · 汉字 / 漢字",
+          "period": "Compound words",
+          "focus": "Count units in a word for a railway station."
+        },
+        {
+          "concept": "oewn-06374199-n",
+          "context": "Braille across languages",
+          "period": "Tactile reading",
+          "focus": "How can a reader tell two tactile patterns apart?"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "question": "Who defines a language community?",
+      "compare": "Compare what a language map, a school and an account of everyday speech can each show. Whose perspective is missing?",
+      "cases": [
+        {
+          "concept": "hko-country-map",
+          "context": "Aboriginal and Torres Strait Islander Australia",
+          "period": "Contemporary mapping",
+          "focus": "Identify the limits of drawing fixed lines around groups."
+        },
+        {
+          "concept": "hko-kohanga",
+          "context": "Aotearoa New Zealand · te reo Māori",
+          "period": "From 1982",
+          "focus": "What evidence would show that children use the language with their whānau?"
+        },
+        {
+          "concept": "world-history-volume-2-m00042-ef13b74e5743",
+          "context": "East Africa · Kiswahili",
+          "period": "Coastal connections",
+          "focus": "Why does sharing a language tell us little about an individual’s place of origin?"
+        },
+        {
+          "concept": "hko-signed-negation",
+          "context": "Signed languages · multiple communities",
+          "period": "Comparative grammar",
+          "focus": "Do different sign languages use the same patterns for exceptional negative forms?"
+        },
+        {
+          "concept": "introduction-anthropology-m00067-e7af6a948fee",
+          "context": "Latin America · compadrazgo",
+          "period": "Social kinship",
+          "focus": "How might a term of address signal a relationship beyond biological descent?"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "question": "How is authority justified and contested?",
+      "compare": "Identify who made a claim to authority and whose evidence could challenge it. Compare institutions in their own historical settings.",
+      "cases": [
+        {
+          "concept": "world-history-volume-1-m00127-67392da47878",
+          "context": "China · dynastic legitimacy",
+          "period": "Early Chinese history",
+          "focus": "What could justify a change of ruler within the Mandate of Heaven?"
+        },
+        {
+          "concept": "world-history-volume-2-m00064-5d2edec8d646",
+          "context": "Spanish colonial Americas",
+          "period": "Colonial period",
+          "focus": "Compare a royal grant with evidence of a community’s experience."
+        },
+        {
+          "concept": "us-history-m50036-058abf7c69bb",
+          "context": "United States",
+          "period": "1787–1788",
+          "focus": "Distinguish a historical political movement from a general constitutional arrangement."
+        },
+        {
+          "concept": "world-history-volume-2-m00025-0d67a0c57c2d",
+          "context": "India · Salt March",
+          "period": "1930",
+          "focus": "How could a daily necessity become a means of contesting colonial authority?"
+        },
+        {
+          "concept": "world-history-volume-2-m00025-c3c97c699f02",
+          "context": "Africa and its diasporas",
+          "period": "19th and 20th centuries",
+          "focus": "What political aims could cross borders without assuming a single African political viewpoint?"
+        },
+        {
+          "concept": "world-history-volume-2-m00036-bc6a445461fa",
+          "context": "Asia, Africa, Europe and Latin America",
+          "period": "Cold War",
+          "focus": "How did states pursue political agency amid competing blocs?"
+        }
+      ]
+    }
+  ]
+}

@@ -65,7 +65,8 @@ function load(file, extra, unlinked=false) {
       .map(f=>json(here('data/references/'+f)));
     require('./lib/errata').applyErrata(books,references,json(here('data/errata.json')));
     reference = Books.index(books,db.domains,json(here('data/classification.json')));
-    reference.concepts=Concepts.index(reference,references,db.domains,json(here('data/comparisons.json')));
+    reference.concepts=Concepts.index(reference,references,db.domains,json(here('data/comparisons.json')),
+      json(here('data/field-notes.json')));
   }
   if (!unlinked && !reference.graph) {
     const rows=fs.readdirSync(here('data/graph')).filter(f=>f.endsWith('.jsonl')).sort()
@@ -84,7 +85,7 @@ function build(db) {
     .replace(/</g, '\\u003c');
   const files = {'EXPERIMENTS':'lib/experiments.js', 'METHODS':'lib/methods.js', 'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'ROUTES':'lib/routes.js', 'CUBE':'lib/cube.js', 'GUIDE':'web/cube.js', 'METHODVIEW':'web/methods.js', 'APP':'web/app.js'};
   const corpus = gzipSync(JSON.stringify({books:db.reference.books,classification:db.reference.classification,
-    references:db.reference.concepts.references,comparisons:db.reference.concepts.comparisons,
+    notes:db.reference.concepts.notes,references:db.reference.concepts.references,comparisons:db.reference.concepts.comparisons,
     teaching:db.reference.teaching.data,graph:[...db.reference.graph.nodes.values()],bridges:db.reference.graph.bridges}),{level:9}).toString('base64');
   return read(here('web/template.html')).replace(/@@([A-Z]+)@@/g, (_,tag) =>
     tag === 'METHODDATA' ? JSON.stringify(HKO.methods.data).replace(/</g,'\\u003c') :

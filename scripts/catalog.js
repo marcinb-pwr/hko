@@ -48,7 +48,22 @@ sources.push('Open English Wordnet is a lexical reference. The broader-term link
   'The energy glossary has US-specific definitions, including regulatory and historical ones. The selected paragraphs retain the original wording, with markup removed and whitespace normalized. Material with external links and incomplete entries is excluded. The source does not give a single publication date for these entries.','',
   'The [importer](../scripts/import_references.py) expects the Wordnet XML gzip download saved as SOURCE_DIR/oewn.xml.gz and the 26 [EIA glossary pages](https://www.eia.gov/tools/glossary/index.php?id=A) with the id parameter from A to Z saved under SOURCE_DIR/eia/A.html through Z.html. The [source lock](../scripts/references.lock.json) pins the raw SHA-256 digests. A changed live page requires inspection before refreshing its recorded hash. All study features work using the committed records without fetching any pages.','',
   '```sh','python3 -B scripts/import_references.py SOURCE_DIR regenerated.local.references','diff -qr data/references regenerated.local.references','npm run refresh','node --test','```');
+sources.push('','## Field notes','',
+  'The '+concepts.notes.entries.length+' [original HKO explanations](../data/field-notes.json) form one editorial collection. Their links point to background reading. The examples, prerequisites and exercises are HKO judgments. A linked reading does not imply review, endorsement or independent confirmation. The licenses on imported extracts do not extend to these notes.','',
+  ...Object.values(concepts.notes.readings).map(s=>'- ['+s.title+']('+s.url+')'));
+const languages=require('../data/languages.json');
+sources.push('','## Language comparisons','',
+  'Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. [The World Atlas of Language Structures Online](https://wals.info/). Leipzig, Max Planck Institute for Evolutionary Anthropology. [CLDF release '+languages.release+'](https://doi.org/'+languages.doi+') · [Pinned source]('+languages.source+') · [CC BY 4.0]('+languages.license+').','',
+  'The [comparison data](../data/languages.json) select ten features and keep the WALS variety names and macroareas as published. An entry can be a particular variety. Names reflect the source edition, including historical terms. Geographical labels are broad groupings for this dataset. They are unsuitable for assigning identities to people.','',
+  'Each feature links to a teaching concept, chapter author and code key. Each variety retains its WALS ID, label, area, Glottocode where supplied and recorded values. Each value array contains the code, the original bibliographic keys if supplied, and an optional comment. The WALS value link joins the feature ID and variety ID with a hyphen. The [source bibliography]('+languages.source.replace('/tree/','/blob/')+'/cldf/sources.bib) resolves the keys. The underlying data may use working categories or omit references for some entries.','',
+  'A missing value may reflect scope, applicability or missing evidence. Read each chapter’s sampling and coding rules. The signed-language feature uses its own sample. Counts of observations are separate from dictionary definitions and do not estimate numbers of speakers.','',
+  ...Object.entries(languages.features).map(([k,f])=>'- '+f.author+' · ['+k+' '+f.title+'](https://wals.info/chapter/'+k.slice(0,-1)+')'),
+  '','To reproduce from the pinned checkout, use the exact CSV bytes including line endings. The importer verifies each SHA-256 digest and needs only the Python standard library.','',
+  '```sh','python3 -B scripts/import_languages.py PATH_TO_WALS > languages.local.json','diff -u data/languages.json languages.local.json','```','',
+  '## Education categories','',
+  'Source of the [field names and codes](../data/field-review.json) is [Eurostat, ISCED-F 2013]('+require('../data/field-review.json').url+'). The [selection and interpretation](BREADTH.md#external-review) are HKO’s own. See [Eurostat copyright and reuse](https://ec.europa.eu/eurostat/about-us/policies/copyright).');
 write('SOURCES.md',sources);
+write('BREADTH.md',require('./breadth').report(db));
 const graph=db.reference.graph.counts, basis=graph.byBasis, teaching=db.reference.teaching;
 const rows=[...db.reference.graph.nodes.values()];
 const lessons=require('../lib/routes').sequences(db);
@@ -78,6 +93,7 @@ function practiceSummary(nodes) {
 const missing=targets.filter(n=>!covered(n));
 const maxUses=missing.reduce((max,n)=>Math.max(max,uses.get(n.id)||0),0);
 const lines=['# Coverage by field','',
+  '[Breadth and depth by subfield](BREADTH.md) · [Review unmatched education fields](BREADTH.md#external-review) · [Explore the matrix](https://marcinb-pwr.github.io/hko/#coverage=all)','',
   'The [concept directory](../data/concepts.jsonl) groups '+stats.definitions+' source definitions into '+stats.labels+' distinct normalized labels from '+stats.sources+' sources. '+stats.multiSource+' labels occur in multiple sources, including '+stats.multiProvider+' across publishers. A shared spelling can hide different meanings. These counts do not measure independent confirmation.','',
   'The [graph](../data/graph/) contains '+graph.links+' directed links. '+graph.crossField+' go between different field IDs, including '+graph.crossFamily+' crossing top-level families. '+graph.crossFieldNodes+' definitions have at least one link to another field. The links include '+graph.byKind.requires+' mapped prerequisite edges and '+graph.byKind.application+' cross-field exercises. A source and target pair is counted once per direction.','',
   '**Depth coverage** · '+basis.foundation+' scoped foundations, '+basis.mapped+' other mapped definitions, '+basis.estimate+' estimates, '+(basis.minimum || 0)+' provisional lower bounds and '+basis.unknown+' unknown. The '+mapped.length+' mapped meanings span '+distinct(mapped)+' distinct labels. [Calculation and limitations](FRAMEWORK.md#the-concept-graph).','',

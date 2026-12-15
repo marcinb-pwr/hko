@@ -132,11 +132,14 @@ const methods=Object.fromEntries(Object.entries(require('../data/methods.json'))
 const {teaching,concepts}=db.reference;
 const practice=Object.fromEntries([...teaching.applications].map(([id,items])=>{
   const r=concepts.byId.get(id);
-  const source=r.title+(r.section?' · '+r.context:'');
+  const source=r.title+(r.section||r.source==='hko-notes'?' · '+r.context:'');
   return [id,{source,prior:sequences.get(id)?.prior || 0,check:teaching.checks.has(id),worked:true,
     methods:[...items.keys()],tasks:Object.fromEntries([...items].map(([key,item])=>[key,item.task]))}];
 }));
-const payload={fields:data,questions,methods,practice,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
+const parents=Object.fromEntries([...db.domains].map(([id,d])=>[id,d.parent||'all']));
+const world=require('../data/world.json');
+const languageFeatures=Object.fromEntries(Object.entries(require('../data/languages.json').features).map(([k,f])=>[f.concept,k]));
+const payload={parents,world,languageFeatures,checks:[...teaching.checks.keys()],fields:data,questions,methods,practice,plans:Object.fromEntries(sequences),domains:Object.fromEntries([...db.domains].map(([id,d])=>[id,corePath(id)])),counts,stats};
 function corePath(id){return require('../lib/core').domainPath(db,id);}
 write('index.html',fs.readFileSync(path.join(__dirname,'..','web','atlas.html'),'utf8')
   .replace('@@MAP@@',()=>chart(true)).replace('@@DATA@@',()=>JSON.stringify(payload).replace(/</g,'\\u003c'))
