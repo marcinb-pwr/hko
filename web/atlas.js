@@ -101,7 +101,9 @@
       }
       results.append(row);
     }
+    if(n.why) results.append(element('p',n.why,'sub'));
     launch('Study this meaning','term='+encodeURIComponent(n.id));
+    launch('Build my plan','plan='+encodeURIComponent(n.id));
     results.append(element('h3','Connected concepts'));
     const list=element('div','','cards');
     for(const [kind,id] of n.links){

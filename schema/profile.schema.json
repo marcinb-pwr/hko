@@ -98,6 +98,50 @@
         "minimum": 1,
         "maximum": 3
       }
+    },
+    "checkedTerms": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,62}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,62}$"
+      }
+    },
+    "reviewTerms": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,62}$"
+      },
+      "additionalProperties": {
+        "const": true
+      }
+    },
+    "lastPlan": {
+      "type": "object",
+      "required": [
+        "id",
+        "level",
+        "prepare"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,62}$"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "prepare": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
     }
   }
 }

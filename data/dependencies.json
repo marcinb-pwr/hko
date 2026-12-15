@@ -1,799 +1,3023 @@
 {
-  "chemistry-2e-m68674-0f82aca66af9": [],
-  "astronomy-2e-m59776-4084a32b9bba": [],
-  "chemistry-2e-m68667-4084a32b9bba": [],
-  "physics-m54138-4084a32b9bba": [],
-  "physics-m54108-5a452459503b": [],
-  "university-physics-volume-1-m58282-5a452459503b": [],
-  "physics-m54135-32500d7500ce": [],
-  "university-physics-volume-1-m58295-32500d7500ce": [],
-  "physics-m54271-381cfb6e1e42": [],
-  "chemistry-2e-m68724-381cfb6e1e42": [],
-  "physics-m54287-b314ae60cb74": [],
-  "university-physics-volume-2-m58412-a6d8fc33990e": [],
-  "prealgebra-2e-m81326-49387897bee2": [],
-  "prealgebra-2e-m81332-4a91ee5f0106": [],
-  "oewn-00873254-n": [],
-  "oewn-00872590-n": [],
-  "prealgebra-2e-m81244-09f5ffef2830": [],
-  "prealgebra-2e-m81245-69ea741e98fd": [],
-  "prealgebra-2e-m81303-c549779d79e5": [],
-  "college-algebra-2e-m51239-3b325109deb0": [],
-  "introductory-statistics-2e-m46942-4e80abb5b146": [],
-  "introductory-statistics-2e-m46909-5b828861aec1": [],
-  "introductory-statistics-2e-m46882-16b6668d9831": [],
-  "principles-economics-3e-m63601-683b531f41ec": [],
-  "principles-economics-3e-m63580-c3c00aafd4e6": [],
-  "principles-economics-3e-m63584-e4d693d24e64": [],
-  "principles-finance-m00047-828408e40d4f": [],
-  "principles-economics-3e-m63713-d59386e0ae43": [],
-  "introduction-business-m67761-74f63d2e2712": [],
-  "entrepreneurship-m71157-8bf729ffe074": [],
-  "principles-economics-3e-m63679-d2b36292639e": [],
-  "principles-economics-3e-m63679-562faa65e991": [],
-  "principles-economics-3e-m63862-2c6ef0f0d0e4": [],
-  "psychology-2e-m82206-a4ef304ba42a": [],
-  "psychology-2e-m82199-edd95740e339": [],
-  "biology-2e-m66699-08bf2418cca9": [],
-  "psychology-2e-m82162-f054cfcb3f1c": [],
-  "psychology-2e-m82192-595f053100ff": [],
-  "astronomy-2e-m59770-cb5815fe5c3c": [],
-  "oewn-09467004-n": [],
-  "biology-2e-m66701-570dd38dc5ba": [],
-  "oewn-03806455-n": [],
-  "oewn-03086983-n": [],
-  "psychology-2e-m82207-b1eb2ec8ac9f": [],
-  "oewn-05855965-n": [],
-  "introduction-philosophy-m00028-7ca7e06b7809": [],
-  "introduction-philosophy-m00028-89db2ad881f2": [],
-  "introduction-sociology-3e-m90142-f1947f79fdfb": [],
-  "american-government-3e-m90378-ab5e9e376f95": [],
-  "introduction-political-science-m00003-4ba69735ca53": [],
-  "chemistry-2e-m68667-1bf521836de9": [],
-  "physics-m54057-1bf521836de9": [],
-  "oewn-11470244-n": [],
-  "physics-m54108-63e6ce93e1bc": [
-    "chemistry-2e-m68674-0f82aca66af9"
-  ],
-  "physics-m54108-dcd2d24e4ae9": [
-    "physics-m54108-5a452459503b"
-  ],
-  "university-physics-volume-1-m58282-dcd2d24e4ae9": [
-    "physics-m54108-5a452459503b"
-  ],
-  "physics-m54104-bbccb9c002d5": [
-    "physics-m54108-63e6ce93e1bc",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54104-7d2857159e30": [
-    "physics-m54108-dcd2d24e4ae9",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54094-8da078cc2a03": [
-    "physics-m54104-7d2857159e30",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54135-b8ed780f0b28": [
-    "physics-m54135-32500d7500ce"
-  ],
-  "physics-m54142-0844df8fee9e": [
-    "physics-m54138-4084a32b9bba",
-    "astronomy-2e-m59777-d4e3fc7b0477"
-  ],
-  "astronomy-2e-m59777-d4e3fc7b0477": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54135-32500d7500ce"
-  ],
-  "oewn-11484542-n": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54135-32500d7500ce"
-  ],
-  "astronomy-2e-m59775-4fa1a13ac468": [
-    "astronomy-2e-m59777-d4e3fc7b0477"
-  ],
-  "astronomy-2e-m59778-dc4b4e203f9d": [
-    "astronomy-2e-m59775-4fa1a13ac468"
-  ],
-  "university-physics-volume-1-m58318-446be308664e": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54104-7d2857159e30"
-  ],
-  "physics-m54271-00e13ed7af55": [
-    "physics-m54135-32500d7500ce",
-    "physics-m54108-dcd2d24e4ae9"
-  ],
-  "university-physics-volume-1-m58719-00e13ed7af55": [
-    "physics-m54135-32500d7500ce",
-    "physics-m54108-dcd2d24e4ae9"
-  ],
-  "oewn-11473837-n": [
-    "physics-m54135-32500d7500ce",
-    "physics-m54108-dcd2d24e4ae9"
-  ],
-  "physics-m54271-07d715edb696": [
-    "physics-m54271-00e13ed7af55",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "university-physics-volume-1-m58310-07d715edb696": [
-    "physics-m54271-00e13ed7af55",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "oewn-11473433-n": [
-    "physics-m54271-00e13ed7af55",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54271-a055e89869bd": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54104-bbccb9c002d5",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "university-physics-volume-1-m58308-a055e89869bd": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54104-bbccb9c002d5",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "eia-70511f715b19": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54104-bbccb9c002d5",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "oewn-11490892-n": [
-    "physics-m54138-4084a32b9bba",
-    "physics-m54104-bbccb9c002d5",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "physics-m54271-d8725eaff83f": [
-    "physics-m54271-381cfb6e1e42",
-    "physics-m54108-5a452459503b"
-  ],
-  "university-physics-volume-1-m58312-d8725eaff83f": [
-    "physics-m54271-381cfb6e1e42",
-    "physics-m54108-5a452459503b"
-  ],
-  "physics-m54271-a9560de39035": [
-    "physics-m54271-a055e89869bd",
-    "physics-m54271-d8725eaff83f"
-  ],
-  "university-physics-volume-1-m58314-a9560de39035": [
-    "physics-m54271-a055e89869bd",
-    "physics-m54271-d8725eaff83f"
-  ],
-  "physics-m54287-5a2a0ed9aa3a": [
-    "physics-m54271-381cfb6e1e42",
-    "physics-m54287-b314ae60cb74"
-  ],
-  "university-physics-volume-2-m58387-5a2a0ed9aa3a": [
-    "physics-m54271-381cfb6e1e42",
-    "physics-m54287-b314ae60cb74"
-  ],
-  "oewn-11486442-n": [
-    "physics-m54271-381cfb6e1e42",
-    "physics-m54287-b314ae60cb74"
-  ],
-  "physics-m54290-4cad17910bd7": [
-    "physics-m54287-5a2a0ed9aa3a"
-  ],
-  "university-physics-volume-2-m58389-4cad17910bd7": [
-    "physics-m54287-5a2a0ed9aa3a"
-  ],
-  "physics-m54290-db5e18d0a154": [
-    "physics-m54287-5a2a0ed9aa3a"
-  ],
-  "university-physics-volume-2-m58389-db5e18d0a154": [
-    "physics-m54287-5a2a0ed9aa3a"
-  ],
-  "physics-m54287-71a4ad695c49": [
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "chemistry-2e-m68750-b667446e6eb2": [
-    "physics-m54135-32500d7500ce",
-    "prealgebra-2e-m81332-4a91ee5f0106",
-    "oewn-00872590-n"
-  ],
-  "physics-m54305-b667446e6eb2": [
-    "physics-m54135-32500d7500ce",
-    "prealgebra-2e-m81332-4a91ee5f0106",
-    "oewn-00872590-n"
-  ],
-  "university-physics-volume-1-m58342-b667446e6eb2": [
-    "physics-m54135-32500d7500ce",
-    "prealgebra-2e-m81332-4a91ee5f0106",
-    "oewn-00872590-n"
-  ],
-  "university-physics-volume-1-m58353-b667446e6eb2": [
-    "physics-m54135-32500d7500ce",
-    "prealgebra-2e-m81332-4a91ee5f0106",
-    "oewn-00872590-n"
-  ],
-  "physics-m54314-4b125ec99a74": [
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "university-physics-volume-1-m58368-4b125ec99a74": [
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "physics-m54154-514cb13f6034": [
-    "physics-m54314-4b125ec99a74"
-  ],
-  "astronomy-2e-m59792-2e9089fefc7a": [
-    "physics-m54314-4b125ec99a74",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54154-2e9089fefc7a": [
-    "physics-m54314-4b125ec99a74",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54331-dd29442deca6": [
-    "physics-m54314-4b125ec99a74"
-  ],
-  "university-physics-volume-1-m58375-dd29442deca6": [
-    "physics-m54314-4b125ec99a74"
-  ],
-  "physics-m54333-4fea05be302d": [
-    "physics-m54314-4b125ec99a74",
-    "physics-m54108-dcd2d24e4ae9"
-  ],
-  "astronomy-2e-m59792-cbf73350941b": [
-    "physics-m54314-4b125ec99a74",
-    "chemistry-2e-m68674-0f82aca66af9"
-  ],
-  "physics-m54321-cbf73350941b": [
-    "physics-m54314-4b125ec99a74",
-    "chemistry-2e-m68674-0f82aca66af9"
-  ],
-  "university-physics-volume-1-m58368-cbf73350941b": [
-    "physics-m54314-4b125ec99a74",
-    "chemistry-2e-m68674-0f82aca66af9"
-  ],
-  "astronomy-2e-m59799-61b27e15e6ab": [
-    "astronomy-2e-m59792-2e9089fefc7a",
-    "physics-m54104-7d2857159e30"
-  ],
-  "physics-m54334-61b27e15e6ab": [
-    "astronomy-2e-m59792-2e9089fefc7a",
-    "physics-m54104-7d2857159e30"
-  ],
-  "university-physics-volume-1-m58381-61b27e15e6ab": [
-    "astronomy-2e-m59792-2e9089fefc7a",
-    "physics-m54104-7d2857159e30"
-  ],
-  "oewn-11533612-n": [
-    "astronomy-2e-m59792-2e9089fefc7a",
-    "physics-m54104-7d2857159e30"
-  ],
-  "physics-m54318-f30409c51a78": [
-    "physics-m54314-4b125ec99a74"
-  ],
-  "physics-m54318-3e0aa7edd444": [
-    "physics-m54314-4b125ec99a74"
-  ],
-  "physics-m54369-b767a98a02bc": [
-    "physics-m54314-4b125ec99a74"
-  ],
-  "physics-m54428-1d19f4967106": [
-    "physics-m54135-32500d7500ce",
-    "university-physics-volume-2-m58412-a6d8fc33990e"
-  ],
-  "university-physics-volume-2-m58722-1d19f4967106": [
-    "physics-m54135-32500d7500ce",
-    "university-physics-volume-2-m58412-a6d8fc33990e"
-  ],
-  "physics-m54426-918cd29e81cc": [
-    "physics-m54271-d8725eaff83f",
-    "university-physics-volume-2-m58412-a6d8fc33990e"
-  ],
-  "university-physics-volume-2-m58430-918cd29e81cc": [
-    "physics-m54271-d8725eaff83f",
-    "university-physics-volume-2-m58412-a6d8fc33990e"
-  ],
-  "university-physics-volume-2-m58430-01112e706d9e": [
-    "physics-m54426-918cd29e81cc"
-  ],
-  "eia-3bee108598c3": [
-    "physics-m54426-918cd29e81cc"
-  ],
-  "physics-m54437-e1a0b925fa3b": [
-    "university-physics-volume-2-m58412-a6d8fc33990e",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "eia-4b6cee37c9d0": [
-    "university-physics-volume-2-m58412-a6d8fc33990e",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m54599-fbe4a0869947": [
-    "physics-m54437-e1a0b925fa3b"
-  ],
-  "eia-3a3c20790135": [
-    "physics-m54437-e1a0b925fa3b"
-  ],
-  "physics-m54437-be970d090a9b": [
-    "physics-m54437-e1a0b925fa3b",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "oewn-11524062-n": [
-    "physics-m54437-e1a0b925fa3b",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "physics-m54446-bd20d7f1ba7a": [
-    "physics-m54271-381cfb6e1e42",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "eia-abbd64e0f7c2": [
-    "physics-m54271-381cfb6e1e42",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "physics-m63179-da38bb593bb3": [
-    "university-physics-volume-2-m58412-a6d8fc33990e",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "university-physics-volume-2-m58448-da38bb593bb3": [
-    "university-physics-volume-2-m58412-a6d8fc33990e",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "university-physics-volume-2-m58448-74badef58b2f": [
-    "physics-m63179-da38bb593bb3",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "oewn-11453660-n": [
-    "physics-m63179-da38bb593bb3",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "physics-m54437-306e696ae497": [
-    "physics-m54437-e1a0b925fa3b"
-  ],
-  "oewn-11444066-n": [
-    "physics-m54437-e1a0b925fa3b"
-  ],
-  "physics-m54437-373b8825da2e": [
-    "physics-m54437-e1a0b925fa3b"
-  ],
-  "oewn-11467249-n": [
-    "physics-m54437-e1a0b925fa3b"
-  ],
-  "university-physics-volume-2-m58658-fd237f3d1274": [
-    "physics-m54437-306e696ae497",
-    "university-physics-volume-2-m58430-01112e706d9e"
-  ],
-  "chemistry-2e-m68687-469dfc0b18c7": [
-    "chemistry-2e-m68667-1bf521836de9"
-  ],
-  "chemistry-2e-m68687-37e1d3b95593": [
-    "chemistry-2e-m68667-1bf521836de9"
-  ],
-  "chemistry-2e-m68687-88b1deea6a18": [
-    "chemistry-2e-m68667-1bf521836de9"
-  ],
-  "chemistry-2e-m68692-d6806158f753": [
-    "chemistry-2e-m68667-1bf521836de9",
-    "university-physics-volume-2-m58412-a6d8fc33990e"
-  ],
-  "physics-m54580-1b046c85ff06": [
-    "chemistry-2e-m68687-469dfc0b18c7"
-  ],
-  "astronomy-2e-m59794-3baac24f680c": [
-    "physics-m54580-1b046c85ff06",
-    "chemistry-2e-m68687-37e1d3b95593"
-  ],
-  "physics-m54580-3baac24f680c": [
-    "physics-m54580-1b046c85ff06",
-    "chemistry-2e-m68687-37e1d3b95593"
-  ],
-  "chemistry-2e-m68667-445929267209": [
-    "chemistry-2e-m68667-1bf521836de9"
-  ],
-  "chemistry-2e-m68667-cd282cd375dc": [
-    "chemistry-2e-m68667-1bf521836de9"
-  ],
-  "chemistry-2e-m68667-ee0df97cece4": [
-    "chemistry-2e-m68667-445929267209"
-  ],
-  "chemistry-2e-m68696-a2b03eba8d12": [
-    "chemistry-2e-m68692-d6806158f753"
-  ],
-  "chemistry-2e-m68696-64149f4e584c": [
-    "chemistry-2e-m68687-88b1deea6a18",
-    "chemistry-2e-m68667-1bf521836de9"
-  ],
-  "oewn-13888765-n": [
-    "prealgebra-2e-m81326-49387897bee2"
-  ],
-  "prealgebra-2e-m81326-0a3f13c673af": [
-    "oewn-13888765-n"
-  ],
-  "oewn-13901977-n": [
-    "oewn-13888765-n"
-  ],
-  "prealgebra-2e-m81332-42dc5d1744b5": [
-    "prealgebra-2e-m81326-0a3f13c673af"
-  ],
-  "oewn-13902604-n": [
-    "prealgebra-2e-m81326-0a3f13c673af"
-  ],
-  "prealgebra-2e-m81332-32dfed947e8b": [
-    "oewn-13888765-n",
-    "prealgebra-2e-m81326-49387897bee2"
-  ],
-  "oewn-13906003-n": [
-    "oewn-13888765-n",
-    "prealgebra-2e-m81326-49387897bee2"
-  ],
-  "oewn-13901273-n": [
-    "prealgebra-2e-m81332-32dfed947e8b"
-  ],
-  "college-algebra-2e-m51239-edfc47701c05": [
-    "college-algebra-2e-m51239-3b325109deb0"
-  ],
-  "prealgebra-2e-m81268-edfc47701c05": [
-    "college-algebra-2e-m51239-3b325109deb0"
-  ],
-  "college-algebra-2e-m51261-78f9ac018e55": [
-    "college-algebra-2e-m51239-3b325109deb0"
-  ],
-  "oewn-13806028-n": [
-    "college-algebra-2e-m51239-3b325109deb0"
-  ],
-  "college-algebra-2e-m51253-fb1acd449622": [
-    "prealgebra-2e-m81303-c549779d79e5",
-    "prealgebra-2e-m81245-69ea741e98fd"
-  ],
-  "college-algebra-2e-m51270-2707c967d39b": [
-    "college-algebra-2e-m51261-78f9ac018e55",
-    "college-algebra-2e-m51253-fb1acd449622"
-  ],
-  "oewn-92436704-n": [
-    "college-algebra-2e-m51261-78f9ac018e55",
-    "college-algebra-2e-m51253-fb1acd449622"
-  ],
-  "college-algebra-2e-m51253-9c0b85d6954b": [
-    "college-algebra-2e-m51239-edfc47701c05"
-  ],
-  "college-algebra-2e-m51246-61890d2331f4": [
-    "college-algebra-2e-m51239-3b325109deb0"
-  ],
-  "college-algebra-2e-m51256-0172d5f04122": [
-    "college-algebra-2e-m51239-edfc47701c05",
-    "college-algebra-2e-m51246-61890d2331f4"
-  ],
-  "introductory-statistics-2e-m46909-b38ae2c5b845": [
-    "prealgebra-2e-m81244-09f5ffef2830",
-    "oewn-00872590-n"
-  ],
-  "introductory-statistics-2e-m46928-5e23ec6a300d": [
-    "introductory-statistics-2e-m46882-16b6668d9831"
-  ],
-  "prealgebra-2e-m81302-e642b12901a6": [
-    "introductory-statistics-2e-m46882-16b6668d9831"
-  ],
-  "principles-finance-m00078-e642b12901a6": [
-    "introductory-statistics-2e-m46882-16b6668d9831"
-  ],
-  "principles-marketing-m00036-e642b12901a6": [
-    "introductory-statistics-2e-m46882-16b6668d9831"
-  ],
-  "principles-finance-m00079-7c0766a4cdd8": [
-    "introductory-statistics-2e-m46909-b38ae2c5b845",
-    "prealgebra-2e-m81245-69ea741e98fd"
-  ],
-  "introductory-statistics-2e-m46922-9166847fad21": [
-    "principles-finance-m00079-7c0766a4cdd8"
-  ],
-  "principles-finance-m00079-366b910bc6d0": [
-    "principles-finance-m00079-7c0766a4cdd8"
-  ],
-  "college-algebra-2e-m49450-6475fefaf43c": [
-    "introductory-statistics-2e-m46942-4e80abb5b146"
-  ],
-  "introductory-statistics-2e-m46942-70840993dc73": [
-    "introductory-statistics-2e-m46942-4e80abb5b146"
-  ],
-  "college-algebra-2e-m49450-b8e1f80bd70a": [
-    "college-algebra-2e-m49450-6475fefaf43c"
-  ],
-  "introductory-statistics-2e-m46942-4e1f49a9c8ae": [
-    "college-algebra-2e-m49450-6475fefaf43c"
-  ],
-  "college-algebra-2e-m49450-3955f8fd92cd": [
-    "college-algebra-2e-m49450-b8e1f80bd70a",
-    "introductory-statistics-2e-m46942-4e80abb5b146"
-  ],
-  "introductory-statistics-2e-m46909-9c9be01ba212": [
-    "college-algebra-2e-m49450-b8e1f80bd70a",
-    "introductory-statistics-2e-m46942-4e80abb5b146"
-  ],
-  "entrepreneurship-m71150-af2bdbe1aa9b": [
-    "introductory-statistics-2e-m46909-5b828861aec1"
-  ],
-  "introductory-statistics-2e-m46909-95a2f1edb08a": [
-    "introductory-statistics-2e-m46909-5b828861aec1"
-  ],
-  "introductory-statistics-2e-m46909-855c126e96f9": [
-    "introductory-statistics-2e-m46909-95a2f1edb08a"
-  ],
-  "introductory-statistics-2e-m46909-dd066ec1bf1d": [
-    "introductory-statistics-2e-m46909-5b828861aec1"
-  ],
-  "introduction-philosophy-m00059-6faad6ac90a0": [
-    "principles-economics-3e-m63580-c3c00aafd4e6"
-  ],
-  "principles-economics-3e-m63594-1b7bbb8854d4": [
-    "principles-economics-3e-m63580-c3c00aafd4e6"
-  ],
-  "principles-finance-m00050-1b7bbb8854d4": [
-    "principles-economics-3e-m63580-c3c00aafd4e6"
-  ],
-  "principles-finance-m00121-1b7bbb8854d4": [
-    "principles-economics-3e-m63580-c3c00aafd4e6"
-  ],
-  "introduction-business-m67636-dffc177fd0bb": [
-    "principles-economics-3e-m63584-e4d693d24e64",
-    "principles-economics-3e-m63601-683b531f41ec"
-  ],
-  "introduction-business-m67636-f30dfe1cfb6d": [
-    "principles-economics-3e-m63584-e4d693d24e64",
-    "principles-economics-3e-m63601-683b531f41ec"
-  ],
-  "principles-economics-3e-m63601-5132dbe5b932": [
-    "introduction-business-m67636-dffc177fd0bb"
-  ],
-  "principles-economics-3e-m63601-a433f11a8953": [
-    "introduction-business-m67636-f30dfe1cfb6d"
-  ],
-  "introduction-business-m67636-43136a6b3dca": [
-    "introduction-business-m67636-dffc177fd0bb",
-    "introduction-business-m67636-f30dfe1cfb6d"
-  ],
-  "principles-economics-3e-m63601-43136a6b3dca": [
-    "introduction-business-m67636-dffc177fd0bb",
-    "introduction-business-m67636-f30dfe1cfb6d"
-  ],
-  "principles-economics-3e-m63916-5ff40de774f0": [
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "principles-economics-3e-m63916-04174cd0d1f7": [
-    "principles-economics-3e-m63916-5ff40de774f0",
-    "principles-economics-3e-m63601-5132dbe5b932",
-    "principles-economics-3e-m63601-683b531f41ec"
-  ],
-  "principles-economics-3e-m63679-15b876237e84": [
-    "principles-economics-3e-m63679-562faa65e991",
-    "principles-economics-3e-m63679-d2b36292639e"
-  ],
-  "introduction-business-m67639-371f7e422380": [
-    "principles-economics-3e-m63601-683b531f41ec"
-  ],
-  "principles-marketing-m00076-e664e830e376": [
-    "principles-economics-3e-m63601-683b531f41ec"
-  ],
-  "introduction-business-m67639-d23be8d11414": [
-    "principles-marketing-m00076-e664e830e376",
-    "principles-economics-3e-m63679-15b876237e84"
-  ],
-  "eia-8b415b037863": [
-    "principles-marketing-m00076-e664e830e376",
-    "principles-economics-3e-m63679-15b876237e84"
-  ],
-  "principles-economics-3e-m63597-cf8322b96839": [
-    "principles-finance-m00047-828408e40d4f",
-    "prealgebra-2e-m81303-c549779d79e5"
-  ],
-  "college-algebra-2e-m49361-62ca5125ebd2": [
-    "principles-economics-3e-m63597-cf8322b96839"
-  ],
-  "principles-economics-3e-m63863-62ca5125ebd2": [
-    "principles-economics-3e-m63597-cf8322b96839"
-  ],
-  "principles-finance-m00058-9222f7df28d0": [
-    "college-algebra-2e-m49361-62ca5125ebd2"
-  ],
-  "principles-finance-m00050-3661aa030cd5": [
-    "principles-economics-3e-m63597-cf8322b96839"
-  ],
-  "principles-finance-m00058-bdae62547cb0": [
-    "principles-finance-m00058-9222f7df28d0",
-    "principles-finance-m00050-3661aa030cd5"
-  ],
-  "introduction-business-m67762-deba85ac9a19": [
-    "entrepreneurship-m71157-8bf729ffe074"
-  ],
-  "principles-finance-m00032-deba85ac9a19": [
-    "entrepreneurship-m71157-8bf729ffe074"
-  ],
-  "introduction-business-m67762-19e286a197c4": [
-    "introduction-business-m67761-74f63d2e2712"
-  ],
-  "principles-finance-m00032-19e286a197c4": [
-    "introduction-business-m67761-74f63d2e2712"
-  ],
-  "introduction-business-m67765-8db76e93a029": [
-    "introduction-business-m67762-deba85ac9a19",
-    "introduction-business-m67762-19e286a197c4",
-    "oewn-00872590-n"
-  ],
-  "principles-finance-m00042-8db76e93a029": [
-    "introduction-business-m67762-deba85ac9a19",
-    "introduction-business-m67762-19e286a197c4",
-    "oewn-00872590-n"
-  ],
-  "eia-4c9c5e635173": [
-    "introduction-business-m67762-deba85ac9a19",
-    "introduction-business-m67762-19e286a197c4",
-    "oewn-00872590-n"
-  ],
-  "principles-economics-3e-m63861-08c4242b5f58": [
-    "principles-economics-3e-m63713-d59386e0ae43"
-  ],
-  "principles-economics-3e-m63861-f21dea74d898": [
-    "principles-economics-3e-m63713-d59386e0ae43"
-  ],
-  "principles-finance-m00094-0e6a8e0b849e": [
-    "principles-economics-3e-m63713-d59386e0ae43"
-  ],
-  "principles-economics-3e-m63862-8c4b981006ce": [
-    "principles-finance-m00094-0e6a8e0b849e",
-    "principles-economics-3e-m63862-2c6ef0f0d0e4"
-  ],
-  "principles-finance-m00094-8c4b981006ce": [
-    "principles-finance-m00094-0e6a8e0b849e",
-    "principles-economics-3e-m63862-2c6ef0f0d0e4"
-  ],
-  "principles-economics-3e-m63850-3d3b5e8171bb": [
-    "principles-economics-3e-m63719-ab12699f27bd",
-    "principles-economics-3e-m64146-6d731a5ed145"
-  ],
-  "principles-economics-3e-m63719-ab12699f27bd": [],
-  "principles-economics-3e-m64146-6d731a5ed145": [],
-  "psychology-2e-m82206-e05eb8a4a255": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "oewn-06184139-n": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "lifespan-development-m00011-93b8edb0066d": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "psychology-2e-m82206-93b8edb0066d": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "oewn-06186038-n": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "psychology-2e-m82206-904b1fdcdeee": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "psychology-2e-m82206-2c52a7f126bc": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "psychology-2e-m82206-42e0313d8f0b": [
-    "psychology-2e-m82206-a4ef304ba42a"
-  ],
-  "psychology-2e-m82192-9327b46b590a": [
-    "psychology-2e-m82192-595f053100ff"
-  ],
-  "psychology-2e-m82213-c064fbca9d9d": [
-    "psychology-2e-m82213-e8424ea5339b",
-    "psychology-2e-m82213-49a25f9feefa",
-    "psychology-2e-m82213-6e51d6a3d90b"
-  ],
-  "psychology-2e-m82213-e8424ea5339b": [],
-  "psychology-2e-m82213-49a25f9feefa": [],
-  "psychology-2e-m82213-6e51d6a3d90b": [],
-  "lifespan-development-m00031-36c3576c3e1d": [
-    "psychology-2e-m82213-c064fbca9d9d"
-  ],
-  "psychology-2e-m82201-86032604836b": [
-    "biology-2e-m66699-08bf2418cca9"
-  ],
-  "psychology-2e-m82201-e9e2233d401d": [
-    "psychology-2e-m82201-86032604836b",
-    "psychology-2e-m82199-edd95740e339"
-  ],
-  "oewn-06578068-n": [
-    "oewn-03086983-n"
-  ],
-  "oewn-06581154-n": [
-    "oewn-03086983-n"
-  ],
-  "oewn-06580310-n": [
-    "oewn-06578068-n"
-  ],
-  "oewn-06585776-n": [
-    "oewn-06581154-n"
-  ],
-  "oewn-06588108-n": [
-    "oewn-06581154-n"
-  ],
-  "oewn-03749767-n": [
-    "oewn-03086983-n"
-  ],
-  "oewn-04059869-n": [
-    "oewn-03749767-n"
-  ],
-  "biology-2e-m66419-e5e72beb4e3c": [],
-  "oewn-11545095-n": [],
-  "biology-2e-m66419-10db699812d0": [
-    "biology-2e-m66419-e5e72beb4e3c"
-  ],
-  "biology-2e-m66419-2c4e580c1d49": [
-    "physics-m54287-5a2a0ed9aa3a"
-  ],
-  "eia-cf7241c723b6": [
-    "oewn-09467004-n",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "oewn-11530485-n": [
-    "oewn-09467004-n",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "eia-6e221942c9e4": [
-    "eia-cf7241c723b6"
-  ],
-  "oewn-11530115-n": [
-    "eia-cf7241c723b6"
-  ],
-  "astronomy-2e-m59828-97f64d5e8839": [
-    "eia-6e221942c9e4",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "astronomy-2e-m59989-97f64d5e8839": [
-    "eia-6e221942c9e4",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "eia-cc370a7ba99d": [
-    "eia-6e221942c9e4",
-    "physics-m54271-381cfb6e1e42"
-  ],
-  "biology-2e-m66701-c12e5cb36896": [
-    "biology-2e-m66701-570dd38dc5ba"
-  ],
-  "biology-2e-m66701-01a738908913": [
-    "biology-2e-m66701-c12e5cb36896"
-  ],
-  "oewn-04345614-n": [
-    "oewn-03806455-n"
-  ],
-  "oewn-02883788-n": [
-    "oewn-04345614-n"
-  ],
-  "oewn-04544161-n": [
-    "oewn-02883788-n"
-  ],
-  "oewn-03472449-n": [
-    "oewn-04345614-n"
-  ],
-  "oewn-02679420-n": [
-    "oewn-03472449-n"
-  ],
-  "oewn-03276921-n": [
-    "oewn-03472449-n"
-  ],
-  "introduction-philosophy-m00003-481da3a767b1": [
-    "introduction-philosophy-m00028-7ca7e06b7809",
-    "introduction-philosophy-m00028-89db2ad881f2"
-  ],
-  "introduction-philosophy-m00028-481da3a767b1": [
-    "introduction-philosophy-m00028-7ca7e06b7809",
-    "introduction-philosophy-m00028-89db2ad881f2"
-  ],
-  "introduction-philosophy-m00029-9c3050e867bf": [
-    "introduction-philosophy-m00028-481da3a767b1"
-  ],
-  "american-government-3e-m90378-5138a960e3e1": [
-    "american-government-3e-m90378-ab5e9e376f95"
-  ],
-  "introduction-political-science-m00002-5138a960e3e1": [
-    "american-government-3e-m90378-ab5e9e376f95"
-  ],
-  "american-government-3e-m90390-bbd84dc00640": [
-    "american-government-3e-m90378-ab5e9e376f95",
-    "introduction-political-science-m00003-4ba69735ca53"
-  ],
-  "introduction-political-science-m00074-bbd84dc00640": [
-    "american-government-3e-m90378-ab5e9e376f95",
-    "introduction-political-science-m00003-4ba69735ca53"
-  ],
-  "introduction-political-science-m00060-f7a8465f59c4": [
-    "introduction-political-science-m00003-4ba69735ca53"
-  ],
-  "introduction-sociology-3e-m90152-9e5e0d654783": [
-    "introduction-sociology-3e-m90142-f1947f79fdfb"
-  ]
+  "chemistry-2e-m68674-0f82aca66af9": {
+    "requires": []
+  },
+  "astronomy-2e-m59776-4084a32b9bba": {
+    "requires": []
+  },
+  "chemistry-2e-m68667-4084a32b9bba": {
+    "requires": []
+  },
+  "physics-m54138-4084a32b9bba": {
+    "requires": []
+  },
+  "physics-m54108-5a452459503b": {
+    "requires": []
+  },
+  "university-physics-volume-1-m58282-5a452459503b": {
+    "requires": []
+  },
+  "physics-m54135-32500d7500ce": {
+    "requires": []
+  },
+  "university-physics-volume-1-m58295-32500d7500ce": {
+    "requires": []
+  },
+  "physics-m54271-381cfb6e1e42": {
+    "requires": []
+  },
+  "chemistry-2e-m68724-381cfb6e1e42": {
+    "requires": []
+  },
+  "physics-m54287-b314ae60cb74": {
+    "requires": []
+  },
+  "university-physics-volume-2-m58412-a6d8fc33990e": {
+    "requires": []
+  },
+  "prealgebra-2e-m81326-49387897bee2": {
+    "requires": []
+  },
+  "prealgebra-2e-m81332-4a91ee5f0106": {
+    "requires": []
+  },
+  "oewn-00873254-n": {
+    "requires": []
+  },
+  "oewn-00872590-n": {
+    "requires": []
+  },
+  "prealgebra-2e-m81244-09f5ffef2830": {
+    "requires": []
+  },
+  "prealgebra-2e-m81245-69ea741e98fd": {
+    "requires": []
+  },
+  "prealgebra-2e-m81303-c549779d79e5": {
+    "requires": []
+  },
+  "college-algebra-2e-m51239-3b325109deb0": {
+    "requires": []
+  },
+  "introductory-statistics-2e-m46942-4e80abb5b146": {
+    "requires": []
+  },
+  "introductory-statistics-2e-m46909-5b828861aec1": {
+    "requires": []
+  },
+  "introductory-statistics-2e-m46882-16b6668d9831": {
+    "requires": []
+  },
+  "principles-economics-3e-m63601-683b531f41ec": {
+    "requires": []
+  },
+  "principles-economics-3e-m63580-c3c00aafd4e6": {
+    "requires": []
+  },
+  "principles-economics-3e-m63584-e4d693d24e64": {
+    "requires": []
+  },
+  "principles-finance-m00047-828408e40d4f": {
+    "requires": []
+  },
+  "principles-economics-3e-m63713-d59386e0ae43": {
+    "requires": []
+  },
+  "introduction-business-m67761-74f63d2e2712": {
+    "requires": []
+  },
+  "entrepreneurship-m71157-8bf729ffe074": {
+    "requires": []
+  },
+  "principles-economics-3e-m63679-d2b36292639e": {
+    "requires": []
+  },
+  "principles-economics-3e-m63679-562faa65e991": {
+    "requires": []
+  },
+  "principles-economics-3e-m63862-2c6ef0f0d0e4": {
+    "requires": []
+  },
+  "psychology-2e-m82206-a4ef304ba42a": {
+    "requires": []
+  },
+  "psychology-2e-m82199-edd95740e339": {
+    "requires": []
+  },
+  "biology-2e-m66699-08bf2418cca9": {
+    "requires": []
+  },
+  "psychology-2e-m82162-f054cfcb3f1c": {
+    "requires": []
+  },
+  "psychology-2e-m82192-595f053100ff": {
+    "requires": []
+  },
+  "astronomy-2e-m59770-cb5815fe5c3c": {
+    "requires": []
+  },
+  "oewn-09467004-n": {
+    "requires": []
+  },
+  "biology-2e-m66701-570dd38dc5ba": {
+    "requires": []
+  },
+  "oewn-03806455-n": {
+    "requires": []
+  },
+  "oewn-03086983-n": {
+    "requires": []
+  },
+  "psychology-2e-m82207-b1eb2ec8ac9f": {
+    "requires": []
+  },
+  "oewn-05855965-n": {
+    "requires": []
+  },
+  "introduction-philosophy-m00028-7ca7e06b7809": {
+    "requires": []
+  },
+  "introduction-philosophy-m00028-89db2ad881f2": {
+    "requires": []
+  },
+  "introduction-sociology-3e-m90142-f1947f79fdfb": {
+    "requires": []
+  },
+  "american-government-3e-m90378-ab5e9e376f95": {
+    "requires": []
+  },
+  "introduction-political-science-m00003-4ba69735ca53": {
+    "requires": []
+  },
+  "chemistry-2e-m68667-1bf521836de9": {
+    "requires": []
+  },
+  "physics-m54057-1bf521836de9": {
+    "requires": []
+  },
+  "oewn-11470244-n": {
+    "requires": []
+  },
+  "principles-economics-3e-m63719-ab12699f27bd": {
+    "requires": []
+  },
+  "principles-economics-3e-m64146-6d731a5ed145": {
+    "requires": []
+  },
+  "psychology-2e-m82213-e8424ea5339b": {
+    "requires": []
+  },
+  "psychology-2e-m82213-49a25f9feefa": {
+    "requires": []
+  },
+  "psychology-2e-m82213-6e51d6a3d90b": {
+    "requires": []
+  },
+  "biology-2e-m66419-e5e72beb4e3c": {
+    "requires": []
+  },
+  "oewn-11545095-n": {
+    "requires": []
+  },
+  "physics-m54108-63e6ce93e1bc": {
+    "requires": [
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Measure the length of the path traveled, including any turns."
+  },
+  "physics-m54108-dcd2d24e4ae9": {
+    "requires": [
+      "physics-m54108-5a452459503b"
+    ],
+    "why": "Compare final and initial positions to find the directed change."
+  },
+  "university-physics-volume-1-m58282-dcd2d24e4ae9": {
+    "requires": [
+      "physics-m54108-5a452459503b"
+    ],
+    "why": "Compare final and initial positions to find the directed change."
+  },
+  "physics-m54104-bbccb9c002d5": {
+    "requires": [
+      "physics-m54108-63e6ce93e1bc",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Use the distance traveled per unit of time to describe how fast an object moves."
+  },
+  "astronomy-2e-m59776-7d2857159e30": {
+    "requires": [
+      "physics-m54108-dcd2d24e4ae9",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Use the rate of change of position to put a direction on motion."
+  },
+  "physics-m54104-7d2857159e30": {
+    "requires": [
+      "physics-m54108-dcd2d24e4ae9",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Use the rate of change of position to put a direction on motion."
+  },
+  "physics-m54094-8da078cc2a03": {
+    "requires": [
+      "physics-m54104-7d2857159e30",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Track how quickly velocity changes, including changes in direction."
+  },
+  "physics-m54135-b8ed780f0b28": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Combine the pushes and pulls with their directions to find the resultant."
+  },
+  "physics-m54142-0844df8fee9e": {
+    "requires": [
+      "astronomy-2e-m59777-d4e3fc7b0477"
+    ],
+    "why": "Identify the gravitational force acting on the object."
+  },
+  "astronomy-2e-m59777-d4e3fc7b0477": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Describe the attraction between masses as a force."
+  },
+  "oewn-11484542-n": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Describe the attraction between masses as a force."
+  },
+  "astronomy-2e-m59775-4fa1a13ac468": {
+    "requires": [
+      "astronomy-2e-m59777-d4e3fc7b0477"
+    ],
+    "why": "Identify the attraction that bends a freely moving body's path around another body."
+  },
+  "astronomy-2e-m59778-dc4b4e203f9d": {
+    "requires": [
+      "astronomy-2e-m59775-4fa1a13ac468"
+    ],
+    "why": "Trace the orbit to identify which body the satellite goes around."
+  },
+  "university-physics-volume-1-m58318-446be308664e": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Compare objects using both the amount of matter and the directed velocity."
+  },
+  "physics-m54271-00e13ed7af55": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "physics-m54108-dcd2d24e4ae9"
+    ],
+    "why": "Find the component of force along the displacement to explain the energy transferred."
+  },
+  "university-physics-volume-1-m58719-00e13ed7af55": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "physics-m54108-dcd2d24e4ae9"
+    ],
+    "why": "Find the component of force along the displacement to explain the energy transferred."
+  },
+  "oewn-11473837-n": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "physics-m54108-dcd2d24e4ae9"
+    ],
+    "why": "Find the component of force along the displacement to explain the energy transferred."
+  },
+  "physics-m54271-07d715edb696": {
+    "requires": [
+      "university-physics-volume-1-m58719-00e13ed7af55",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Compare how fast the same amount of work is done."
+  },
+  "university-physics-volume-1-m58310-07d715edb696": {
+    "requires": [
+      "university-physics-volume-1-m58719-00e13ed7af55",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Compare how fast the same amount of work is done."
+  },
+  "oewn-11473433-n": {
+    "requires": [
+      "university-physics-volume-1-m58719-00e13ed7af55",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Compare how fast the same amount of work is done."
+  },
+  "physics-m54271-a055e89869bd": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54104-bbccb9c002d5",
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Compare energy of motion by changing mass or speed while holding the other fixed."
+  },
+  "university-physics-volume-1-m58308-a055e89869bd": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54104-bbccb9c002d5",
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Compare energy of motion by changing mass or speed while holding the other fixed."
+  },
+  "eia-70511f715b19": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54104-bbccb9c002d5",
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Compare energy of motion by changing mass or speed while holding the other fixed."
+  },
+  "oewn-11490892-n": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "physics-m54104-bbccb9c002d5",
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Compare energy of motion by changing mass or speed while holding the other fixed."
+  },
+  "chemistry-2e-m68724-d8725eaff83f": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54108-5a452459503b"
+    ],
+    "why": "Use a change of position in a field to explain how energy can be stored."
+  },
+  "physics-m54271-d8725eaff83f": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54108-5a452459503b"
+    ],
+    "why": "Use a change of position in a field to explain how energy can be stored."
+  },
+  "university-physics-volume-1-m58312-d8725eaff83f": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54108-5a452459503b"
+    ],
+    "why": "Use a change of position in a field to explain how energy can be stored."
+  },
+  "oewn-11514872-n": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54108-5a452459503b"
+    ],
+    "why": "Use a change of position in a field to explain how energy can be stored."
+  },
+  "physics-m54271-a9560de39035": {
+    "requires": [
+      "university-physics-volume-1-m58308-a055e89869bd",
+      "university-physics-volume-1-m58312-d8725eaff83f"
+    ],
+    "why": "Account for both motion and stored energy in a single system."
+  },
+  "university-physics-volume-1-m58314-a9560de39035": {
+    "requires": [
+      "university-physics-volume-1-m58308-a055e89869bd",
+      "university-physics-volume-1-m58312-d8725eaff83f"
+    ],
+    "why": "Account for both motion and stored energy in a single system."
+  },
+  "physics-m54287-5a2a0ed9aa3a": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Track energy transferred because of a temperature difference."
+  },
+  "university-physics-volume-2-m58387-5a2a0ed9aa3a": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Track energy transferred because of a temperature difference."
+  },
+  "oewn-11486442-n": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Track energy transferred because of a temperature difference."
+  },
+  "physics-m54290-4cad17910bd7": {
+    "requires": [
+      "physics-m54287-5a2a0ed9aa3a"
+    ],
+    "why": "Explain how contact transfers energy down a temperature gradient."
+  },
+  "university-physics-volume-2-m58389-4cad17910bd7": {
+    "requires": [
+      "physics-m54287-5a2a0ed9aa3a"
+    ],
+    "why": "Explain how contact transfers energy down a temperature gradient."
+  },
+  "physics-m54290-db5e18d0a154": {
+    "requires": [
+      "physics-m54287-5a2a0ed9aa3a"
+    ],
+    "why": "Identify the heat carried along by moving fluid."
+  },
+  "university-physics-volume-2-m58389-db5e18d0a154": {
+    "requires": [
+      "physics-m54287-5a2a0ed9aa3a"
+    ],
+    "why": "Identify the heat carried along by moving fluid."
+  },
+  "physics-m54287-71a4ad695c49": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Identify the energy associated with random microscopic motion."
+  },
+  "chemistry-2e-m68750-b667446e6eb2": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "prealgebra-2e-m81332-4a91ee5f0106"
+    ],
+    "why": "Compare the same perpendicular force spread over different areas."
+  },
+  "physics-m54305-b667446e6eb2": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "prealgebra-2e-m81332-4a91ee5f0106"
+    ],
+    "why": "Compare the same perpendicular force spread over different areas."
+  },
+  "university-physics-volume-1-m58342-b667446e6eb2": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "prealgebra-2e-m81332-4a91ee5f0106"
+    ],
+    "why": "Compare the same perpendicular force spread over different areas."
+  },
+  "university-physics-volume-1-m58353-b667446e6eb2": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "prealgebra-2e-m81332-4a91ee5f0106"
+    ],
+    "why": "Compare the same perpendicular force spread over different areas."
+  },
+  "oewn-11524062-n": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Use the force direction to identify opposition to motion through a medium."
+  },
+  "physics-m54138-b0de598f2e8e": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Find which contact force opposes relative sliding or the tendency to slide."
+  },
+  "university-physics-volume-1-m58304-b0de598f2e8e": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Find which contact force opposes relative sliding or the tendency to slide."
+  },
+  "oewn-11479937-n": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Find which contact force opposes relative sliding or the tendency to slide."
+  },
+  "physics-m54159-36926a5fb6cd": {
+    "requires": [
+      "university-physics-volume-1-m58304-b0de598f2e8e"
+    ],
+    "why": "Check whether the surfaces are already sliding against one another."
+  },
+  "university-physics-volume-1-m58304-36926a5fb6cd": {
+    "requires": [
+      "university-physics-volume-1-m58304-b0de598f2e8e"
+    ],
+    "why": "Check whether the surfaces are already sliding against one another."
+  },
+  "oewn-11525316-n": {
+    "requires": [
+      "oewn-11524062-n"
+    ],
+    "why": "Identify the opposing force produced by motion relative to a fluid."
+  },
+  "university-physics-volume-1-m58306-40c228790b9d": {
+    "requires": [
+      "oewn-11524062-n"
+    ],
+    "why": "Identify the opposing force produced by motion relative to a fluid."
+  },
+  "physics-m54138-4a49c3b2035a": {
+    "requires": [
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Describe the tendency to keep the same velocity, including zero velocity."
+  },
+  "university-physics-volume-1-m58296-4a49c3b2035a": {
+    "requires": [
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Describe the tendency to keep the same velocity, including zero velocity."
+  },
+  "oewn-11489163-n": {
+    "requires": [
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Describe the tendency to keep the same velocity, including zero velocity."
+  },
+  "physics-m54138-fbcf1bcd841c": {
+    "requires": [
+      "physics-m54138-4a49c3b2035a",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Use zero resultant force to predict when the velocity stays constant."
+  },
+  "university-physics-volume-1-m58296-fbcf1bcd841c": {
+    "requires": [
+      "physics-m54138-4a49c3b2035a",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Use zero resultant force to predict when the velocity stays constant."
+  },
+  "university-physics-volume-1-m58297-4e8692a84183": {
+    "requires": [
+      "physics-m54094-8da078cc2a03",
+      "physics-m54138-4084a32b9bba",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Relate acceleration to the net force and the mass being accelerated."
+  },
+  "astronomy-2e-m59776-f2343e64905d": {
+    "requires": [
+      "physics-m54094-8da078cc2a03",
+      "physics-m54138-4084a32b9bba",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Relate acceleration to the net force and the mass being accelerated."
+  },
+  "physics-m54131-8c56d80e0d6a": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Locate the equal and opposite forces on two different interacting objects."
+  },
+  "university-physics-volume-1-m58299-8c56d80e0d6a": {
+    "requires": [
+      "physics-m54135-32500d7500ce"
+    ],
+    "why": "Locate the equal and opposite forces on two different interacting objects."
+  },
+  "physics-m54181-12ea965176f0": {
+    "requires": [
+      "physics-m54104-bbccb9c002d5"
+    ],
+    "why": "Check that the magnitude of the motion stays constant along the circle."
+  },
+  "physics-m54181-67627fcd3a8b": {
+    "requires": [
+      "physics-m54094-8da078cc2a03",
+      "physics-m54181-12ea965176f0"
+    ],
+    "why": "Show how turning at constant speed changes the direction of velocity."
+  },
+  "university-physics-volume-1-m58292-67627fcd3a8b": {
+    "requires": [
+      "physics-m54094-8da078cc2a03",
+      "physics-m54181-12ea965176f0"
+    ],
+    "why": "Show how turning at constant speed changes the direction of velocity."
+  },
+  "physics-m54181-738ae4208e4a": {
+    "requires": [
+      "physics-m54181-67627fcd3a8b",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Find the inward component of the net force that produces the inward acceleration."
+  },
+  "university-physics-volume-1-m58305-738ae4208e4a": {
+    "requires": [
+      "physics-m54181-67627fcd3a8b",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Find the inward component of the net force that produces the inward acceleration."
+  },
+  "oewn-11454861-n": {
+    "requires": [
+      "physics-m54181-67627fcd3a8b",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Find the inward component of the net force that produces the inward acceleration."
+  },
+  "physics-m54215-d490624d0f21": {
+    "requires": [
+      "university-physics-volume-1-m58318-446be308664e",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Connect the net force acting over time with the resulting change in momentum."
+  },
+  "university-physics-volume-1-m58319-d490624d0f21": {
+    "requires": [
+      "university-physics-volume-1-m58318-446be308664e",
+      "physics-m54135-b8ed780f0b28"
+    ],
+    "why": "Connect the net force acting over time with the resulting change in momentum."
+  },
+  "physics-m54180-77c1f0ad5be9": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "physics-m54108-63e6ce93e1bc"
+    ],
+    "why": "Compare the turning effect as the perpendicular distance to the force line changes."
+  },
+  "university-physics-volume-1-m58331-77c1f0ad5be9": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "physics-m54108-63e6ce93e1bc"
+    ],
+    "why": "Compare the turning effect as the perpendicular distance to the force line changes."
+  },
+  "physics-m54209-054eba2d51d2": {
+    "requires": [
+      "university-physics-volume-1-m58308-a055e89869bd"
+    ],
+    "why": "Compare the total kinetic energy before and after the collision to classify it."
+  },
+  "physics-m54209-db1db560be18": {
+    "requires": [
+      "university-physics-volume-1-m58308-a055e89869bd"
+    ],
+    "why": "Compare the total kinetic energy before and after the collision to classify it."
+  },
+  "university-physics-volume-1-m58286-479271b8e95b": {
+    "requires": [
+      "astronomy-2e-m59777-d4e3fc7b0477"
+    ],
+    "why": "Decide whether gravity alone accounts for the motion."
+  },
+  "university-physics-volume-1-m58298-479271b8e95b": {
+    "requires": [
+      "astronomy-2e-m59777-d4e3fc7b0477"
+    ],
+    "why": "Decide whether gravity alone accounts for the motion."
+  },
+  "physics-m54314-4b125ec99a74": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Track energy as a disturbance propagates away from its source."
+  },
+  "university-physics-volume-1-m58368-4b125ec99a74": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Track energy as a disturbance propagates away from its source."
+  },
+  "university-physics-volume-1-m58361-3c479ac8a249": {
+    "requires": []
+  },
+  "physics-m54154-514cb13f6034": {
+    "requires": [
+      "university-physics-volume-1-m58361-3c479ac8a249"
+    ],
+    "why": "Time one complete cycle to identify the period."
+  },
+  "astronomy-2e-m59792-2e9089fefc7a": {
+    "requires": [
+      "university-physics-volume-1-m58361-3c479ac8a249",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Count complete cycles per unit of time."
+  },
+  "physics-m54154-2e9089fefc7a": {
+    "requires": [
+      "university-physics-volume-1-m58361-3c479ac8a249",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Count complete cycles per unit of time."
+  },
+  "physics-m54331-dd29442deca6": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Follow a mechanical disturbance as a wave through a material."
+  },
+  "university-physics-volume-1-m58375-dd29442deca6": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Follow a mechanical disturbance as a wave through a material."
+  },
+  "oewn-11501330-n": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Follow a mechanical disturbance as a wave through a material."
+  },
+  "physics-m54333-4fea05be302d": {
+    "requires": [
+      "physics-m54331-dd29442deca6",
+      "physics-m54108-dcd2d24e4ae9"
+    ],
+    "why": "Measure how far a vibrating particle moves from equilibrium as sound passes."
+  },
+  "astronomy-2e-m59792-cbf73350941b": {
+    "requires": [
+      "physics-m54314-4b125ec99a74",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Find the length of one spatial repetition of a wave."
+  },
+  "physics-m54321-cbf73350941b": {
+    "requires": [
+      "physics-m54314-4b125ec99a74",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Find the length of one spatial repetition of a wave."
+  },
+  "university-physics-volume-1-m58368-cbf73350941b": {
+    "requires": [
+      "physics-m54314-4b125ec99a74",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Find the length of one spatial repetition of a wave."
+  },
+  "astronomy-2e-m59799-61b27e15e6ab": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a",
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Relate motion toward or away from the source to the rate at which wave crests arrive."
+  },
+  "physics-m54334-61b27e15e6ab": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a",
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Relate motion toward or away from the source to the rate at which wave crests arrive."
+  },
+  "university-physics-volume-1-m58381-61b27e15e6ab": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a",
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Relate motion toward or away from the source to the rate at which wave crests arrive."
+  },
+  "oewn-11533612-n": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a",
+      "physics-m54104-7d2857159e30"
+    ],
+    "why": "Relate motion toward or away from the source to the rate at which wave crests arrive."
+  },
+  "physics-m54318-f30409c51a78": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Trace which part of the wave returns from a boundary."
+  },
+  "physics-m54318-3e0aa7edd444": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Trace the direction of a wave entering a medium where its speed differs."
+  },
+  "physics-m54369-b767a98a02bc": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Trace how a wave spreads past an edge or through an opening."
+  },
+  "psychology-2e-m82193-4502846f2b07": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a"
+    ],
+    "why": "Relate the number of cycles per second to the perception of high and low tones."
+  },
+  "physics-m54333-4502846f2b07": {
+    "requires": [
+      "physics-m54331-dd29442deca6",
+      "astronomy-2e-m59792-2e9089fefc7a"
+    ],
+    "why": "Compare rates of vibration to explain which sound is heard as higher."
+  },
+  "university-physics-volume-1-m58377-4502846f2b07": {
+    "requires": [
+      "physics-m54331-dd29442deca6",
+      "astronomy-2e-m59792-2e9089fefc7a"
+    ],
+    "why": "Compare rates of vibration to explain which sound is heard as higher."
+  },
+  "physics-m54333-827071ffa830": {
+    "requires": [
+      "physics-m54331-dd29442deca6",
+      "university-physics-volume-1-m58310-07d715edb696",
+      "prealgebra-2e-m81332-4a91ee5f0106"
+    ],
+    "why": "Compare the sound power crossing each unit of area."
+  },
+  "physics-m54333-36e3d2997154": {
+    "requires": [
+      "physics-m54333-827071ffa830"
+    ],
+    "why": "Use the physical intensity as one input to the perceived strength of a sound."
+  },
+  "university-physics-volume-1-m58377-36e3d2997154": {
+    "requires": [
+      "physics-m54333-827071ffa830"
+    ],
+    "why": "Use the physical intensity as one input to the perceived strength of a sound."
+  },
+  "physics-m54333-9d1b9e1e77b5": {
+    "requires": [
+      "physics-m54333-827071ffa830"
+    ],
+    "why": "Compare a measured sound intensity with a reference on a logarithmic scale."
+  },
+  "physics-m54335-2972f9afb85b": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a",
+      "university-physics-volume-1-m58361-3c479ac8a249"
+    ],
+    "why": "Compare a repeated driving frequency with a system's natural oscillation."
+  },
+  "university-physics-volume-1-m58366-2972f9afb85b": {
+    "requires": [
+      "astronomy-2e-m59792-2e9089fefc7a",
+      "university-physics-volume-1-m58361-3c479ac8a249"
+    ],
+    "why": "Compare a repeated driving frequency with a system's natural oscillation."
+  },
+  "chemistry-2e-m68729-355e7539578d": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Follow waves traveling in opposing directions to explain the fixed pattern."
+  },
+  "physics-m54318-355e7539578d": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Follow waves traveling in opposing directions to explain the fixed pattern."
+  },
+  "university-physics-volume-1-m58373-355e7539578d": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Follow waves traveling in opposing directions to explain the fixed pattern."
+  },
+  "university-physics-volume-1-m58373-59328e374e80": {
+    "requires": [
+      "physics-m54318-355e7539578d",
+      "astronomy-2e-m59792-2e9089fefc7a"
+    ],
+    "why": "Compare the frequencies of standing patterns above the fundamental."
+  },
+  "biology-2e-m66407-9bf3eb4deaf6": {
+    "requires": [
+      "physics-m54331-dd29442deca6",
+      "astronomy-2e-m59792-2e9089fefc7a"
+    ],
+    "why": "Place a sound above the usual upper limit of human hearing using its frequency."
+  },
+  "oewn-11501609-n": {
+    "requires": [
+      "physics-m54331-dd29442deca6",
+      "astronomy-2e-m59792-2e9089fefc7a"
+    ],
+    "why": "Place a sound above the usual upper limit of human hearing using its frequency."
+  },
+  "astronomy-2e-m59792-051d2d9d2b3d": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Describe the energy traveling in a wave of electric and magnetic fields."
+  },
+  "chemistry-2e-m68729-051d2d9d2b3d": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Describe the energy traveling in a wave of electric and magnetic fields."
+  },
+  "oewn-11471253-n": {
+    "requires": [
+      "physics-m54314-4b125ec99a74"
+    ],
+    "why": "Describe the energy traveling in a wave of electric and magnetic fields."
+  },
+  "oewn-11494354-n": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d",
+      "physics-m54321-cbf73350941b"
+    ],
+    "why": "Use wavelength to identify the part of electromagnetic radiation visible to people."
+  },
+  "astronomy-2e-m59798-90b7b8654171": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d",
+      "physics-m54321-cbf73350941b"
+    ],
+    "why": "Use wavelength to identify the part of electromagnetic radiation visible to people."
+  },
+  "university-physics-volume-2-m58503-90b7b8654171": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d",
+      "physics-m54321-cbf73350941b"
+    ],
+    "why": "Use wavelength to identify the part of electromagnetic radiation visible to people."
+  },
+  "psychology-2e-m82193-c6e52e6699e6": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d",
+      "physics-m54321-cbf73350941b"
+    ],
+    "why": "Use wavelength to identify the part of electromagnetic radiation visible to people."
+  },
+  "biology-2e-m66474-db44daf2e965": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Describe a single packet of light energy that a pigment can absorb."
+  },
+  "astronomy-2e-m59792-db44daf2e965": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Consider a discrete packet of energy carried by electromagnetic radiation."
+  },
+  "chemistry-2e-m68729-db44daf2e965": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Consider a discrete packet of energy carried by electromagnetic radiation."
+  },
+  "physics-m54559-db44daf2e965": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Consider a discrete packet of energy carried by electromagnetic radiation."
+  },
+  "university-physics-volume-3-m58762-db44daf2e965": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Consider a discrete packet of energy carried by electromagnetic radiation."
+  },
+  "astronomy-2e-m62195-afb62513af77": {
+    "requires": [
+      "physics-m54321-cbf73350941b"
+    ],
+    "why": "Compare a spectral line with its reference wavelength to detect a shift toward longer wavelengths."
+  },
+  "university-physics-volume-3-m58775-afb62513af77": {
+    "requires": [
+      "physics-m54321-cbf73350941b"
+    ],
+    "why": "Compare a spectral line with its reference wavelength to detect a shift toward longer wavelengths."
+  },
+  "astronomy-2e-m59887-23e6580eace0": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Track energy carried by electromagnetic waves even across empty space."
+  },
+  "physics-m54290-23e6580eace0": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Track energy carried by electromagnetic waves even across empty space."
+  },
+  "university-physics-volume-2-m58389-23e6580eace0": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Track energy carried by electromagnetic waves even across empty space."
+  },
+  "physics-m54428-1d19f4967106": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Use the force per unit positive test charge to describe the field."
+  },
+  "university-physics-volume-2-m58722-1d19f4967106": {
+    "requires": [
+      "physics-m54135-32500d7500ce",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Use the force per unit positive test charge to describe the field."
+  },
+  "physics-m54426-918cd29e81cc": {
+    "requires": [
+      "university-physics-volume-1-m58312-d8725eaff83f",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Compare the electric potential energy associated with each unit of charge."
+  },
+  "university-physics-volume-2-m58430-918cd29e81cc": {
+    "requires": [
+      "university-physics-volume-1-m58312-d8725eaff83f",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Compare the electric potential energy associated with each unit of charge."
+  },
+  "university-physics-volume-2-m58430-01112e706d9e": {
+    "requires": [
+      "physics-m54426-918cd29e81cc"
+    ],
+    "why": "Compare electric potentials at two points."
+  },
+  "eia-3bee108598c3": {
+    "requires": [
+      "physics-m54426-918cd29e81cc"
+    ],
+    "why": "Compare electric potentials at two points."
+  },
+  "physics-m54437-e1a0b925fa3b": {
+    "requires": [
+      "university-physics-volume-2-m58412-a6d8fc33990e",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Measure how much charge passes a point per unit of time."
+  },
+  "eia-4b6cee37c9d0": {
+    "requires": [
+      "university-physics-volume-2-m58412-a6d8fc33990e",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Measure how much charge passes a point per unit of time."
+  },
+  "physics-m54599-fbe4a0869947": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Express the flow of charge in the SI unit of current."
+  },
+  "eia-3a3c20790135": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Express the flow of charge in the SI unit of current."
+  },
+  "physics-m54437-be970d090a9b": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "At a fixed voltage, compare the current through two components to see which impedes flow more."
+  },
+  "oewn-11524386-n": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "At a fixed voltage, compare the current through two components to see which impedes flow more."
+  },
+  "physics-m54437-60d6f88fd6a0": {
+    "requires": [
+      "physics-m54437-be970d090a9b"
+    ],
+    "why": "Use a constant resistance to predict the relation between the voltage across a conductor and the current through it."
+  },
+  "physics-m54446-bd20d7f1ba7a": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Track the rate of transfer of electrical energy."
+  },
+  "eia-abbd64e0f7c2": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Track the rate of transfer of electrical energy."
+  },
+  "eia-3951b82e7018": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Identify the energy associated with charges in an electrical system."
+  },
+  "oewn-92466444-n": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Identify the energy associated with charges in an electrical system."
+  },
+  "physics-m63179-da38bb593bb3": {
+    "requires": [
+      "university-physics-volume-2-m58412-a6d8fc33990e",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Relate separated charges on two conductors to the potential difference between them."
+  },
+  "university-physics-volume-2-m58448-da38bb593bb3": {
+    "requires": [
+      "university-physics-volume-2-m58412-a6d8fc33990e",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Relate separated charges on two conductors to the potential difference between them."
+  },
+  "university-physics-volume-2-m58448-74badef58b2f": {
+    "requires": [
+      "physics-m63179-da38bb593bb3",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Compare stored charge on capacitors for the same applied voltage."
+  },
+  "oewn-11453660-n": {
+    "requires": [
+      "physics-m63179-da38bb593bb3",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Compare stored charge on capacitors for the same applied voltage."
+  },
+  "physics-m54437-306e696ae497": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Look at the flow of charge over time to determine whether it reverses direction."
+  },
+  "oewn-11444066-n": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Look at the flow of charge over time to determine whether it reverses direction."
+  },
+  "university-physics-volume-2-m58484-8cc58c655e89": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Look at the flow of charge over time to determine whether it reverses direction."
+  },
+  "eia-ff850fb185c7": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Look at the flow of charge over time to determine whether it reverses direction."
+  },
+  "physics-m54437-373b8825da2e": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Look at the flow of charge over time to determine whether it reverses direction."
+  },
+  "oewn-11467249-n": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Look at the flow of charge over time to determine whether it reverses direction."
+  },
+  "university-physics-volume-2-m58658-fd237f3d1274": {
+    "requires": [
+      "physics-m54437-306e696ae497",
+      "physics-m54437-be970d090a9b"
+    ],
+    "why": "Compare opposition to alternating current with ordinary electrical resistance."
+  },
+  "physics-m54435-561cf4f6077b": {
+    "requires": [
+      "physics-m54437-e1a0b925fa3b"
+    ],
+    "why": "Trace a complete path along which charge can flow."
+  },
+  "physics-m54271-13fb2af44882": {
+    "requires": [
+      "physics-m54271-07d715edb696"
+    ],
+    "why": "Connect one unit of power to one joule of energy transferred per second."
+  },
+  "eia-8f427ebd4923": {
+    "requires": [
+      "physics-m54271-13fb2af44882"
+    ],
+    "why": "Accumulate the energy consumed when a thousand watts of power are sustained for one hour."
+  },
+  "physics-m54274-b3b8ab66b02e": {
+    "requires": [
+      "university-physics-volume-1-m58719-00e13ed7af55"
+    ],
+    "why": "Compare useful output work with the input work supplied."
+  },
+  "physics-m54467-361b904b2761": {
+    "requires": [
+      "physics-m54437-306e696ae497",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Compare the alternating voltages across two coupled coils."
+  },
+  "university-physics-volume-2-m58494-361b904b2761": {
+    "requires": [
+      "physics-m54437-306e696ae497",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Compare the alternating voltages across two coupled coils."
+  },
+  "eia-2351fdcdf904": {
+    "requires": [
+      "physics-m54437-306e696ae497",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Compare the alternating voltages across two coupled coils."
+  },
+  "oewn-04478550-n": {
+    "requires": [
+      "physics-m54437-306e696ae497",
+      "university-physics-volume-2-m58430-01112e706d9e"
+    ],
+    "why": "Compare the alternating voltages across two coupled coils."
+  },
+  "physics-m54467-9123dcbb0b42": {
+    "requires": [
+      "university-physics-volume-1-m58314-a9560de39035",
+      "eia-3951b82e7018"
+    ],
+    "why": "Track the conversion of mechanical input into electrical output."
+  },
+  "oewn-03438787-n": {
+    "requires": [
+      "university-physics-volume-1-m58314-a9560de39035",
+      "eia-3951b82e7018"
+    ],
+    "why": "Track the conversion of mechanical input into electrical output."
+  },
+  "eia-1e24126a6969": {
+    "requires": [
+      "university-physics-volume-1-m58308-a055e89869bd"
+    ],
+    "why": "Apply the energy of motion to a moving mass of air."
+  },
+  "eia-3cec9b421332": {
+    "requires": [
+      "university-physics-volume-1-m58314-a9560de39035"
+    ],
+    "why": "Describe how moving fluid transfers energy to a rotating shaft."
+  },
+  "chemistry-2e-m68687-469dfc0b18c7": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9"
+    ],
+    "why": "Locate this particle within an atom and identify its electric charge."
+  },
+  "chemistry-2e-m68687-37e1d3b95593": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9"
+    ],
+    "why": "Locate this particle within an atom and identify its electric charge."
+  },
+  "university-physics-volume-2-m58412-37e1d3b95593": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9"
+    ],
+    "why": "Locate this particle within an atom and identify its electric charge."
+  },
+  "chemistry-2e-m68687-88b1deea6a18": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9"
+    ],
+    "why": "Locate this particle within an atom and identify its electric charge."
+  },
+  "chemistry-2e-m68692-d6806158f753": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9",
+      "university-physics-volume-2-m58412-a6d8fc33990e"
+    ],
+    "why": "Count the positive and negative charges in an atom to decide whether it is neutral."
+  },
+  "physics-m54580-1b046c85ff06": {
+    "requires": [
+      "chemistry-2e-m68687-469dfc0b18c7"
+    ],
+    "why": "Count protons in a nucleus to identify its element."
+  },
+  "astronomy-2e-m59794-3baac24f680c": {
+    "requires": [
+      "physics-m54580-1b046c85ff06",
+      "chemistry-2e-m68687-37e1d3b95593"
+    ],
+    "why": "Hold the proton count fixed while comparing neutron counts."
+  },
+  "physics-m54580-3baac24f680c": {
+    "requires": [
+      "physics-m54580-1b046c85ff06",
+      "chemistry-2e-m68687-37e1d3b95593"
+    ],
+    "why": "Hold the proton count fixed while comparing neutron counts."
+  },
+  "chemistry-2e-m68667-445929267209": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9"
+    ],
+    "why": "Identify a pure substance by the single type of atom it contains."
+  },
+  "chemistry-2e-m68667-cd282cd375dc": {
+    "requires": [
+      "chemistry-2e-m68667-1bf521836de9"
+    ],
+    "why": "Distinguish a bonded group of atoms from separate atoms."
+  },
+  "chemistry-2e-m68667-ee0df97cece4": {
+    "requires": [
+      "chemistry-2e-m68667-445929267209"
+    ],
+    "why": "Determine which different elements are chemically combined."
+  },
+  "chemistry-2e-m68696-a2b03eba8d12": {
+    "requires": [
+      "chemistry-2e-m68692-d6806158f753"
+    ],
+    "why": "Use the attraction between oppositely charged ions to explain the bond."
+  },
+  "chemistry-2e-m68696-64149f4e584c": {
+    "requires": [
+      "chemistry-2e-m68687-88b1deea6a18"
+    ],
+    "why": "Identify the electrons shared by the bonded atoms."
+  },
+  "eia-cf7241c723b6": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Identify the energy arriving as electromagnetic waves from the Sun."
+  },
+  "oewn-11530485-n": {
+    "requires": [
+      "astronomy-2e-m59792-051d2d9d2b3d"
+    ],
+    "why": "Identify the energy arriving as electromagnetic waves from the Sun."
+  },
+  "eia-6e221942c9e4": {
+    "requires": [
+      "eia-cf7241c723b6"
+    ],
+    "why": "Track how energy arriving from the Sun can be captured or converted."
+  },
+  "oewn-11530115-n": {
+    "requires": [
+      "eia-cf7241c723b6"
+    ],
+    "why": "Track how energy arriving from the Sun can be captured or converted."
+  },
+  "oewn-04265096-n": {
+    "requires": [
+      "eia-6e221942c9e4",
+      "eia-3951b82e7018"
+    ],
+    "why": "Identify the incoming solar energy and the electrical energy produced."
+  },
+  "astronomy-2e-m59828-97f64d5e8839": {
+    "requires": [
+      "oewn-11505767-n",
+      "oewn-11458582-n"
+    ],
+    "why": "Track how absorbed sunlight can supply the chemical energy stored in organic compounds."
+  },
+  "astronomy-2e-m59989-97f64d5e8839": {
+    "requires": [
+      "oewn-11505767-n",
+      "oewn-11458582-n"
+    ],
+    "why": "Track how absorbed sunlight can supply the chemical energy stored in organic compounds."
+  },
+  "eia-cc370a7ba99d": {
+    "requires": [
+      "oewn-11505767-n",
+      "oewn-11458582-n"
+    ],
+    "why": "Track how absorbed sunlight can supply the chemical energy stored in organic compounds."
+  },
+  "oewn-11505767-n": {
+    "requires": []
+  },
+  "oewn-11458582-n": {
+    "requires": [
+      "physics-m54271-381cfb6e1e42"
+    ],
+    "why": "Follow the energy that can be transferred when substances undergo a chemical reaction."
+  },
+  "biology-2e-m66473-0761b9a9fd51": {
+    "requires": [
+      "astronomy-2e-m59828-97f64d5e8839"
+    ],
+    "why": "Locate the process of photosynthesis inside a plant cell."
+  },
+  "biology-2e-m66473-3804b999518e": {
+    "requires": [
+      "eia-cc370a7ba99d",
+      "biology-2e-m66474-db44daf2e965"
+    ],
+    "why": "Identify how the first stage of photosynthesis uses energy from photons."
+  },
+  "biology-2e-m66473-0d82706e6445": {
+    "requires": [
+      "eia-cc370a7ba99d"
+    ],
+    "why": "Identify the stage in which the plant incorporates carbon into organic molecules."
+  },
+  "biology-2e-m66475-066472786146": {
+    "requires": [
+      "biology-2e-m66473-0d82706e6445",
+      "biology-2e-m66473-3804b999518e"
+    ],
+    "why": "Follow how the products of the light reactions power the carbon-fixing reactions."
+  },
+  "biology-2e-m66701-c12e5cb36896": {
+    "requires": [
+      "biology-2e-m66701-570dd38dc5ba"
+    ],
+    "why": "Trace a single feeding pathway among organisms in an ecosystem."
+  },
+  "biology-2e-m66701-01a738908913": {
+    "requires": [
+      "biology-2e-m66701-c12e5cb36896"
+    ],
+    "why": "Connect several feeding paths by finding organisms that participate in more than one."
+  },
+  "biology-2e-m66701-877c00a08910": {
+    "requires": [
+      "biology-2e-m66701-c12e5cb36896"
+    ],
+    "why": "Identify the position an organism occupies along a particular feeding path."
+  },
+  "biology-2e-m66701-ca769168a5e2": {
+    "requires": [
+      "biology-2e-m66701-877c00a08910"
+    ],
+    "why": "Find the base of a feeding path where organisms make organic matter from inorganic sources."
+  },
+  "biology-2e-m66701-672cddfd6d5c": {
+    "requires": [
+      "biology-2e-m66701-ca769168a5e2"
+    ],
+    "why": "Identify the organism that feeds directly on a producer."
+  },
+  "biology-2e-m66702-8f632e434b24": {
+    "requires": [
+      "physics-m54138-4084a32b9bba",
+      "biology-2e-m66701-570dd38dc5ba"
+    ],
+    "why": "Specify how much living material is present in a defined ecosystem at one time."
+  },
+  "biology-2e-m66419-10db699812d0": {
+    "requires": [
+      "biology-2e-m66419-e5e72beb4e3c"
+    ],
+    "why": "Compare many observations of weather to describe conditions over a long period."
+  },
+  "astronomy-2e-m59828-5e456a70175a": {
+    "requires": [
+      "physics-m54290-23e6580eace0"
+    ],
+    "why": "Identify how an atmospheric gas absorbs and emits infrared radiation."
+  },
+  "biology-2e-m66419-2c4e580c1d49": {
+    "requires": [
+      "astronomy-2e-m59828-5e456a70175a"
+    ],
+    "why": "Track how gases change the escape of infrared energy to space."
+  },
+  "university-physics-volume-2-m58389-2c4e580c1d49": {
+    "requires": [
+      "astronomy-2e-m59828-5e456a70175a"
+    ],
+    "why": "Track how gases change the escape of infrared energy to space."
+  },
+  "eia-a7dbebcfddce": {
+    "requires": [
+      "astronomy-2e-m59828-5e456a70175a"
+    ],
+    "why": "Track how gases change the escape of infrared energy to space."
+  },
+  "oewn-11481667-n": {
+    "requires": [
+      "astronomy-2e-m59828-5e456a70175a"
+    ],
+    "why": "Track how gases change the escape of infrared energy to space."
+  },
+  "introduction-sociology-3e-m90236-f28d567cf545": {
+    "requires": [
+      "biology-2e-m66419-10db699812d0"
+    ],
+    "why": "Distinguish a lasting shift in patterns from a single unusual day."
+  },
+  "world-history-volume-2-m00081-f28d567cf545": {
+    "requires": [
+      "biology-2e-m66419-10db699812d0"
+    ],
+    "why": "Distinguish a lasting shift in patterns from a single unusual day."
+  },
+  "world-history-volume-2-m00081-41a40ce559ef": {
+    "requires": [
+      "biology-2e-m66419-10db699812d0",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Compare long-term global average temperatures across time periods."
+  },
+  "eia-1c3bcb68188b": {
+    "requires": [
+      "biology-2e-m66419-10db699812d0",
+      "physics-m54287-b314ae60cb74"
+    ],
+    "why": "Compare long-term global average temperatures across time periods."
+  },
+  "oewn-13888765-n": {
+    "requires": [
+      "prealgebra-2e-m81326-49387897bee2"
+    ],
+    "why": "Identify the corners formed where the straight sides of a closed figure meet."
+  },
+  "prealgebra-2e-m81326-0a3f13c673af": {
+    "requires": [
+      "oewn-13888765-n"
+    ],
+    "why": "Count the three sides of the closed polygon."
+  },
+  "oewn-13901977-n": {
+    "requires": [
+      "oewn-13888765-n"
+    ],
+    "why": "Count the three sides of the closed polygon."
+  },
+  "prealgebra-2e-m81332-42dc5d1744b5": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af"
+    ],
+    "why": "Compare the three side lengths to test whether they are all equal."
+  },
+  "oewn-13902604-n": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af"
+    ],
+    "why": "Compare the three side lengths to test whether they are all equal."
+  },
+  "oewn-13903208-n": {
+    "requires": [
+      "prealgebra-2e-m81326-0a3f13c673af"
+    ],
+    "why": "Identify the triangle with an angle of ninety degrees."
+  },
+  "prealgebra-2e-m81326-eefd68e8c0a2": {
+    "requires": [
+      "oewn-13903208-n"
+    ],
+    "why": "Find the side opposite the right angle."
+  },
+  "college-algebra-2e-m51256-37bbe12dd312": {
+    "requires": [
+      "prealgebra-2e-m81326-eefd68e8c0a2"
+    ],
+    "why": "Identify the hypotenuse before relating its square to the sum of the squares of the other sides."
+  },
+  "oewn-13903832-n": {
+    "requires": [
+      "oewn-13888765-n"
+    ],
+    "why": "Check that a four-sided polygon has both pairs of opposite sides parallel."
+  },
+  "prealgebra-2e-m81332-32dfed947e8b": {
+    "requires": [
+      "oewn-13903832-n"
+    ],
+    "why": "Check whether a parallelogram has four right angles."
+  },
+  "oewn-13906003-n": {
+    "requires": [
+      "oewn-13903832-n"
+    ],
+    "why": "Check whether a parallelogram has four right angles."
+  },
+  "oewn-13901273-n": {
+    "requires": [
+      "prealgebra-2e-m81332-32dfed947e8b"
+    ],
+    "why": "Check whether all four sides of a rectangle have equal length."
+  },
+  "college-algebra-2e-m51239-edfc47701c05": {
+    "requires": [
+      "college-algebra-2e-m51239-3b325109deb0"
+    ],
+    "why": "Use a symbol for an unknown to express an equality that can be solved."
+  },
+  "prealgebra-2e-m81268-edfc47701c05": {
+    "requires": [
+      "college-algebra-2e-m51239-3b325109deb0"
+    ],
+    "why": "Use a symbol for an unknown to express an equality that can be solved."
+  },
+  "college-algebra-2e-m51261-78f9ac018e55": {
+    "requires": [
+      "college-algebra-2e-m51239-3b325109deb0"
+    ],
+    "why": "Check that each value of the input variable determines just one output."
+  },
+  "oewn-13806028-n": {
+    "requires": [
+      "college-algebra-2e-m51239-3b325109deb0"
+    ],
+    "why": "Check that each value of the input variable determines just one output."
+  },
+  "college-algebra-2e-m51253-fb1acd449622": {
+    "requires": [
+      "prealgebra-2e-m81245-69ea741e98fd",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide the change in output by the nonzero change in input."
+  },
+  "college-algebra-2e-m51270-fb1acd449622": {
+    "requires": [
+      "prealgebra-2e-m81245-69ea741e98fd",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide the change in output by the nonzero change in input."
+  },
+  "college-algebra-2e-m51270-2707c967d39b": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "college-algebra-2e-m51253-fb1acd449622"
+    ],
+    "why": "Compare the slope over different input intervals to test whether a function has a constant rate of change."
+  },
+  "oewn-92436704-n": {
+    "requires": [
+      "college-algebra-2e-m51261-78f9ac018e55",
+      "college-algebra-2e-m51253-fb1acd449622"
+    ],
+    "why": "Compare the slope over different input intervals to test whether a function has a constant rate of change."
+  },
+  "college-algebra-2e-m51253-9c0b85d6954b": {
+    "requires": [
+      "college-algebra-2e-m51239-edfc47701c05"
+    ],
+    "why": "Identify which equalities have only first-degree variable terms."
+  },
+  "college-algebra-2e-m51246-61890d2331f4": {
+    "requires": [
+      "college-algebra-2e-m51239-3b325109deb0"
+    ],
+    "why": "Check the exponents on the variables in each term."
+  },
+  "college-algebra-2e-m51256-0172d5f04122": {
+    "requires": [
+      "college-algebra-2e-m51239-edfc47701c05",
+      "college-algebra-2e-m51246-61890d2331f4"
+    ],
+    "why": "Rearrange the equality and identify a polynomial of degree two."
+  },
+  "college-algebra-2e-m51256-24423c83c86e": {
+    "requires": [
+      "college-algebra-2e-m51256-0172d5f04122"
+    ],
+    "why": "First put the degree-two equation in standard form so its coefficients can be identified."
+  },
+  "introductory-statistics-2e-m46909-b38ae2c5b845": {
+    "requires": [
+      "prealgebra-2e-m81244-09f5ffef2830",
+      "oewn-00872590-n"
+    ],
+    "why": "Find the arithmetic mean by adding the values and dividing by their count."
+  },
+  "introductory-statistics-2e-m46994-b38ae2c5b845": {
+    "requires": [
+      "prealgebra-2e-m81244-09f5ffef2830",
+      "oewn-00872590-n"
+    ],
+    "why": "Find the arithmetic mean by adding the values and dividing by their count."
+  },
+  "principles-marketing-m00036-82523faea1b0": {
+    "requires": [
+      "prealgebra-2e-m81244-09f5ffef2830",
+      "oewn-00872590-n"
+    ],
+    "why": "Find the arithmetic mean by adding the values and dividing by their count."
+  },
+  "introductory-statistics-2e-m46928-daab7c435134": {
+    "requires": []
+  },
+  "principles-finance-m00078-7896a617a785": {
+    "requires": []
+  },
+  "principles-marketing-m00036-7896a617a785": {
+    "requires": []
+  },
+  "eia-19f46f5a7bfc": {
+    "requires": []
+  },
+  "introductory-statistics-2e-m46920-d6c6219b7d68": {
+    "requires": [
+      "introductory-statistics-2e-m46928-daab7c435134"
+    ],
+    "why": "Use the median of the lower half under the split-half convention."
+  },
+  "introductory-statistics-2e-m46930-f5b9f81379de": {
+    "requires": [
+      "introductory-statistics-2e-m46928-daab7c435134",
+      "prealgebra-2e-m81245-69ea741e98fd"
+    ],
+    "why": "Locate the middle half of the ordered data and subtract its lower boundary from its upper boundary."
+  },
+  "introductory-statistics-2e-m46928-5e23ec6a300d": {
+    "requires": [
+      "introductory-statistics-2e-m46882-16b6668d9831"
+    ],
+    "why": "Compare counts to find the most frequently occurring value or values."
+  },
+  "prealgebra-2e-m81302-e642b12901a6": {
+    "requires": [
+      "introductory-statistics-2e-m46882-16b6668d9831"
+    ],
+    "why": "Compare counts to find the most frequently occurring value or values."
+  },
+  "principles-finance-m00078-e642b12901a6": {
+    "requires": [
+      "introductory-statistics-2e-m46882-16b6668d9831"
+    ],
+    "why": "Compare counts to find the most frequently occurring value or values."
+  },
+  "principles-marketing-m00036-e642b12901a6": {
+    "requires": [
+      "introductory-statistics-2e-m46882-16b6668d9831"
+    ],
+    "why": "Compare counts to find the most frequently occurring value or values."
+  },
+  "introductory-statistics-2e-m46882-a88084c7a65b": {
+    "requires": [
+      "introductory-statistics-2e-m46882-16b6668d9831",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide the observed count by the total number of observations."
+  },
+  "introductory-statistics-2e-m46924-a88084c7a65b": {
+    "requires": [
+      "introductory-statistics-2e-m46882-16b6668d9831",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide the observed count by the total number of observations."
+  },
+  "principles-finance-m00079-7c0766a4cdd8": {
+    "requires": [
+      "introductory-statistics-2e-m46909-b38ae2c5b845",
+      "prealgebra-2e-m81245-69ea741e98fd"
+    ],
+    "why": "Measure spread by looking at squared differences from the mean."
+  },
+  "introductory-statistics-2e-m46922-9166847fad21": {
+    "requires": [
+      "principles-finance-m00079-7c0766a4cdd8"
+    ],
+    "why": "Take the square root of the variance to express spread in the original units."
+  },
+  "introductory-statistics-2e-m47001-9166847fad21": {
+    "requires": [
+      "principles-finance-m00079-7c0766a4cdd8"
+    ],
+    "why": "Take the square root of the variance to express spread in the original units."
+  },
+  "introductory-statistics-2e-m47036-9166847fad21": {
+    "requires": [
+      "principles-finance-m00079-7c0766a4cdd8"
+    ],
+    "why": "Take the square root of the variance to express spread in the original units."
+  },
+  "introductory-statistics-2e-m47050-9166847fad21": {
+    "requires": [
+      "principles-finance-m00079-7c0766a4cdd8"
+    ],
+    "why": "Take the square root of the variance to express spread in the original units."
+  },
+  "principles-finance-m00079-366b910bc6d0": {
+    "requires": [
+      "principles-finance-m00079-7c0766a4cdd8"
+    ],
+    "why": "Take the square root of the variance to express spread in the original units."
+  },
+  "psychology-2e-m82209-366b910bc6d0": {
+    "requires": [
+      "principles-finance-m00079-7c0766a4cdd8"
+    ],
+    "why": "Take the square root of the variance to express spread in the original units."
+  },
+  "college-algebra-2e-m49450-6475fefaf43c": {
+    "requires": [
+      "introductory-statistics-2e-m46942-4e80abb5b146"
+    ],
+    "why": "List the possible individual outcomes to form the whole set."
+  },
+  "introductory-statistics-2e-m46942-70840993dc73": {
+    "requires": [
+      "introductory-statistics-2e-m46942-4e80abb5b146"
+    ],
+    "why": "List the possible individual outcomes to form the whole set."
+  },
+  "college-algebra-2e-m49450-b8e1f80bd70a": {
+    "requires": [
+      "introductory-statistics-2e-m46942-70840993dc73"
+    ],
+    "why": "Choose which possible outcomes meet the condition of interest."
+  },
+  "introductory-statistics-2e-m46942-4e1f49a9c8ae": {
+    "requires": [
+      "introductory-statistics-2e-m46942-70840993dc73"
+    ],
+    "why": "Choose which possible outcomes meet the condition of interest."
+  },
+  "college-algebra-2e-m49450-3955f8fd92cd": {
+    "requires": [
+      "introductory-statistics-2e-m46942-4e1f49a9c8ae"
+    ],
+    "why": "Identify the event whose chance you want to measure."
+  },
+  "introductory-statistics-2e-m46909-9c9be01ba212": {
+    "requires": [
+      "introductory-statistics-2e-m46942-4e1f49a9c8ae"
+    ],
+    "why": "Identify the event whose chance you want to measure."
+  },
+  "introductory-statistics-2e-m46942-27266da57f13": {
+    "requires": [
+      "college-algebra-2e-m49450-3955f8fd92cd"
+    ],
+    "why": "Recalculate the chance of an event after restricting the possible outcomes to those satisfying a condition."
+  },
+  "introductory-statistics-2e-m46972-27266da57f13": {
+    "requires": [
+      "college-algebra-2e-m49450-3955f8fd92cd"
+    ],
+    "why": "Recalculate the chance of an event after restricting the possible outcomes to those satisfying a condition."
+  },
+  "introductory-statistics-2e-m46948-24aa8724dc58": {
+    "requires": [
+      "introductory-statistics-2e-m46942-27266da57f13"
+    ],
+    "why": "Compare the probability of one event before and after learning that another occurred."
+  },
+  "college-algebra-2e-m49450-6a36dfccfd54": {
+    "requires": [
+      "introductory-statistics-2e-m46942-4e1f49a9c8ae"
+    ],
+    "why": "Check whether the two events share even one possible outcome."
+  },
+  "principles-finance-m00082-ba3bcd04551d": {
+    "requires": [
+      "college-algebra-2e-m49450-3955f8fd92cd"
+    ],
+    "why": "Assign probabilities to the possible values and check that all probability is accounted for."
+  },
+  "principles-finance-m00082-ff4fd5320f6e": {
+    "requires": [
+      "introductory-statistics-2e-m46909-b38ae2c5b845",
+      "principles-finance-m00082-ba3bcd04551d"
+    ],
+    "why": "Find a weighted average using the probabilities of the possible values as the weights."
+  },
+  "principles-finance-m00081-924895d14b8a": {
+    "requires": [
+      "principles-finance-m00082-ba3bcd04551d",
+      "principles-finance-m00079-366b910bc6d0"
+    ],
+    "why": "Use the mean and standard deviation to describe the center and width of this symmetric probability distribution."
+  },
+  "entrepreneurship-m71150-af2bdbe1aa9b": {
+    "requires": [
+      "introductory-statistics-2e-m46909-5b828861aec1"
+    ],
+    "why": "Identify the larger group from which the observations were selected."
+  },
+  "introductory-statistics-2e-m46909-95a2f1edb08a": {
+    "requires": [
+      "introductory-statistics-2e-m46909-5b828861aec1"
+    ],
+    "why": "Identify the larger group from which the observations were selected."
+  },
+  "introductory-statistics-2e-m46909-855c126e96f9": {
+    "requires": [
+      "introductory-statistics-2e-m46909-95a2f1edb08a"
+    ],
+    "why": "Summarize a numerical feature of the observed sample."
+  },
+  "introductory-statistics-2e-m46909-dd066ec1bf1d": {
+    "requires": [
+      "introductory-statistics-2e-m46909-5b828861aec1"
+    ],
+    "why": "Specify a numerical feature of the full population."
+  },
+  "introductory-statistics-2e-m46909-e57e99872603": {
+    "requires": []
+  },
+  "introduction-sociology-3e-m90148-577bf0c4f4ee": {
+    "requires": [
+      "introductory-statistics-2e-m46909-e57e99872603"
+    ],
+    "why": "Identify two measured characteristics and describe how their values vary together."
+  },
+  "lifespan-development-m00021-577bf0c4f4ee": {
+    "requires": [
+      "introductory-statistics-2e-m46909-e57e99872603"
+    ],
+    "why": "Identify two measured characteristics and describe how their values vary together."
+  },
+  "principles-finance-m00086-577bf0c4f4ee": {
+    "requires": [
+      "introductory-statistics-2e-m46909-e57e99872603"
+    ],
+    "why": "Identify two measured characteristics and describe how their values vary together."
+  },
+  "psychology-2e-m82169-577bf0c4f4ee": {
+    "requires": [
+      "introductory-statistics-2e-m46909-e57e99872603"
+    ],
+    "why": "Identify two measured characteristics and describe how their values vary together."
+  },
+  "principles-finance-m00086-d7e7c6defb4a": {
+    "requires": [
+      "principles-finance-m00086-577bf0c4f4ee"
+    ],
+    "why": "Express the strength and direction of the association as a number."
+  },
+  "psychology-2e-m82169-d7e7c6defb4a": {
+    "requires": [
+      "principles-finance-m00086-577bf0c4f4ee"
+    ],
+    "why": "Express the strength and direction of the association as a number."
+  },
+  "introduction-philosophy-m00059-6faad6ac90a0": {
+    "requires": [
+      "principles-economics-3e-m63580-c3c00aafd4e6"
+    ],
+    "why": "Limited resources force a choice. Identify the best available alternative forgone."
+  },
+  "principles-economics-3e-m63594-1b7bbb8854d4": {
+    "requires": [
+      "principles-economics-3e-m63580-c3c00aafd4e6"
+    ],
+    "why": "Limited resources force a choice. Identify the best available alternative forgone."
+  },
+  "principles-finance-m00050-1b7bbb8854d4": {
+    "requires": [
+      "principles-economics-3e-m63580-c3c00aafd4e6"
+    ],
+    "why": "Limited resources force a choice. Identify the best available alternative forgone."
+  },
+  "principles-finance-m00121-1b7bbb8854d4": {
+    "requires": [
+      "principles-economics-3e-m63580-c3c00aafd4e6"
+    ],
+    "why": "Limited resources force a choice. Identify the best available alternative forgone."
+  },
+  "introduction-business-m67636-dffc177fd0bb": {
+    "requires": [
+      "principles-economics-3e-m63584-e4d693d24e64",
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Identify what buyers would purchase at each possible price in this market."
+  },
+  "introduction-business-m67636-f30dfe1cfb6d": {
+    "requires": [
+      "principles-economics-3e-m63584-e4d693d24e64",
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Identify what sellers would offer at each possible price in this market."
+  },
+  "principles-economics-3e-m63601-5132dbe5b932": {
+    "requires": [
+      "introduction-business-m67636-dffc177fd0bb"
+    ],
+    "why": "Pick one price to identify a specific quantity on the demand schedule."
+  },
+  "principles-economics-3e-m63601-a433f11a8953": {
+    "requires": [
+      "introduction-business-m67636-f30dfe1cfb6d"
+    ],
+    "why": "Pick one price to identify a specific quantity on the supply schedule."
+  },
+  "introduction-business-m67636-43136a6b3dca": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932",
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Find the price at which buyers and sellers choose the same quantity."
+  },
+  "principles-economics-3e-m63601-43136a6b3dca": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932",
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Find the price at which buyers and sellers choose the same quantity."
+  },
+  "principles-economics-3e-m63601-1cf469088111": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932",
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Find the price at which buyers and sellers choose the same quantity."
+  },
+  "principles-finance-m00018-1cf469088111": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932",
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Find the price at which buyers and sellers choose the same quantity."
+  },
+  "principles-economics-3e-m63601-77d716e2532b": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932",
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Compare the quantities buyers want and sellers offer at the current price to identify the direction of the gap."
+  },
+  "principles-economics-3e-m63601-1bd305c929ba": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932",
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Compare the quantities buyers want and sellers offer at the current price to identify the direction of the gap."
+  },
+  "principles-economics-3e-m63601-5177f045a889": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932"
+    ],
+    "why": "Compare what buyers choose as the price changes and other conditions stay fixed."
+  },
+  "principles-finance-m00018-5177f045a889": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932"
+    ],
+    "why": "Compare what buyers choose as the price changes and other conditions stay fixed."
+  },
+  "principles-economics-3e-m63601-ae9d4a35b785": {
+    "requires": [
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Compare what sellers offer as the price changes and other conditions stay fixed."
+  },
+  "introduction-business-m67636-cd6f4f8f5264": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932"
+    ],
+    "why": "Plot the quantity buyers choose at each price."
+  },
+  "principles-economics-3e-m63601-cd6f4f8f5264": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932"
+    ],
+    "why": "Plot the quantity buyers choose at each price."
+  },
+  "principles-marketing-m00078-cd6f4f8f5264": {
+    "requires": [
+      "principles-economics-3e-m63601-5132dbe5b932"
+    ],
+    "why": "Plot the quantity buyers choose at each price."
+  },
+  "introduction-business-m67636-29459960b6e1": {
+    "requires": [
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Plot the quantity sellers offer at each price."
+  },
+  "principles-economics-3e-m63601-29459960b6e1": {
+    "requires": [
+      "principles-economics-3e-m63601-a433f11a8953"
+    ],
+    "why": "Plot the quantity sellers offer at each price."
+  },
+  "principles-economics-3e-m63916-5ff40de774f0": {
+    "requires": [
+      "prealgebra-2e-m81303-c549779d79e5"
+    ],
+    "why": "Use relative rates of change to compare responsiveness across quantities with different units."
+  },
+  "principles-economics-3e-m63916-04174cd0d1f7": {
+    "requires": [
+      "principles-economics-3e-m63916-5ff40de774f0",
+      "principles-economics-3e-m63601-5132dbe5b932"
+    ],
+    "why": "Compare the percentage change in quantity demanded with the percentage change in price."
+  },
+  "principles-economics-3e-m63679-15b876237e84": {
+    "requires": [
+      "principles-economics-3e-m63679-562faa65e991",
+      "principles-economics-3e-m63679-d2b36292639e"
+    ],
+    "why": "Combine costs that change with output and those that stay fixed over the period."
+  },
+  "eia-b72c852b6e67": {
+    "requires": [
+      "principles-economics-3e-m63679-15b876237e84"
+    ],
+    "why": "Compare total cost before and after producing one additional unit."
+  },
+  "introduction-business-m67639-371f7e422380": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Relate the price per unit to the money received from selling a quantity of the product."
+  },
+  "principles-marketing-m00076-e664e830e376": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Relate the price per unit to the money received from selling a quantity of the product."
+  },
+  "principles-economics-3e-m63906-8c2b9a8354b6": {
+    "requires": [
+      "principles-marketing-m00076-e664e830e376"
+    ],
+    "why": "Compare revenue before and after one extra sale."
+  },
+  "introduction-business-m67639-d23be8d11414": {
+    "requires": [
+      "principles-marketing-m00076-e664e830e376",
+      "principles-economics-3e-m63679-15b876237e84"
+    ],
+    "why": "Subtract all relevant costs from revenue for the same period."
+  },
+  "eia-8b415b037863": {
+    "requires": [
+      "principles-marketing-m00076-e664e830e376",
+      "principles-economics-3e-m63679-15b876237e84"
+    ],
+    "why": "Subtract all relevant costs from revenue for the same period."
+  },
+  "principles-economics-3e-m63597-cf8322b96839": {
+    "requires": [
+      "principles-finance-m00047-828408e40d4f"
+    ],
+    "why": "Express the cost of borrowing as a fraction of the amount borrowed for a stated period."
+  },
+  "principles-economics-3e-m63863-4caf46f37291": {
+    "requires": [
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Apply the rate to the original principal for each period."
+  },
+  "college-algebra-2e-m49361-62ca5125ebd2": {
+    "requires": [
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Apply each period's rate to the balance that includes previous interest."
+  },
+  "principles-economics-3e-m63863-62ca5125ebd2": {
+    "requires": [
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Apply each period's rate to the balance that includes previous interest."
+  },
+  "principles-finance-m00058-9222f7df28d0": {
+    "requires": [
+      "college-algebra-2e-m49361-62ca5125ebd2"
+    ],
+    "why": "Carry a starting amount through successive periods of growth."
+  },
+  "principles-finance-m00050-3661aa030cd5": {
+    "requires": [
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Identify the rate per period used to translate a later payment into today's value."
+  },
+  "principles-finance-m00053-3661aa030cd5": {
+    "requires": [
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Identify the rate per period used to translate a later payment into today's value."
+  },
+  "principles-finance-m00058-bdae62547cb0": {
+    "requires": [
+      "principles-finance-m00058-9222f7df28d0",
+      "principles-finance-m00050-3661aa030cd5"
+    ],
+    "why": "Work backward from the later amount using the discount rate for each period."
+  },
+  "principles-finance-m00100-1c61738e4e37": {
+    "requires": [
+      "principles-finance-m00058-bdae62547cb0"
+    ],
+    "why": "Bring cash flows to the same date before subtracting outflows from inflows."
+  },
+  "introduction-business-m67762-deba85ac9a19": {
+    "requires": [
+      "entrepreneurship-m71157-8bf729ffe074"
+    ],
+    "why": "Identify the assets expected to become cash or be used in the short term."
+  },
+  "principles-finance-m00032-deba85ac9a19": {
+    "requires": [
+      "entrepreneurship-m71157-8bf729ffe074"
+    ],
+    "why": "Identify the assets expected to become cash or be used in the short term."
+  },
+  "introduction-business-m67762-19e286a197c4": {
+    "requires": [
+      "introduction-business-m67761-74f63d2e2712"
+    ],
+    "why": "Identify the obligations due in the short term."
+  },
+  "principles-finance-m00032-19e286a197c4": {
+    "requires": [
+      "introduction-business-m67761-74f63d2e2712"
+    ],
+    "why": "Identify the obligations due in the short term."
+  },
+  "introduction-business-m67765-8db76e93a029": {
+    "requires": [
+      "introduction-business-m67762-deba85ac9a19",
+      "introduction-business-m67762-19e286a197c4",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide short-term assets by short-term obligations to compare available resources with what comes due."
+  },
+  "principles-finance-m00042-8db76e93a029": {
+    "requires": [
+      "introduction-business-m67762-deba85ac9a19",
+      "introduction-business-m67762-19e286a197c4",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide short-term assets by short-term obligations to compare available resources with what comes due."
+  },
+  "eia-4c9c5e635173": {
+    "requires": [
+      "introduction-business-m67762-deba85ac9a19",
+      "introduction-business-m67762-19e286a197c4",
+      "oewn-00872590-n"
+    ],
+    "why": "Divide short-term assets by short-term obligations to compare available resources with what comes due."
+  },
+  "principles-economics-3e-m63861-08c4242b5f58": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Identify the ownership claim that an investor holds as an asset."
+  },
+  "introduction-business-m67779-494be70af2f7": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Identify the ownership claim that an investor holds as an asset."
+  },
+  "principles-finance-m00067-494be70af2f7": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Identify the ownership claim that an investor holds as an asset."
+  },
+  "principles-economics-3e-m63861-f21dea74d898": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Identify the lender's financial asset and the borrower's obligation."
+  },
+  "principles-economics-3e-m63862-a7dfd1c562db": {
+    "requires": [
+      "principles-economics-3e-m63861-f21dea74d898",
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Compare the annual interest promised on the bond with its face value."
+  },
+  "principles-finance-m00061-a7dfd1c562db": {
+    "requires": [
+      "principles-economics-3e-m63861-f21dea74d898",
+      "principles-economics-3e-m63597-cf8322b96839"
+    ],
+    "why": "Compare the annual interest promised on the bond with its face value."
+  },
+  "principles-economics-3e-m63861-f7539a338b96": {
+    "requires": [
+      "principles-economics-3e-m63861-08c4242b5f58"
+    ],
+    "why": "Identify the owners of the shares to whom a company distributes a payment."
+  },
+  "principles-finance-m00067-f7539a338b96": {
+    "requires": [
+      "principles-economics-3e-m63861-08c4242b5f58"
+    ],
+    "why": "Identify the owners of the shares to whom a company distributes a payment."
+  },
+  "principles-finance-m00082-0e6a8e0b849e": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "List the individual holdings that make up an investor's collection."
+  },
+  "principles-finance-m00094-0e6a8e0b849e": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "List the individual holdings that make up an investor's collection."
+  },
+  "introduction-business-m67775-2c6ef0f0d0e4": {
+    "requires": []
+  },
+  "principles-economics-3e-m63862-8c4b981006ce": {
+    "requires": [
+      "principles-finance-m00082-0e6a8e0b849e",
+      "introduction-business-m67775-2c6ef0f0d0e4"
+    ],
+    "why": "Compare the possible loss from one holding with the loss across a mix of holdings exposed to different risks."
+  },
+  "principles-finance-m00094-8c4b981006ce": {
+    "requires": [
+      "principles-finance-m00082-0e6a8e0b849e",
+      "introduction-business-m67775-2c6ef0f0d0e4"
+    ],
+    "why": "Compare the possible loss from one holding with the loss across a mix of holdings exposed to different risks."
+  },
+  "introduction-business-m67780-2079ca49f09f": {
+    "requires": [
+      "principles-finance-m00082-0e6a8e0b849e"
+    ],
+    "why": "Explain how a pooled fund can hold a collection of investments on behalf of its shareholders."
+  },
+  "principles-economics-3e-m63862-bf4d3286e612": {
+    "requires": [
+      "introduction-business-m67780-2079ca49f09f"
+    ],
+    "why": "Identify the benchmark that the fund seeks to track."
+  },
+  "introduction-business-m67762-59b47e9ec520": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Compare how readily an asset can be converted into cash without a large loss in value."
+  },
+  "principles-economics-3e-m63862-59b47e9ec520": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Compare how readily an asset can be converted into cash without a large loss in value."
+  },
+  "principles-finance-m00042-59b47e9ec520": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Compare how readily an asset can be converted into cash without a large loss in value."
+  },
+  "principles-finance-m00120-59b47e9ec520": {
+    "requires": [
+      "principles-economics-3e-m63713-d59386e0ae43"
+    ],
+    "why": "Compare how readily an asset can be converted into cash without a large loss in value."
+  },
+  "principles-economics-3e-m63850-3d3b5e8171bb": {
+    "requires": [
+      "principles-economics-3e-m63719-ab12699f27bd",
+      "principles-economics-3e-m64146-6d731a5ed145"
+    ],
+    "why": "Separate changes in the volume of output from changes in prices."
+  },
+  "introduction-business-m67634-e35d0f4b85d0": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the cost of a representative basket at different dates."
+  },
+  "principles-economics-3e-m64154-fe3651974444": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the cost of a representative basket at different dates."
+  },
+  "principles-finance-m00019-e35d0f4b85d0": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the cost of a representative basket at different dates."
+  },
+  "principles-finance-m00050-e35d0f4b85d0": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the cost of a representative basket at different dates."
+  },
+  "introduction-business-m67634-6d731a5ed145": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the general level of prices over time, across many goods and services."
+  },
+  "principles-finance-m00019-6d731a5ed145": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the general level of prices over time, across many goods and services."
+  },
+  "principles-finance-m00073-6d731a5ed145": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the general level of prices over time, across many goods and services."
+  },
+  "principles-marketing-m00078-6d731a5ed145": {
+    "requires": [
+      "principles-economics-3e-m63601-683b531f41ec"
+    ],
+    "why": "Compare the general level of prices over time, across many goods and services."
+  },
+  "psychology-2e-m82206-e05eb8a4a255": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Identify the rules that let speakers combine units of a language meaningfully."
+  },
+  "oewn-06184139-n": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Identify the rules that let speakers combine units of a language meaningfully."
+  },
+  "lifespan-development-m00011-93b8edb0066d": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Look at how the ordering of words in a language shapes a sentence."
+  },
+  "psychology-2e-m82206-93b8edb0066d": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Look at how the ordering of words in a language shapes a sentence."
+  },
+  "oewn-06186038-n": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Look at how the ordering of words in a language shapes a sentence."
+  },
+  "psychology-2e-m82206-904b1fdcdeee": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Look at how the units of language carry meaning."
+  },
+  "psychology-2e-m82206-2c52a7f126bc": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Find the smallest part of an expression that still carries meaning."
+  },
+  "psychology-2e-m82206-42e0313d8f0b": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Check whether a change of speech sound can change the meaning of a word in the language."
+  },
+  "oewn-06187166-n": {
+    "requires": [
+      "psychology-2e-m82206-42e0313d8f0b"
+    ],
+    "why": "Study how distinctive sounds are organized in a language."
+  },
+  "oewn-06187758-n": {
+    "requires": [
+      "psychology-2e-m82206-2c52a7f126bc"
+    ],
+    "why": "Identify how the smallest meaningful units combine to form words."
+  },
+  "psychology-2e-m82192-9327b46b590a": {
+    "requires": [
+      "psychology-2e-m82192-595f053100ff"
+    ],
+    "why": "Separate detection of a stimulus from interpretation of the signal."
+  },
+  "psychology-2e-m82213-c064fbca9d9d": {
+    "requires": [
+      "psychology-2e-m82213-e8424ea5339b",
+      "psychology-2e-m82213-49a25f9feefa",
+      "psychology-2e-m82213-6e51d6a3d90b"
+    ],
+    "why": "Trace a single experience from initial encoding to retention and later access."
+  },
+  "lifespan-development-m00031-36c3576c3e1d": {
+    "requires": [
+      "psychology-2e-m82213-c064fbca9d9d"
+    ],
+    "why": "Distinguish information retained over long periods from briefly held information."
+  },
+  "psychology-2e-m82213-2d635653676c": {
+    "requires": [
+      "psychology-2e-m82213-c064fbca9d9d",
+      "psychology-2e-m82192-595f053100ff"
+    ],
+    "why": "Follow a sensory impression into its brief initial store."
+  },
+  "lifespan-development-m00031-de04f524aac7": {
+    "requires": [
+      "lifespan-development-m00031-36c3576c3e1d"
+    ],
+    "why": "Identify stored information that you can deliberately bring to mind."
+  },
+  "psychology-2e-m82213-de04f524aac7": {
+    "requires": [
+      "lifespan-development-m00031-36c3576c3e1d"
+    ],
+    "why": "Identify stored information that you can deliberately bring to mind."
+  },
+  "lifespan-development-m00031-1e37d9cdd649": {
+    "requires": [
+      "lifespan-development-m00031-36c3576c3e1d"
+    ],
+    "why": "Identify the effect of stored experience on behavior without deliberate recall."
+  },
+  "psychology-2e-m82213-1e37d9cdd649": {
+    "requires": [
+      "lifespan-development-m00031-36c3576c3e1d"
+    ],
+    "why": "Identify the effect of stored experience on behavior without deliberate recall."
+  },
+  "psychology-2e-m82213-66bceec6612f": {
+    "requires": [
+      "psychology-2e-m82213-de04f524aac7"
+    ],
+    "why": "Choose a consciously recalled event tied to a particular time and place."
+  },
+  "psychology-2e-m82213-d2b32999b7f2": {
+    "requires": [
+      "psychology-2e-m82213-de04f524aac7"
+    ],
+    "why": "Recognize consciously accessible facts that do not require reliving a personal episode."
+  },
+  "psychology-2e-m82213-0a5bea3f1b9b": {
+    "requires": [
+      "psychology-2e-m82213-1e37d9cdd649"
+    ],
+    "why": "Look for learned actions someone can perform without describing each step from memory."
+  },
+  "psychology-2e-m82201-86032604836b": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Observe an increase in the behavior after the experience of a consequence."
+  },
+  "psychology-2e-m82201-6fb778f0a581": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Observe a decrease in the behavior following a consequence."
+  },
+  "psychology-2e-m82201-e9e2233d401d": {
+    "requires": [
+      "psychology-2e-m82201-86032604836b",
+      "psychology-2e-m82201-6fb778f0a581"
+    ],
+    "why": "Compare how consequences can increase or decrease the future frequency of a behavior."
+  },
+  "principles-management-m70688-8e8256e19a37": {
+    "requires": [
+      "psychology-2e-m82201-86032604836b"
+    ],
+    "why": "Identify what was added after the behavior and check that the behavior increased."
+  },
+  "psychology-2e-m82201-8e8256e19a37": {
+    "requires": [
+      "psychology-2e-m82201-86032604836b"
+    ],
+    "why": "Identify what was added after the behavior and check that the behavior increased."
+  },
+  "principles-management-m70688-0c569ca26bf6": {
+    "requires": [
+      "psychology-2e-m82201-86032604836b"
+    ],
+    "why": "Identify what was removed after the behavior and check that the behavior increased."
+  },
+  "psychology-2e-m82201-0c569ca26bf6": {
+    "requires": [
+      "psychology-2e-m82201-86032604836b"
+    ],
+    "why": "Identify what was removed after the behavior and check that the behavior increased."
+  },
+  "psychology-2e-m82201-8d958784e2a0": {
+    "requires": [
+      "psychology-2e-m82201-6fb778f0a581"
+    ],
+    "why": "First verify that behavior decreased, then identify whether a stimulus was added or removed."
+  },
+  "psychology-2e-m82201-4dfbe971be2a": {
+    "requires": [
+      "psychology-2e-m82201-6fb778f0a581"
+    ],
+    "why": "First verify that behavior decreased, then identify whether a stimulus was added or removed."
+  },
+  "lifespan-development-m00019-cdc56a0bac14": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Identify what changed after watching a model perform an action."
+  },
+  "psychology-2e-m82202-cdc56a0bac14": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Identify what changed after watching a model perform an action."
+  },
+  "biology-2e-m66699-47a829be604f": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Track how experience pairing stimuli changes the response to a cue."
+  },
+  "lifespan-development-m00019-47a829be604f": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Track how experience pairing stimuli changes the response to a cue."
+  },
+  "psychology-2e-m82200-47a829be604f": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Track how experience pairing stimuli changes the response to a cue."
+  },
+  "oewn-06578068-n": {
+    "requires": [
+      "oewn-03086983-n"
+    ],
+    "why": "Identify the instructions a computer is meant to execute."
+  },
+  "oewn-06581154-n": {
+    "requires": [
+      "oewn-03086983-n"
+    ],
+    "why": "Identify the instructions a computer is meant to execute."
+  },
+  "oewn-06580310-n": {
+    "requires": [
+      "oewn-06578068-n"
+    ],
+    "why": "Identify the software that manages computer resources and other programs."
+  },
+  "oewn-06585776-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Follow what happens to a program when its instructions are translated or executed."
+  },
+  "oewn-06588108-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Follow what happens to a program when its instructions are translated or executed."
+  },
+  "oewn-06911128-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Identify the rules for expressing a program's instructions."
+  },
+  "oewn-83541804-n": {
+    "requires": [
+      "oewn-06911128-n"
+    ],
+    "why": "Recognize Python as one particular language for expressing programs."
+  },
+  "oewn-06585033-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Trace a repeated sequence of instructions inside a program."
+  },
+  "oewn-05856185-n": {
+    "requires": [
+      "oewn-05855965-n"
+    ],
+    "why": "Trace the precise steps that put a collection of items into a chosen order."
+  },
+  "oewn-03749767-n": {
+    "requires": [
+      "oewn-03086983-n"
+    ],
+    "why": "Identify where the computer keeps information for later access."
+  },
+  "oewn-04059869-n": {
+    "requires": [
+      "oewn-03749767-n"
+    ],
+    "why": "Compare the ways a computer can access or modify stored information."
+  },
+  "oewn-04065351-n": {
+    "requires": [
+      "oewn-03749767-n"
+    ],
+    "why": "Compare the ways a computer can access or modify stored information."
+  },
+  "oewn-02998952-n": {
+    "requires": [
+      "oewn-06581154-n"
+    ],
+    "why": "Identify the part of the computer that carries out a program's instructions."
+  },
+  "oewn-04345614-n": {
+    "requires": [
+      "oewn-03806455-n"
+    ],
+    "why": "Identify what vibrates to produce sound and check that the source is a stretched string."
+  },
+  "oewn-02883788-n": {
+    "requires": [
+      "oewn-04345614-n"
+    ],
+    "why": "Compare how a bow and a pluck set the same type of string in motion."
+  },
+  "oewn-04544161-n": {
+    "requires": [
+      "oewn-02883788-n"
+    ],
+    "why": "Use the bowed string family as the starting point, then compare the violin's usual pitch range and size with a viola or cello."
+  },
+  "oewn-04543630-n": {
+    "requires": [
+      "oewn-02883788-n"
+    ],
+    "why": "Compare the instrument's typical range, size and playing position with those of other bowed strings."
+  },
+  "oewn-02995666-n": {
+    "requires": [
+      "oewn-02883788-n"
+    ],
+    "why": "Compare the instrument's typical range, size and playing position with those of other bowed strings."
+  },
+  "oewn-03472449-n": {
+    "requires": [
+      "oewn-04345614-n"
+    ],
+    "why": "Identify how a guitarist sets the strings in motion and changes their vibrating length."
+  },
+  "oewn-02679420-n": {
+    "requires": [
+      "oewn-03472449-n"
+    ],
+    "why": "Follow the sound from a guitar string and identify the role of the body or electrical amplification."
+  },
+  "oewn-03276921-n": {
+    "requires": [
+      "oewn-03472449-n"
+    ],
+    "why": "Follow the sound from a guitar string and identify the role of the body or electrical amplification."
+  },
+  "oewn-03921556-n": {
+    "requires": [
+      "oewn-03806455-n"
+    ],
+    "why": "Identify how the player makes the instrument sound or controls its notes."
+  },
+  "oewn-04594218-n": {
+    "requires": [
+      "oewn-03806455-n"
+    ],
+    "why": "Identify how the player makes the instrument sound or controls its notes."
+  },
+  "oewn-03619741-n": {
+    "requires": [
+      "oewn-03806455-n"
+    ],
+    "why": "Identify how the player makes the instrument sound or controls its notes."
+  },
+  "oewn-02895029-n": {
+    "requires": [
+      "oewn-04594218-n"
+    ],
+    "why": "Identify what starts the air vibrating within this wind instrument."
+  },
+  "oewn-03041694-n": {
+    "requires": [
+      "oewn-04594218-n"
+    ],
+    "why": "Identify what starts the air vibrating within this wind instrument."
+  },
+  "oewn-03934354-n": {
+    "requires": [
+      "oewn-03619741-n"
+    ],
+    "why": "Follow how pressing a key causes a hammer to strike strings."
+  },
+  "oewn-06878395-n": {
+    "requires": [
+      "psychology-2e-m82193-4502846f2b07"
+    ],
+    "why": "Identify which pitch the written symbol represents."
+  },
+  "oewn-06869618-n": {
+    "requires": [
+      "psychology-2e-m82193-4502846f2b07"
+    ],
+    "why": "Order the sounds by pitch to identify the pattern of steps."
+  },
+  "oewn-06871829-n": {
+    "requires": [
+      "psychology-2e-m82193-4502846f2b07"
+    ],
+    "why": "Compare two musical pitches to describe the distance between them."
+  },
+  "oewn-06883001-n": {
+    "requires": [
+      "oewn-06878395-n"
+    ],
+    "why": "Identify the individual notes sounded together."
+  },
+  "oewn-07040667-n": {
+    "requires": [
+      "oewn-06883001-n"
+    ],
+    "why": "Compare groups of simultaneous notes and the way one chord leads to another."
+  },
+  "introduction-philosophy-m00003-481da3a767b1": {
+    "requires": [
+      "introduction-philosophy-m00028-7ca7e06b7809",
+      "introduction-philosophy-m00028-89db2ad881f2"
+    ],
+    "why": "Separate the reasons offered from the claim those reasons are intended to support."
+  },
+  "introduction-philosophy-m00028-481da3a767b1": {
+    "requires": [
+      "introduction-philosophy-m00028-7ca7e06b7809",
+      "introduction-philosophy-m00028-89db2ad881f2"
+    ],
+    "why": "Separate the reasons offered from the claim those reasons are intended to support."
+  },
+  "introduction-philosophy-m00029-9c3050e867bf": {
+    "requires": [
+      "introduction-philosophy-m00028-481da3a767b1"
+    ],
+    "why": "Identify the premises and conclusion before testing whether the premises could be true with a false conclusion."
+  },
+  "introduction-philosophy-m00030-00a5cf0709cd": {
+    "requires": [
+      "introduction-philosophy-m00028-481da3a767b1"
+    ],
+    "why": "Locate the step where the reasons fail to support the conclusion."
+  },
+  "introduction-philosophy-m00045-00a5cf0709cd": {
+    "requires": [
+      "introduction-philosophy-m00028-481da3a767b1"
+    ],
+    "why": "Locate the step where the reasons fail to support the conclusion."
+  },
+  "american-government-3e-m90378-5138a960e3e1": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95"
+    ],
+    "why": "Identify who holds political power and how citizens participate in governing."
+  },
+  "introduction-philosophy-m00068-478702a3591e": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95"
+    ],
+    "why": "Identify who holds political power and how citizens participate in governing."
+  },
+  "introduction-political-science-m00002-5138a960e3e1": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95"
+    ],
+    "why": "Identify who holds political power and how citizens participate in governing."
+  },
+  "introduction-political-science-m00038-5138a960e3e1": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95"
+    ],
+    "why": "Identify who holds political power and how citizens participate in governing."
+  },
+  "introduction-sociology-3e-m90220-5138a960e3e1": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95"
+    ],
+    "why": "Identify who holds political power and how citizens participate in governing."
+  },
+  "us-history-m50031-5138a960e3e1": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95"
+    ],
+    "why": "Identify who holds political power and how citizens participate in governing."
+  },
+  "american-government-3e-m90378-03c667408b23": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Check whether citizens themselves vote on the policy."
+  },
+  "introduction-political-science-m00009-03c667408b23": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Check whether citizens themselves vote on the policy."
+  },
+  "introduction-political-science-m00103-03c667408b23": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Check whether citizens themselves vote on the policy."
+  },
+  "introduction-political-science-m00045-03c667408b23": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Check whether citizens themselves vote on the policy."
+  },
+  "american-government-3e-m90378-72a7e8dbd3be": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Identify the elected representatives who make decisions on behalf of voters."
+  },
+  "introduction-political-science-m00009-72a7e8dbd3be": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Identify the elected representatives who make decisions on behalf of voters."
+  },
+  "introduction-sociology-3e-m90220-72a7e8dbd3be": {
+    "requires": [
+      "american-government-3e-m90378-5138a960e3e1"
+    ],
+    "why": "Identify the elected representatives who make decisions on behalf of voters."
+  },
+  "american-government-3e-m90390-bbd84dc00640": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95",
+      "introduction-political-science-m00003-4ba69735ca53"
+    ],
+    "why": "Compare which powers belong to national and regional governments within a state."
+  },
+  "introduction-political-science-m00074-bbd84dc00640": {
+    "requires": [
+      "american-government-3e-m90378-ab5e9e376f95",
+      "introduction-political-science-m00003-4ba69735ca53"
+    ],
+    "why": "Compare which powers belong to national and regional governments within a state."
+  },
+  "introduction-political-science-m00060-f7a8465f59c4": {
+    "requires": [
+      "introduction-political-science-m00003-4ba69735ca53"
+    ],
+    "why": "Identify the territory and political community over which authority is claimed."
+  },
+  "introduction-sociology-3e-m90152-9e5e0d654783": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Use shared cultural expectations to explain why an action is accepted or discouraged."
+  },
+  "introduction-anthropology-m00019-89445ea08b55": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify which ideals a community treats as important or desirable."
+  },
+  "introduction-anthropology-m00118-89445ea08b55": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify which ideals a community treats as important or desirable."
+  },
+  "introduction-sociology-3e-m90152-89445ea08b55": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify which ideals a community treats as important or desirable."
+  },
+  "introduction-sociology-3e-m90152-73eb6a30af33": {
+    "requires": [
+      "introduction-sociology-3e-m90152-9e5e0d654783"
+    ],
+    "why": "Compare the consequences of violating a custom with the consequences of violating a moral rule."
+  },
+  "introduction-sociology-3e-m90152-fea1985d8b95": {
+    "requires": [
+      "introduction-sociology-3e-m90152-9e5e0d654783"
+    ],
+    "why": "Compare the consequences of violating a custom with the consequences of violating a moral rule."
+  },
+  "introduction-sociology-3e-m90168-d5301e3e6da1": {
+    "requires": [
+      "introduction-sociology-3e-m90152-9e5e0d654783"
+    ],
+    "why": "Identify which shared expectation a reward or penalty helps enforce."
+  },
+  "introduction-anthropology-m00004-3012d90edd1a": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify whose cultural standards are being used to interpret a practice."
+  },
+  "introduction-sociology-3e-m90151-3012d90edd1a": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify whose cultural standards are being used to interpret a practice."
+  },
+  "principles-marketing-m00039-3012d90edd1a": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify whose cultural standards are being used to interpret a practice."
+  },
+  "introduction-anthropology-m00007-50ded8b31a0c": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify whose cultural standards are being used to interpret a practice."
+  }
 }

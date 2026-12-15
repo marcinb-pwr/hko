@@ -46,8 +46,8 @@ A [directory entry](../data/concepts.jsonl) groups definition IDs by normalized 
 |---|---|
 | `id`, `term` | Stable source locator and display label. OpenStax combines book, module and local concept IDs. Additional references use prefixed entry IDs. |
 | `domain` | Primary field ID from the [hierarchy](../data/packs/fields.json). [Classification](../data/classification.json) assigns every book chapter a field and allows entry-level overrides. Reference entries carry their own fields. |
-| `requires` | IDs of explicitly mapped conceptual prerequisites. An author records them in [dependencies](../data/dependencies.json). These are independent of assessed skills. |
-| `suggested` | Candidate study dependencies. The builder proposes a broader term for a comparison task or terms from early in the definition in the same field. Cyclic suggestions are removed. |
+| `requires`, `why` | IDs of explicitly mapped conceptual prerequisites and the reason they help with the task. An author records them in [dependencies](../data/dependencies.json). These are independent of assessed skill requirements. |
+| `suggested` | The source’s first broader category, only if the comparison exercise uses it. This preparation is optional. Mentions stay outside the dependency graph. The builder rejects cycles. |
 | `depth`, `basis` | Number of dependency steps and how the number was obtained. An absent mapping can leave depth unknown. |
 | `links` | Directed pairs of relationship and destination ID. The builder retains one relationship per target, with explicit prerequisites first. Reverse lookups are derived. |
 
@@ -62,11 +62,53 @@ For skills the same longest-chain rule applies, taking the minimum depth within 
 ### Reviewing a new connection
 
 1. Check the definition in its original source. Resolve ambiguous terms first. Look at [memory in two domains](https://marcinb-pwr.github.io/hko/#search=memory). Correct an exceptional entry in `classification.entries` when its chapter is too broad.
-2. Ask whether the learner could explain the target without the candidate prerequisite. If they could, choose a reading, comparison or application. For an explicit dependency, add the target and its parents to `data/dependencies.json`. Use an empty list only for an intentional starting point.
+2. Ask whether the learner could explain the target without the candidate prerequisite. If they could, choose a reading, comparison or application. For an explicit dependency, add the target and its parents to `data/dependencies.json`. Use `{"requires":[]}` only for an intentional starting point. For a dependent concept provide both `requires` and `why`. A single explanation should justify every member of the group.
 3. Inspect the kind. `broader` and `narrower` record lexical relations. `mentions`, `same-label`, `same-section`, `same-chapter` and `referenced-by` help discovery. `compare` points to a [worked source pair](../data/comparisons.json). An `application` uses an [exercise shared by a field](../data/bridges.json). A generic exercise or automatic mention can be a poor fit for a particular entry. Test it with concrete examples before using it as a lesson.
 4. Run `npm run refresh` and `node --test`. The [builder](../scripts/connect.js) and [validator](../lib/graph.js) check target IDs, prerequisites, depth and links. Review the diff, the generated atlas and the study task. Link coverage is a structural check. It cannot verify the relevance of every connection.
 
 Self-assessed concept practice stores a stage from one to three in `profile.study[entryId]`. Recall the idea, distinguish it from a neighbor, then apply it to a new case. Other senses of the word keep their own progress. Completing a practice sequence leaves the skill evidence unchanged.
+
+## Personalized concept plans
+
+The [planner](../lib/routes.js) takes a source entry ID, an outcome, a private profile and a choice about optional preparation. The web app, the downloaded file and the CLI use the same function. The planner has no network calls. Try this exercise with and without evidence.
+
+```sh
+node hko.js route violin
+node hko.js route violin --known oewn-02883788-n
+node hko.js route violin --level 2 --per-session 3 --json
+node hko.js route memory
+node hko.js route Amati --prepare
+```
+
+With a fresh profile the violin plan offers **musical instrument** as a refresher. It asks about **stringed instrument**, then **bowed stringed instrument**, then gives the learner three activities on **violin**. Knowing bowed strings lets the learner start with violin. A successful violin check goes directly to a worked application. A learner may reopen any skipped step. The connection to sound stays optional.
+
+### Selecting an outcome
+
+| Outcome | What counts | Sample task |
+|---|---|---|
+| 1 · Recall | Explain the selected meaning. | Describe a violin and give a distinguishing feature. |
+| 2 · Distinguish | Show how the idea differs from a related idea, or compare sources. | Compare the violin with other bowed instruments. |
+| 3 · Apply | Use it in an unfamiliar example and check the reasoning. | Does plucking a violin and bowing a cello change which one is the violin? |
+
+The five exits on an authored goal describe a broader performance. A concept exercise can be much smaller. A record with no known dependencies still has a source and three practice prompts. Most use a common structure. The [teaching file](../data/teaching.json) supplies selected worked applications and optional checks. Every prompt should be checked against the source before use with students.
+
+### How the planner chooses the next task
+
+1. Resolve the meaning. The app first looks for an authored goal. A unique canonical term can open its study plan. Ambiguous words and terms extracted from a longer question are offered as choices. A lexical match in a question gives no evidence that one concept requires another.
+2. Walk every mapped branch in prerequisite order, including each meaning once. A plan includes parallel branches even though depth measures only the longest one. Turning on **optional preparation** also includes the broader terms used for source comparisons and their supporting steps.
+3. Attach a depth-zero foundation as a refresher beside its first use. The learner can request an exercise on it. A refresher alone earns no credit. For each other supporting concept the route asks for recall. For the target it includes the stages through the selected outcome.
+4. Stop descending a branch when there is evidence of recall. Another unfinished branch may still need a shared foundation. A request to review a specific meaning reopens it even below a covered step. The plan distinguishes direct completion, skipped items and optional refreshers. It never writes an inference to the profile.
+5. Offer the first pending activity. Group the remaining activities by the profile’s session size. Rebuild the plan after every action, so the learner can start at the goal and revisit missing foundations later. A finished plan has a null recommendation.
+
+### Evidence and checks
+
+The [profile schema](../schema/profile.schema.json) remains compatible with version 1. `study` stores the highest self-assessed stage for a meaning. `checkedTerms` stores a passed check’s versioned ID for that meaning. `reviewTerms` records explicit requests to practice. `lastPlan` remembers just the last target, outcome and preparation choice. The app rebuilds the checklist from the current graph when resumed. Quiz selections and skipped concepts are never persisted.
+
+- A check requires every true statement and no distractor. Success covers recall and distinction only for the chosen meaning. A miss shows feedback without changing existing evidence. Changing the tested claim requires a new check ID.
+- A directly passed or checked skill can support recall only where an explicit [teaching record](../data/teaching.json) names the source entry and explains why. Inferred skills do not transfer. Reopening a concept overrides this shortcut. Concept activity never grants credit in an assessed skill path.
+- Reuse an exercise across sources only after confirming the meanings support the same problem and answer. Keep separate IDs for different senses. Mechanical resistance and electrical resistance require different reasoning. A word shared by music and hydrology does not make those meanings interchangeable.
+
+Use the [teaching schema](../schema/teaching.schema.json) for structure. A complete `npm run refresh` rebuilds all dependent files. Run `node --test tests/routes.test.js` to simulate completion across the catalog, test optional preparation, try each nonempty answer subset and verify the evidence rules. These tests catch structural errors. They cannot establish that the proposed order improves learning.
 
 ## How to author a path for an unfamiliar X
 

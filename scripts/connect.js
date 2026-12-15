@@ -39,10 +39,12 @@ function compute(db) {
     const ch=db.reference.sections.get(r.section);
     if (ch) add(chapters,r.source+'/'+ch.chapterId,r);
     nodes.set(id,{id,term:r.term,domain:r.domain,depth:null,basis:'unknown',
-      requires:authored[id] || [],suggested:[],links:[]});
+      requires:authored[id]?.requires || [],suggested:[],links:[],
+      ...(authored[id]?.why?{why:authored[id].why}:{})});
   }
-  for(const [id,parents] of Object.entries(authored)) {
-    assert(nodes.has(id) && new Set(parents).size===parents.length,'Invalid authored dependencies for '+id);
+  for(const [id,{requires:parents,why}] of Object.entries(authored)) {
+    assert(Array.isArray(parents) && nodes.has(id) && new Set(parents).size===parents.length,'Invalid authored dependencies for '+id);
+    assert(parents.length ? typeof why==='string' && why.trim().length>=16 : why===undefined,'Explain the dependencies for '+id);
     for(const parent of parents) assert(Object.hasOwn(authored,parent),'Unscoped foundation '+parent);
   }
   core.acyclic(nodes,n=>n.requires,'concept dependency');
@@ -92,16 +94,13 @@ function compute(db) {
     for (const t of others.filter(t=>t.domain!==r.domain).slice(0,3)) link(node,'same-label',t.id);
     for (const t of narrower.slice(0,2)) link(node,'narrower',t.id);
 
-    if (!Object.hasOwn(authored,r.id)) {
-      // The practice exercise for a subtype asks learners to distinguish it
-      // from its broader kind. The broader kind is a proposed study dependency.
-      if (broader.length && !pair) node.suggested=broader.slice(0,2).map(t=>t.id);
-      else {
-        const dep=candidates.filter(m=>m.r.domain===r.domain && m.at<=12 && !m.r.broader.includes(r.id))
-          .slice(0,2).map(m=>m.r.id);
-        for (const id of dep) link(node,'mentions',id);
-        node.suggested=dep;
-      }
+    // Only the explicit source hypernym used in the distinction task can
+    // suggest preparation. Literal word matches stay reading links.
+    if (!Object.hasOwn(authored,r.id) && !pair && broader.length) {
+      node.suggested=[broader[0].id];
+    } else if (!Object.hasOwn(authored,r.id)) {
+      for (const m of candidates.filter(m=>m.r.domain===r.domain && m.at<=12 && !m.r.broader.includes(r.id)).slice(0,2))
+        link(node,'mentions',m.r.id);
     }
     if (peers.length) link(node,'same-section',peers.find(t=>t.id>r.id)?.id || peers[0].id);
     const bridge=bridges[r.domain];
@@ -115,19 +114,7 @@ function compute(db) {
     }
   }
 
-  // Remove every speculative edge participating in a cycle. Authored cycles
-  // already failed validation. The result is independent of traversal order.
-  function reaches(id,goal,visited=new Set()) {
-    if (id===goal) return true;
-    if (visited.has(id)) return false;
-    visited.add(id);
-    const n=nodes.get(id);
-    return [...n.requires,...n.suggested].some(k=>reaches(k,goal,visited));
-  }
-  const rejected=[];
-  for(const n of nodes.values()) for(const p of n.suggested)
-    if (reaches(p,n.id)) rejected.push([n,p]);
-  for (const [n,p] of rejected) n.suggested=n.suggested.filter(k=>k!==p);
+  core.acyclic(nodes,n=>[...n.requires,...n.suggested],'concept preparation');
   const completed=new Set();
   function measure(id) {
     const n=nodes.get(id);

@@ -1,0 +1,749 @@
+{
+  "skills": [
+    {
+      "skill": "power",
+      "entries": [
+        "physics-m54271-07d715edb696",
+        "university-physics-volume-1-m58310-07d715edb696",
+        "oewn-11473433-n",
+        "physics-m54446-bd20d7f1ba7a",
+        "eia-abbd64e0f7c2",
+        "physics-m54271-13fb2af44882"
+      ],
+      "why": "You already distinguished a rate of energy transfer from an amount of energy."
+    },
+    {
+      "skill": "atoms",
+      "entries": [
+        "chemistry-2e-m68667-1bf521836de9",
+        "physics-m54057-1bf521836de9"
+      ],
+      "why": "You already tracked individual atoms through a rearrangement."
+    },
+    {
+      "skill": "leaf",
+      "entries": [
+        "astronomy-2e-m59828-97f64d5e8839",
+        "astronomy-2e-m59989-97f64d5e8839",
+        "eia-cc370a7ba99d"
+      ],
+      "why": "You traced the inputs and products of photosynthesis and identified what light supplies."
+    },
+    {
+      "skill": "coupling",
+      "entries": [
+        "biology-2e-m66473-3804b999518e",
+        "biology-2e-m66473-0d82706e6445"
+      ],
+      "why": "You already connected the two stages in a diagram."
+    },
+    {
+      "skill": "mix",
+      "entries": [
+        "principles-economics-3e-m63862-8c4b981006ce",
+        "principles-finance-m00094-8c4b981006ce",
+        "principles-finance-m00082-0e6a8e0b849e",
+        "principles-finance-m00094-0e6a8e0b849e"
+      ],
+      "why": "You compared losses across several holdings and checked their overlap."
+    },
+    {
+      "skill": "real",
+      "entries": [
+        "introduction-business-m67634-6d731a5ed145",
+        "principles-economics-3e-m64146-6d731a5ed145",
+        "principles-finance-m00019-6d731a5ed145",
+        "principles-finance-m00073-6d731a5ed145",
+        "principles-marketing-m00078-6d731a5ed145"
+      ],
+      "why": "You already accounted for changing purchasing power."
+    },
+    {
+      "skill": "chance",
+      "entries": [
+        "introductory-statistics-2e-m46942-27266da57f13",
+        "introductory-statistics-2e-m46972-27266da57f13"
+      ],
+      "why": "You distinguished a fraction of a subgroup from the fraction of all trials."
+    },
+    {
+      "skill": "ratio",
+      "entries": [
+        "oewn-00872590-n"
+      ],
+      "why": "You chose denominators and computed quotients."
+    }
+  ],
+  "checks": [
+    {
+      "id": "violin-v1",
+      "entries": [
+        "oewn-04544161-n"
+      ],
+      "question": "A violin and a guitar both have strings. Which statements hold for a typical violin?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The strings can be set vibrating with a bow.",
+          "feedback": "A bow draws the strings into vibration."
+        },
+        {
+          "correct": false,
+          "text": "Any stringed instrument with a bow must be a violin.",
+          "feedback": "A viola and a cello are also played with a bow."
+        },
+        {
+          "correct": true,
+          "text": "It belongs to the stringed instrument family even when plucked.",
+          "feedback": "The vibrating strings still produce the sound."
+        }
+      ]
+    },
+    {
+      "id": "memory-human-v1",
+      "entries": [
+        "psychology-2e-m82213-c064fbca9d9d"
+      ],
+      "question": "You hear a new name, keep it in mind and later say it aloud. Which matches fit the memory processes?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Turning the sounds into a mental representation involves encoding.",
+          "feedback": "Encoding puts information into a usable form."
+        },
+        {
+          "correct": true,
+          "text": "Bringing the name back to mind involves retrieval.",
+          "feedback": "Retrieval makes stored information accessible."
+        },
+        {
+          "correct": false,
+          "text": "Failure to recall proves the name was never stored.",
+          "feedback": "A retrieval failure is also possible."
+        }
+      ]
+    },
+    {
+      "id": "memory-computer-v1",
+      "entries": [
+        "oewn-03749767-n"
+      ],
+      "question": "Which examples involve a computer keeping information for later access?",
+      "options": [
+        {
+          "correct": false,
+          "text": "A speaker converts an electrical signal to a sound wave.",
+          "feedback": "This describes an output function."
+        },
+        {
+          "correct": true,
+          "text": "The computer keeps a draft in RAM while you edit it.",
+          "feedback": "Temporary storage is a form of computer memory."
+        },
+        {
+          "correct": true,
+          "text": "A device reads startup instructions kept in read-only memory.",
+          "feedback": "Instructions can also be stored and read."
+        }
+      ]
+    },
+    {
+      "id": "motion-energy-v1",
+      "entries": [
+        "physics-m54271-a055e89869bd",
+        "university-physics-volume-1-m58308-a055e89869bd",
+        "eia-70511f715b19",
+        "oewn-11490892-n"
+      ],
+      "question": "For ordinary, nonrelativistic motion, kinetic energy is ½mv². Which predictions follow?",
+      "options": [
+        {
+          "correct": true,
+          "text": "At the same speed, doubling mass doubles kinetic energy.",
+          "feedback": "Mass enters the formula linearly."
+        },
+        {
+          "correct": false,
+          "text": "At the same mass, doubling speed only doubles kinetic energy.",
+          "feedback": "Squaring twice the speed gives four times the energy."
+        },
+        {
+          "correct": true,
+          "text": "Reversing direction at the same speed leaves kinetic energy unchanged.",
+          "feedback": "Speed is the magnitude of velocity."
+        }
+      ]
+    },
+    {
+      "id": "doppler-v1",
+      "entries": [
+        "astronomy-2e-m59799-61b27e15e6ab",
+        "physics-m54334-61b27e15e6ab",
+        "university-physics-volume-1-m58381-61b27e15e6ab",
+        "oewn-11533612-n"
+      ],
+      "question": "A steady whistle moves slowly toward you and then away in still air. Which observations fit the Doppler effect?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Approaching wave crests reach you more often than if the whistle were stationary.",
+          "feedback": "The source moves toward you between successive crests."
+        },
+        {
+          "correct": true,
+          "text": "As the whistle recedes, the pitch you hear is below the emitted pitch.",
+          "feedback": "Successive crests reach you farther apart in time."
+        },
+        {
+          "correct": false,
+          "text": "The effect requires a change in the frequency produced by the whistle.",
+          "feedback": "Relative motion changes the arrival rate even at fixed emission frequency."
+        }
+      ]
+    },
+    {
+      "id": "frequency-v1",
+      "entries": [
+        "astronomy-2e-m59792-2e9089fefc7a",
+        "physics-m54154-2e9089fefc7a"
+      ],
+      "question": "One source completes 120 cycles in two seconds. Another completes 30 cycles in half a second. Which claims are true?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The first source runs at 60 cycles per second.",
+          "feedback": "Divide 120 by two."
+        },
+        {
+          "correct": true,
+          "text": "The two sources have equal frequency.",
+          "feedback": "Both rates equal 60 cycles per second."
+        },
+        {
+          "correct": false,
+          "text": "The second has lower frequency because it completed fewer cycles.",
+          "feedback": "The observation intervals are different."
+        }
+      ]
+    },
+    {
+      "id": "pitch-v1",
+      "entries": [
+        "physics-m54333-4502846f2b07",
+        "psychology-2e-m82193-4502846f2b07",
+        "university-physics-volume-1-m58377-4502846f2b07"
+      ],
+      "question": "Two pure tones of equal intensity have frequencies of 440 Hz and 880 Hz. Which statements hold for a listener with typical hearing?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The 880 Hz tone usually sounds higher.",
+          "feedback": "Pitch generally rises with frequency."
+        },
+        {
+          "correct": false,
+          "text": "The higher tone must be twice as loud.",
+          "feedback": "Frequency alone does not determine loudness."
+        },
+        {
+          "correct": true,
+          "text": "The 440 Hz tone has fewer cycles per second.",
+          "feedback": "Hertz counts cycles per second."
+        }
+      ]
+    },
+    {
+      "id": "electric-v1",
+      "entries": [
+        "physics-m54437-be970d090a9b",
+        "oewn-11524386-n"
+      ],
+      "question": "For two ideal resistors at the same nonzero voltage, use I = V/R. Which statements follow?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The larger resistance passes less current.",
+          "feedback": "The current decreases as the denominator grows."
+        },
+        {
+          "correct": true,
+          "text": "Doubling resistance halves current.",
+          "feedback": "The applied voltage remains fixed."
+        },
+        {
+          "correct": false,
+          "text": "Mechanical drag must be measured in ohms too.",
+          "feedback": "Mechanical drag is a force. The similar word refers to a different quantity."
+        }
+      ]
+    },
+    {
+      "id": "acceleration-v1",
+      "entries": [
+        "physics-m54094-8da078cc2a03"
+      ],
+      "question": "Which situations require nonzero acceleration during the motion described?",
+      "options": [
+        {
+          "correct": true,
+          "text": "A car turns along a circle at constant speed.",
+          "feedback": "Velocity changes direction."
+        },
+        {
+          "correct": false,
+          "text": "A train travels in a straight line at constant velocity.",
+          "feedback": "There is no change in velocity."
+        },
+        {
+          "correct": true,
+          "text": "A cyclist slows while riding straight ahead.",
+          "feedback": "The magnitude of velocity changes."
+        }
+      ]
+    },
+    {
+      "id": "interest-v1",
+      "entries": [
+        "college-algebra-2e-m49361-62ca5125ebd2",
+        "principles-economics-3e-m63863-62ca5125ebd2"
+      ],
+      "question": "An imaginary balance of 100 earns 10% at the end of each year, with interest left in the account. Which claims hold?",
+      "options": [
+        {
+          "correct": false,
+          "text": "The balance is 120 after two years.",
+          "feedback": "That would result from earning the same ten each year."
+        },
+        {
+          "correct": true,
+          "text": "Year two starts with 110.",
+          "feedback": "The first year adds ten to the balance."
+        },
+        {
+          "correct": true,
+          "text": "The second year adds 11.",
+          "feedback": "Interest applies to the whole 110, giving 121 in total."
+        }
+      ]
+    },
+    {
+      "id": "diversification-v1",
+      "entries": [
+        "principles-economics-3e-m63862-8c4b981006ce",
+        "principles-finance-m00094-8c4b981006ce"
+      ],
+      "question": "Compare a single holding with a hypothetical collection of holdings. Which claims are defensible?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Different holdings can still be exposed to the same event.",
+          "feedback": "Shared exposure can make losses occur together."
+        },
+        {
+          "correct": false,
+          "text": "More names guarantee no losses.",
+          "feedback": "Diversification cannot eliminate all sources of loss."
+        },
+        {
+          "correct": true,
+          "text": "Spreading exposure can reduce the effect of one company failing.",
+          "feedback": "A smaller weight limits the direct impact of that particular loss."
+        }
+      ]
+    },
+    {
+      "id": "current-ratio-v1",
+      "entries": [
+        "introduction-business-m67765-8db76e93a029",
+        "principles-finance-m00042-8db76e93a029",
+        "eia-4c9c5e635173"
+      ],
+      "question": "A company has 90 in current assets and 60 in current liabilities. Which conclusions follow?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The current ratio is 1.5.",
+          "feedback": "Divide 90 by 60."
+        },
+        {
+          "correct": false,
+          "text": "The company has exactly 90 in cash.",
+          "feedback": "Inventory or receivables can also be current assets."
+        },
+        {
+          "correct": true,
+          "text": "Doubling both amounts leaves the ratio unchanged.",
+          "feedback": "The same multiplier cancels from the numerator and denominator."
+        }
+      ]
+    },
+    {
+      "id": "deviation-v1",
+      "entries": [
+        "introductory-statistics-2e-m46922-9166847fad21",
+        "introductory-statistics-2e-m47001-9166847fad21",
+        "introductory-statistics-2e-m47036-9166847fad21",
+        "introductory-statistics-2e-m47050-9166847fad21",
+        "principles-finance-m00079-366b910bc6d0",
+        "psychology-2e-m82209-366b910bc6d0"
+      ],
+      "question": "Compare two sets of measurements in centimeters. Their variances are 9 and 16 square centimeters. Which claims hold?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Their standard deviations are 3 cm and 4 cm.",
+          "feedback": "Take the nonnegative square root of each variance."
+        },
+        {
+          "correct": false,
+          "text": "The second set must have a larger mean.",
+          "feedback": "Spread alone tells us nothing about the ordering of the means."
+        },
+        {
+          "correct": true,
+          "text": "The second set has the larger standard deviation.",
+          "feedback": "Four centimeters exceeds three centimeters."
+        }
+      ]
+    },
+    {
+      "id": "slope-v1",
+      "entries": [
+        "college-algebra-2e-m51253-fb1acd449622",
+        "college-algebra-2e-m51270-fb1acd449622"
+      ],
+      "question": "A line passes through (1, 3) and (4, 9). Which claims are correct?",
+      "options": [
+        {
+          "correct": false,
+          "text": "The slope is 6.",
+          "feedback": "Six is the vertical change. Divide by the horizontal change as well."
+        },
+        {
+          "correct": true,
+          "text": "The slope is 2.",
+          "feedback": "The rise is six and the run is three."
+        },
+        {
+          "correct": true,
+          "text": "Reversing the order of the points gives the same slope.",
+          "feedback": "Both differences reverse sign."
+        }
+      ]
+    },
+    {
+      "id": "photosynthesis-v1",
+      "entries": [
+        "astronomy-2e-m59828-97f64d5e8839",
+        "astronomy-2e-m59989-97f64d5e8839",
+        "eia-cc370a7ba99d"
+      ],
+      "question": "For an ordinary green plant making sugars in light, which statements are accurate?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Light supplies energy for the process.",
+          "feedback": "The light reactions capture energy used in making organic compounds."
+        },
+        {
+          "correct": true,
+          "text": "Carbon dioxide supplies carbon for sugars.",
+          "feedback": "The plant fixes carbon into organic molecules."
+        },
+        {
+          "correct": false,
+          "text": "Light supplies the carbon atoms in the sugars.",
+          "feedback": "Light supplies energy. Carbon atoms enter through carbon dioxide."
+        }
+      ]
+    },
+    {
+      "id": "language-v1",
+      "entries": [
+        "psychology-2e-m82206-2c52a7f126bc"
+      ],
+      "question": "Consider the English word “cats”. Which claims concern meaningful units?",
+      "options": [
+        {
+          "correct": true,
+          "text": "“cat” names the kind of animal.",
+          "feedback": "It is a meaningful base."
+        },
+        {
+          "correct": false,
+          "text": "Every letter is necessarily a separate morpheme.",
+          "feedback": "A spelling unit need not carry its own meaning."
+        },
+        {
+          "correct": true,
+          "text": "The final “s” marks plural here.",
+          "feedback": "The ending contributes a grammatical meaning."
+        }
+      ]
+    },
+    {
+      "id": "government-v1",
+      "entries": [
+        "american-government-3e-m90378-03c667408b23",
+        "introduction-political-science-m00009-03c667408b23",
+        "introduction-political-science-m00103-03c667408b23",
+        "introduction-political-science-m00045-03c667408b23"
+      ],
+      "question": "Which examples give citizens a direct decision on a specific policy?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Residents approve or reject a binding local referendum.",
+          "feedback": "Voters themselves settle the question."
+        },
+        {
+          "correct": true,
+          "text": "Eligible residents at a town meeting vote on the budget themselves.",
+          "feedback": "The people present make the policy decision."
+        },
+        {
+          "correct": false,
+          "text": "Residents elect a council which independently sets the budget.",
+          "feedback": "The representatives decide the policy in this case."
+        }
+      ]
+    },
+    {
+      "id": "harmony-v1",
+      "entries": [
+        "oewn-06883001-n"
+      ],
+      "question": "Consider a piano playing C, E and G together. Which claims hold?",
+      "options": [
+        {
+          "correct": true,
+          "text": "These three pitches can form a chord.",
+          "feedback": "They sound together as one harmonic unit."
+        },
+        {
+          "correct": false,
+          "text": "The notes must be played on three different instruments.",
+          "feedback": "A single piano can play all three together."
+        },
+        {
+          "correct": true,
+          "text": "Changing E to E-flat changes the chord.",
+          "feedback": "One of the pitches, and therefore an interval in the chord, has changed."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "entries": [
+        "oewn-04544161-n"
+      ],
+      "task": "One player plucks a small, high-pitched instrument held under the chin. Another bows a larger, lower-pitched instrument held between the knees. One is a violin and the other a cello. Which is which? Give two reasons.",
+      "answer": "The first is the violin. Its smaller body, higher range and playing position fit. The second is the cello. Either instrument can be plucked or bowed."
+    },
+    {
+      "entries": [
+        "oewn-04345614-n"
+      ],
+      "task": "Group a guitar, a violin and a flute by what vibrates to produce sound. Which two belong together?",
+      "answer": "A guitar and a violin have vibrating strings. In a flute a column of air vibrates."
+    },
+    {
+      "entries": [
+        "oewn-02883788-n"
+      ],
+      "task": "A player plucks a violin string during one bar. Has the instrument changed families? Explain.",
+      "answer": "No. A violin belongs to a family designed for bowing, even when the player uses a plucked technique."
+    },
+    {
+      "entries": [
+        "physics-m54331-dd29442deca6",
+        "university-physics-volume-1-m58375-dd29442deca6",
+        "oewn-11501330-n"
+      ],
+      "task": "A ringing bell is sealed inside a container. Predict what happens to the airborne sound outside as air is removed, assuming no vibration passes through the supports.",
+      "answer": "The airborne sound gets weaker. Fewer gas particles are available to carry the disturbance. Without a material connection, sound cannot travel through a vacuum."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59792-2e9089fefc7a",
+        "physics-m54154-2e9089fefc7a"
+      ],
+      "task": "A string completes 660 vibrations in three seconds. How many in five seconds at the same frequency?",
+      "answer": "660 divided by 3 gives 220 cycles per second. Five seconds gives 1,100 cycles."
+    },
+    {
+      "entries": [
+        "physics-m54333-4502846f2b07",
+        "psychology-2e-m82193-4502846f2b07",
+        "university-physics-volume-1-m58377-4502846f2b07"
+      ],
+      "task": "A tone changes from 220 Hz to 440 Hz while the playback level falls. What happens to its perceived pitch?",
+      "answer": "It rises by an octave for ordinary pure tones. A lower playback level can make the sound quieter even as the pitch rises."
+    },
+    {
+      "entries": [
+        "physics-m54108-63e6ce93e1bc"
+      ],
+      "task": "Walk three meters east and two meters back west. Which length describes the trip, and which describes how far you ended from the start?",
+      "answer": "The path is five meters long. You finish one meter east of the start. Only the first value counts the whole distance traveled."
+    },
+    {
+      "entries": [
+        "physics-m54108-dcd2d24e4ae9",
+        "university-physics-volume-1-m58282-dcd2d24e4ae9"
+      ],
+      "task": "A runner completes a 400 m lap and stops at the starting line. Give the distance and displacement.",
+      "answer": "The distance is 400 m. The displacement is zero because the final and initial positions coincide."
+    },
+    {
+      "entries": [
+        "physics-m54104-bbccb9c002d5"
+      ],
+      "task": "A cyclist covers 30 km in two hours, stops for an hour, then covers 10 km in one hour. Find average speed including the stop.",
+      "answer": "The total distance is 40 km and elapsed time is four hours. The average speed is 10 km/h."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59776-7d2857159e30",
+        "physics-m54104-7d2857159e30"
+      ],
+      "task": "Two runners move at 3 m/s, one east and the other west. Which quantity agrees, and which differs?",
+      "answer": "The speeds agree. The velocities point in opposite directions."
+    },
+    {
+      "entries": [
+        "physics-m54094-8da078cc2a03"
+      ],
+      "task": "A train speeds up from 4 to 16 m/s in six seconds on a straight track. What is its average acceleration?",
+      "answer": "The velocity changes by 12 m/s. Divide by six seconds to get 2 m/s² along the track."
+    },
+    {
+      "entries": [
+        "physics-m54271-a055e89869bd",
+        "university-physics-volume-1-m58308-a055e89869bd",
+        "eia-70511f715b19",
+        "oewn-11490892-n"
+      ],
+      "task": "Compare a 2 kg cart moving at 3 m/s and a 1 kg cart moving at 6 m/s. Using ½mv², which has more kinetic energy, and by what factor?",
+      "answer": "The first has 9 J and the second 18 J. The lighter cart has twice the kinetic energy because the speed is squared."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59799-61b27e15e6ab",
+        "physics-m54334-61b27e15e6ab",
+        "university-physics-volume-1-m58381-61b27e15e6ab",
+        "oewn-11533612-n"
+      ],
+      "task": "A cyclist with a steady bell passes you while you stand still. Explain the shift in pitch on passing, assuming the emitted frequency stays constant.",
+      "answer": "Crests arrive more frequently while the source approaches and less frequently while it recedes. The perceived pitch shifts from above to below the emitted pitch."
+    },
+    {
+      "entries": [
+        "physics-m54437-be970d090a9b",
+        "oewn-11524386-n"
+      ],
+      "task": "At 6 V an ideal resistor passes 2 A. Use R = V/I. If the voltage doubles while resistance stays fixed, what current would you expect?",
+      "answer": "The resistance is 3 ohms. At 12 V the current would be 4 A."
+    },
+    {
+      "entries": [
+        "oewn-11524062-n"
+      ],
+      "task": "A cyclist coasts on level ground into a headwind. Which way does air resistance act, and what happens to speed?",
+      "answer": "It acts against the relative motion through the air. Without enough forward force to balance it, the cyclist slows."
+    },
+    {
+      "entries": [
+        "psychology-2e-m82213-c064fbca9d9d"
+      ],
+      "task": "After a day, you cannot remember a classmate’s name until someone gives you the first letter. Which process did that clue most likely help? What remains uncertain?",
+      "answer": "Retrieval is the likely beneficiary of the cue. A single observation cannot isolate the quality of the original encoding or storage."
+    },
+    {
+      "entries": [
+        "oewn-03749767-n"
+      ],
+      "task": "A program needs a temporary place to hold a calculation while it runs. Which fits better, RAM or a speaker? Explain what happens to ordinary volatile RAM without power.",
+      "answer": "RAM holds information for the processor. A speaker produces sound. Ordinary volatile RAM loses its contents when power is removed."
+    },
+    {
+      "entries": [
+        "college-algebra-2e-m49361-62ca5125ebd2",
+        "principles-economics-3e-m63863-62ca5125ebd2"
+      ],
+      "task": "An imaginary balance of 200 grows by 5% each year, with interest retained. How much more is in it after two years than with simple interest?",
+      "answer": "After one year there is 210. After two years there is 220.50. Simple interest would give 220. The extra 0.50 is interest on the first year’s interest."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m63862-8c4b981006ce",
+        "principles-finance-m00094-8c4b981006ce"
+      ],
+      "task": "Two hypothetical funds each hold the same ten companies in the same proportions. Does splitting an investment equally between the funds reduce exposure to one company? Explain.",
+      "answer": "No. The combined weight of each holding is unchanged. Check the underlying holdings and risks before inferring diversification from the number of funds."
+    },
+    {
+      "entries": [
+        "introduction-business-m67765-8db76e93a029",
+        "principles-finance-m00042-8db76e93a029",
+        "eia-4c9c5e635173"
+      ],
+      "task": "A company with 120 of current assets and 80 of current liabilities pays 20 of those liabilities from cash. Does its current ratio rise or fall?",
+      "answer": "It rises from 120/80 = 1.5 to 100/60, about 1.67. Both the numerator and denominator fall by 20."
+    },
+    {
+      "entries": [
+        "introductory-statistics-2e-m46922-9166847fad21",
+        "introductory-statistics-2e-m47001-9166847fad21",
+        "introductory-statistics-2e-m47036-9166847fad21",
+        "introductory-statistics-2e-m47050-9166847fad21",
+        "principles-finance-m00079-366b910bc6d0",
+        "psychology-2e-m82209-366b910bc6d0"
+      ],
+      "task": "Add 10 to every measurement in a set. What happens to its standard deviation? Explain using the mean.",
+      "answer": "The mean also rises by 10. Every deviation from the mean is unchanged, so both the variance and standard deviation stay the same."
+    },
+    {
+      "entries": [
+        "college-algebra-2e-m51253-fb1acd449622",
+        "college-algebra-2e-m51270-fb1acd449622"
+      ],
+      "task": "A tank contains 30 L at minute 2 and 18 L at minute 6. Assuming a straight-line graph, what is the slope and what does the sign tell you?",
+      "answer": "The change is −12 L over four minutes. The slope is −3 L per minute, so the water level is falling."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59828-97f64d5e8839",
+        "astronomy-2e-m59989-97f64d5e8839",
+        "eia-cc370a7ba99d"
+      ],
+      "task": "A growing plant adds carbon to its sugars. A friend says the extra carbon comes from sunlight. How would you correct the explanation?",
+      "answer": "The carbon comes from carbon dioxide. Light supplies the energy that helps the plant form organic compounds."
+    },
+    {
+      "entries": [
+        "psychology-2e-m82206-2c52a7f126bc"
+      ],
+      "task": "Divide the English word “unhelpful” into its smallest meaningful units. What does each contribute?",
+      "answer": "The base “help” supplies the central meaning, “-ful” forms the adjective “helpful” and “un-” negates it."
+    },
+    {
+      "entries": [
+        "american-government-3e-m90378-03c667408b23",
+        "introduction-political-science-m00009-03c667408b23",
+        "introduction-political-science-m00103-03c667408b23",
+        "introduction-political-science-m00045-03c667408b23"
+      ],
+      "task": "A city elects a council but also puts a particular law to a binding vote of all eligible residents. How would you classify each decision?",
+      "answer": "Choosing council members is representative government. The binding popular vote on the law is an instance of direct democracy. One city can use both."
+    },
+    {
+      "entries": [
+        "oewn-06883001-n"
+      ],
+      "task": "A pianist plays C, E and G together, then G, C and E together in another register. What remains the same? What changes?",
+      "answer": "The pitch classes form a C major triad in both cases. The order and spacing of the pitches change, and the second voicing has G in the bass."
+    }
+  ]
+}

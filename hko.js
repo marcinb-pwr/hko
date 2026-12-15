@@ -6,6 +6,7 @@ const {gzipSync} = require('node:zlib');
 const Books = require('./lib/books');
 const Concepts = require('./lib/concepts');
 const Graph = require('./lib/graph');
+const Routes = require('./lib/routes');
 const path = require('node:path');
 const {parseArgs} = require('node:util');
 const HKO = require('./lib/core');
@@ -24,6 +25,8 @@ node hko.js list
 node hko.js books
 node hko.js concepts "gravity"
 node hko.js study "violin"
+node hko.js route "violin" --level 3 --json
+node hko.js route "Amati" --prepare --profile progress.json
 node hko.js graph "violin" --json
 node hko.js find "ocean tides"
 node hko.js read astronomy-2e/m59775
@@ -41,6 +44,7 @@ node hko.js search "photosynthesis" --library /path/to/master.json
 node hko.js outline "Why do leaves release oxygen?" --library master.json --topic BIO-PHOTOSYN-007
 
 --profile progress.json reads local evidence. --level 1..5 defaults to 3 unless saved. --per-session sets the number of uncredited skills per study session. Repeat --also goal:level to combine goals.
+For a concept, route or a matching plan/next uses --level 1..3 (Recall, Distinguish, Apply). --prepare includes optional broader terms. --known accepts source entry IDs.
 --library reads an optional legacy master locally. --pack previews a draft.
 Only generate and the optional draft and tutor buttons in serve contact an API. It requires OPENAI_API_KEY and an explicit --model.
 prompt and generate include up to eight matching old records if you supply --library.`;
@@ -63,6 +67,7 @@ function load(file, extra, unlinked=false) {
     const rows=fs.readdirSync(here('data/graph')).filter(f=>f.endsWith('.jsonl')).sort()
       .flatMap(f=>read(here('data/graph/'+f)).trim().split('\n').map(line=>JSON.parse(line)));
     reference.graph=Graph.index(reference,db.domains,rows,json(here('data/bridges.json')));
+    reference.teaching=Routes.index({...db,reference},json(here('data/teaching.json')));
   }
   db.reference = reference;
   for (const s of db.skills.values()) for (const id of s.readings || [])
@@ -73,10 +78,10 @@ function load(file, extra, unlinked=false) {
 function build(db) {
   const data = JSON.stringify({schema, packs:db.packs, topics:db.topics.size ? [...db.topics.values()] : []})
     .replace(/</g, '\\u003c');
-  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'APP':'web/app.js'};
+  const files = {'STYLE':'web/style.css', 'CORE':'lib/core.js', 'LIBRARY':'lib/library.js', 'PROFILE':'lib/profile.js', 'BOOKS':'lib/books.js', 'CONCEPTS':'lib/concepts.js', 'GRAPH':'lib/graph.js', 'ROUTES':'lib/routes.js', 'APP':'web/app.js'};
   const corpus = gzipSync(JSON.stringify({books:db.reference.books,classification:db.reference.classification,
     references:db.reference.concepts.references,comparisons:db.reference.concepts.comparisons,
-    graph:[...db.reference.graph.nodes.values()],bridges:db.reference.graph.bridges}),{level:9}).toString('base64');
+    teaching:db.reference.teaching.data,graph:[...db.reference.graph.nodes.values()],bridges:db.reference.graph.bridges}),{level:9}).toString('base64');
   return read(here('web/template.html')).replace(/@@([A-Z]+)@@/g, (_,tag) =>
     tag === 'DATA' ? data : tag === 'CORPUS' ? corpus : read(here(files[tag])));
 }
@@ -105,7 +110,7 @@ function resolveGoal(db, query) {
 
 async function run(args) {
   const {values:v, positionals:[cmd, ...rest]} = parseArgs({args, allowPositionals:true, options:{
-    level:{type:'string'}, known:{type:'string'}, 'per-session':{type:'string',default:undefined}, also:{type:'string',multiple:true},
+    prepare:{type:'boolean'}, level:{type:'string'}, known:{type:'string'}, 'per-session':{type:'string',default:undefined}, also:{type:'string',multiple:true},
     pack:{type:'string'}, profile:{type:'string'}, json:{type:'boolean'}, context:{type:'string'}, library:{type:'string'},
     model:{type:'string'}, topic:{type:'string'}, type:{type:'string'}, help:{type:'boolean'}
   }});
@@ -132,6 +137,9 @@ async function run(args) {
       }
     }
     return pretty({goals:db.goals.size, levels:db.goals.size*5, skills:db.skills.size,
+      teaching:{checks:db.reference.teaching.data.checks.length,checkEntries:db.reference.teaching.checks.size,
+        applications:db.reference.teaching.data.practice.length,applicationEntries:db.reference.teaching.practice.size,
+        skills:db.reference.teaching.data.skills.length,skillEntries:db.reference.teaching.skills.size},
       reference:db.reference.counts, concepts:db.reference.concepts.counts, graph:db.reference.graph.counts, domains:db.domains.size, sources:db.sources.size, legacyReferences:links.length,
       legacyReferencesChecked:Boolean(v.library)});
   }
@@ -164,7 +172,7 @@ async function run(args) {
       node.path.join(' / '),node.chain.map(id=>index.byId.get(id).term).join(' → '),
       ...node.links.map(l=>Graph.kinds[l.kind]+' · '+l.term+' · '+l.id+(l.question?' · '+l.question:''))].join('\n');
     const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty();
-    const result=index.study(id,p), relations=index.related(id);
+    const result=index.study(id,{study:{[id]:Routes.progress(db,p,id).done}}), relations=index.related(id);
     if (v.json) return pretty({...result,relations,node});
     const r=result.entry;
     return ['# '+r.term+' · '+r.context,node.path.join(' / ')+' · '+node.summary, ...result.tasks.map((t,i)=>
@@ -182,13 +190,41 @@ async function run(args) {
     const book=db.reference.shelves.get(section.book);
     return pretty({...section,attribution:book.rights,license:Books.license,sourceTitle:book.title});
   }
+  // A label shared across sources needs an explicit choice of meaning.
+  const askForConcept=['plan','next'].includes(cmd) && !resolveGoal(db,query) && !v.topic && !v.type &&
+    Routes.canonical(db,query).length===1;
+  if(cmd==='route' || askForConcept) {
+    const {entries,exact}=Routes.matches(db,query);
+    if(!exact || entries.length!==1) {
+      const matches=entries.map(({id,term,path,title,context})=>({id,term,path,title,context}));
+      if(v.json) return pretty({status:matches.length?'choose':'unmatched',matches});
+      return matches.length?'Choose a meaning by its source ID.\n'+matches.map(x=>
+        x.id+' · '+x.term+' · '+x.path.join(' / ')+' · '+x.title+' / '+x.context).join('\n'):
+        'No concept match. Try a shorter phrase or use outline for an open question.';
+    }
+    const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty(), id=entries[0].id;
+    const saved=p.lastPlan?.id===id?p.lastPlan:null;
+    HKO.assert(!v.also,'Choose a single concept for a study route.');
+    if(v['per-session']) p.perSession=Number(v['per-session']);
+    if(v.known) for(const k of v.known.split(',')) {
+      HKO.assert(db.reference.graph.nodes.has(k),'Unknown concept '+k);
+      (p.study ||= {})[k]=Math.max(1,p.study[k] || 0);
+      if(p.reviewTerms) delete p.reviewTerms[k];
+    }
+    const route=Routes.plan(db,id,p,{level:Number(v.level ?? saved?.level ?? 3),prepare:v.prepare ?? saved?.prepare});
+    if(cmd==='next') {
+      const a=route.recommendation;
+      return v.json?pretty(a):a?[a.term+' · '+a.title,a.why,a.task,a.check,a.url].join('\n\n'):'Your selected outcome is complete.';
+    }
+    return v.json?pretty(route):Routes.markdown(db,route);
+  }
   if (cmd === 'plan' || cmd === 'next') {
     const goal = resolveGoal(db,query);
     if (!goal) {
       const o = Library.outline(db,query,v.topic,v.type);
       const matches=db.reference.search(query,4);
       const readings=matches.map(({section,...r})=>r);
-      const entries=db.reference.concepts.exact(query);
+      const entries=Routes.matches(db,query).entries;
       const recommendation=db.reference.recommend(query,matches);
       const concepts=entries.map(({id,term,title,context})=>({id,term,title,context}));
       const r=recommendation;
@@ -198,7 +234,7 @@ async function run(args) {
       const list=concepts.length ? '\n\n## Study a concept\n\n'+concepts.map(c=>
         '- '+c.term+' · '+c.title+' / '+c.context+' · '+ '\x60node hko.js study '+c.id+'\x60').join('\n') : '';
       let suggested=recommendation, intro=start;
-      if (!recommendation && entries.length) {
+      if (!recommendation && entries.length && db.reference.concepts.exact(query).length) {
         intro='Choose a meaning to practice from its source.';
         if (entries.length===1) {
           const p=v.profile ? Learner.validate(json(v.profile)) : Learner.empty();

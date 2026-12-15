@@ -602,5 +602,20 @@
       "440f0c3e2f2f": "discourse"
     }
   },
-  "entries": {}
+  "entries": {
+    "oewn-11524062-n": "mechanics",
+    "oewn-11525316-n": "mechanics",
+    "oewn-11479937-n": "mechanics",
+    "astronomy-2e-m59828-97f64d5e8839": "photosynthesis",
+    "astronomy-2e-m59989-97f64d5e8839": "photosynthesis",
+    "eia-cc370a7ba99d": "photosynthesis",
+    "biology-2e-m66473-0761b9a9fd51": "photosynthesis",
+    "principles-finance-m00082-0e6a8e0b849e": "portfolio",
+    "oewn-02998952-n": "computer-hardware",
+    "eia-19f46f5a7bfc": "descriptive",
+    "oewn-11524386-n": "electromagnetism",
+    "college-algebra-2e-m51256-37bbe12dd312": "geometry",
+    "chemistry-2e-m68674-0f82aca66af9": "measurement",
+    "oewn-11458582-n": "physical-chemistry"
+  }
 }

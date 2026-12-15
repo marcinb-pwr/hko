@@ -75,6 +75,11 @@
           }
         ]
       }
+    },
+    "why": {
+      "type": "string",
+      "minLength": 16,
+      "description": "Reason to study the mapped prerequisites before this definition."
     }
   },
   "$defs": {
@@ -155,7 +160,10 @@
           "suggested": {
             "maxItems": 0
           }
-        }
+        },
+        "required": [
+          "why"
+        ]
       }
     },
     {

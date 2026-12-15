@@ -6,6 +6,16 @@
 
 [Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
 
+## Build your own plan
+
+Try the [violin plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-04544161-n) or [kinetic energy](https://marcinb-pwr.github.io/hko/HKO.html#plan=university-physics-volume-1-m58308-a055e89869bd). In the atlas, choose any meaning and select **Build my plan**.
+
+1. Choose how far to go. **Recall** the idea, **Distinguish** it from a neighboring idea, or **Apply** it in a new situation.
+2. Start with the suggested task. Basic definitions are optional refreshers. When you already understand a topic, jump ahead or try a quick check where available.
+3. See what changes. Passing the violin check moves you to a problem about a plucked violin and a bowed cello. Skipped foundations remain available for review. Export your checklist or resume in the same browser.
+
+The [planner](lib/routes.js) works offline. Every definition supports a short practice sequence. Longer plans depend on the mapped prerequisites and any optional preparation you select. An open question can still need a new lesson.
+
 ## Follow one idea
 
 [![Depth 0 musical instrument, 1 stringed instrument, 2 bowed stringed instrument, 3 violin. A separate exercise connects the violin to sound in physics.](assets/depth.svg)](https://marcinb-pwr.github.io/hko/#node=oewn-04544161-n)
@@ -14,7 +24,7 @@ Open [violin](https://marcinb-pwr.github.io/hko/#node=oewn-04544161-n). What mak
 
 **Depth** measures the longest chain of prerequisites leading to a meaning. A mapped foundation starts at zero. The physics exercise is optional, so it leaves the violin’s depth at three. The atlas marks estimates and gaps. Try [memory](https://marcinb-pwr.github.io/hko/#search=memory) to see how a single word leads to different starting points in psychology and computing.
 
-## Try a personalized path
+## Try a five-level path
 
 1. Open [How does quantum cryptography work?](https://marcinb-pwr.github.io/hko/HKO.html#ask=How%20does%20quantum%20cryptography%20work%3F) Choose **Explain**. HKO shows one task you can attempt now, why it comes next and any skills it will unlock.
 2. Already familiar? Try the optional **Quick check**. For a demonstration, select only “Publicly comparing bases need not disclose every retained bit.” HKO will suggest practicing measurements in two bases before retrying the original problem.
@@ -29,22 +39,23 @@ The nine example paths cover quantum key distribution, fusion energy, Fermat’s
 | Layer | Contents |
 |---|---|
 | [Term directory](data/concepts.jsonl) | 16,620 normalized terms across 34 reference sources. 1,473 terms occur in more than one source. |
-| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 40,177 directed links, including 6,635 across top-level fields. |
+| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 40,371 directed links, including 6,657 across top-level fields. |
 | [Field hierarchy](data/packs/fields.json) | 133 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
 | [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
 | [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
 | [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
+| [Personalized plans](data/teaching.json) | 597 explicit prerequisite links with explanations. 18 new select-all checks, 26 worked applications and links from eight existing skills. |
 | [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
 
-Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. Only explicit skill prerequisites affect required tasks. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
+Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. An explicit concept prerequisite adds a study step or a refresher. Assessed paths follow their own skill requirements. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
-Depth is explicitly mapped for **270 definitions**. Another **10,048** have a proposed estimate or provisional lower bound. **8,930** have unknown depth. The estimates use broader meanings or terms appearing in definitions and can be wrong. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+**Depth coverage** includes 512 mapped definitions, 5,849 estimates or provisional lower bounds and 12,887 unknowns. Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
 
 [Sources and reuse terms](docs/SOURCES.md) include author credits, editions, import instructions and licenses. Selected OpenStax material and Open English Wordnet are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The EIA selection uses US public domain material. A term appearing in several sources can have different meanings. Check the original context.
 
 ## Bring a new X
 
-Type a question, even if it is outside those examples. Close word matches are offered as suggestions. The app searches the local collection, asks what you want to do and gives a provisional worksheet for explaining, performing, deciding, proving or creating.
+Type a question, even if it falls outside the examples. A unique concept match opens its plan. For an ambiguous term, pick a source meaning. When no path fits, the app offers possible concepts, relevant readings and a provisional worksheet for explaining, performing, deciding, proving or creating.
 
 - **With a model of your choice**, click **Copy model prompt**, run the prompt and choose **Paste draft**. HKO checks the JSON structure and graph before opening the draft. Save the draft to revisit it.
 - **With the [optional server](docs/WEB.md)**, generate a draft or ask a question about a selected definition, reading or skill. The operator supplies a model and API key. Model requests send your text and selected material to OpenAI and may incur charges. GitHub Pages runs the static app with model calls disabled.
@@ -71,6 +82,9 @@ node hko.js next "How do ocean tides work?"
 node hko.js concepts memory
 node hko.js graph violin --json
 node hko.js study violin
+node hko.js route violin --level 3 --json
+node hko.js route Amati --prepare
+node hko.js route memory
 node hko.js books
 node hko.js find "ocean tides"
 node hko.js read astronomy-2e/m59789
@@ -84,11 +98,13 @@ node --test
 node hko.js serve
 ```
 
+For a term with several meanings, `route` returns source IDs. Pass one of those IDs to select a meaning. Use levels 1–3 for concepts and 1–5 for authored goals. See [the planner and evidence rules](docs/FRAMEWORK.md#personalized-concept-plans).
+
 Use `next` for a single exercise or `plan` for the whole checklist. Both accept `--profile progress.json` for browser evidence and `--json` for machine-readable results. A full plan includes the recommendation, prerequisites, session order and inferences. Use `node hko.js help` for optional draft generation and legacy commands.
 
 ## How we check the recommendations
 
-Our main question is whether the next task helps the learner make progress. [The test cases](tests/next-cases.json) describe 22 situations with an expected next step. The [automated checks](tests/recommendation.test.js) also follow every level from a fresh start and after each possible nonempty response to a single available quiz. They check readiness, order and completion. [The evaluation guide](docs/FRAMEWORK.md#evaluating-the-next-step) describes how to test usefulness with people.
+Our main question is whether the next task helps the learner make progress. [The test cases](tests/next-cases.json) describe 22 situations with an expected next step. The [automated checks](tests/recommendation.test.js) also follow every level from a fresh start and after each possible nonempty response to a single available quiz. They check readiness, order and completion. The [concept tests](tests/routes.test.js) simulate a learner completing every source meaning, check optional branches and exercise every nonempty answer subset of the new quizzes. [The evaluation guide](docs/FRAMEWORK.md#evaluating-the-next-step) describes how to test usefulness with people.
 
 ## What belongs here
 

@@ -13,7 +13,9 @@
     base.reference=Books.index(corpus.books,base.domains,corpus.classification);
     base.reference.concepts=Concepts.index(base.reference,corpus.references,base.domains,corpus.comparisons);
     base.reference.graph=Graph.index(base.reference,base.domains,corpus.graph,corpus.bridges);
+    base.reference.teaching=Routes.index(base,corpus.teaching);
     db.reference=base.reference;
+    if ($('#resume')) $('#resume').innerHTML=resumeLink();
     if ($('#library-caption')) $('#library-caption').textContent=libraryCaption();
     if ($('#reading-next')) $('#reading-next').innerHTML=readingNext(idea);
     if (goal && !modal.open && !$('.detail')?.contains(document.activeElement)) render();
@@ -69,7 +71,12 @@
     const n=base.reference?.concepts?.counts;
     return n ? 'Explore '+n.labels.toLocaleString('en-US')+' concepts →' : 'Browse the library →';
   }
+  function leaveRoute(){
+    if(route && location.hash.startsWith('#plan=')) history.replaceState(null,'',location.pathname+location.search);
+    route=null;
+  }
   function home() {
+    leaveRoute();
     $('#toast').hidden=true;
     goal = null;
     const paths = [...db.goals.values()].sort((a,b) => {
@@ -82,6 +89,7 @@
       <form class="ask" id="ask"><input required maxlength="600" aria-label="Your question" placeholder="How do plants generate oxygen?" autocomplete="off">
       <button class="primary">Find my path →</button></form></section>
       ${location.hostname==='marcinb-pwr.github.io'?'<p class="small"><a href="./">← Explore the knowledge atlas</a></p>':''}
+      <div id="resume">${resumeLink()}</div>
       <div class="spread"><h2>Explore a path</h2><button data-action="books" class="plain" id="library-caption">${libraryCaption()}</button></div>
       <div class="collection">${paths.slice(0,12).map(g => {
         const p = study(g);
@@ -97,13 +105,16 @@
       try { HKO.guard(idea); }
       catch (err) { popup('Choose another question','<p>'+esc(err.message)+'</p>');return; }
       const match = HKO.exact(db,idea);
+      const meanings=base.reference?.teaching?Routes.canonical(base,idea):[];
       if (match) openGoal(match.id);
+      else if(meanings.length===1) openRoute(meanings[0].id);
       else workshop(idea);
     };
     window.scrollTo(0,0);
   }
 
   function openGoal(id) {
+    leaveRoute();
     $('#toast').hidden=true;
     goal = db.goals.get(id);
     focus = null;
@@ -201,8 +212,9 @@
       <p class="small">Self-assessing a task can cover its prerequisites. You can review or correct any inference.</p>
       ${next?feedback(step):''}</article>`;
   }
-  function quiz(id) {
-    const s = db.skills.get(id), q = s.quiz;
+  function quiz(id,concept=false) {
+    const s=concept?null:db.skills.get(id);
+    const q=concept?base.reference.teaching.checks.get(id):s.quiz;
     const order = q.options.map((_,i)=>i);
     for(let i=order.length-1;i>0;i--) {
       const j = Math.floor(Math.random()*(i+1));
@@ -217,32 +229,163 @@
       const selected = [...modal.querySelectorAll('input:checked')].map(x => Number(x.value));
       if (!selected.length) { $('#hint').textContent='Select at least one choice.';return; }
       const before = Learner.milestones(db,profile);
-      const ok = Learner.grade(profile,s,selected);
+      const ok = concept?Routes.grade(base,profile,id,selected):Learner.grade(profile,s,selected);
       const awards = Learner.milestones(db,profile).filter(m => !before.includes(m));
       save();
       focus = null;
-      render();
+      if (concept) renderRoute();
+      else render();
+      const feedback=concept?(ok?'You covered recall and distinction for this meaning. Your plan has been updated.':
+        'Review the choices, then follow the plan. Your progress has stayed the same.'):
+        ok?'The checklist has been updated.':'This skill is marked for practice. Review the choices and try again when ready.';
+      const next=concept?route.recommendation?.term:plan.recommendation?.title;
       popup('Answer review',`<h2>${ok?'Exactly right':'Let’s revisit this'}</h2>
-        <p>${ok?'The checklist has been updated.':'This skill is marked for practice. Review the choices and try again when ready.'}</p>
+        <p>${feedback}</p>
         ${awards.length?'<span class="badge">★ '+awards.join(' · ')+'</span>':''}
         <p><strong>${esc(q.question)}</strong></p><div>${order.map(i => {
           const o=q.options[i], chosen=selected.includes(i), right=chosen===o.correct;
           return `<div class="choice ${right?'good':'wrong'}"><b>${right?'✓':'×'}</b><span>${esc(o.text)}
             <small><strong>${o.correct?'True':'False'} · ${chosen?'selected':'unselected'}</strong> — ${esc(o.feedback)}</small></span></div>`;
-        }).join('')}</div>${sources(s)}${button('close',plan.recommendation?'Next → '+plan.recommendation.title:'See my progress','','primary')}`);
+        }).join('')}</div>${concept?definition(base.reference.concepts.byId.get(id)):sources(s)}${button('close',next?'Next → '+next:'See my progress','','primary')}`);
     };
   }
+  const definition=c=>`<p><b>${esc(c.term)}</b> · ${esc(c.definition)}</p>
+      <p class="small">${esc(c.credit)} <a href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.title)} ↗</a>
+      · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noreferrer">${esc(c.license)}</a>
+      ${c.section?button('read','Read the section',c.section,'toplink'):''}</p>`;
+
+  // A concept plan is rebuilt from the shared graph and local evidence.
+  // Only the last target and options are saved. An old plan cannot override
+  // a corrected dependency or carry a guess into another subject.
+  let route=null;
+  function resumeLink(){
+    const saved=profile.lastPlan;
+    if(!saved || !base.reference?.graph?.nodes.has(saved.id)) return '';
+    const p=Routes.plan(base,saved.id,profile,saved);
+    return `<div class="resume spread"><div><p class="eyebrow">${p.remaining?'Continue your plan':'Last study plan'}</p>
+      <strong>${esc(p.term)}</strong> · ${p.outcome} · ${p.remaining?p.remaining+' activities left':'Complete'}</div>
+      ${button('route',p.remaining?'Resume →':'Review →',p.id)}</div>`;
+  }
+
+  function openRoute(id,options){
+    const settings=options || (profile.lastPlan?.id===id?profile.lastPlan:{});
+    route=Routes.plan(base,id,profile,settings);
+    profile.lastPlan={id,level:route.level,prepare:route.prepare};
+    goal=null;
+    save();
+    modal.close();
+    if(location.protocol!=='file:') history.replaceState(null,'','#plan='+id);
+    renderRoute();
+    window.scrollTo(0,0);
+  }
+
+  function renderRoute(selected){
+    route=Routes.plan(base,route.id,profile,profile.lastPlan);
+    const {concepts,graph}=base.reference;
+    const target=concepts.byId.get(route.id), node=graph.read(route.id);
+    const {level,steps,recommendation:next}=route;
+    const current=steps.find(s=>s.id===selected) || steps.find(s=>s.id===next?.id);
+    const stateLabel=s=>s.state==='reference'?'Refresher':s.state==='skipped'?'Skipped for now':
+      s.state==='done'?({skill:'From another path',check:'Quick check',self:'Self-assessed'})[s.credit]:
+      s.credit==='review'?'Revisit':s.id===next?.id?'Up next':s.id===route.id?'Goal':'Foundation';
+    const row=(s,i)=>`<button class="item ${s.id===current?.id?'active':''} ${['done','skipped'].includes(s.state)?'done':''}"
+      data-action="route-step" data-id="${s.id}" ${s.id===current?.id?'aria-current="step"':''}>
+      <span class="mark">${s.state==='done'?'✓':s.state==='skipped'?'–':s.state==='reference'?'i':i+1}</span>
+      <span>${esc(s.term)}<small>${stateLabel(s)} · ${esc(s.path.at(-1))}</small></span></button>`;
+    const tasks=route.remaining, total=steps.length-1+level-route.references;
+    const area=node.path.join(' / ');
+    const limits=node.basis==='unknown'?'No prerequisites are mapped yet. Start with the source and work through this meaning.':
+      node.basis==='foundation'?'A starting point in the current graph.':
+      route.available?'The source gives a broader category. You decide whether to study it first.':
+      route.references?'Basic definitions are available as optional refreshers.':'';
+    const bridge=node.links.find(l=>l.kind==='application');
+    const prep=route.available?`<label class="prep"><input type="checkbox" id="prepare" ${route.prepare?'checked':''}>
+      Include optional preparation from “${esc(concepts.byId.get(node.suggested[0]).term)}”</label>`:'';
+    const start=next && next.id!==target.id && steps.at(-1).state!=='done';
+    const check=route.check?button('route-quiz','Quick check',target.id):'';
+    const shortcut=check || start?`<div class="spread route-shortcut"><div><strong>Already familiar?</strong>
+      <p class="small">${check?'Try a select-all check to skip familiar steps.':'Jump ahead and assess yourself.'}</p></div>
+      <div class="row">${check}${start?button('route-step','Start at the goal',target.id,'plain'):''}</div></div>`:'';
+    el.innerHTML=`<section class="study-route">
+      <div class="spread"><p class="eyebrow">Personal study plan</p>
+        <div class="row">${button('term','View definition',target.id,'plain')}${button('route-export','Export checklist ↓','','plain')}</div></div>
+      <h1>${esc(target.term)}</h1>
+      <p class="sub">${esc(area)} · ${esc(node.summary)}</p>
+      <p class="small">${esc(target.title)} · ${esc(target.context)}</p>
+      <div class="levels" role="group" aria-label="Choose a study outcome">${Routes.levels.map((title,i)=>
+        `<button data-action="outcome" data-id="${i+1}" aria-pressed="${level===i+1}"><b>${i+1}</b>${title}</button>`).join('')}</div>
+      <p class="outcome">${['Explain the meaning from memory.','Distinguish the idea from a related one.','Use the idea in a new example and explain its limits.'][level-1]} ${esc(limits)}</p>
+      ${prep}${shortcut}
+      <div class="columns">
+        <aside class="panel"><h3>Your checklist</h3>
+          <div class="side"><span>${tasks?tasks+(tasks===1?' activity left':' activities left'):'Outcome reached'}</span><span>${route.skipped?route.skipped+' skipped':''}</span></div>
+          <progress aria-label="Plan coverage including skipped steps" max="${total}" value="${total-tasks}"></progress>
+          <div class="route-list">${steps.map(row).join('')}</div>
+          ${tasks?`<details><summary>${route.sessions.length===1?'This session':route.sessions.length+' suggested sessions'}</summary>
+            ${route.sessions.map((session,i)=>`<p class="small"><strong>Session ${i+1}</strong><br>${session.map(a=>esc(a.term)+' · '+a.title).join('<br>')}</p>`).join('')}</details>`:''}
+          <p class="small">Skipped items stay available. Only your own actions are saved.</p>
+        </aside>
+        <div class="stack">
+          ${current?routeActivity(current,next):`<article class="panel detail">
+            <p class="eyebrow">Outcome reached</p><h2>${esc(route.term)} · ${route.outcome}</h2>
+            <p>${esc(steps.at(-1).detail)} ${route.level===3?'Try explaining it to someone else.':'Choose a higher outcome to keep going.'}</p>
+            <div class="row">${level<3?button('outcome','Continue to '+Routes.levels[level],level+1,'primary'):''}
+            ${button('route-step','Review the goal',route.id)}${button('home','New question','','plain')}</div></article>`}
+          ${bridge?`<div class="panel stack"><p class="eyebrow">Optional connection · ${esc(bridge.path.at(-1))}</p><p>${esc(bridge.question)}</p>
+            ${button('term','Explore '+bridge.term+' →',bridge.id,'toplink')}</div>`:''}
+          <p class="small">This checklist adapts to your self-assessments and checks in this browser. Completing it leaves assessed skill credit unchanged.</p>
+        </div>
+      </div></section>`;
+    if($('#prepare')) $('#prepare').onchange=e=>openRoute(route.id,{level:route.level,prepare:e.target.checked});
+  }
+
+  function routeActivity(s,next){
+    const {concepts}=base.reference, r=concepts.byId.get(s.id);
+    const inactive=!['ready','waiting'].includes(s.state);
+    const stage=inactive?1:s.done+1, t=concepts.study(s.id).tasks[stage-1];
+    const suggested=route.id!==s.id && route.prepare;
+    const heading=s.state==='reference'?'Optional refresher':inactive?'Review':s.id===next?.id?'Up next':'Jump ahead';
+    const back=next && next.id!==s.id?button('route-step','Back to next step',next.id,'plain'):'';
+    const action=inactive?button('route-reopen',s.state==='done'?'Practice again':'Practice this',s.id):
+      button('route-done',s.id===route.id?'I can do this ✓':'I know this ✓',s.id,'primary');
+    return `<article class="panel detail" id="route-activity" tabindex="-1">
+      <p class="eyebrow">${heading} · ${inactive?'Source':t.title}${suggested?' · Optional preparation':''}</p>
+      <h2>${esc(r.term)}</h2>
+      ${s.id!==route.id?'<p class="reason">'+esc(s.why)+'</p>':''}
+      ${s.detail?`<p class="small">${esc(s.detail)}</p>`:''}
+      ${!inactive?`<div class="task"><p class="eyebrow">Try it</p>${esc(t.task)}</div>`:''}
+      ${!inactive && s.refreshers.length?`<details class="refreshers"><summary>Need a refresher? · ${s.refreshers.map(k=>esc(concepts.byId.get(k).term)).join(', ')}</summary>
+        ${s.refreshers.map(k=>definition(concepts.byId.get(k))).join('<hr>')}</details>`:''}
+      <details class="definition" ${inactive?'open':''}><summary>${inactive?'Review the definition':t.compareWith?'Compare the definitions':stage===3?'Check your answer':'Reveal the definition'}</summary>
+        ${definition(r)}${!inactive && t.compareWith?'<hr>'+definition(t.compareWith):''}
+        ${inactive?'':'<p class="callout">'+esc(t.check)+'</p>'}</details>
+      <div class="row">${action}${back}${button('term','Explore connections',s.id,'plain')}</div>
+      ${tutor(s.id)}
+    </article>`;
+  }
+
+  function afterActivity(selected){
+    save();
+    renderRoute(selected);
+    const activity=$('.study-route article');
+    activity.scrollIntoView({block:'nearest'});
+    activity.focus({preventScroll:true});
+  }
+
+
   function conceptList(query,limit=8,exact=false) {
     const index=base.reference?.concepts;
     if (!index) return '';
-    const items=exact ? index.exact(query).slice(0,limit) : index.search(query,limit);
+    const match=exact?Routes.matches(base,query,limit):null;
+    const items=match ? match.entries : index.search(query,limit);
     if (!items.length) return '';
-    return `<section class="panel term-list"><div class="spread"><h3>Study a concept</h3><span class="small">Recall · Distinguish · Apply</span></div>
-      ${items.map(termRow).join('')}</section>`;
+    return `<section class="panel term-list"><div class="spread"><h3>${match && !match.exact?'Possible concepts':'Choose a meaning'}</h3><span class="small">Recall · Distinguish · Apply</span></div>
+      ${items.map(r=>`<div class="term-choice">${termRow(r)}${button('route','Build my plan →',r.id,'light')}</div>`).join('')}</section>`;
   }
   function termRow(r) {
+    const done=Routes.progress(base,profile,r.id).done;
     return `<button data-action="term" data-id="${esc(r.id)}" class="term-link"><span>${esc(r.term)}
-      <small>${esc(r.title)} · ${esc(r.context)}</small><small>${esc(r.path.join(' / '))} · ${esc(Graph.describe(base.reference.graph.nodes.get(r.id)))}</small></span><span>${profile.study?.[r.id]?profile.study[r.id]+'/3 ':''}→</span></button>`;
+      <small>${esc(r.title)} · ${esc(r.context)}</small><small>${esc(r.path.join(' / '))} · ${esc(Graph.describe(base.reference.graph.nodes.get(r.id)))}</small></span><span>${done?done+'/3 ':''}→</span></button>`;
   }
   function termGraph(id) {
     const {concepts,graph}=base.reference;
@@ -260,32 +403,31 @@
       ${l.question?'<p>'+esc(l.question)+'</p>':''}</div>`).join('');
     const back=node.incoming.filter(k=>!node.links.some(l=>l.id===k));
     return `<section class="graph"><p class="eyebrow">${esc(node.path.join(' / '))}</p>
-      <p><strong>${esc(node.summary)}</strong> · ${esc(explain[node.basis])}</p>${trail}
+      <p><strong>${esc(node.summary)}</strong> · ${esc(explain[node.basis])}</p>${trail}${node.why?'<p>'+esc(node.why)+'</p>':''}
       <details><summary>Explore connections (${node.links.length})</summary>${items}
         ${back.length ? `<p class="small">Also linked from ${back.slice(0,6).map(go).join(', ')}${back.length>6?' and '+(back.length-6)+' more':''}.</p>`:''}
       </details></section>`;
   }
   function studyTerm(id) {
     const index=base.reference.concepts;
-    const {entry:r,tasks,done,next}=index.study(id,profile);
+    const evidence=Routes.progress(base,profile,id);
+    const {entry:r,tasks,done,next}=index.study(id,{study:{[id]:evidence.done}});
     const {others,broader,narrower,peers}=index.related(id);
-    const definition=c=>`<p><b>${esc(c.term)}</b> · ${esc(c.definition)}</p>
-      <p class="small">${esc(c.credit)} <a href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.title)} ↗</a>
-      · <a href="${esc(c.licenseUrl)}" target="_blank" rel="noreferrer">${esc(c.license)}</a>
-      ${c.section?button('read','Read the section',c.section,'toplink'):''}</p>`;
     const relation=(title,list,open=false)=>list.length?`<details ${open?'open':''}><summary>${title} (${list.length})</summary>
       ${list.map(termRow).join('')}</details>`:'';
     popup('Concept practice · '+base.domains.get(r.domain).label,`<h2>${esc(r.term)}</h2>
       <p class="small">${esc(r.title)} · ${esc(r.context)}${r.aliases.length?' · Also called '+esc(r.aliases.join(', ')):''}</p>
+      <div class="row">${button('route','Build my plan →',id,'primary')}<span class="small">Uses your progress</span></div>
+      ${evidence.credit && evidence.credit!=='self'?'<p class="small">'+esc(evidence.detail)+'</p>':''}
       ${termGraph(id)}
       <div class="stages">${tasks.map((t,i)=>`<span class="${done===i?'current':done>i?'finished':''}">${done>i?'✓':i+1} ${t.title}</span>`).join('')}</div>
       ${next?`<div class="task"><p class="eyebrow">${next.title}</p>${esc(next.task)}</div>`:'<p class="callout">All three practice steps are complete for this definition.</p>'}
-      <details class="definition" ${next?'':'open'}><summary>${next?.compareWith?'Compare the definitions':'Reveal the definition'}</summary>
+      <details class="definition" ${next?'':'open'}><summary>${next?.compareWith?'Compare the definitions':done===2?'Check your answer':done===3?'Definition':'Reveal the definition'}</summary>
         ${definition(r)}${next?.compareWith?'<hr>'+definition(next.compareWith):''}
         ${next?`<p>${esc(next.check)}</p>`:''}</details>
       <div class="row">${next?button('advance','I can do this ✓',r.id,'primary'):''}${done?button('restart','Start again',id):''}
-      ${button('term-path','Build a path',id,'plain')}</div>
-      <p class="small">Progress records your own assessment of this meaning. It leaves curriculum credit unchanged.</p>
+      ${button('term-path','Draft a custom path',id,'plain')}</div>
+      <p class="small">Practice and quick checks apply to this meaning. They leave assessed skill credit unchanged.</p>
       ${tutor(id)}
       ${relation('Other definitions of this term',others,true)}
       ${relation('Broader concepts',broader,true)}${relation('More specific concepts',narrower)}
@@ -348,6 +490,7 @@
         <p class="small">${esc(base.reference.shelves.get(r.book).title)} / ${esc(r.chapter)}</p>`).join('')}</div>`;
   }
   function browse() {
+    leaveRoute();
     if (!base.reference) return toast('The library is still loading. Try again in a moment.');
     goal=null;
     const bank=base.reference;
@@ -379,6 +522,7 @@
       Excerpts have been selected, reformatted and shortened. Examples and conclusions may depend on the original context.</p>`;
   }
   function book(slug) {
+    leaveRoute();
     const b=base.reference.shelves.get(slug);
     goal=null;
     el.innerHTML=`<section class="narrow stack">${button('books','← Library','','plain')}
@@ -419,6 +563,8 @@
   }
 
   function workshop(question,source) {
+    leaveRoute();
+    goal=null;
     $('#toast').hidden=true;
     idea = HKO.guard(question);
     context = '';
@@ -467,7 +613,7 @@
   function showProfile() {
     const {direct,via,gaps} = Learner.infer(db,profile);
     const earned = Learner.milestones(db,profile);
-    const practice=Object.keys(profile.study || {}).map(id=>base.reference?.concepts?.byId.get(id)).filter(Boolean);
+    const practice=[...new Set([...Object.keys(profile.study || {}),...Object.keys(profile.checkedTerms || {}),...Object.keys(profile.reviewTerms || {})])].map(id=>base.reference?.concepts?.byId.get(id)).filter(Boolean);
     const rated = Object.values(profile.evidence).filter(e=>e.fit);
     const count = v => rated.filter(e=>e.fit===v).length;
     const list = [...direct,...gaps,...via.keys()].map(id =>
@@ -479,6 +625,7 @@
       <div class="row">${earned.map(m=>'<span class="badge">★ '+m+'</span>').join('')}</div>
       ${rated.length ? `<div class="callout"><strong>${count('useful')} of ${rated.length} rated steps marked useful</strong>
         <p class="small">${count('easy')} too easy · ${count('hard')} too hard · Latest rating per skill, saved privately.</p></div>` : ''}
+      ${resumeLink()}
       ${practice.length?`<details><summary>Concept practice (${practice.length})</summary>${practice.map(termRow).join('')}</details>`:''}
       <details><summary>Learning milestones</summary><ul class="small">
       <li><b>First check</b> — pass a select-all check.</li>
@@ -499,14 +646,28 @@
         $('#lookup input').value=id;
         $('#lookup').requestSubmit();
       }
+      if(action==='route') openRoute(id);
+      if(action==='outcome') openRoute(route.id,{level:Number(id),prepare:route.prepare});
+      if(action==='route-step') afterActivity(id);
+      if(action==='route-done') {
+        Routes.complete(base,profile,id,Routes.progress(base,profile,id).done+1);
+        afterActivity();
+      }
+      if(action==='route-reopen') {
+        Routes.reopen(base,profile,id);
+        afterActivity();
+      }
+      if(action==='route-quiz') quiz(id,true);
+      if(action==='route-export') download('hko-'+route.id+'.md',Routes.markdown(base,route));
       if (action==='term') studyTerm(id);
       if (action==='advance' || action==='restart') {
-        profile.study ||= {};
-        if (action==='advance') profile.study[id]=Math.min(3,(profile.study[id]||0)+1);
-        else delete profile.study[id];
+        if (action==='advance') Routes.complete(base,profile,id,Routes.progress(base,profile,id).done+1);
+        else Routes.reopen(base,profile,id);
         save();
+        if(route) renderRoute();
+        if($('#resume')) $('#resume').innerHTML=resumeLink();
         studyTerm(id);
-        if ($('#results') && $('#lookup input').value.trim()) $('#lookup').requestSubmit();
+        if ($('#results') && $('#lookup input')?.value.trim()) $('#lookup').requestSubmit();
       }
       if (action==='term-path') {
         const r=base.reference.concepts.byId.get(id);
@@ -528,7 +689,7 @@
       if (action==='profile') showProfile();
       if (action==='close') {
         modal.close();
-        if (btn.classList.contains('primary') && goal) $('.columns>.stack').scrollIntoView({block:'start'});
+        if (btn.classList.contains('primary') && (goal || route)) $('.columns>.stack').scrollIntoView({block:'start'});
       }
       if (action==='level') { profile.levels[goal.id]=Number(id);save();focus=null;render(); }
       if (action==='step') {
@@ -598,7 +759,7 @@
       if (mode==='profile') {
         const incoming=Learner.validate(obj);
         if (!confirm('Replace progress and notes in this browser with this progress file?')) return;
-        profile=incoming;save();focus=null;render();showProfile();
+        profile=incoming;save();focus=null;leaveRoute();render();showProfile();
       } else importPack(obj);
     } catch (error) { popup('Unable to open file','<p>'+esc(error.message)+'</p>'); }
   };
@@ -606,7 +767,10 @@
   loadBooks().then(()=>{
     const params=new URLSearchParams(location.hash.slice(1));
     const id=params.get('term'), q=params.get('ask');
-    if (id && base.reference.concepts.byId.has(id)) studyTerm(id);
+    const destination=params.get('plan');
+    if (destination && base.reference.graph.nodes.has(destination)) openRoute(destination);
+    else if (destination) toast('That meaning is unavailable. Try searching the library.');
+    else if (id && base.reference.concepts.byId.has(id)) studyTerm(id);
     else if (q) {
       $('#ask input').value=q.slice(0,600);
       $('#ask').requestSubmit();
