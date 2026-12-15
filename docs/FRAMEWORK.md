@@ -6,7 +6,7 @@ HKO succeeds if a learner can attempt an appropriate task, see what is missing a
 
 Start with the [field matrix](BREADTH.md) to check what a new case adds. A new meaning has a source and a place in the graph. A new application of an existing meaning can be a case, exercise or observation. The language of an explanation, the languages being described and the communities in an example are separate facts.
 
-For an original explanation that fills a documented gap, follow the [field note schema](../schema/field-notes.schema.json). Check the linked reading directly and write the explanation in your own words. Register its domain, map its direct dependencies in [dependencies.json](../data/dependencies.json), and add practice and a transfer case in [teaching.json](../data/teaching.json). Keep the ID stable if the title or classification changes. A regional comparison belongs in [world.json](../data/world.json) when the same question can be investigated through several situated cases. Link the original meaning by ID. Document source limitations and avoid inferring coverage from a name alone.
+For an original explanation that fills a documented gap, follow the [field note schema](../schema/field-notes.schema.json). Check the linked reading directly, record its language in the reading’s `language` field and write the explanation in your own words. Register its domain, map its direct dependencies in [dependencies.json](../data/dependencies.json), and add practice and a transfer case in [teaching.json](../data/teaching.json). Keep the ID stable if the title or classification changes. A regional comparison belongs in [world.json](../data/world.json) when the same question can be investigated through several situated cases. Link the original meaning by ID. Document source limitations and avoid inferring coverage from a name alone.
 
 ## What the repository stores
 
@@ -20,7 +20,7 @@ For an original explanation that fills a documented gap, follow the [field note 
 | [Field note](../data/field-notes.json) | HKO concept ID | An original definition with a reading. The external author is responsible for the reading only. |
 | [Comparative inquiry](../data/world.json) | Question ID and existing concept IDs | A cross-field question with cases situated in a place, community or period. |
 | [Language observation](../data/languages.json) | WALS variety ID and feature ID | A source-coded observation linked to a concept for that feature. A missing pair is unobserved in this extract. |
-| [Education field](../data/field-review.json) | Four-digit ISCED-F code | An example, unmatched area or scope decision. Proposed tasks remain open. |
+| [Education field](../data/field-review.json) | Four-digit ISCED-F code | A worked example, an unmatched area or a scope decision. [hko-breadth](SWARM.md#maintain-the-external-review) checks the source, the fit of the example and the next open task. |
 | Source question | Section ID and local question ID | A question with a written answer or a single correct option from the book. |
 | Teaching method | Stable activity ID | Observable product, guided questions, independent exercise and assessment criteria. |
 | Skill | Stable lowercase ID | One observable act, method, worked example, independent check, pass criterion and sources. |

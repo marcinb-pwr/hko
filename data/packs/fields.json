@@ -518,6 +518,36 @@
       "id": "landscapes",
       "label": "Cultural landscapes",
       "parent": "humanities"
+    },
+    {
+      "id": "participation",
+      "label": "Community care and participation",
+      "parent": "health"
+    },
+    {
+      "id": "service-design",
+      "label": "Personal and household services",
+      "parent": "practice"
+    },
+    {
+      "id": "transport-services",
+      "label": "Travel and transport services",
+      "parent": "practice"
+    },
+    {
+      "id": "resource-surveys",
+      "label": "Fisheries and forest surveys",
+      "parent": "agriculture"
+    },
+    {
+      "id": "human-factors",
+      "label": "Human factors and ergonomics",
+      "parent": "engineering"
+    },
+    {
+      "id": "materials-processing",
+      "label": "Materials and process engineering",
+      "parent": "engineering"
     }
   ],
   "sources": [],

@@ -71,6 +71,9 @@
 {"key":"access and legitimacy perspective","entries":["principles-management-m70673-c11151debc0f"]}
 {"key":"access discrimination","entries":["principles-management-m72856-fdcae26f8e9f"]}
 {"key":"access economy","entries":["business-ethics-m66986-07a2b77a8e35"]}
+{"key":"accessible bus boarding","entries":["hko-bus-boarding"]}
+{"key":"accessible salon consultation","entries":["hko-salon-consultation"]}
+{"key":"accessible travel itinerary","entries":["hko-accessible-itinerary"]}
 {"key":"accidental","entries":["oewn-06880395-n"]}
 {"key":"acclimatization","entries":["biology-2e-m66613-4cc51cf9a5c9"]}
 {"key":"accommodation","entries":["lifespan-development-m00031-a05744e1bf9b","psychology-2e-m82219-a05744e1bf9b","university-physics-volume-3-m58531-a05744e1bf9b"]}
@@ -193,6 +196,7 @@
 {"key":"adobe","entries":["oewn-02684246-n"]}
 {"key":"adolescence","entries":["lifespan-development-m00051-bba397637be8"]}
 {"key":"adolescent egocentrism","entries":["lifespan-development-m00053-02243376f5a6"]}
+{"key":"adolescent participation in services","entries":["hko-youth-voice"]}
 {"key":"adposition placement","entries":["hko-adpositions"]}
 {"key":"adrenal cortex","entries":["biology-2e-m66631-1f4c785ceaf7"]}
 {"key":"adrenal gland","entries":["biology-2e-m66631-82961275dfb1","psychology-2e-m82176-82961275dfb1"]}
@@ -512,6 +516,7 @@
 {"key":"angular movement","entries":["biology-2e-m66639-bf03ffa66576"]}
 {"key":"angular position","entries":["university-physics-volume-1-m58326-02aac46fb164"]}
 {"key":"angular velocity","entries":["university-physics-volume-1-m58326-62c4cf3f39b4"]}
+{"key":"animal based welfare indicator","entries":["hko-welfare-indicator"]}
 {"key":"animal domestication","entries":["introduction-anthropology-m00045-f2df26eb65d1"]}
 {"key":"animal empathy","entries":["introduction-anthropology-m00107-71f66ee24216"]}
 {"key":"animal husbandry","entries":["oewn-00919042-n"]}
@@ -1806,6 +1811,7 @@
 {"key":"california redwood","entries":["oewn-11661485-n"]}
 {"key":"californios","entries":["us-history-m50061-6518976eba52"]}
 {"key":"caliper","entries":["oewn-02943283-n"]}
+{"key":"caliper measurement repeatability","entries":["hko-caliper-reading"]}
 {"key":"caliph","entries":["world-history-volume-1-m00093-f4c0c0c1893a","world-history-volume-2-m00041-f4c0c0c1893a"]}
 {"key":"caliphate","entries":["world-history-volume-1-m00093-0b18ac83458a","world-history-volume-2-m00059-0b18ac83458a"]}
 {"key":"calisthenics","entries":["oewn-00628677-n"]}
@@ -2033,6 +2039,7 @@
 {"key":"catatonic behavior","entries":["psychology-2e-m82276-576ddcef702b"]}
 {"key":"catawba","entries":["oewn-07775300-n"]}
 {"key":"catch crop","entries":["oewn-13106980-n"]}
+{"key":"catch per unit effort","entries":["hko-catch-rate"]}
 {"key":"catechesis","entries":["oewn-00889560-n"]}
 {"key":"catechetical instruction","entries":["oewn-00889715-n"]}
 {"key":"categorical grant","entries":["american-government-3e-m90395-2c42633aabab"]}
@@ -2715,6 +2722,7 @@
 {"key":"commodity money","entries":["principles-economics-3e-m63711-6782f438c1c3"]}
 {"key":"common bean","entries":["oewn-07742772-n"]}
 {"key":"common chord","entries":["oewn-06883261-n"]}
+{"key":"common curriculum","entries":["hko-common-curriculum"]}
 {"key":"common difference","entries":["college-algebra-2e-m49445-915e4ccf950f"]}
 {"key":"common equity book value","entries":["eia-5d982583170f"]}
 {"key":"common goods","entries":["american-government-3e-m90378-912f0e5419ff"]}
@@ -2740,6 +2748,7 @@
 {"key":"communitarian","entries":["introduction-political-science-m00021-3619279f62a3"]}
 {"key":"communitas","entries":["introduction-anthropology-m00079-c2c04fe8c49a"]}
 {"key":"community","entries":["introduction-political-science-m00020-f354ee99e2bc"]}
+{"key":"community heat outreach","entries":["hko-heat-outreach"]}
 {"key":"community radio","entries":["introduction-anthropology-m00092-a81cb41e265a"]}
 {"key":"community responsibilities","entries":["introduction-political-science-m00020-1b7ef0d8d92f"]}
 {"key":"commutative","entries":["university-physics-volume-1-m58277-aa41e2ec70ea"]}
@@ -5027,6 +5036,7 @@
 {"key":"equivalent resistor","entries":["physics-m54435-76c7d70180a9"]}
 {"key":"erasable programmable read only memory","entries":["oewn-03299533-n"]}
 {"key":"erg theory","entries":["principles-management-m70687-a5cafdda2fd1"]}
+{"key":"ergonomic exposure survey","entries":["hko-ergonomic-survey"]}
 {"key":"ergonomics","entries":["entrepreneurship-m71184-5230d76f8910"]}
 {"key":"erie canal","entries":["us-history-m50047-191406c3a080"]}
 {"key":"eriometer","entries":["oewn-92459114-n"]}
@@ -5125,6 +5135,7 @@
 {"key":"everyday aesthetics","entries":["introduction-philosophy-m00049-c0aa4d379378"]}
 {"key":"evidence","entries":["introduction-political-science-m00061-ee8250fb76e0"]}
 {"key":"evidence based decision making","entries":["principles-management-m70614-dc4c5156e5aa"]}
+{"key":"evidence for a traditional health practice","entries":["hko-tradition-evidence"]}
 {"key":"evoked potential","entries":["oewn-11514476-n"]}
 {"key":"evolution","entries":["introduction-anthropology-m00027-970eaf0d4dc9"]}
 {"key":"evolution of galaxies","entries":["astronomy-2e-m59970-6a6da6aa417a"]}
@@ -5354,6 +5365,7 @@
 {"key":"false dichotomy","entries":["introduction-philosophy-m00030-90e6a0196d39"]}
 {"key":"false memory syndrome","entries":["psychology-2e-m82215-a4162d62fc9c"]}
 {"key":"false or misleading advertising","entries":["principles-marketing-m00123-aa12810167c6"]}
+{"key":"false positive test result","entries":["hko-false-positive"]}
 {"key":"falsifiable","entries":["psychology-2e-m82167-5cca087c48f0"]}
 {"key":"familiarity heuristic","entries":["lifespan-development-m00066-d6cec992584d"]}
 {"key":"family","entries":["biology-2e-m66530-d34a569ab7aa","introduction-anthropology-m00067-d34a569ab7aa","introduction-sociology-3e-m90207-d34a569ab7aa","lifespan-development-m00037-d34a569ab7aa","principles-marketing-m00003-d34a569ab7aa"]}
@@ -5457,6 +5469,7 @@
 {"key":"fiber optic microphone","entries":["oewn-92449236-n"]}
 {"key":"fiber optics","entries":["university-physics-volume-3-m58511-4b85c5bb5db0"]}
 {"key":"fiberglass","entries":["oewn-14890920-n"]}
+{"key":"fibre structure of paper","entries":["hko-paper-fibre"]}
 {"key":"fibrous connective tissue","entries":["biology-2e-m66612-790cce3e9ea0"]}
 {"key":"fibrous joint","entries":["biology-2e-m66639-0828bcb00d70"]}
 {"key":"fibrous root system","entries":["biology-2e-m66598-5e0a240066a5"]}
@@ -7027,6 +7040,7 @@
 {"key":"hours under load","entries":["eia-a3ec892f6c67"]}
 {"key":"household","entries":["introduction-anthropology-m00067-bbcd628c07a0"]}
 {"key":"household energy expenditures","entries":["eia-9fb17ed453b4"]}
+{"key":"household time budget","entries":["hko-household-time"]}
 {"key":"hub height","entries":["eia-024e8d4f4e39"]}
 {"key":"hubbard squash","entries":["oewn-07733459-n"]}
 {"key":"hubble constant","entries":["astronomy-2e-m62195-94fce63926c3","university-physics-volume-3-m58775-44cd4ade300c"]}
@@ -7440,6 +7454,7 @@
 {"key":"infrared ray","entries":["oewn-11493220-n"]}
 {"key":"infrastructure","entries":["entrepreneurship-m71169-9fec08e4574b","introduction-business-m67660-9fec08e4574b","principles-economics-3e-m64112-9fec08e4574b"]}
 {"key":"ingestion","entries":["biology-2e-m66617-04642363b830"]}
+{"key":"ingredient information in catering","entries":["hko-service-trace"]}
 {"key":"inherent powers","entries":["american-government-3e-m90448-0d891204c285"]}
 {"key":"inheritance of acquired characteristics","entries":["introduction-anthropology-m00027-55c48b99f93d"]}
 {"key":"inhibitory postsynaptic potential ipsp","entries":["biology-2e-m66621-69fb7607c7bc"]}
@@ -8516,6 +8531,7 @@
 {"key":"litchi","entries":["oewn-07782149-n"]}
 {"key":"liter","entries":["oewn-13645547-n"]}
 {"key":"literacy","entries":["lifespan-development-m00011-578756ca4aa1"]}
+{"key":"literacy and numeracy in daily life","entries":["hko-everyday-numeracy"]}
 {"key":"literacy tests","entries":["american-government-3e-m90413-5068d4a08442"]}
 {"key":"literary movement","entries":["oewn-92449465-n"]}
 {"key":"literature review","entries":["introduction-sociology-3e-m90147-2aeca15f5bc9"]}
@@ -9765,6 +9781,7 @@
 {"key":"national debt","entries":["introduction-business-m67635-1e804cf01de6","principles-economics-3e-m63972-1e804cf01de6"]}
 {"key":"national defense authorization act","entries":["eia-9104db762828"]}
 {"key":"national flag","entries":["oewn-06895059-n"]}
+{"key":"national forest inventory","entries":["hko-forest-inventory"]}
 {"key":"national identity groups","entries":["introduction-political-science-m00090-4cfb12e0ea38"]}
 {"key":"national income","entries":["principles-economics-3e-m63719-91de7c3aa212"]}
 {"key":"national interest argument","entries":["principles-economics-3e-m63833-b416fb86b45d"]}
@@ -10781,6 +10798,7 @@
 {"key":"partially miscible","entries":["chemistry-2e-m68782-0ae93514d7ae"]}
 {"key":"participant observation","entries":["introduction-anthropology-m00013-c734b4bc2bb0","introduction-anthropology-m00103-c734b4bc2bb0","introduction-sociology-3e-m90148-c734b4bc2bb0"]}
 {"key":"participants","entries":["psychology-2e-m82169-34ef94a0ea33"]}
+{"key":"participation in rehabilitation","entries":["hko-rehab-participation"]}
 {"key":"participative leaders","entries":["introduction-business-m67685-31747e1d635b"]}
 {"key":"participatory management","entries":["principles-management-m70660-a2b84d210cb4"]}
 {"key":"participle","entries":["oewn-06341521-n"]}
@@ -10850,6 +10868,7 @@
 {"key":"paterfamilias","entries":["world-history-volume-1-m00138-a9a000ca3018"]}
 {"key":"paternalism","entries":["us-history-m50065-097e1d0e314c"]}
 {"key":"path goal theory of leadership","entries":["principles-management-m70681-6c95a700bd03"]}
+{"key":"patient information leaflet","entries":["hko-patient-leaflet"]}
 {"key":"patriarchal cross","entries":["oewn-03906182-n"]}
 {"key":"patriarchy","entries":["introduction-anthropology-m00057-4f64e929bf5c"]}
 {"key":"patrilineal agnatic descent","entries":["introduction-anthropology-m00068-70e8cac59102"]}
@@ -12507,6 +12526,7 @@
 {"key":"recursive routine","entries":["oewn-06596338-n"]}
 {"key":"recycled feeds","entries":["eia-fa7ccfddc340"]}
 {"key":"recycling","entries":["eia-2eb7ab5b56c3"]}
+{"key":"recycling collection and recovery","entries":["hko-waste-stream"]}
 {"key":"red","entries":["oewn-04969961-n"]}
 {"key":"red blood cell","entries":["biology-2e-m66651-8720e3e9ad58"]}
 {"key":"red cabbage","entries":["oewn-07730547-n"]}
@@ -12556,6 +12576,7 @@
 {"key":"referent others","entries":["principles-management-m70688-0e28c473e398"]}
 {"key":"referent power","entries":["introduction-business-m67685-8ef49bc2ec31"]}
 {"key":"referential style","entries":["lifespan-development-m00032-fff8c8b800c6"]}
+{"key":"referral to community support","entries":["hko-social-referral"]}
 {"key":"refined petroleum products","entries":["eia-6f943306e7dc"]}
 {"key":"refiner acquisition cost of crude oil","entries":["eia-9b051aea819e"]}
 {"key":"refinery","entries":["eia-875357eb5501"]}
@@ -13302,6 +13323,7 @@
 {"key":"schachter singer two factor theory of emotion","entries":["psychology-2e-m82229-1a14db2ec8fa"]}
 {"key":"schedule","entries":["eia-468ed3f65149"]}
 {"key":"scheduled outage","entries":["eia-a7e595b17dca"]}
+{"key":"scheduled transfer margin","entries":["hko-transfer-margin"]}
 {"key":"schedules of reinforcement","entries":["principles-management-m70688-a549bc1d93c3"]}
 {"key":"scheduling","entries":["introduction-business-m67724-a919b4a6cdd9"]}
 {"key":"scheduling coordinators","entries":["eia-f613b984c814"]}
@@ -13652,6 +13674,7 @@
 {"key":"shaping","entries":["lifespan-development-m00019-ef35596f0e7d","psychology-2e-m82201-ef35596f0e7d"]}
 {"key":"sharecropping","entries":["us-history-m50095-1fb904aa1802"]}
 {"key":"shared ancestral character","entries":["biology-2e-m66531-aea5b452e8ff"]}
+{"key":"shared decision making in healthcare","entries":["hko-shared-decision"]}
 {"key":"shared derived character","entries":["biology-2e-m66531-f3beeb680d13"]}
 {"key":"shared economy","entries":["entrepreneurship-m71137-d181d244ce59"]}
 {"key":"shareholder","entries":["business-ethics-m66942-51a9a6137b1d"]}
@@ -14692,6 +14715,7 @@
 {"key":"structural violence","entries":["introduction-anthropology-m00058-2d1fc4faf714","introduction-anthropology-m00103-2d1fc4faf714"]}
 {"key":"structuralism","entries":["introduction-anthropology-m00021-917c3d6cd0b6","introduction-anthropology-m00078-917c3d6cd0b6","introduction-philosophy-m00074-529dcbdeea80","psychology-2e-m82163-917c3d6cd0b6","oewn-06191000-n"]}
 {"key":"structure","entries":["principles-economics-3e-m63719-520cdb563bf8"]}
+{"key":"structured care handover","entries":["hko-handover"]}
 {"key":"structured observation","entries":["lifespan-development-m00021-2625d9963cdb"]}
 {"key":"structured play","entries":["lifespan-development-m00005-de8a481b215a"]}
 {"key":"structured settlements","entries":["principles-finance-m00053-b1249e71f5c2"]}
@@ -14847,6 +14871,7 @@
 {"key":"support activities","entries":["principles-management-m70647-cb211bbdb69b"]}
 {"key":"support equipment and facilities","entries":["eia-f738d51a653b"]}
 {"key":"support personnel","entries":["principles-marketing-m00098-7745e1d8f0ee"]}
+{"key":"supported decision making","entries":["hko-supported-choice"]}
 {"key":"supporting structure","entries":["eia-56698b01b59c"]}
 {"key":"suppression of dissent","entries":["principles-management-m70616-49c390acbb70"]}
 {"key":"suppressor","entries":["oewn-04368728-n"]}
@@ -15462,6 +15487,7 @@
 {"key":"tonic solfa","entries":["oewn-06880930-n"]}
 {"key":"tonometer","entries":["oewn-04458907-n"]}
 {"key":"tool and die work","entries":["oewn-00619776-n"]}
+{"key":"tooth enamel","entries":["hko-enamel"]}
 {"key":"toothpick","entries":["oewn-04460661-n"]}
 {"key":"top down change","entries":["principles-management-m70660-7f69afe948ed"]}
 {"key":"top down implementation","entries":["american-government-3e-m90480-bf48ba17c0f0"]}
@@ -15501,6 +15527,7 @@
 {"key":"total linear acceleration","entries":["university-physics-volume-1-m58328-8a9926345890"]}
 {"key":"total liquid hydrocarbon reserves","entries":["eia-cecd96a01efd"]}
 {"key":"total lung capacity tlc","entries":["biology-2e-m66646-0d5f4decc7ac"]}
+{"key":"total mass balance in a process","entries":["hko-process-balance"]}
 {"key":"total number of orders","entries":["principles-marketing-m00113-46de7232ff2e"]}
 {"key":"total product","entries":["principles-economics-3e-m63678-d73539f5b541"]}
 {"key":"total quality management tqm","entries":["introduction-business-m67725-508e26fa279d"]}

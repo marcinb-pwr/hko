@@ -7,8 +7,8 @@ const path=require('node:path');
 const assert=require('node:assert/strict');
 const root=path.join(__dirname,'..');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n');
-const roles=['librarian','mapper','teacher','solver','reviewer'];
-const skills=['swarm','learn','map','author','review'];
+const roles=['librarian','mapper','teacher','solver','reviewer','breadth'];
+const skills=['swarm','learn','map','author','review','breadth'];
 
 // The portable subset is intentionally narrow. Reject unsupported metadata
 // rather than silently dropping a tool policy when changing hosts.

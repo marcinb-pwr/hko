@@ -37,6 +37,8 @@ The host runs the specialists. The Node commands below prepare evidence and test
 ```mermaid
 flowchart TD
     Q[Question or gap] --> C{Main session scopes the outcome}
+    C -->|External field review| B[Breadth steward checks codes, sources and exercises]
+    B --> D
     C -->|Useful lesson exists| L[Teach the next step]
     C -->|Meaning unclear| M[Compare source meanings]
     M --> C
@@ -53,6 +55,7 @@ flowchart TD
 
 | Specialist | Send | Expect back |
 |---|---|---|
+| [hko-breadth](../.github/agents/hko-breadth.agent.md) | ISCED-F changes, updated concepts and teaching records | Checked codes, supported matches, corrections, gaps and next tasks |
 | [hko-librarian](../.github/agents/hko-librarian.agent.md) | Question, candidate meanings and locators | Chosen sense or unresolved alternatives, claim evidence, attribution and gaps |
 | [hko-mapper](../.github/agents/hko-mapper.agent.md) | Same outcome and graph neighborhood | Blocking prerequisites with reasons, useful optional connections and rejected links |
 | [hko-teacher](../.github/agents/hko-teacher.agent.md) | Settled scope, sources, graph and method | One proposal or five-level draft with clear evidence of success |
@@ -63,7 +66,28 @@ The main session owns edits. Reconcile conflicting source IDs and disputed manda
 
 Keep the solver separate from answer keys and parent history. Some hosts copy conversation context. If a clean context is unavailable, state that the attempt was a self-check. For a procedure, a text response can describe an observation but cannot establish physical performance.
 
-## Five skills
+## Maintain the external review
+
+**hko-breadth** owns the editorial choices in the [external review](BREADTH.md#external-review). Use the [skill](../.agents/skills/hko-breadth/SKILL.md) when adding a subject, replacing a meaning, revising a worked exercise or checking a source change. Ask the specialist to check affected codes and search neighboring fields for a better example. The coordinating session applies reviewed changes. Each field still needs further teaching even when it has a worked example.
+
+> Use hko-breadth to review 0831. Compare the FAO reading with the exercise, check what the denominator measures and decide whether the proposed next task is still new. Show me the evidence and any changes needed in the review data.
+
+| Command | What it checks |
+|---|---|
+| `npm run breadth:check` | Compares the pinned source, status, exact meaning, mapping, worked exercise, transfer and generated report. Works offline. |
+| `npm run breadth:queue` | Lists all proposed next tasks with unmatched fields first, then shorter prerequisite chains. The order is a starting point for review. |
+| `node scripts/field-review.js show 0831` | Shows the exact definition, prerequisites, source and corrections, worked answer and second case. Keep this output away from anyone solving blind. |
+| `npm run breadth:source` | Fetches the official Eurostat file with curl, compares the named fields and raw SHA-256, and reports differences without overwriting local data. |
+
+[HKO checks](../.github/workflows/checks.yml) run the local check on pull requests and pushes to main. Mondays at 06:23 UTC and manual runs also compare the live classification. Use [Run workflow](https://github.com/marcinb-pwr/hko/actions/workflows/checks.yml) on main to retry a network failure. GitHub may delay scheduled jobs. A failed download leaves the result unknown. The workflow has read access, makes no model calls and never changes the repository.
+
+For a confirmed change, inspect the raw feed against [the pinned TSV](../data/isced-f.tsv) before replacing it. The SHA-256 covers the downloaded bytes, including line endings. Check for changes to aggregates and new code patterns even if the selected names are identical. Update the digest, broad groups and affected rows in [field-review.json](../data/field-review.json). Keep four-digit codes as strings. Each `example` must resolve to a mapped meaning with a specific activity and a second case. Reopen an unsupported field as `unmatched` with a proposed task. For `outside` record the scope decision. `reviewedOn` records the date of the last complete editorial pass and stays unchanged on individual fixes or builds.
+
+Run `npm run refresh` to regenerate the report with current links and depths. Run the offline check again and read the changed rows. A successful mechanical check cannot judge whether a term has the intended meaning, whether an exercise is relevant, or whether the proposed next task has already been taught. Record those decisions in the review.
+
+## Six skills
+
+- [hko-breadth](../.agents/skills/hko-breadth/SKILL.md) checks field coverage and maintains the external comparison.
 
 - [hko-learn](../.agents/skills/hko-learn/SKILL.md) proposes the next useful activity. Use the learner’s stated experience. Offer a check only when its answer could change the plan.
 - [hko-map](../.agents/skills/hko-map/SKILL.md) ranks gaps or tests whether one concept genuinely depends on another. Keep depth, teaching method and learner experience separate.

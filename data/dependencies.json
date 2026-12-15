@@ -32461,7 +32461,7 @@
   },
   "world-history-volume-1-m00128-423e11c89728": {
     "requires": [
-      "oewn-00607485-n"
+      "introduction-business-m67729-ab27b729d9cc"
     ],
     "why": "Identify the movement of goods between traders to reconstruct a network of routes."
   },
@@ -32473,13 +32473,13 @@
   },
   "world-history-volume-1-m00153-c86f1d8bd13a": {
     "requires": [
-      "oewn-00607485-n"
+      "introduction-business-m67729-ab27b729d9cc"
     ],
     "why": "Follow the needs of merchants moving goods on long-distance routes to explain these stopping places."
   },
   "world-history-volume-2-m00008-41e013546eb8": {
     "requires": [
-      "oewn-00607485-n",
+      "introduction-business-m67729-ab27b729d9cc",
       "introduction-sociology-3e-m90165-ad936fcbed63"
     ],
     "why": "Distinguish a group of resident merchants from the traffic in goods that brought them there."
@@ -32487,7 +32487,7 @@
   "world-history-volume-2-m00009-0eb0d631364c": {
     "requires": [
       "introduction-political-science-m00002-6c621d1a0513",
-      "oewn-00607485-n"
+      "introduction-business-m67729-ab27b729d9cc"
     ],
     "why": "Identify the rules that structured maritime commerce between ports."
   },
@@ -32963,7 +32963,7 @@
   },
   "world-history-volume-2-m00042-cca20389375d": {
     "requires": [
-      "oewn-00607485-n"
+      "introduction-business-m67729-ab27b729d9cc"
     ],
     "why": "In this historical account, identify the vessel carrying traded goods across sea routes."
   },
@@ -33116,10 +33116,9 @@
   },
   "hko-qhapaq": {
     "requires": [
-      "us-history-m49986-ed1f2bf5bdf4",
-      "oewn-00607485-n"
+      "us-history-m49986-ed1f2bf5bdf4"
     ],
-    "why": "Compare the requirements of passing on a message with the logistics of moving goods along the same route."
+    "why": "Compare messages handed from runner to runner with goods moved along the network. Identify the different support each needs."
   },
   "hko-subak": {
     "requires": [
@@ -33261,5 +33260,262 @@
       "oewn-00872590-n"
     ],
     "why": "Find net change per time interval before dividing the remaining gap by it."
+  },
+  "lifespan-development-m00011-578756ca4aa1": {
+    "requires": [
+      "psychology-2e-m82206-a4ef304ba42a"
+    ],
+    "why": "Distinguish understanding a language from using written messages in that language."
+  },
+  "lifespan-development-m00019-4dba5aba09f0": {
+    "requires": [
+      "psychology-2e-m82199-edd95740e339"
+    ],
+    "why": "Identify the change a learner is working towards before deciding what support can be withdrawn."
+  },
+  "biology-2e-m66698-30167dc7591c": {
+    "requires": [
+      "biology-2e-m66701-570dd38dc5ba",
+      "prealgebra-2e-m81243-f158bc795f69"
+    ],
+    "why": "Within the surveyed community, count distinct kinds of organisms rather than individual observations."
+  },
+  "biology-2e-m66593-60475ea9e645": {
+    "requires": [],
+    "scope": "Compare the shapes of two teeth in a diagram and name a visible difference."
+  },
+  "lifespan-development-m00094-12b3ec557002": {
+    "requires": [
+      "introduction-sociology-3e-m90165-ad936fcbed63"
+    ],
+    "why": "Identify the people involved before describing the practical or emotional help they provide."
+  },
+  "lifespan-development-m00096-32857aa2e65d": {
+    "requires": [
+      "lifespan-development-m00094-12b3ec557002"
+    ],
+    "why": "Distinguish help with daily activities from other forms of support."
+  },
+  "introduction-anthropology-m00102-59f81bd6dd85": {
+    "requires": [
+      "introduction-sociology-3e-m90142-f1947f79fdfb"
+    ],
+    "why": "Identify a body of shared knowledge before asking how a community understands health and illness."
+  },
+  "psychology-2e-m82254-f51f62c5ba89": {
+    "requires": [
+      "psychology-2e-m82162-f054cfcb3f1c",
+      "biology-2e-m66699-08bf2418cca9"
+    ],
+    "why": "Relate observations of people using tools to the study of how people think and act."
+  },
+  "entrepreneurship-m71184-5230d76f8910": {
+    "requires": [
+      "psychology-2e-m82254-f51f62c5ba89"
+    ],
+    "why": "Use observed interactions between workers and tools to examine the organization of a task."
+  },
+  "eia-ceb3e9763074": {
+    "requires": [
+      "biology-2e-m66701-570dd38dc5ba"
+    ],
+    "why": "Compare the components of a site before disturbance and during restoration."
+  },
+  "eia-2eb7ab5b56c3": {
+    "requires": [
+      "chemistry-2e-m68667-57523f642f63"
+    ],
+    "why": "Follow a particular material through the change from discarded item to new product."
+  },
+  "oewn-03331018-n": {
+    "requires": [
+      "physics-m54435-561cf4f6077b"
+    ],
+    "why": "Identify the electrical paths that carry an output signal back to an input."
+  },
+  "hko-common-curriculum": {
+    "requires": [
+      "oewn-00891150-n"
+    ],
+    "why": "Distinguish a single lesson from the wider goals an education programme expects it to serve."
+  },
+  "hko-everyday-numeracy": {
+    "requires": [
+      "lifespan-development-m00011-578756ca4aa1",
+      "oewn-00873254-n"
+    ],
+    "why": "Identify the condition in a notice that determines which quantities to multiply."
+  },
+  "hko-process-balance": {
+    "requires": [
+      "chemistry-2e-m68667-4084a32b9bba",
+      "hko-balance"
+    ],
+    "why": "Use the stock and flow calculation on mass over a stated boundary and time interval."
+  },
+  "hko-caliper-reading": {
+    "requires": [
+      "university-physics-volume-1-m58274-5879092f86c5",
+      "prealgebra-2e-m81245-69ea741e98fd"
+    ],
+    "why": "Compare the spread of repeated readings with their differences from a reference length."
+  },
+  "hko-bus-boarding": {
+    "requires": [
+      "psychology-2e-m82254-f51f62c5ba89",
+      "chemistry-2e-m68674-0f82aca66af9"
+    ],
+    "why": "Relate the gap between platforms and vehicles to how a person moves through a designed space."
+  },
+  "hko-paper-fibre": {
+    "requires": [
+      "oewn-15122728-n",
+      "chemistry-2e-m68667-57523f642f63"
+    ],
+    "why": "Follow a material from wood through a change in structure to a sheet made of fibres."
+  },
+  "hko-forest-inventory": {
+    "requires": [
+      "oewn-08455525-n",
+      "introductory-statistics-2e-m46909-95a2f1edb08a",
+      "prealgebra-2e-m81332-4a91ee5f0106"
+    ],
+    "why": "Separate the territory represented by a sample from the area classified as forest."
+  },
+  "hko-catch-rate": {
+    "requires": [
+      "prealgebra-2e-m81303-c549779d79e5",
+      "introductory-statistics-2e-m46909-95a2f1edb08a"
+    ],
+    "why": "Compare rates within the sample of observations before making claims about an entire population."
+  },
+  "hko-welfare-indicator": {
+    "requires": [
+      "biology-2e-m66699-08bf2418cca9",
+      "introductory-statistics-2e-m46909-e57e99872603"
+    ],
+    "why": "Decide whether the variable in a report records the animal’s behavior or a feature of its environment."
+  },
+  "hko-enamel": {
+    "requires": [
+      "biology-2e-m66593-60475ea9e645"
+    ],
+    "why": "Distinguish variation in the shapes of whole teeth from a shared feature of their outer surface."
+  },
+  "hko-shared-decision": {
+    "requires": [
+      "introduction-anthropology-m00037-d4e16994df90",
+      "hko-plain-health"
+    ],
+    "why": "First check whether the person can understand and use the options being discussed."
+  },
+  "hko-handover": {
+    "requires": [
+      "introduction-anthropology-m00037-d4e16994df90",
+      "lifespan-development-m00096-32857aa2e65d"
+    ],
+    "why": "Identify the sender, the receiver and the care responsibility being communicated."
+  },
+  "hko-false-positive": {
+    "requires": [
+      "introductory-statistics-2e-m46909-62198ed6f007"
+    ],
+    "why": "Choose the reference-negative group before calculating the share reported as positive."
+  },
+  "hko-rehab-participation": {
+    "requires": [
+      "lifespan-development-m00094-12b3ec557002",
+      "introduction-business-m67716-5b2f7171bb43"
+    ],
+    "why": "Separate a person’s chosen goal from the help available to pursue it."
+  },
+  "hko-patient-leaflet": {
+    "requires": [
+      "lifespan-development-m00011-578756ca4aa1"
+    ],
+    "why": "Read the product and version labels before using the information in a document."
+  },
+  "hko-tradition-evidence": {
+    "requires": [
+      "introduction-anthropology-m00102-59f81bd6dd85",
+      "psychology-2e-m82169-bfb83ec17bb2"
+    ],
+    "why": "Separate evidence of a cultural practice from evidence comparing outcomes."
+  },
+  "hko-supported-choice": {
+    "requires": [
+      "lifespan-development-m00096-32857aa2e65d",
+      "introduction-anthropology-m00037-d4e16994df90"
+    ],
+    "why": "Separate the role of the person providing support from the role of the person expressing a choice."
+  },
+  "hko-youth-voice": {
+    "requires": [
+      "introduction-political-science-m00020-f354ee99e2bc",
+      "introduction-anthropology-m00037-d4e16994df90"
+    ],
+    "why": "Identify the community affected by the decision and how information can travel in both directions."
+  },
+  "hko-social-referral": {
+    "requires": [
+      "lifespan-development-m00094-12b3ec557002",
+      "introduction-anthropology-m00037-d4e16994df90"
+    ],
+    "why": "Identify the kind of help requested before deciding what contact information would be useful."
+  },
+  "hko-household-time": {
+    "requires": [
+      "prealgebra-2e-m81244-09f5ffef2830",
+      "prealgebra-2e-m81245-69ea741e98fd"
+    ],
+    "why": "Compare total activity time with elapsed time when some activities overlap."
+  },
+  "hko-salon-consultation": {
+    "requires": [
+      "introduction-anthropology-m00037-d4e16994df90",
+      "psychology-2e-m82254-f51f62c5ba89"
+    ],
+    "why": "Relate the client’s communication needs to the tools and layout used to explain the service."
+  },
+  "hko-service-trace": {
+    "requires": [
+      "oewn-00244785-n",
+      "introduction-anthropology-m00037-d4e16994df90"
+    ],
+    "why": "Trace what was used during preparation before judging what a service team can communicate accurately."
+  },
+  "hko-transfer-margin": {
+    "requires": [
+      "prealgebra-2e-m81245-69ea741e98fd",
+      "chemistry-2e-m68674-385cfdbc00ec"
+    ],
+    "why": "Use a common unit for all three times before subtracting the required interval."
+  },
+  "hko-accessible-itinerary": {
+    "requires": [
+      "hko-transfer-margin"
+    ],
+    "why": "Check the time available at a connection against the traveler’s access needs and the hours of the facilities on that route."
+  },
+  "hko-waste-stream": {
+    "requires": [
+      "eia-2eb7ab5b56c3",
+      "introductory-statistics-2e-m46909-62198ed6f007"
+    ],
+    "why": "Follow material through a recycling system and choose the correct total before interpreting a percentage."
+  },
+  "hko-ergonomic-survey": {
+    "requires": [
+      "entrepreneurship-m71184-5230d76f8910",
+      "introductory-statistics-2e-m46909-95a2f1edb08a"
+    ],
+    "why": "Identify whose work was sampled and which features of the worker–task interaction were observed."
+  },
+  "hko-heat-outreach": {
+    "requires": [
+      "lifespan-development-m00094-12b3ec557002",
+      "oewn-11545095-n"
+    ],
+    "why": "Relate a changing weather condition to the support a community can offer without assuming individual needs."
   }
 }

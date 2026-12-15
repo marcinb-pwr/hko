@@ -235,6 +235,68 @@
           "focus": "How did states pursue political agency amid competing blocs?"
         }
       ]
+    },
+    {
+      "id": "access",
+      "question": "Who can actually make the journey?",
+      "compare": "Trace a trip across the vehicle, the timetable and the destination. Each source answers a different question about access. The example trips are fictional.",
+      "cases": [
+        {
+          "concept": "hko-bus-boarding",
+          "context": "Spain · Barcelona",
+          "period": "TMB bus network",
+          "focus": "How does the design of the stop affect the usefulness of a vehicle ramp?"
+        },
+        {
+          "concept": "hko-accessible-itinerary",
+          "context": "Japan · travel planning",
+          "period": "Visitor information",
+          "focus": "What else must be verified between the train and the hotel?"
+        },
+        {
+          "concept": "hko-transfer-margin",
+          "context": "International · GTFS",
+          "period": "Timetable conventions",
+          "focus": "A connection meets the published minimum. Does it meet this traveler’s needs?"
+        },
+        {
+          "concept": "hko-rehab-participation",
+          "context": "International · WHO",
+          "period": "Community participation",
+          "focus": "Which part of an inaccessible journey can a venue change?"
+        }
+      ]
+    },
+    {
+      "id": "counting",
+      "question": "What does a public statistic count?",
+      "compare": "Identify the unit, place and time in each account. Which comparisons would require new observations? The numbers in the exercises are illustrative.",
+      "cases": [
+        {
+          "concept": "hko-household-time",
+          "context": "Mexico · INEGI",
+          "period": "Encuesta Nacional sobre Uso del Tiempo 2024",
+          "focus": "How should a diary treat tasks that overlap?"
+        },
+        {
+          "concept": "hko-forest-inventory",
+          "context": "France · IGN",
+          "period": "Forest inventory",
+          "focus": "How do survey boundaries affect a comparison of forest area?"
+        },
+        {
+          "concept": "hko-catch-rate",
+          "context": "International · FAO",
+          "period": "Fishery surveys",
+          "focus": "Can total catch and catch per hour move in opposite directions?"
+        },
+        {
+          "concept": "hko-ergonomic-survey",
+          "context": "France · INRS",
+          "period": "Working conditions",
+          "focus": "When might counting observations tell us little about the number of people?"
+        }
+      ]
     }
   ]
 }

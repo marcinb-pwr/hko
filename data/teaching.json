@@ -9909,6 +9909,486 @@
         "task": "Two members vote differently on one resolution. Does that establish that one has left the movement?",
         "answer": "No. A movement can include different positions. Check membership records and stated policies before drawing a conclusion."
       }
+    },
+    {
+      "entries": [
+        "hko-common-curriculum"
+      ],
+      "method": "create",
+      "task": "A class reads a local council notice, compares two bus fares and writes a comment. Identify distinct evidence of language, mathematics and civic learning.",
+      "answer": "Ask for a paraphrase of the notice, a calculation comparing the same number of journeys, and a reasoned comment addressed to the appropriate public body. Check each separately.",
+      "transfer": {
+        "task": "The class votes for the cheapest option without showing calculations. What can the vote demonstrate?",
+        "answer": "It records a preference. It cannot establish that pupils read the proposal accurately, compared equal journeys or explained their civic reasoning."
+      }
+    },
+    {
+      "entries": [
+        "hko-everyday-numeracy"
+      ],
+      "method": "calculate",
+      "task": "A notice says “First 2 hours included. Each additional hour costs 3 credits.” What extra charge applies to a 5-hour visit?",
+      "answer": "The word additional excludes the first 2 hours. Three hours remain and 3 × 3 gives 9 credits.",
+      "transfer": {
+        "task": "Another notice says “Up to 5 hours for 9 credits, then 3 per hour.” What does a 4-hour visit cost?",
+        "answer": "9 credits under the flat rate. Multiplying the duration by 3 ignores the condition on when that rate begins."
+      }
+    },
+    {
+      "entries": [
+        "introduction-business-m67716-5b2f7171bb43"
+      ],
+      "method": "create",
+      "task": "A learner hopes to read more next month. Turn that intention into a specific target with feedback.",
+      "answer": "Agree on four short stories in four weeks and record one question after each. Check after a week whether the difficulty and pace fit the learner.",
+      "transfer": {
+        "task": "The learner finishes four stories but cannot summarize them. What should the next goal change?",
+        "answer": "Make comprehension observable. For each of two new stories give a short summary and one passage supporting it, then check both with feedback."
+      }
+    },
+    {
+      "entries": [
+        "lifespan-development-m00019-4dba5aba09f0"
+      ],
+      "method": "decide",
+      "task": "A teacher supplies a full outline on Monday, headings on Tuesday and a blank page on Friday. Which observation tests whether the support can be withdrawn?",
+      "answer": "Ask the learner to organize a new text on Friday without the outline. Check whether the argument and evidence remain connected.",
+      "transfer": {
+        "task": "The learner succeeds only when the headings match the first text. What could the teacher try next?",
+        "answer": "Offer a smaller cue about purpose on a different text, then remove it on a fresh one. Compare the work at each stage."
+      }
+    },
+    {
+      "entries": [
+        "introduction-anthropology-m00039-7fe422b22101"
+      ],
+      "method": "evaluate",
+      "task": "A child repeats a sentence after a recording. What evidence would better show acquisition of the pattern?",
+      "answer": "Look for the child using the same structure spontaneously with new words in an appropriate context. Repetition alone could rely on memory for the recording.",
+      "transfer": {
+        "task": "A second child follows a spoken direction but never repeats it. Which part of acquisition could that support?",
+        "answer": "It may show receptive understanding. Change the words and remove gestures to test the interpretation. Producing the sentence is a separate task."
+      }
+    },
+    {
+      "entries": [
+        "oewn-06592128-n"
+      ],
+      "method": "diagnose",
+      "task": "A sheet lists fares of 2, 4 and 6 in B2 through B4. The total is 6. The formula is SUM(B2:B3). Explain the error.",
+      "answer": "The formula stops before B4. SUM(B2:B4) includes all three cells and gives 12. Check with an independent sum.",
+      "transfer": {
+        "task": "A fourth fare of 3 goes in B5. Would typing 15 over the total make the sheet reliable?",
+        "answer": "It matches once but loses the link to the data. Include B5 in the sum and verify that changing a fare changes the total."
+      }
+    },
+    {
+      "entries": [
+        "introduction-business-m67740-7c858628b30f"
+      ],
+      "method": "decide",
+      "task": "A cooperative sells flour to households and a shop buys it to resell in smaller bags. Which sale reaches the final user of the flour?",
+      "answer": "The household purchase is for use. The shop’s purchase is for resale, so the retail step for those bags comes later.",
+      "transfer": {
+        "task": "A bakery buys bags to make bread and sells some unopened bags. Do both uses have the same role?",
+        "answer": "No. Some flour is an input to bread production and some is resold. Follow the intended use of each batch instead of classifying by buyer name alone."
+      }
+    },
+    {
+      "entries": [
+        "biology-2e-m66698-30167dc7591c"
+      ],
+      "method": "calculate",
+      "task": "A field log lists species A, A, B, C and C. A second log lists D, E, F, F and F. Compare observed richness.",
+      "answer": "Each contains three distinct species. Counting the five observations or the repeats would answer a different question.",
+      "transfer": {
+        "task": "The first team now searches twice as long and adds species G. Can its total prove that its habitat supports more species?",
+        "answer": "No. The observed count is now four, but unequal effort changes the chance of detection. Compare matched surveys or account for effort explicitly."
+      }
+    },
+    {
+      "entries": [
+        "physics-m54274-bc5ee618ced3"
+      ],
+      "method": "calculate",
+      "task": "A simple machine exerts 150 N on a load when pushed with 50 N. What is its actual mechanical advantage?",
+      "answer": "Divide output force by input force. 150 / 50 gives 3, a dimensionless ratio.",
+      "transfer": {
+        "task": "Another machine has the same force advantage. Does it necessarily have the same efficiency?",
+        "answer": "No. Compare input and output work, which also depend on displacement. The force ratio alone cannot show energy losses."
+      }
+    },
+    {
+      "entries": [
+        "hko-process-balance"
+      ],
+      "method": "calculate",
+      "task": "A sorting line receives 120 kg in an hour and sends out 84 kg of finished goods and 31 kg of offcuts. What change in stored mass accounts for the difference?",
+      "answer": "The outgoing streams total 115 kg. The remaining 5 kg accumulates within the boundary if all streams are measured correctly.",
+      "transfer": {
+        "task": "If stored mass is unchanged and the input is still 120 kg, what should the audit investigate?",
+        "answer": "Investigate the 5 kg discrepancy. Check for an uncounted stream, a timing mismatch or measurement error before asserting a loss."
+      }
+    },
+    {
+      "entries": [
+        "oewn-03331018-n"
+      ],
+      "method": "diagnose",
+      "task": "A clothes dryer compares measured temperature with a target and adjusts heating. Which signal closes the feedback path?",
+      "answer": "The measured temperature returns information about the output to the controller. A target by itself carries no information about the actual result.",
+      "transfer": {
+        "task": "A timer alone now stops the cycle after a fixed period. Does it still regulate temperature by feedback?",
+        "answer": "No. Elapsed time can control duration, but the specified timer receives no measured temperature to compare with the target."
+      }
+    },
+    {
+      "entries": [
+        "hko-caliper-reading"
+      ],
+      "method": "diagnose",
+      "task": "A reference length is 20.00 mm. Repeated readings are 20.08, 20.08 and 20.09 mm. Report the range and the pattern relative to the reference.",
+      "answer": "The range is 0.01 mm. All readings exceed the stated reference by 0.08 or 0.09 mm. The small range can coexist with a consistent discrepancy.",
+      "transfer": {
+        "task": "Readings on another reference have a wider range but a mean equal to its stated length. Does that show better repeatability?",
+        "answer": "No. The mean is closer to the reference, but the individual readings vary more. Compare spread under matched conditions."
+      }
+    },
+    {
+      "entries": [
+        "hko-bus-boarding"
+      ],
+      "method": "diagnose",
+      "task": "A low-floor bus has an entrance ramp. An audit records too little clear space at the stop for passengers to reach the entrance. Which claim should the audit question?",
+      "answer": "The vehicle features alone cannot establish step-free boarding at that stop. Document the approach, the boarding interface and the space inside with passengers who use them.",
+      "transfer": {
+        "task": "The boarding area is now clear, but no audible stop announcements are available. Can the audit claim the whole trip is accessible to everyone?",
+        "answer": "No. Boarding and access to information along the journey are different requirements. Check the announcements and alternatives with affected riders."
+      }
+    },
+    {
+      "entries": [
+        "hko-paper-fibre"
+      ],
+      "method": "distinguish",
+      "task": "A label says “made from wood fibre.” Which part of a sheet does that describe, and what property of the original wood has changed?",
+      "answer": "It identifies the source of the fibres. The continuous structure of the wood has been broken up and the fibres arranged into a sheet.",
+      "transfer": {
+        "task": "A second sheet uses recovered paper fibres. Does the term paper alone establish that its fibres came directly from fresh wood?",
+        "answer": "No. The finished form can use different fibre sources. Check the material specification for the source and recovered fraction."
+      }
+    },
+    {
+      "entries": [
+        "eia-ceb3e9763074"
+      ],
+      "method": "evaluate",
+      "task": "A report shows new grass on former mine land. Which extra comparison would help evaluate a claim that the earlier ecosystem has returned?",
+      "answer": "Compare the current site with a documented baseline for the same place. Examine species composition, soil, water and habitat structure over time, beyond the area that appears green.",
+      "transfer": {
+        "task": "The report meets a land-use target for a public park. Does that prove the former habitat was restored?",
+        "answer": "No. The target measures suitability for a specified new use. Recovery of the earlier habitat needs its own evidence."
+      }
+    },
+    {
+      "entries": [
+        "hko-forest-inventory"
+      ],
+      "method": "evaluate",
+      "task": "One region records 300 hectares of forest in 1,000 hectares. Another records 400 in 2,000. Which has more forest area and which has the larger forest share?",
+      "answer": "The second has more forest area. The first has a larger share, 30% against 20%. Both claims need comparable forest definitions.",
+      "transfer": {
+        "task": "A revised boundary adds a wooded district. The next inventory reports a gain. Does that establish new tree growth?",
+        "answer": "No. Compare observations within the same boundary and classification first. A change in the territory can change the total without growth."
+      }
+    },
+    {
+      "entries": [
+        "hko-catch-rate"
+      ],
+      "method": "calculate",
+      "task": "In a fictional survey table, a species accounts for 60 kg over 12 survey hours in May and 72 kg over 18 hours in June. Compare catch per hour.",
+      "answer": "May gives 5 kg per hour and June gives 4. The total rose while the rate fell by 20%.",
+      "transfer": {
+        "task": "June observations came from a different habitat. Does the lower rate establish a population decline?",
+        "answer": "No. Habitat, season and differences in sampling can affect the rate. Seek matched survey periods, sites and methods and independent abundance evidence."
+      }
+    },
+    {
+      "entries": [
+        "hko-welfare-indicator"
+      ],
+      "method": "distinguish",
+      "task": "A hypothetical study records floor area per calf and the proportion of calves observed playing. Which is an animal-based observation?",
+      "answer": "Play is observed in the animals. Floor area describes the available environment. Both may be relevant to different questions.",
+      "transfer": {
+        "task": "A report records no play in one short observation period. Can it conclude that animals never play?",
+        "answer": "No. Observation timing, duration and criteria matter. Compare repeated observations and other measures before interpreting the pattern."
+      }
+    },
+    {
+      "entries": [
+        "hko-enamel"
+      ],
+      "method": "distinguish",
+      "task": "Two drawings show a narrow incisor and a broad molar. A label marks the thin outer covering of the crown on both drawings. Does it identify the tooth type or a layer?",
+      "answer": "It identifies the enamel layer in both. The outline of the entire crown helps distinguish the tooth types.",
+      "transfer": {
+        "task": "The same label appears on a structure below the crown. Which part of the description would you check first?",
+        "answer": "Check the boundary between the crown and root in the diagram. Enamel covers the crown. Do not extend the label to every outer surface."
+      }
+    },
+    {
+      "entries": [
+        "hko-shared-decision"
+      ],
+      "method": "evaluate",
+      "task": "A fictional consultation lists three options in technical language and ends without hearing what matters to the person. What evidence of shared decision making is missing?",
+      "answer": "Look for accessible explanations of trade-offs, an opportunity for questions, and a record of the person’s priorities and how those shaped the decision.",
+      "transfer": {
+        "task": "A summary records the person’s preference but only one option. What else would help a reviewer?",
+        "answer": "Document which options were available, the uncertainties discussed and whether leaving the current plan unchanged was considered where relevant."
+      }
+    },
+    {
+      "entries": [
+        "hko-handover"
+      ],
+      "method": "create",
+      "task": "A fictional ward arranges an interpreter for a family meeting. The family has requested the service, a booking was made yesterday and confirmation is missing. Organize a brief Saed handover without personal details.",
+      "answer": "The meeting requires an interpreter. The family requested one and a booking was placed yesterday. It remains unconfirmed. Ask the receiving team to confirm the booking and report back.",
+      "transfer": {
+        "task": "The booking is confirmed but the meeting room has changed. Which parts should change?",
+        "answer": "Update the situation and assessment to show the room change and confirmed booking. Request that the responsible person communicates the new room and checks receipt."
+      }
+    },
+    {
+      "entries": [
+        "hko-false-positive"
+      ],
+      "method": "calculate",
+      "task": "A simulated reader flags 4 out of 80 blank cards and 18 out of 20 marked cards. A mark is the target. Find the false positive rate.",
+      "answer": "The blank cards are the reference negatives. Four of 80 were flagged, giving 5%. The other 18 flags are true positives.",
+      "transfer": {
+        "task": "A report divides 4 by 22. What does that fraction measure?",
+        "answer": "Of all 22 flagged cards, 4 were blank. That is the share of positive results that were false, about 18%. It uses a different denominator."
+      }
+    },
+    {
+      "entries": [
+        "hko-rehab-participation"
+      ],
+      "method": "create",
+      "task": "A learner wants to take part in an evening class again. The only accessible entrance closes early. Write a participation goal and an environmental change to discuss.",
+      "answer": "One goal is to take part in the chosen class on two evenings this month. Discuss keeping the accessible entrance open for the full class period with the learner and venue.",
+      "transfer": {
+        "task": "The door is now open, but the learner still cannot join. What should the review ask?",
+        "answer": "Ask which barriers remain and whether the goal still reflects the learner’s priorities. Record participation separately from the change to the building."
+      }
+    },
+    {
+      "entries": [
+        "hko-patient-leaflet"
+      ],
+      "method": "evaluate",
+      "task": "Two sample leaflets carry the same brand. One identifies a liquid and one identifies tablets. A fictional pack says liquid. Which documentary match can you make?",
+      "answer": "The liquid description matches that feature of the pack. Check the full identity and current authorized version. Brand alone cannot establish that the text applies.",
+      "transfer": {
+        "task": "A screenshot omits the product name and date. Is it enough to establish the current official wording?",
+        "answer": "No. Locate the complete official document for the matching product or ask a pharmacist to verify it. A fragment cannot establish identity or currency."
+      }
+    },
+    {
+      "entries": [
+        "hko-tradition-evidence"
+      ],
+      "method": "evaluate",
+      "task": "An archive records a custom across three generations. A caption claims the record proves a health benefit. Which part of the claim is supported?",
+      "answer": "The accounts support a history of use and may explain its meaning to participants. They alone cannot show what outcomes would have occurred without the practice.",
+      "transfer": {
+        "task": "A second source reports no measured difference in one outcome. Does that contradict the archive?",
+        "answer": "No. A study of an outcome addresses a different question from the history of a practice. Check its design and uncertainty before drawing conclusions about effects."
+      }
+    },
+    {
+      "entries": [
+        "hko-supported-choice"
+      ],
+      "method": "decide",
+      "task": "An adult wants to choose a community activity using pictures and asks a friend to help. What would let the person retain control?",
+      "answer": "Provide accessible options, allow time, and ask the person how they want the friend involved. Confirm their choice through the communication method they prefer.",
+      "transfer": {
+        "task": "The friend favors another option. Does that show the person cannot decide?",
+        "answer": "No. Disagreement alone says nothing about decision-making ability. Check for barriers to communication and respect the person’s expressed preferences."
+      }
+    },
+    {
+      "entries": [
+        "hko-youth-voice"
+      ],
+      "method": "evaluate",
+      "task": "Two clubs ask for ideas. One counts responses. The other also explains which proposals changed its schedule and why. Which gives stronger evidence of influence?",
+      "answer": "The second documents a connection between suggestions and a decision. A response count shows participation in the survey only.",
+      "transfer": {
+        "task": "Only young people attending the original meeting could contribute. Who might the club be missing?",
+        "answer": "People unable to attend at that time or use that format. Offer voluntary, accessible ways to respond and explain how the input will be used."
+      }
+    },
+    {
+      "entries": [
+        "hko-social-referral"
+      ],
+      "method": "decide",
+      "task": "A fictional resident asks where to find accessible local activities. A directory lists a community centre. What should a referral distinguish?",
+      "answer": "Clarify the resident’s preferences and offer relevant contact or access information with their agreement. Distinguish a possible resource from confirmed availability or enrolment.",
+      "transfer": {
+        "task": "The centre has a waiting list. Can the record say the need was met?",
+        "answer": "No. Record the waiting list and whether contact has been confirmed. Ask whether the person would like help exploring another resource."
+      }
+    },
+    {
+      "entries": [
+        "hko-household-time"
+      ],
+      "method": "calculate",
+      "task": "A fictional diary records 40 minutes cooking and 20 minutes sorting laundry. Ten minutes overlap. What are the summed activity minutes and the elapsed minutes covered?",
+      "answer": "Adding the activities gives 60 activity minutes. The shared 10 minutes occur once on the clock, so the two activities cover 50 minutes in total.",
+      "transfer": {
+        "task": "A second diary records only the main activity during each interval. Can its total be compared directly with 60?",
+        "answer": "No. Apply the same rule to simultaneous activities and the same observation period before interpreting the difference."
+      }
+    },
+    {
+      "entries": [
+        "hko-salon-consultation"
+      ],
+      "method": "create",
+      "task": "A client says a spoken description of the proposed haircut is difficult to follow. Write a brief response that leaves the choice with them.",
+      "answer": "“Would a picture, a written description or another format work best? We can look at the options together and wait for your agreement before starting.”",
+      "transfer": {
+        "task": "A companion answers first. How could the stylist keep the client involved?",
+        "answer": "Address the client in the agreed format and ask whether they want the companion to help. Confirm the client’s own choice before proceeding."
+      }
+    },
+    {
+      "entries": [
+        "hko-service-trace"
+      ],
+      "method": "diagnose",
+      "task": "A café replaces a supplier but copies its earlier menu information. What evidence should a reviewer request?",
+      "answer": "Check the current supplier’s product information against the recipe actually in use and the wording available to staff and customers. An earlier ingredient list cannot establish the new contents.",
+      "transfer": {
+        "task": "The dish name has not changed. May an assistant promise that its ingredients are unchanged?",
+        "answer": "No. Check current records with the responsible staff. Communicate uncertainty instead of making an unsupported assurance."
+      }
+    },
+    {
+      "entries": [
+        "hko-transfer-margin"
+      ],
+      "method": "calculate",
+      "task": "A bus arrives at 14:08. A train leaves at 14:15. The timetable allows a minimum transfer of 300 seconds. What is the scheduled margin?",
+      "answer": "The gap is 7 minutes. The minimum is 5 minutes, leaving a 2-minute scheduled margin.",
+      "transfer": {
+        "task": "A traveler needs 9 minutes for the accessible route. Is the published transfer sufficient for that trip?",
+        "answer": "No. The same 7-minute gap leaves a deficit of 2 minutes for this traveler. Check an alternative connection."
+      }
+    },
+    {
+      "entries": [
+        "hko-accessible-itinerary"
+      ],
+      "method": "decide",
+      "task": "A traveler needs a step-free transfer. A fictional itinerary lists an accessible train and hotel, but the station lift closes at 20:00 and arrival is at 20:15. What needs revision?",
+      "answer": "The transfer is unresolved. Check an earlier arrival, another confirmed route or an alternative station with the traveler. The train and hotel labels alone cannot settle the connection.",
+      "transfer": {
+        "task": "An earlier service arrives at 19:55. Does the revised itinerary guarantee access?",
+        "answer": "No. Check the time needed to reach the lift, current availability and possible delays. Agree on a fallback that fits the traveler’s needs."
+      }
+    },
+    {
+      "entries": [
+        "eia-2eb7ab5b56c3"
+      ],
+      "method": "distinguish",
+      "task": "One household uses an empty jar for buttons. Another sends glass for processing into new jars. Which illustrates recycling in this definition?",
+      "answer": "The second example processes material into a new product. Keeping the original jar in use is reuse.",
+      "transfer": {
+        "task": "A collector takes the glass away. Does collection prove recycling has occurred?",
+        "answer": "No. Collection is one stage. Check whether the glass was accepted and processed into useful material."
+      }
+    },
+    {
+      "entries": [
+        "hko-waste-stream"
+      ],
+      "method": "calculate",
+      "task": "A town reports 100 tonnes collected for recycling. A sorting report lists 12 tonnes rejected. What portion of collected material passed sorting?",
+      "answer": "88 tonnes passed, giving 88% of the collected material. The denominator is the collected stream.",
+      "transfer": {
+        "task": "Could the town report that it recycled 88% of all household waste?",
+        "answer": "No. Total household waste is missing, and material that passed sorting may still be lost in later processing."
+      }
+    },
+    {
+      "entries": [
+        "hko-ergonomic-survey"
+      ],
+      "method": "evaluate",
+      "task": "An anonymized report finds repetitive tasks in 12 of 20 afternoon observations. The author claims 60% of all staff are injured. Which part of the calculation can be retained?",
+      "answer": "12 / 20 is 60% of the observed task periods. The sample counts observations on one shift. It contains neither a count of distinct staff nor evidence of injury.",
+      "transfer": {
+        "task": "The next review covers every shift but still records task periods alone. Which limitation remains?",
+        "answer": "Wider shift coverage improves the sampling frame. The unit is still a task period and the outcome is still exposure. The data cannot estimate injury prevalence."
+      }
+    },
+    {
+      "entries": [
+        "hko-heat-outreach"
+      ],
+      "method": "evaluate",
+      "task": "A town distributes 200 heat-information leaflets. Does that establish how many isolated residents received the support they wanted?",
+      "answer": "No. It records distribution. Accessible feedback and aggregate counts of completed requests could help assess reach without publishing residents’ personal information.",
+      "transfer": {
+        "task": "A voluntary telephone service completes 30 calls. May the town count 30 different residents?",
+        "answer": "Only if the report distinguishes callers from calls. Repeated calls may concern the same person. Report the actual unit and any unresolved requests."
+      }
+    },
+    {
+      "entries": [
+        "lifespan-development-m00094-12b3ec557002"
+      ],
+      "method": "distinguish",
+      "task": "One friend offers to accompany a neighbor to an appointment. Another listens while the neighbor describes their worries. What kind of help does each offer?",
+      "answer": "The first offers practical assistance and the second emotional support. Either may matter, and a single interaction can include both.",
+      "transfer": {
+        "task": "The neighbor declines company but asks to talk again tomorrow. How should the description change?",
+        "answer": "Separate offered help from the person’s preferred support. Record the request for another conversation without assuming accompaniment is needed."
+      }
+    },
+    {
+      "entries": [
+        "psychology-2e-m82254-f51f62c5ba89"
+      ],
+      "method": "diagnose",
+      "task": "Several readers overlook a confirmation button below a long form. A colleague concludes that they are inattentive. What could a human factors study test?",
+      "answer": "Compare otherwise identical forms with the action visible and below the fold. Measure completion and missed actions with comparable users. The layout is a testable alternative explanation.",
+      "transfer": {
+        "task": "The revised form works on a desktop. Can the team assume it works with a screen reader on a phone?",
+        "answer": "No. Interaction and presentation vary by device and access method. Check navigation and completion with people using those configurations."
+      }
+    },
+    {
+      "entries": [
+        "introduction-business-m67729-ab27b729d9cc"
+      ],
+      "method": "distinguish",
+      "task": "Two households agree to exchange a basket for a length of cloth. Who offers value and what does each receive?",
+      "answer": "Each offers an item the other values. One receives cloth and the other a basket. This is an exchange even without money.",
+      "transfer": {
+        "task": "A record says only that cloth arrived at a storehouse. Does it demonstrate the same kind of exchange?",
+        "answer": "No. Transport could reflect storage, a gift, an obligation or a sale. Seek evidence of what the parties gave and received."
+      }
     }
   ],
   "legacyApplications": {

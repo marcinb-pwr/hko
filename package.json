@@ -9,6 +9,9 @@
     "test": "node --test",
     "agents:sync": "node scripts/agents.js sync",
     "agents:check": "node scripts/agents.js check",
+    "breadth:check": "node scripts/field-review.js check",
+    "breadth:queue": "node scripts/field-review.js queue",
+    "breadth:source": "node scripts/field-review.js source",
     "validate": "node hko.js validate",
     "build": "node hko.js build",
     "refresh": "node scripts/connect.js && node scripts/catalog.js && node hko.js build && node scripts/atlas.js"

@@ -18,27 +18,27 @@
   "fields": {
     "0011": {
       "name": "Basic programmes and qualifications",
-      "example": "oewn-00886144-n",
+      "example": "hko-common-curriculum",
       "status": "example",
-      "next": "Plan a sequence that integrates reading, mathematics and civic reasoning."
+      "next": "Compare a second education system’s shared goals with a locally chosen curriculum."
     },
     "0021": {
       "name": "Literacy and numeracy",
-      "example": "oewn-00889962-n",
+      "example": "hko-everyday-numeracy",
       "status": "example",
-      "next": "Compare strategies for understanding a short notice and its numerical quantities."
+      "next": "Combine a flat rate, a discount and a cap, then explain which rule applies first."
     },
     "0031": {
       "name": "Personal skills and development",
-      "example": "introduction-business-m67683-423614833cbd",
+      "example": "introduction-business-m67716-5b2f7171bb43",
       "status": "example",
-      "next": "Apply a planning cycle to personal goals and revise it after feedback."
+      "next": "Revise a personal goal after checking progress under a changed schedule."
     },
     "0111": {
       "name": "Education science",
-      "example": "oewn-00888759-n",
+      "example": "lifespan-development-m00019-4dba5aba09f0",
       "status": "example",
-      "next": "Compare two accounts of how feedback improves learning."
+      "next": "Compare temporary support with repeated demonstration on a second task."
     },
     "0112": {
       "name": "Training for pre-school teachers",
@@ -56,7 +56,7 @@
       "name": "Teacher training with subject specialisation",
       "example": "oewn-00891438-n",
       "status": "example",
-      "next": "Diagnose a learner’s misconception in a subject lesson."
+      "next": "Distinguish a learner’s timing error from a beat-identification error using two contrasting music checks."
     },
     "0211": {
       "name": "Audio-visual techniques and media production",
@@ -110,7 +110,7 @@
       "name": "Language acquisition",
       "example": "introduction-anthropology-m00039-7fe422b22101",
       "status": "example",
-      "next": "Use comprehensible input to develop and assess a new language skill."
+      "next": "Design a second-language comprehension check that does not require spoken production."
     },
     "0232": {
       "name": "Literature and linguistics",
@@ -140,7 +140,7 @@
       "name": "Sociology and cultural studies",
       "example": "introduction-anthropology-m00003-83c2323df4ba",
       "status": "example",
-      "next": "Compare ethnographies using a second account from the community."
+      "next": "Compare accounts by two community members with different roles and identify what neither observed."
     },
     "0321": {
       "name": "Journalism and reporting",
@@ -182,7 +182,7 @@
       "name": "Secretarial and office work",
       "example": "oewn-06592128-n",
       "status": "example",
-      "next": "Prepare an accessible spreadsheet and verify a change of records."
+      "next": "Prepare a labelled office register and check that sorting preserves each record."
     },
     "0416": {
       "name": "Wholesale and retail sales",
@@ -222,15 +222,15 @@
     },
     "0522": {
       "name": "Natural environments and wildlife",
-      "example": "biology-2e-m66701-570dd38dc5ba",
+      "example": "biology-2e-m66698-30167dc7591c",
       "status": "example",
-      "next": "Compare two habitat surveys without conflating area and biodiversity."
+      "next": "Compare detection and abundance across surveys with matched effort."
     },
     "0531": {
       "name": "Chemistry",
       "example": "chemistry-2e-m68782-5594db8f8222",
       "status": "example",
-      "next": "Explain how the amount dissolved changes with conditions."
+      "next": "Use a temperature–solubility table to predict the mass that crystallizes on cooling."
     },
     "0532": {
       "name": "Earth sciences",
@@ -276,9 +276,9 @@
     },
     "0711": {
       "name": "Chemical engineering and processes",
-      "example": "chemistry-2e-m68797-43136a6b3dca",
+      "example": "hko-process-balance",
       "status": "example",
-      "next": "Relate a process flow diagram to a material balance."
+      "next": "Reconcile measured flows with storage across two linked process units."
     },
     "0712": {
       "name": "Environmental protection technology",
@@ -294,20 +294,21 @@
     },
     "0714": {
       "name": "Electronics and automation",
-      "example": "oewn-02958683-n",
+      "example": "oewn-03331018-n",
       "status": "example",
-      "next": "Interpret a block diagram of a feedback controller."
+      "next": "Compare two feedback designs when a sensor reports a delayed value."
     },
     "0715": {
       "name": "Mechanics and metal trades",
-      "example": "oewn-03665135-n",
+      "example": "hko-caliper-reading",
       "status": "example",
-      "next": "Compare manufacturing tolerances on two drawings."
+      "next": "Interpret a dimensional tolerance on a workshop drawing and state the measurement uncertainty."
     },
     "0716": {
       "name": "Motor vehicles, ships and aircraft",
-      "status": "unmatched",
-      "next": "Explain transport design choices for different accessibility needs."
+      "status": "example",
+      "next": "Compare the accessibility of boarding interfaces on two different vehicle types.",
+      "example": "hko-bus-boarding"
     },
     "0721": {
       "name": "Food processing",
@@ -317,9 +318,9 @@
     },
     "0722": {
       "name": "Materials (glass, paper, plastic and wood)",
-      "example": "oewn-15122728-n",
+      "example": "hko-paper-fibre",
       "status": "example",
-      "next": "Compare paper, wood and glass by lifecycle and repairability."
+      "next": "Compare fibre sources and material recovery for two packaging products."
     },
     "0723": {
       "name": "Textiles (clothes, footwear and leather)",
@@ -329,9 +330,9 @@
     },
     "0724": {
       "name": "Mining and extraction",
-      "example": "eia-c6fb9e76feb9",
+      "example": "eia-ceb3e9763074",
       "status": "example",
-      "next": "Interpret a public mine closure and restoration report."
+      "next": "Review the baseline and monitoring period in a second mine closure report."
     },
     "0731": {
       "name": "Architecture and town planning",
@@ -359,86 +360,99 @@
     },
     "0821": {
       "name": "Forestry",
-      "example": "oewn-08455525-n",
+      "example": "hko-forest-inventory",
       "status": "example",
-      "next": "Interpret an inventory of forest age classes."
+      "next": "Check how sampling uncertainty affects a comparison between two inventory periods."
     },
     "0831": {
       "name": "Fisheries",
-      "status": "unmatched",
-      "next": "Interpret species and season in a sustainable fisheries survey."
+      "status": "example",
+      "next": "Interpret a second fisheries survey with different effort units and seasonal coverage.",
+      "example": "hko-catch-rate"
     },
     "0841": {
       "name": "Veterinary",
-      "status": "unmatched",
-      "next": "Distinguish animal welfare indicators in published observations."
+      "status": "example",
+      "next": "Compare two published welfare reports with different observation windows and animal-based measures.",
+      "example": "hko-welfare-indicator"
     },
     "0911": {
       "name": "Dental studies",
-      "status": "unmatched",
-      "next": "Explain how tooth structure relates to function."
+      "status": "example",
+      "next": "Relate the shape of the chewing surface to the role of two tooth types.",
+      "example": "hko-enamel"
     },
     "0912": {
       "name": "Medicine",
-      "example": "hko-plain-health",
+      "example": "hko-shared-decision",
       "status": "example",
-      "next": "Distinguish population evidence from clinical decisions."
+      "next": "Compare two fictional explanations of uncertainty and patient preferences."
     },
     "0913": {
       "name": "Nursing and midwifery",
-      "status": "unmatched",
-      "next": "Explain the roles in a consent-based care handover."
+      "status": "example",
+      "next": "Compare handovers that differ in consent, accessibility and clarity of responsibility.",
+      "example": "hko-handover"
     },
     "0914": {
       "name": "Medical diagnostic and treatment technology",
-      "status": "unmatched",
-      "next": "Explain false positives in a nonclinical screening example."
+      "status": "example",
+      "next": "Compare two simulated quality-control tables with different proportions of positive cases.",
+      "example": "hko-false-positive"
     },
     "0915": {
       "name": "Therapy and rehabilitation",
-      "status": "unmatched",
-      "next": "Explain how accessible design supports participation in daily life."
+      "status": "example",
+      "next": "Compare environmental supports for two participation goals chosen by the same person.",
+      "example": "hko-rehab-participation"
     },
     "0916": {
       "name": "Pharmacy",
-      "status": "unmatched",
-      "next": "Read public medicine information and identify its limits."
+      "status": "example",
+      "next": "Audit the readability of an official leaflet and distinguish product information from individual advice.",
+      "example": "hko-patient-leaflet"
     },
     "0917": {
       "name": "Traditional and complementary medicine and therapy",
-      "status": "unmatched",
-      "next": "Distinguish accounts of a tradition from evidence for health outcomes."
+      "status": "example",
+      "next": "Evaluate the limits of a historical account alongside a published review of one specified outcome.",
+      "example": "hko-tradition-evidence"
     },
     "0921": {
       "name": "Care of the elderly and of disabled adults",
-      "status": "unmatched",
-      "next": "Compare ways to preserve autonomy and access when planning support."
+      "status": "example",
+      "next": "Compare how two support plans document choice, communication and independence.",
+      "example": "hko-supported-choice"
     },
     "0922": {
       "name": "Child care and youth services",
-      "status": "unmatched",
-      "next": "Compare youth programme designs with feedback from young people."
+      "status": "example",
+      "next": "Assess whether a youth programme reaches those who face barriers to participation.",
+      "example": "hko-youth-voice"
     },
     "0923": {
       "name": "Social work and counselling",
-      "status": "unmatched",
-      "next": "Explain the purpose and boundaries of a social-service referral."
+      "status": "example",
+      "next": "Compare the limits of two public referral services in different jurisdictions.",
+      "example": "hko-social-referral"
     },
     "1011": {
       "name": "Domestic services",
-      "status": "unmatched",
-      "next": "Compare approaches to managing a shared household schedule."
+      "status": "example",
+      "next": "Plan a shared weekly schedule that preserves agreed time for care, travel and rest.",
+      "example": "hko-household-time"
     },
     "1012": {
       "name": "Hair and beauty services",
-      "status": "unmatched",
-      "next": "Explain accessibility and consent in a personal care consultation."
+      "status": "example",
+      "next": "Compare two service proposals against a client’s requested format, price limit and available time.",
+      "example": "hko-salon-consultation"
     },
     "1013": {
       "name": "Hotel, restaurants and catering",
-      "example": "oewn-00244785-n",
+      "example": "hko-service-trace",
       "status": "example",
-      "next": "Compare menu and service planning under dietary constraints."
+      "next": "Compare two ways of keeping menu information current across shifts."
     },
     "1014": {
       "name": "Sports",
@@ -448,19 +462,21 @@
     },
     "1015": {
       "name": "Travel, tourism and leisure",
-      "status": "unmatched",
-      "next": "Develop an accessible itinerary with attention to local communities."
+      "status": "example",
+      "next": "Compare two itineraries for access, cost and the consequences of a missed connection.",
+      "example": "hko-accessible-itinerary"
     },
     "1021": {
       "name": "Community sanitation",
-      "example": "eia-2eb7ab5b56c3",
+      "example": "hko-waste-stream",
       "status": "example",
-      "next": "Interpret a municipal collection and recycling report."
+      "next": "Compare two towns using matched waste streams and identical reporting boundaries."
     },
     "1022": {
       "name": "Occupational health and safety",
-      "status": "unmatched",
-      "next": "Interpret an anonymized report about workplace ergonomics."
+      "status": "example",
+      "next": "Evaluate a proposed workplace redesign with matched before-and-after observations.",
+      "example": "hko-ergonomic-survey"
     },
     "1031": {
       "name": "Military and defence",
@@ -469,13 +485,16 @@
     },
     "1032": {
       "name": "Protection of persons and property",
-      "status": "unmatched",
-      "next": "Compare nonviolent community support and safeguarding roles."
+      "status": "example",
+      "next": "Compare voluntary community support plans for different communication needs during a heatwave.",
+      "example": "hko-heat-outreach"
     },
     "1041": {
       "name": "Transport services",
-      "status": "unmatched",
-      "next": "Interpret a transit timetable and compare service reliability."
+      "status": "example",
+      "next": "Compare two connections under a delay and a change of platform.",
+      "example": "hko-transfer-margin"
     }
-  }
+  },
+  "reviewedOn": "2026-12-15"
 }

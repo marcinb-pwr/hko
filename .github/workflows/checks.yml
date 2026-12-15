@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 6 * * 1"
 
 permissions:
   contents: read
@@ -23,6 +26,11 @@ jobs:
         run: npm run agents:check
       - name: Validate catalog and learning paths
         run: npm run validate
+      - name: Check external review against pinned fields, lessons and report
+        run: npm run breadth:check
+      - name: Check current Eurostat labels for hko-breadth
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: npm run breadth:source
       - name: Test learning behavior and draft proposals
         run: npm test
       - name: Exercise unfamiliar questions

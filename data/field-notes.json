@@ -3,175 +3,353 @@
   "readings": {
     "81A": {
       "title": "Matthew S. Dryer · WALS 81A, Order of Subject, Object and Verb",
-      "url": "https://wals.info/chapter/81"
+      "url": "https://wals.info/chapter/81",
+      "language": "en"
     },
     "87A": {
       "title": "Matthew S. Dryer · WALS 87A, Order of Adjective and Noun",
-      "url": "https://wals.info/chapter/87"
+      "url": "https://wals.info/chapter/87",
+      "language": "en"
     },
     "89A": {
       "title": "Matthew S. Dryer · WALS 89A, Order of Numeral and Noun",
-      "url": "https://wals.info/chapter/89"
+      "url": "https://wals.info/chapter/89",
+      "language": "en"
     },
     "85A": {
       "title": "Matthew S. Dryer · WALS 85A, Order of Adposition and Noun Phrase",
-      "url": "https://wals.info/chapter/85"
+      "url": "https://wals.info/chapter/85",
+      "language": "en"
     },
     "33A": {
       "title": "Matthew S. Dryer · WALS 33A, Coding of Nominal Plurality",
-      "url": "https://wals.info/chapter/33"
+      "url": "https://wals.info/chapter/33",
+      "language": "en"
     },
     "116A": {
       "title": "Matthew S. Dryer · WALS 116A, Polar Questions",
-      "url": "https://wals.info/chapter/116"
+      "url": "https://wals.info/chapter/116",
+      "language": "en"
     },
     "13A": {
       "title": "Ian Maddieson · WALS 13A, Tone",
-      "url": "https://wals.info/chapter/13"
+      "url": "https://wals.info/chapter/13",
+      "language": "en"
     },
     "129A": {
       "title": "Cecil H. Brown · WALS 129A, Hand and Arm",
-      "url": "https://wals.info/chapter/129"
+      "url": "https://wals.info/chapter/129",
+      "language": "en"
     },
     "131A": {
       "title": "Bernard Comrie · WALS 131A, Numeral Bases",
-      "url": "https://wals.info/chapter/131"
+      "url": "https://wals.info/chapter/131",
+      "language": "en"
     },
     "139A": {
       "title": "Ulrike Zeshan · WALS 139A, Irregular Negatives in Sign Languages",
-      "url": "https://wals.info/chapter/139"
+      "url": "https://wals.info/chapter/139",
+      "language": "en"
     },
     "writing": {
       "title": "Unicode 16 · East Asia, Han",
-      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/"
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/",
+      "language": "en"
     },
     "korea": {
       "title": "Unicode 16 · Hangul",
-      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/"
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/",
+      "language": "en"
     },
     "indic": {
       "title": "Unicode 16 · South and Central Asia I",
-      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/"
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+      "language": "en"
     },
     "arabic": {
       "title": "Unicode 16 · Middle East I",
-      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/"
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-9/",
+      "language": "en"
     },
     "africa": {
       "title": "Unicode 16 · Africa",
-      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/"
+      "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/",
+      "language": "en"
     },
     "verbs": {
       "title": "British Council · Present perfect",
-      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect"
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect",
+      "language": "en"
     },
     "org": {
       "title": "Purdue OWL · On Paragraphs",
-      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html"
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+      "language": "en"
     },
     "maori2": {
       "title": "Te Ara · Kōhanga reo",
-      "url": "https://teara.govt.nz/en/maori-education-matauranga/page-5"
+      "url": "https://teara.govt.nz/en/maori-education-matauranga/page-5",
+      "language": "en"
     },
     "aus": {
       "title": "AIATSIS · Map of Indigenous Australia",
-      "url": "https://aiatsis.gov.au/explore/map-indigenous-australia"
+      "url": "https://aiatsis.gov.au/explore/map-indigenous-australia",
+      "language": "en"
     },
     "oceania": {
       "title": "UNESCO · Chief Roi Mata’s Domain",
-      "url": "https://whc.unesco.org/en/list/1280/"
+      "url": "https://whc.unesco.org/en/list/1280/",
+      "language": "en"
     },
     "west2": {
       "title": "Library of Congress · Ancient Manuscripts from the Desert Libraries of Timbuktu",
-      "url": "https://www.loc.gov/exhibits/mali/"
+      "url": "https://www.loc.gov/exhibits/mali/",
+      "language": "en"
     },
     "swahili": {
       "title": "UNESCO · Stone Town of Zanzibar",
-      "url": "https://whc.unesco.org/en/list/173/"
+      "url": "https://whc.unesco.org/en/list/173/",
+      "language": "en"
     },
     "quipu": {
       "title": "UNESCO · Qhapaq Ñan, Andean Road System",
-      "url": "https://whc.unesco.org/en/list/1459/"
+      "url": "https://whc.unesco.org/en/list/1459/",
+      "language": "en"
     },
     "indonesia": {
       "title": "UNESCO · Cultural Landscape of Bali Province",
-      "url": "https://whc.unesco.org/en/list/1194/"
+      "url": "https://whc.unesco.org/en/list/1194/",
+      "language": "en"
     },
     "china": {
       "title": "UNESCO · Cultural Landscape of Honghe Hani Rice Terraces",
-      "url": "https://whc.unesco.org/en/list/1111/"
+      "url": "https://whc.unesco.org/en/list/1111/",
+      "language": "en"
     },
     "arch": {
       "title": "UNESCO · Great Zimbabwe National Monument",
-      "url": "https://whc.unesco.org/en/list/364/"
+      "url": "https://whc.unesco.org/en/list/364/",
+      "language": "en"
     },
     "persian": {
       "title": "UNESCO · The Persian Qanat",
-      "url": "https://whc.unesco.org/en/list/1506/"
+      "url": "https://whc.unesco.org/en/list/1506/",
+      "language": "en"
     },
     "south": {
       "title": "UNESCO · Rani-ki-Vav, the Queen’s Stepwell",
-      "url": "https://whc.unesco.org/en/list/922/"
+      "url": "https://whc.unesco.org/en/list/922/",
+      "language": "en"
     },
     "poland": {
       "title": "UNESCO · Historic Centre of Warsaw",
-      "url": "https://whc.unesco.org/en/list/30/"
+      "url": "https://whc.unesco.org/en/list/30/",
+      "language": "en"
     },
     "mod": {
       "title": "Wolfram MathWorld · Congruence",
-      "url": "https://mathworld.wolfram.com/Congruence.html"
+      "url": "https://mathworld.wolfram.com/Congruence.html",
+      "language": "en"
     },
     "mit": {
       "title": "MIT · Elliptic Curves, 18.783",
-      "url": "https://math.mit.edu/classes/18.783/2025/lectures.html"
+      "url": "https://math.mit.edu/classes/18.783/2025/lectures.html",
+      "language": "en"
     },
     "calc": {
       "title": "OpenStax · Calculus Volume 1, Defining the Derivative",
-      "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative"
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative",
+      "language": "en"
     },
     "ml": {
       "title": "Google · Machine Learning Crash Course, Accuracy, precision, and recall",
-      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "language": "en"
     },
     "notation": {
       "title": "World Cube Association · Article 12, Notation",
-      "url": "https://www.worldcubeassociation.org/regulations/#article-12-notation"
+      "url": "https://www.worldcubeassociation.org/regulations/#article-12-notation",
+      "language": "en"
     },
     "care": {
       "title": "CDC · What Is Health Literacy?",
-      "url": "https://www.cdc.gov/health-literacy/php/about/index.html"
+      "url": "https://www.cdc.gov/health-literacy/php/about/index.html",
+      "language": "en"
     },
     "stock": {
       "title": "Aronson and Angelakis · Step-by-step stocks and flows",
-      "url": "https://thesystemsthinker.com/step-by-step-stocks-and-flows-converting-from-causal-loop-diagrams/"
+      "url": "https://thesystemsthinker.com/step-by-step-stocks-and-flows-converting-from-causal-loop-diagrams/",
+      "language": "en"
     },
     "gain": {
       "title": "ITER · What will ITER do?",
-      "url": "https://www.iter.org/fusion-energy/what-will-iter-do"
+      "url": "https://www.iter.org/fusion-energy/what-will-iter-do",
+      "language": "en"
     },
     "resp": {
       "title": "OpenStax · Biology 2e, Oxidative phosphorylation",
-      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "language": "en"
     },
     "qubit": {
       "title": "IBM Quantum Learning · Single systems, quantum information",
-      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information"
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information",
+      "language": "en"
     },
     "bb84": {
       "title": "Bennett and Brassard · Quantum cryptography",
-      "url": "https://arxiv.org/abs/2003.06557"
+      "url": "https://arxiv.org/abs/2003.06557",
+      "language": "en"
     },
     "verse": {
       "title": "Open Music Theory · Verse-Chorus Form",
-      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/"
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+      "language": "en"
     },
     "audio": {
       "title": "Audacity · Digital audio",
-      "url": "https://manual.audacityteam.org/man/digital_audio.html"
+      "url": "https://manual.audacityteam.org/man/digital_audio.html",
+      "language": "en"
     },
     "mix": {
       "title": "Audacity · Mixing",
-      "url": "https://manual.audacityteam.org/man/mixing.html"
+      "url": "https://manual.audacityteam.org/man/mixing.html",
+      "language": "en"
+    },
+    "basic3": {
+      "title": "Ministère de l’Éducation nationale · Le socle commun de connaissances, de compétences et de culture",
+      "url": "https://www.education.gouv.fr/le-socle-commun-de-connaissances-de-competences-et-de-culture-12512",
+      "language": "fr"
+    },
+    "lit4": {
+      "title": "OCDE · Programme pour l’évaluation internationale des compétences des adultes",
+      "url": "https://www.oecd.org/fr/about/programmes/piaac.html",
+      "language": "fr"
+    },
+    "balance7": {
+      "title": "University of British Columbia · Unit Operations and Material Balances",
+      "url": "https://pressbooks.bccampus.ca/chbe220/chapter/unit-operations-and-material-balances/",
+      "language": "en"
+    },
+    "tolerance": {
+      "title": "Mitutoyo · Accuracy and Calibration of Calipers",
+      "url": "https://www.mitutoyo.com/webfoo/wp-content/uploads/15003A.pdf",
+      "language": "en"
+    },
+    "bus": {
+      "title": "Transports Metropolitans de Barcelona · Transporte accesible",
+      "url": "https://www.tmb.cat/es/transporte-barcelona/accesibilidad-movilidad-reducida",
+      "language": "es"
+    },
+    "pap5": {
+      "title": "Encyclopaedia Britannica · Papermaking",
+      "url": "https://www.britannica.com/technology/papermaking",
+      "language": "en"
+    },
+    "forest2": {
+      "title": "IGN · Le mémento de l’inventaire forestier",
+      "url": "https://inventaire-forestier.ign.fr/spip.php?rubrique3",
+      "language": "fr"
+    },
+    "fish5": {
+      "title": "FAO · Indicadores, tipos de datos y variables, sección 4.3.1.3",
+      "url": "https://www.fao.org/4/x2465s/x2465s06.htm",
+      "language": "es"
+    },
+    "vet6": {
+      "title": "EFSA · Welfare of calves",
+      "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-calves",
+      "language": "en"
+    },
+    "dental": {
+      "title": "NIDCR · La caries dental",
+      "url": "https://www.nidcr.nih.gov/espanol/temas-de-salud/la-caries-dental",
+      "language": "es"
+    },
+    "sdm": {
+      "title": "NICE · Shared decision making, recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng197/chapter/Recommendations",
+      "language": "en"
+    },
+    "nursing4": {
+      "title": "Haute Autorité de santé · Saed, communication entre professionnels de santé",
+      "url": "https://www.has-sante.fr/jcms/c_1776178/fr/saed-un-guide-pour-faciliter-la-communication-entre-professionnels-de-sante",
+      "language": "fr"
+    },
+    "positive": {
+      "title": "MedlinePlus · Cómo entender sus resultados de pruebas de laboratorio",
+      "url": "https://medlineplus.gov/spanish/pruebas-de-laboratorio/como-entender-sus-resultados-de-pruebas-de-laboratorio/",
+      "language": "es"
+    },
+    "rehab": {
+      "title": "Organisation mondiale de la Santé · Réadaptation",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rehabilitation",
+      "language": "fr"
+    },
+    "package2": {
+      "title": "MHRA · Medicines packaging, labelling and patient information leaflets",
+      "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+      "language": "en"
+    },
+    "trad": {
+      "title": "Organización Mundial de la Salud · Medicina tradicional",
+      "url": "https://www.who.int/es/news-room/questions-and-answers/item/traditional-medicine",
+      "language": "es"
+    },
+    "decision2": {
+      "title": "NICE · Decision-making and mental capacity, recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng108/chapter/recommendations",
+      "language": "en"
+    },
+    "youth": {
+      "title": "UNICEF América Latina y el Caribe · Participación adolescente y compromiso cívico",
+      "url": "https://www.unicef.org/lac/participacion-adolescente",
+      "language": "es"
+    },
+    "social1": {
+      "title": "Gouvernement du Québec · Info-Social 811",
+      "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-social-811",
+      "language": "fr"
+    },
+    "time3": {
+      "title": "INEGI · Encuesta Nacional sobre Uso del Tiempo 2024",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enut/ENUT2024_RR.pdf",
+      "language": "es"
+    },
+    "sal1": {
+      "title": "Australian training register · SHBXCCS008 Provide salon services to clients",
+      "url": "https://training.gov.au/TrainingComponentFiles/SHB/SHBXCCS008_R1.pdf",
+      "language": "en"
+    },
+    "food": {
+      "title": "Food Standards Agency · Allergen guidance for food businesses",
+      "url": "https://www.food.gov.uk/business-guidance/allergen-guidance-for-food-businesses",
+      "language": "en"
+    },
+    "gtfs": {
+      "title": "GTFS · Referencia de horarios, transfers.txt",
+      "url": "https://gtfs.org/es/documentation/schedule/reference/",
+      "language": "es"
+    },
+    "journey3": {
+      "title": "Office national du tourisme japonais · Voyageurs à mobilité réduite",
+      "url": "https://www.japan.travel/fr/plan/traveling-with-disability/",
+      "language": "fr"
+    },
+    "rec": {
+      "title": "US EPA · Recycling Basics and Benefits",
+      "url": "https://www.epa.gov/recycle/recycling-basics-and-benefits",
+      "language": "en"
+    },
+    "work": {
+      "title": "INRS · Troubles musculosquelettiques, ce qu’il faut retenir",
+      "url": "https://www.inrs.fr/risques/tms-troubles-musculosquelettiques/ce-qu-il-faut-retenir.html",
+      "language": "fr"
+    },
+    "heat": {
+      "title": "Croix-Rouge française · Canicule et vague de chaleur",
+      "url": "https://www.croix-rouge.fr/dossiers/canicule",
+      "language": "fr"
     }
   },
   "entries": [
@@ -482,6 +660,195 @@
       "domain": "systems",
       "definition": "With a constant nonzero net flow in the desired direction, dividing a desired change in stock by the net flow gives the time needed. A varying flow requires tracking the changes over successive intervals.",
       "reading": "stock"
+    },
+    {
+      "id": "hko-common-curriculum",
+      "term": "Common curriculum",
+      "domain": "pedagogy",
+      "definition": "A set of learning goals shared across a general education programme. France’s socle commun groups them into broad domains. A single activity can provide evidence of several goals if each is assessed explicitly.",
+      "reading": "basic3"
+    },
+    {
+      "id": "hko-everyday-numeracy",
+      "term": "Literacy and numeracy in daily life",
+      "domain": "pedagogy",
+      "definition": "Literacy helps a reader interpret written conditions. Numeracy helps them choose and apply the relevant quantities. A task may require both, so a wrong total alone cannot identify which skill caused difficulty.",
+      "reading": "lit4"
+    },
+    {
+      "id": "hko-process-balance",
+      "term": "Total mass balance in a process",
+      "domain": "materials-processing",
+      "definition": "A mass balance follows all material streams across a process boundary. In ordinary processing, mass entering minus mass leaving equals the change stored inside. Equal total rates require no net accumulation.",
+      "reading": "balance7"
+    },
+    {
+      "id": "hko-caliper-reading",
+      "term": "Caliper measurement repeatability",
+      "domain": "measurement",
+      "definition": "Repeatability describes how closely measurements agree when the same object is measured under the same conditions. Close agreement alone does not establish accuracy. A known reference can reveal a consistent offset.",
+      "reading": "tolerance"
+    },
+    {
+      "id": "hko-bus-boarding",
+      "term": "Accessible bus boarding",
+      "domain": "human-factors",
+      "definition": "Boarding depends on the interface between stop and vehicle. Barcelona’s bus network illustrates how a low floor, a retractable ramp and room inside the vehicle can address different barriers to a passenger’s journey.",
+      "reading": "bus"
+    },
+    {
+      "id": "hko-paper-fibre",
+      "term": "Fibre structure of paper",
+      "domain": "materials-processing",
+      "definition": "Paper is a sheet of interlaced fibres, usually cellulose. Wood is a common fibre source. The raw material, separated fibres and finished sheet describe different stages of making a material.",
+      "reading": "pap5"
+    },
+    {
+      "id": "hko-forest-inventory",
+      "term": "National forest inventory",
+      "domain": "resource-surveys",
+      "definition": "A forest inventory characterizes forests in a defined territory and period. Forest area and the volume of standing wood are different indicators. Comparing surveys requires consistent definitions, units and boundaries.",
+      "reading": "forest2"
+    },
+    {
+      "id": "hko-catch-rate",
+      "term": "Catch per unit effort",
+      "domain": "resource-surveys",
+      "definition": "A fisheries index divides recorded catch by a consistent unit of effort. Catch per unit effort can change with season, location or survey method. A change in this index alone does not establish a change in population size.",
+      "reading": "fish5"
+    },
+    {
+      "id": "hko-welfare-indicator",
+      "term": "Animal-based welfare indicator",
+      "domain": "care",
+      "definition": "An animal-based indicator records something about the animal itself, such as a behavior observed during a welfare study. A measure of the housing or resources describes its surroundings. Both provide context and one observation rarely settles an overall assessment.",
+      "reading": "vet6"
+    },
+    {
+      "id": "hko-enamel",
+      "term": "Tooth enamel",
+      "domain": "care",
+      "definition": "Enamel is the hard outer covering of the crown of a tooth. It forms a protective surface. Its location describes a tissue layer, while terms such as incisor and molar describe teeth with different shapes and roles.",
+      "reading": "dental"
+    },
+    {
+      "id": "hko-shared-decision",
+      "term": "Shared decision making in healthcare",
+      "domain": "care",
+      "definition": "A person and a healthcare professional consider available options, likely benefits, harms and uncertainties alongside what matters to the person. The choice may include leaving the current plan unchanged.",
+      "reading": "sdm"
+    },
+    {
+      "id": "hko-handover",
+      "term": "Structured care handover",
+      "domain": "care",
+      "definition": "A handover organizes information as responsibility moves between people providing care. The French Saed framework separates the situation, background, assessment and request. A receiver can clarify the request and confirm the next responsibility.",
+      "reading": "nursing4"
+    },
+    {
+      "id": "hko-false-positive",
+      "term": "False positive test result",
+      "domain": "care",
+      "definition": "A false positive occurs when a test indicates the target is present although the reference says it is absent. The false positive rate divides those errors by all reference-negative cases.",
+      "reading": "positive"
+    },
+    {
+      "id": "hko-rehab-participation",
+      "term": "Participation in rehabilitation",
+      "domain": "participation",
+      "definition": "A participation goal concerns involvement in a life situation the person values, such as returning to a class. A change to the physical or social environment can influence participation even if the person’s measured capacity stays the same.",
+      "reading": "rehab"
+    },
+    {
+      "id": "hko-patient-leaflet",
+      "term": "Patient information leaflet",
+      "domain": "care",
+      "definition": "A patient information leaflet is product-specific information written for people using a medicine. The identity of the product, its formulation and the version of the leaflet matter when deciding whether information belongs with a package.",
+      "reading": "package2"
+    },
+    {
+      "id": "hko-tradition-evidence",
+      "term": "Evidence for a traditional health practice",
+      "domain": "care",
+      "definition": "A community account can establish how a health practice is understood or transmitted. A claim about a particular effect, benefit or risk needs evidence designed to evaluate that outcome, with appropriate comparisons and attention to uncertainty.",
+      "reading": "trad"
+    },
+    {
+      "id": "hko-supported-choice",
+      "term": "Supported decision making",
+      "domain": "participation",
+      "definition": "Support can help someone understand options and communicate a choice. Accessible formats, time and a trusted person chosen by the decision maker can help keep their own wishes central. The appropriate support depends on the decision and the person.",
+      "reading": "decision2"
+    },
+    {
+      "id": "hko-youth-voice",
+      "term": "Adolescent participation in services",
+      "domain": "participation",
+      "definition": "Meaningful participation gives young people opportunities to express views and influence decisions that affect them. Feedback about which suggestions were considered helps distinguish influence from attendance.",
+      "reading": "youth"
+    },
+    {
+      "id": "hko-social-referral",
+      "term": "Referral to community support",
+      "domain": "participation",
+      "definition": "A social-service referral connects a person’s stated need with a potentially suitable resource. Québec’s Info-Social service illustrates how listening, information and referral can be distinct steps. A referral alone does not prove that the service was received.",
+      "reading": "social1"
+    },
+    {
+      "id": "hko-household-time",
+      "term": "Household time budget",
+      "domain": "service-design",
+      "definition": "A household time budget records time spent on activities such as preparing meals, cleaning or caring for someone. A summary should say whether activities done at the same time are counted once or separately.",
+      "reading": "time3"
+    },
+    {
+      "id": "hko-salon-consultation",
+      "term": "Accessible salon consultation",
+      "domain": "service-design",
+      "definition": "A salon consultation clarifies the service requested, communication preferences and practical adjustments. Checking understanding gives the client an opportunity to correct or decline a proposed service before it begins.",
+      "reading": "sal1"
+    },
+    {
+      "id": "hko-service-trace",
+      "term": "Ingredient information in catering",
+      "domain": "service-design",
+      "definition": "Reliable menu information depends on knowing which ingredients were used for the dish on offer. A change to a purchased ingredient can make an earlier description unreliable. Requirements vary by jurisdiction.",
+      "reading": "food"
+    },
+    {
+      "id": "hko-transfer-margin",
+      "term": "Scheduled transfer margin",
+      "domain": "transport-services",
+      "definition": "A scheduled transfer margin is the time between arrival and the next departure minus the required transfer time. A nonnegative margin satisfies that timing condition on paper. Individual needs, delays and service rules may still affect the connection.",
+      "reading": "gtfs"
+    },
+    {
+      "id": "hko-accessible-itinerary",
+      "term": "Accessible travel itinerary",
+      "domain": "transport-services",
+      "definition": "An accessible itinerary connects a traveler’s stated needs with verified details about each stage of the trip. A station, onward route and accommodation can have different access arrangements, hours and booking requirements.",
+      "reading": "journey3"
+    },
+    {
+      "id": "hko-waste-stream",
+      "term": "Recycling collection and recovery",
+      "domain": "environment",
+      "reading": "rec",
+      "definition": "Collection gathers materials intended for recycling. Sorting and processing determine how much can be used again. The amount collected and the amount recovered describe different stages of the system."
+    },
+    {
+      "id": "hko-ergonomic-survey",
+      "term": "Ergonomic exposure survey",
+      "domain": "human-factors",
+      "definition": "An ergonomic survey records features of a task and work setting, including duration, repetition and opportunities to vary activity. Several factors can interact. A survey of exposures cannot diagnose an individual or establish a cause on its own.",
+      "reading": "work"
+    },
+    {
+      "id": "hko-heat-outreach",
+      "term": "Community heat outreach",
+      "domain": "participation",
+      "definition": "Community support during periods of extreme heat can include accessible public information and voluntary contact with residents who request it. Delivery of a notice and confirmation that a person received support are separate outcomes.",
+      "reading": "heat"
     }
   ]
 }

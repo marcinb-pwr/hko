@@ -50,7 +50,8 @@ sources.push('Open English Wordnet is a lexical reference. The broader-term link
   '```sh','python3 -B scripts/import_references.py SOURCE_DIR regenerated.local.references','diff -qr data/references regenerated.local.references','npm run refresh','node --test','```');
 sources.push('','## Field notes','',
   'The '+concepts.notes.entries.length+' [original HKO explanations](../data/field-notes.json) form one editorial collection. Their links point to background reading. The examples, prerequisites and exercises are HKO judgments. A linked reading does not imply review, endorsement or independent confirmation. The licenses on imported extracts do not extend to these notes.','',
-  ...Object.values(concepts.notes.readings).map(s=>'- ['+s.title+']('+s.url+')'));
+  'The language tag identifies the background reading. Explanations and activities are in English.','',
+  ...Object.values(concepts.notes.readings).map(s=>'- '+s.language+' · ['+s.title+']('+s.url+')'));
 const languages=require('../data/languages.json');
 sources.push('','## Language comparisons','',
   'Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. [The World Atlas of Language Structures Online](https://wals.info/). Leipzig, Max Planck Institute for Evolutionary Anthropology. [CLDF release '+languages.release+'](https://doi.org/'+languages.doi+') · [Pinned source]('+languages.source+') · [CC BY 4.0]('+languages.license+').','',

@@ -1,6 +1,6 @@
 # HKO · Human Knowledge Organizer
 
-[![HKO knowledge atlas. A circle of thirteen fields connected by links from 19,292 source definitions. Explore 16,664 distinct terms.](assets/atlas.svg)](https://marcinb-pwr.github.io/hko/)
+[![HKO knowledge atlas. A circle of thirteen fields connected by links from 19,319 source definitions. Explore 16,691 distinct terms.](assets/atlas.svg)](https://marcinb-pwr.github.io/hko/)
 
 **Start with a question. Find the next thing you can learn, skip what you already know and check your understanding.**
 
@@ -14,13 +14,21 @@
 
 [Compare Swahili and Japanese](https://marcinb-pwr.github.io/hko/#languages=81A&compare=swa,jpn) · [Explore signed languages](https://marcinb-pwr.github.io/hko/#languages=139A&compare=ada,kkl) · [Study how people share water](https://marcinb-pwr.github.io/hko/#world=water)
 
-The atlas links **32 cases** to six shared questions. The language explorer adds **8,477 observations** across **1,988 varieties** from the [World Atlas of Language Structures](docs/SOURCES.md#language-comparisons). They illustrate ten concepts. A blank is a gap in the selected data. The lessons and interface are in English, and examples still reflect the selection of sources.
+The atlas links **40 cases** to eight shared questions. The language explorer adds **8,477 observations** across **1,988 varieties** from the [World Atlas of Language Structures](docs/SOURCES.md#language-comparisons). They illustrate ten concepts. A blank is a gap in the selected data. The lessons and interface are in English, and examples still reflect the selection of sources.
+
+Try [planning an accessible journey](https://marcinb-pwr.github.io/hko/#world=access) using examples from Barcelona and Japan. Or [compare what surveys count](https://marcinb-pwr.github.io/hko/#world=counting) with time-use records from Mexico, forest data from France and an FAO fisheries lesson. The reading links identify the language of each source.
 
 ## Where is the graph thin?
 
 [Explore breadth and depth](https://marcinb-pwr.github.io/hko/#coverage=all) · [Check every subfield](https://marcinb-pwr.github.io/hko/#coverage=leaves) · [Review gaps against 80 education fields](docs/BREADTH.md#external-review)
 
-Click a field to see its branches. Choose a number to see the meanings behind it. The matrix separates terms, source meanings, mapped prerequisite depth, uncertain depth and worked practice. All 104 terminal fields now have a worked problem with a follow-up case and at least two prerequisite steps along a chain. **46 have just one such path.** These counts describe the collection. They cannot establish how hard a topic is or how well a person or AI model understands it.
+Click a field to see its branches. Choose a number to see the meanings behind it. The matrix separates terms, source meanings, mapped prerequisite depth, uncertain depth and worked practice. All 110 terminal fields now have a worked problem with a follow-up case and at least two prerequisite steps along a chain. **47 have just one such path.** These counts describe the collection. They cannot establish how hard a topic is or how well a person or AI model understands it.
+
+### External review
+
+[Open the review](docs/BREADTH.md#external-review) to go from a four-digit ISCED-F code to a worked case, its prerequisite depth and the next open task. The [hko-breadth agent](.github/agents/hko-breadth.agent.md) reviews the fit of each example. [Repository checks](docs/SWARM.md#maintain-the-external-review) verify every mapping and compare the official classification weekly.
+
+For example, [compare two fisheries surveys](https://marcinb-pwr.github.io/hko/HKO.html#plan=hko-catch-rate&method=calculate). How could total catch rise while catch per hour fell?
 
 ## One topic, four different tasks
 
@@ -59,7 +67,7 @@ Try the [violin plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-04544
 
 Why does a computer label “book” differently in “book a room” and “a good book”? Open the [part-of-speech tagger plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-06590092-n). It brings together what a tagging program does and how to identify a word’s grammatical role. Choose **Distinguish** to compare the definitions, or pass the optional check to try a fresh sentence with “paint.”
 
-[Browse 4,186 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 3,731 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Search by title or direct prerequisite. Try [plans that use gravity](https://marcinb-pwr.github.io/hko/#plans=all&q=gravity), filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
+[Browse 4,216 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 3,761 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Search by title or direct prerequisite. Try [plans that use gravity](https://marcinb-pwr.github.io/hko/#plans=all&q=gravity), filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
 
 | Try this question | Ideas you’ll combine |
 |---|---|
@@ -100,22 +108,22 @@ The nine example paths cover quantum key distribution, fusion energy, Fermat’s
 
 | Layer | Contents |
 |---|---|
-| [Term directory](data/concepts.jsonl) | 16,664 normalized terms across 35 collections. 1,473 terms occur in more than one source. |
-| [Concept graph](data/graph/) | 19,292 source definitions, each classified and linked. 44,500 directed links, including 7,056 across top-level fields. |
-| [Field hierarchy](data/packs/fields.json) | 142 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
+| [Term directory](data/concepts.jsonl) | 16,691 normalized terms across 35 collections. 1,473 terms occur in more than one source. |
+| [Concept graph](data/graph/) | 19,319 source definitions, each classified and linked. 44,550 directed links, including 7,107 across top-level fields. |
+| [Field hierarchy](data/packs/fields.json) | 148 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
 | [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
 | [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
-| [Field notes](data/field-notes.json) | 44 original HKO explanations with [background readings](docs/SOURCES.md#field-notes). |
+| [Field notes](data/field-notes.json) | 71 original HKO explanations with [background readings](docs/SOURCES.md#field-notes). |
 | [Comparative cases](data/world.json) | Questions link existing meanings to places, periods and communities. The [language data](data/languages.json) use variety and feature IDs and never increase the count of definitions. |
 | [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
-| [Personalized plans](data/teaching.json) | [6,278 explicit prerequisite links](data/dependencies.json) with explanations, including 565 across top-level fields. 58 select-all checks covering 84 source meanings. [675 worked applications with follow-up cases across 797 source meanings](docs/COVERAGE.md#worked-practice-by-field). Eight skills can support recall in selected plans. |
+| [Personalized plans](data/teaching.json) | [6,340 explicit prerequisite links](data/dependencies.json) with explanations, including 609 across top-level fields. 58 select-all checks covering 84 source meanings. [715 worked applications with follow-up cases across 837 source meanings](docs/COVERAGE.md#worked-practice-by-field). Eight skills can support recall in selected plans. |
 | [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills with worked examples and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
 
-**Which ideas have worked problems?** We started with concepts that other lessons depend on. All 438 mapped meanings that have prerequisites of their own and support at least three other meanings directly now have worked problems. Excluding foundations, 4,117 of 4,721 direct prerequisite links lead to a meaning with worked practice. [See the remaining gaps by field](docs/COVERAGE.md#worked-practice-by-field).
+**Which ideas have worked problems?** We started with concepts that other lessons depend on. All 441 mapped meanings that have prerequisites of their own and support at least three other meanings directly now have worked problems. Excluding foundations, 4,148 of 4,755 direct prerequisite links lead to a meaning with worked practice. [See the remaining gaps by field](docs/COVERAGE.md#worked-practice-by-field).
 
 Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. An explicit concept prerequisite adds a study step or a refresher. Assessed paths follow their own skill requirements. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
-**Depth coverage** includes 5,429 explicitly mapped definitions across 4,688 distinct labels. Of these, 160 are starting points with a concrete task and 5,269 have direct prerequisites. Another 5,363 have estimated depth and 8,500 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+**Depth coverage** includes 5,468 explicitly mapped definitions across 4,727 distinct labels. Of these, 161 are starting points with a concrete task and 5,307 have direct prerequisites. Another 5,362 have estimated depth and 8,489 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
 
 **What counts as progress?** A check can cover a recognition task when the author has specified that a choice is enough. A diagnostic check leaves the independent task open. Completing an application carries over the earlier stages for that meaning. A different application method has its own completion record. The optional scratchpad stays on the page until reload or exit. Use **My answer or notes** on a skill to keep an answer in your profile.
 
@@ -142,13 +150,15 @@ Open this repository in **Codex**, **Factory Droid**, **Claude Code** or **GitHu
 Try the same review tools locally with Node 20+. These commands read the public catalog and example without starting agents or calling a model.
 
 ```sh
+npm run breadth:check
+node scripts/field-review.js show 0831
 node scripts/swarm.js gaps --field science --limit 5
 node scripts/swarm.js brief -- "average speed"
 node scripts/swarm.js blind examples/average-speed.json
 node scripts/swarm.js check examples/average-speed.json
 ```
 
-[How to improve a batch of records](docs/SWARM.md#improving-a-batch-of-records) · [Setup and worked example](docs/SWARM.md) · [Five skills](.agents/skills/) · [Five specialists](.github/agents/) · [Contribution checklist](.github/pull_request_template.md)
+[How to improve a batch of records](docs/SWARM.md#improving-a-batch-of-records) · [Setup and worked example](docs/SWARM.md) · [Six skills](.agents/skills/) · [Six specialists](.github/agents/) · [Contribution checklist](.github/pull_request_template.md)
 
 ## The two graphs
 
