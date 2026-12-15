@@ -764,6 +764,151 @@
           "feedback": "The residual describes this observation alone."
         }
       ]
+    },
+    {
+      "id": "tidal-pull-v1",
+      "entries": [
+        "astronomy-2e-m59789-0e714fd92f75"
+      ],
+      "question": "Consider only the Moon’s gravity. Which statements explain why it produces tides on Earth?",
+      "options": [
+        {
+          "correct": true,
+          "text": "The Moon pulls more strongly on the near side than on the far side.",
+          "feedback": "The near side is closer, so it accelerates more toward the Moon."
+        },
+        {
+          "correct": false,
+          "text": "The Moon repels the water on Earth’s far side.",
+          "feedback": "The far side is attracted too. It falls toward the Moon less rapidly than the center does."
+        },
+        {
+          "correct": true,
+          "text": "We need to compare each side’s acceleration with the acceleration of Earth’s center.",
+          "feedback": "This comparison isolates the stretching effect."
+        },
+        {
+          "correct": false,
+          "text": "An identical pull in magnitude and direction at every point would produce the same effect.",
+          "feedback": "An identical acceleration everywhere would move the whole Earth together without stretching it."
+        }
+      ]
+    },
+    {
+      "id": "solar-shadow-v1",
+      "entries": [
+        "astronomy-2e-m59790-451b621b02c6"
+      ],
+      "question": "Which conditions describe a total solar eclipse as seen from Earth?",
+      "options": [
+        {
+          "correct": false,
+          "text": "Earth lies between the Moon and the Sun.",
+          "feedback": "That arrangement can put Earth’s shadow on the Moon."
+        },
+        {
+          "correct": true,
+          "text": "The Moon is near its new phase.",
+          "feedback": "Its sunlit side faces mostly away from Earth."
+        },
+        {
+          "correct": true,
+          "text": "The observer is in the Moon’s umbra.",
+          "feedback": "The Moon covers the Sun’s entire visible disk from that location."
+        },
+        {
+          "correct": false,
+          "text": "Every observer on the daylight side sees totality.",
+          "feedback": "Only a narrow part of Earth falls in the Moon’s umbra."
+        }
+      ]
+    },
+    {
+      "id": "binding-ceiling-v1",
+      "entries": [
+        "principles-economics-3e-m63604-6cda1da0ff5f"
+      ],
+      "question": "A competitive market would clear at $8. Demand slopes down and supply slopes up. Which statements about a legal price ceiling are true?",
+      "options": [
+        {
+          "correct": true,
+          "text": "A $6 ceiling makes the original $8 price illegal.",
+          "feedback": "A ceiling sets a maximum. An $8 sale would exceed it."
+        },
+        {
+          "correct": false,
+          "text": "A $10 ceiling forces sellers to charge $10.",
+          "feedback": "The market can still clear at $8, which is below the maximum."
+        },
+        {
+          "correct": false,
+          "text": "At a binding $6 ceiling, sellers offer more units than buyers want.",
+          "feedback": "Below equilibrium, buyers want more than sellers offer."
+        },
+        {
+          "correct": true,
+          "text": "At a $6 price, some buyers willing to pay that price will go without.",
+          "feedback": "At $6 the quantity demanded exceeds the quantity supplied."
+        }
+      ]
+    },
+    {
+      "id": "older-memory-v1",
+      "entries": [
+        "psychology-2e-m82215-25c7e9c36fa2"
+      ],
+      "question": "Which scenarios show newer learning interfering with recall of older information?",
+      "options": [
+        {
+          "correct": false,
+          "text": "You move house and keep giving your former address when asked for the new one.",
+          "feedback": "The older address disrupts the newer one. That is proactive interference."
+        },
+        {
+          "correct": true,
+          "text": "After rehearsing new lyrics, you try to sing the original version but the new chorus keeps intruding.",
+          "feedback": "The new chorus interferes with recalling the older version."
+        },
+        {
+          "correct": true,
+          "text": "You learn a revised timetable and now give the revised times when asked about last year’s schedule.",
+          "feedback": "Last year’s schedule is the target, and newer information competes with it."
+        },
+        {
+          "correct": false,
+          "text": "You cannot remember a name you barely heard over the noise.",
+          "feedback": "The name may never have been encoded clearly. No competing newer memory is specified."
+        }
+      ]
+    },
+    {
+      "id": "ad-frequency-v1",
+      "entries": [
+        "introduction-business-m67745-2e9089fefc7a"
+      ],
+      "question": "Four people each see the same message three times in a week. No one else sees it. Which statements describe the week?",
+      "options": [
+        {
+          "correct": true,
+          "text": "Reach is four people.",
+          "feedback": "Reach counts each person once."
+        },
+        {
+          "correct": false,
+          "text": "Frequency per person is twelve.",
+          "feedback": "Twelve counts exposures across everyone. Each person saw the message three times."
+        },
+        {
+          "correct": false,
+          "text": "Reach triples because the message repeats.",
+          "feedback": "Repetition increases exposure counts without adding new people."
+        },
+        {
+          "correct": true,
+          "text": "There are twelve impressions.",
+          "feedback": "Four people times three exposures each gives twelve."
+        }
+      ]
     }
   ],
   "practice": [
@@ -1112,6 +1257,153 @@
       ],
       "task": "A music teacher wants a learner to hear the difference between bowing and plucking. Design a violin lesson that changes one thing and give a way to check if the learner can tell the difference.",
       "answer": "Compare recordings of the same violin playing the same pitch, once bowed and once plucked. Ask the learner to describe the attack and sustain, then identify the technique in new clips without seeing the player."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59789-0e714fd92f75"
+      ],
+      "task": "Imagine the Moon pulls three floating markers toward it with accelerations of 11, 10 and 9 units at Earth’s near side, center and far side. In the frame falling with the center, which way do the outer markers move relative to it?",
+      "answer": "Subtract the center’s 10 from each acceleration. The near marker gets 1 toward the Moon. The far marker gets 1 away from the Moon relative to the center, although the Moon still attracts it. The difference stretches the system. Coastlines and water depth change actual sea levels and timing."
+    },
+    {
+      "entries": [
+        "university-physics-volume-1-m58351-db71996f7e0c"
+      ],
+      "task": "Two weeks of tide records include a day with a 5 m high and a 1 m low and a day with a 4 m high and a 2 m low. Which day looks more like a spring tide? What alignment would you check?",
+      "answer": "The first day has a range of 4 m, twice the second day’s 2 m. The larger range is more consistent with a spring tide. Check for a nearby new or full Moon, when the Sun, Earth and Moon are approximately aligned. Local timing can lag the alignment."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59790-de302b3b161e"
+      ],
+      "task": "An observer on Earth sees the full Moon darken from one edge. Draw a straight line from the Sun to the Moon. Where is Earth, and why is this different from an ordinary crescent?",
+      "answer": "Earth is between the Sun and the Moon and casts its shadow onto the Moon. In an ordinary crescent, sunlight still illuminates about half the Moon. We see only a sliver of that half from Earth."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59790-451b621b02c6"
+      ],
+      "task": "Two towns in daylight see different eclipses at the same moment. One sees the Sun completely covered, the other only partly. Sketch where each town lies relative to the Moon’s shadow.",
+      "answer": "Put the first town in the umbra, where the Moon hides the entire solar disk. Put the second in the wider penumbra, where only part is hidden. The same alignment gives different views at different locations."
+    },
+    {
+      "entries": [
+        "astronomy-2e-m59921-068b7e6c97f2"
+      ],
+      "task": "A planet completes an orbit every 12 days. An observer sees its orbit face-on and a second observer sees it exactly edge-on. Which observer could detect regular dips in starlight from the planet crossing the star?",
+      "answer": "The edge-on observer can see the planet pass in front of the star once per orbit, so successive transits are about 12 days apart. For the face-on observer the planet travels around the star’s image without crossing it."
+    },
+    {
+      "entries": [
+        "physics-m54335-1cc502b87d1e"
+      ],
+      "task": "Two tuning forks produce three loudness pulses per second. One vibrates at 440 Hz. Find both possible frequencies of the other fork. Raising its frequency slightly slows the pulses. Which was it?",
+      "answer": "The absolute difference is 3 Hz, so the fork was at 437 or 443 Hz. A small increase from 437 moves it toward 440 and reduces the beat rate. An increase from 443 would speed the pulses up."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m63604-6cda1da0ff5f"
+      ],
+      "task": "A market clears at $12. At a legal maximum of $9, buyers want 120 units and sellers offer 80. How many units can trade at most? How does the result change if the maximum rises to $14?",
+      "answer": "At $9 up to 80 units can trade, leaving demand for 40 units unmet at that price. At $14 the original $12 equilibrium is legal. With unchanged supply and demand and no other restrictions, the ceiling no longer causes a shortage."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m63604-947ae5aed8ea"
+      ],
+      "task": "A market would clear at $4. A rule prohibits prices below $5. At $5, sellers offer 500 units and buyers want 420. How many units are left over if every willing buyer buys and no one else intervenes?",
+      "answer": "The $5 floor binds because $4 is no longer legal. At $5, buyers take 420 of 500 units, leaving 80 offered units unsold. A floor of $3 would have allowed the $4 equilibrium."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m63916-638b9c728bb3"
+      ],
+      "task": "A price rises by 5% and the quantity supplied increases by 15%, with other influences fixed. Calculate the price elasticity of supply. Would you expect the same value if firms had only a day to adjust?",
+      "answer": "Divide the percentage change in quantity supplied by the percentage change in price. The result is 15 ÷ 5 = 3, an elastic response. With one day to adjust, limited capacity could produce a smaller response. The two percentages alone cannot establish the one-day value."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m63689-7aab08333e9b"
+      ],
+      "task": "A café pays a band to play outside. A nearby shop attracts more visitors, and a neighbor loses sleep. Identify the parties to the purchase and the two spillovers.",
+      "answer": "The café buys the band’s performance. The extra foot traffic benefits a third party, the shop. The noise imposes a cost on another third party, the neighbor. Neither effect is included in the payment as described."
+    },
+    {
+      "entries": [
+        "principles-economics-3e-m63733-0fca39a9b31f"
+      ],
+      "task": "A museum ticket costs 30 euros. A visitor can exchange one dollar for 0.75 euros. Ignoring fees, how many dollars does the ticket cost? What if one dollar buys only 0.60 euros?",
+      "answer": "Divide euros by euros per dollar. The first cost is 30 ÷ 0.75 = 40 dollars. The second is 30 ÷ 0.60 = 50 dollars. The ticket price in euros stayed fixed while the dollar bought fewer euros."
+    },
+    {
+      "entries": [
+        "introduction-business-m67655-340e9eed5733"
+      ],
+      "task": "In a day Ada can make 8 loaves or 4 pies. Ben can make 6 loaves or 2 pies. With constant trade-offs, who has the comparative advantage in each product?",
+      "answer": "Ada gives up 2 loaves per pie and Ben gives up 3, so Ada has the lower cost in pies. A loaf costs Ada half a pie and Ben one third, so Ben has the lower cost in loaves. Ada can make more of either product in a day, but the trade-offs differ."
+    },
+    {
+      "entries": [
+        "american-government-3e-m90427-2ed6b4c1ae9f"
+      ],
+      "task": "A town votes on removing its mayor before the end of the term. The same ballot includes a proposal to build a park. Which vote is a recall, and what would change if the mayor were simply seeking another term?",
+      "answer": "The vote on ending the mayor’s current term is a recall. The park question concerns policy. An ordinary election about the next term does not remove someone from the current term."
+    },
+    {
+      "entries": [
+        "psychology-2e-m82215-3df3e1a2f500"
+      ],
+      "task": "A pianist learns a new ending to a piece but keeps playing the old ending during rehearsal. Which memory is the target and which is the intruder? Reverse the example.",
+      "answer": "The new ending is the target. The older one intrudes, so interference runs from earlier learning to later recall. If the pianist tried to recover the old ending but kept playing the new one, the direction would reverse."
+    },
+    {
+      "entries": [
+        "psychology-2e-m82215-25c7e9c36fa2"
+      ],
+      "task": "You learned an old bus route in May and a replacement in June. A friend asks how you traveled in May, but you keep giving the June stops. Which memory is being blocked, and why does the order matter?",
+      "answer": "The May route is the target, and the newer June route interferes with recalling it. This is retroactive interference. Giving May stops when trying to follow the June route would be proactive interference."
+    },
+    {
+      "entries": [
+        "psychology-2e-m82216-7ce2d499b7d8"
+      ],
+      "task": "A runner knows the standard race distances 5 km, 10 km and 42 km. Use that knowledge to remember the five digits 51042. Why might the grouping work less well for someone else?",
+      "answer": "Group the digits as 5, 10 and 42. A runner can connect each group to a familiar distance and recall three meaningful units. Without those associations the same grouping may be arbitrary."
+    },
+    {
+      "entries": [
+        "psychology-2e-m82207-3c75a009e753"
+      ],
+      "task": "A seller first shows a $900 desk, then a $450 desk. Another shop sells an identical second desk for $320. Explain why the $450 desk might initially seem cheap and propose a fairer comparison.",
+      "answer": "The $900 starting point may anchor the judgment. Compare the $450 desk against the same model at $320 under comparable terms. The difference is $130. A price below an initial anchor alone does not establish value."
+    },
+    {
+      "entries": [
+        "introduction-business-m67745-a62ffdd580ab"
+      ],
+      "task": "Two placements cost $90 for 15,000 impressions and $120 for 24,000 impressions. Which costs less per thousand impressions? What can you conclude about purchases?",
+      "answer": "Divide cost by thousands of impressions. The placements cost $6 and $5 per thousand, respectively. The second costs less per thousand even though it costs more overall. No purchase counts are given."
+    },
+    {
+      "entries": [
+        "introduction-business-m67745-2e9089fefc7a"
+      ],
+      "task": "An ad reaches Kim three times, Bo once and Jo twice. Find each person’s frequency, total impressions and average frequency among people reached.",
+      "answer": "The frequencies are 3, 1 and 2. That adds up to 6 impressions among 3 different people, so the average frequency is 6 ÷ 3 = 2. The average does not mean everyone saw the ad twice."
+    },
+    {
+      "entries": [
+        "introduction-business-m67745-ed4561f685f1"
+      ],
+      "task": "On Monday a message is shown to Alex and Bea. On Tuesday it is shown to Bea, Chen and Dani. What is the two-day reach? Explain the difference from total impressions.",
+      "answer": "The two-day reach is four distinct people. There are five impressions because Bea saw the message twice. Adding daily reach would double-count Bea."
+    },
+    {
+      "entries": [
+        "introduction-business-m67725-acef2c15bcd3"
+      ],
+      "task": "A customer needs 100 printed labels that scan reliably. All arrive on time, but eight fail a scan test. Name a quality measure and explain why an on-time delivery score alone misses the problem.",
+      "answer": "The first-pass scan success rate is 92 out of 100, or 92%. Delivery time measures a different promise. Compare scan success under the intended conditions with the reliability the customer requires."
     }
   ]
 }

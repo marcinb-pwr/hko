@@ -31,9 +31,11 @@ form:focus-within{box-shadow:0 0 0 3px var(--mint)}
 .browse{display:inline-block;margin:23px 0 0;color:var(--mint);font-size:15px;font-weight:600}
 .browse:hover{text-decoration:underline}
 .filters{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:20px 0 25px;color:var(--quiet);font-size:15px}
-.filters select{max-width:100%;padding:10px 12px;border:1px solid #4f7375;border-radius:8px;background:#122a32;color:var(--cream);font:inherit}
+.filters select,.filters input[type=search]{max-width:100%;padding:10px 12px;border:1px solid #4f7375;border-radius:8px;background:#122a32;color:var(--cream);font:inherit}
 .filters label{display:flex;gap:9px;align-items:center;cursor:pointer}
-.filters input{width:17px;height:17px;accent-color:var(--mint);cursor:pointer}
+.filters input[type=search]{flex:1 1 270px;max-width:min(100%,460px)}
+.filters input[type=search]::placeholder{color:var(--quiet)}
+.filters input[type=checkbox]{width:17px;height:17px;accent-color:var(--mint);cursor:pointer}
 .filters input:focus-visible{outline:2px solid #ffc96b;outline-offset:3px}
 #results>.browse{margin:0 0 20px}
 a.edge{align-content:start}.edge .parents{color:var(--cream)}

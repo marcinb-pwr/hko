@@ -257,3 +257,32 @@ test('source meanings separate nearby concepts in the new paths',()=>{
     assert.deepEqual([t.compareWith,...(t.compareAlso || [])].map(r=>r.id),n.requires);
   }
 });
+
+test('plans join the relevant branches without routing through a second textbook definition',()=>{
+  const terms=target=>Routes.plan(db,target).steps.map(s=>s.term);
+  const ceiling=terms(id('price ceiling','microeconomics'));
+  assert.ok(ceiling.includes('price control') && ceiling.includes('equilibrium price'));
+  assert.ok(ceiling.includes('quantity supplied') && ceiling.includes('quantity demanded'));
+  assert.equal(ceiling.filter(t=>t==='price').length,1);
+  assert.deepEqual(terms(id('production','business')),['market','business','production']);
+  assert.deepEqual(terms(id('production','microeconomics')),['firm','production']);
+  const tide=Routes.plan(db,id('tides','planetary'));
+  assert.equal(tide.recommendation.term,'gravity');
+  assert.equal(tide.references,2);
+  assert.ok(teaching.practice.has(tide.id));
+  const recall=terms(id('retroactive interference','cognition'));
+  assert.ok(recall.includes('memory') && !recall.includes('proactive interference'));
+});
+
+test('passing a check about ad frequency does not shorten the acoustics plan',()=>{
+  const marketing=concepts.exact('frequency').find(n=>n.domain==='marketing' && teaching.checks.has(n.id));
+  const sound=id('timbre','waves');
+  const before=Routes.plan(db,sound);
+  const vibration=before.steps.find(s=>s.term==='frequency');
+  assert.ok(vibration && vibration.id!==marketing.id);
+  const p=Learner.empty();
+  assert.ok(Routes.grade(db,p,marketing.id,[0,3]));
+  assert.match(Routes.plan(db,marketing.id,p).recommendation.task,/impressions/);
+  assert.equal(Routes.progress(db,p,vibration.id).done,0);
+  assert.deepEqual(Routes.plan(db,sound,p),before);
+});

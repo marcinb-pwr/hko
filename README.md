@@ -18,10 +18,13 @@ Try the [violin plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-04544
 
 Why does a computer label “book” differently in “book a room” and “a good book”? Open the [part-of-speech tagger plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-06590092-n). It brings together what a tagging program does and how to identify a word’s grammatical role. Choose **Distinguish** to compare the definitions, or pass the optional check to try a fresh sentence with “paint.”
 
-[Browse 1,047 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 911 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
+[Browse 3,911 plans with prerequisites](https://marcinb-pwr.github.io/hko/#plans=all) across all 13 fields. They cover 3,481 distinct labels. A new learner gets at least one activity before the target in each plan, excluding optional refreshers. Search by title or direct prerequisite. Try [plans that use gravity](https://marcinb-pwr.github.io/hko/#plans=all&q=gravity), filter by field or [show plans with quick checks](https://marcinb-pwr.github.io/hko/#plans=all&check=1).
 
 | Try this question | Ideas you’ll combine |
 |---|---|
+| [Why is there a tide on the side facing away from the Moon?](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75) | Gravity and differences in acceleration across Earth |
+| [Does a price ceiling always cause a shortage?](https://marcinb-pwr.github.io/hko/HKO.html#plan=principles-economics-3e-m63604-6cda1da0ff5f) | Price controls and market equilibrium |
+| [Why do new lyrics get in the way of old ones?](https://marcinb-pwr.github.io/hko/HKO.html#plan=psychology-2e-m82215-25c7e9c36fa2) | Memory retrieval and the order of learning |
 | [Could a survey of 500 people still be biased?](https://marcinb-pwr.github.io/hko/HKO.html#plan=introduction-philosophy-m00030-f0a76ccfaa15) | Sampling bias and the strength of an argument |
 | [Why can savings grow while buying power falls?](https://marcinb-pwr.github.io/hko/HKO.html#plan=principles-finance-m00050-aa424fbf2100) | Quoted interest rates and inflation |
 | [What turns a triad into a seventh chord?](https://marcinb-pwr.github.io/hko/HKO.html#plan=oewn-06883399-n) | Building a chord and counting musical intervals |
@@ -57,17 +60,19 @@ The nine example paths cover quantum key distribution, fusion energy, Fermat’s
 | Layer | Contents |
 |---|---|
 | [Term directory](data/concepts.jsonl) | 16,620 normalized terms across 34 reference sources. 1,473 terms occur in more than one source. |
-| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 41,061 directed links, including 6,734 across top-level fields. |
+| [Concept graph](data/graph/) | 19,248 source definitions, each classified and linked. 44,314 directed links, including 6,916 across top-level fields. |
 | [Field hierarchy](data/packs/fields.json) | 133 fields and subfields organized under 13 families. [Explore coverage and gaps](docs/COVERAGE.md). |
 | [Book extracts](data/books/) | 32 OpenStax books, 537 chapters, 2,709 sections, 11,432 definitions, 7,452 objectives and 1,136 answered questions. |
 | [Additional references](data/references/) | 6,112 meanings from Open English Wordnet and 1,704 entries from the US Energy Information Administration glossary. |
 | [Concept practice](lib/concepts.js) | Three self-assessment steps per definition. Recall, distinguish and apply the idea. [21 worked comparisons](data/comparisons.json) pair sources. |
-| [Personalized plans](data/teaching.json) | [1,772 explicit prerequisite links](data/dependencies.json) with explanations, including 200 across top-level fields. 26 select-all checks, 45 worked applications and links from eight existing skills. |
+| [Personalized plans](data/teaching.json) | [5,788 explicit prerequisite links](data/dependencies.json) with explanations, including 424 across top-level fields. 31 select-all checks, 66 worked applications and links from eight existing skills. |
 | [Authored learning paths](data/packs/) | Nine five-level paths, 78 skills and 18 optional select-all checks. [Private progress](lib/profile.js) adjusts the order. |
 
 Every graph node has at least one outgoing link. Following links in either direction connects the whole collection. A mention, a shared name or a cross-field question gives you somewhere to explore. An explicit concept prerequisite adds a study step or a refresher. Assessed paths follow their own skill requirements. The atlas groups links by field pair and scales the number of strands with the square root of the link count. Field totals count definitions, so they can sum to more than the number of distinct terms.
 
-**Depth coverage** includes 1,523 explicitly mapped definitions. Of these, 136 are starting points with a concrete task and 1,387 have direct prerequisites. Another 5,518 have estimated depth and 12,207 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+**Depth coverage** includes 5,091 explicitly mapped definitions across 4,378 distinct labels. Of these, 155 are starting points with a concrete task and 4,936 have direct prerequisites. Another 5,517 have estimated depth and 8,640 have unknown depth. [See the breakdown by field](docs/COVERAGE.md#prerequisites-by-field). Only mapped dependencies and broader categories used by a comparison exercise contribute to depth. Word matches remain reading links. The estimated categories are optional and can be a poor fit. [See the calculation, review process and data format](docs/FRAMEWORK.md#the-concept-graph).
+
+The source links support the definitions. HKO proposes the teaching order and practice tasks. Some related meanings share a prompt, and most applications use self-assessment. The sequences have not been independently reviewed or tested with learners.
 
 [Sources and reuse terms](docs/SOURCES.md) include author credits, editions, import instructions and licenses. Selected OpenStax material and Open English Wordnet are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The EIA selection uses US public domain material. A term appearing in several sources can have different meanings. Check the original context.
 

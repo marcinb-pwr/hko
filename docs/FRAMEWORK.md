@@ -91,6 +91,14 @@ Consider a [part-of-speech tagger](https://marcinb-pwr.github.io/hko/#node=oewn-
 
 The [plan directory](https://marcinb-pwr.github.io/hko/#plans=all) and [coverage table](COVERAGE.md#prerequisites-by-field) use the same calculation. Build each default plan with an empty learner profile, then count the activities before the three goal activities. A positive count qualifies the plan. A depth-one target with only optional refreshers stays available through normal search. Counts describe the curriculum structure. Establishing that it improves learning requires trials with learners.
 
+### Finding what you can study next
+
+Search [plans that use gravity](https://marcinb-pwr.github.io/hko/#plans=all&q=gravity). The directory looks first at the target label, then at the labels of its direct prerequisites. The cards show which concept matched under **Builds on** when the title differs. A mention, a distant ancestor or an optional category alone does not qualify. The field filter applies to the target. The check filter applies to assessments of that target. The URL fragment stores the filters, so you can share a search without exporting your profile.
+
+For example, the [tides plan](https://marcinb-pwr.github.io/hko/HKO.html#plan=astronomy-2e-m59789-0e714fd92f75) has depth two. Force and mass are available as refreshers. Gravity is the first activity. Passing the tides check takes you to the calculation about three markers. On another plan gravity will still be available unless the learner has separate evidence for it.
+
+### Keeping progress specific to a meaning
+
 Self-assessed concept practice stores a stage from one to three in `profile.study[entryId]`. Recall the idea, distinguish it from a neighbor, then apply it to a new case. Other senses of the word keep their own progress. Completing a practice sequence leaves the skill evidence unchanged.
 
 ## Personalized concept plans

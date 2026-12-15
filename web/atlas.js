@@ -60,9 +60,9 @@
     b.onclick=()=>show('node',n.id);
     return b;
   }
-  function launch(text,hash){
+  function launch(text,hash,page='HKO.html'){
     const link=element('a',text+' →','cta');
-    link.href='HKO.html#'+hash;
+    link.href=page+'#'+hash;
     results.append(link);
   }
   function pageCards(items,render,container=results){
@@ -120,6 +120,18 @@
       pageCards(back,({kind,row})=>card(row,kind==='requires'?'Requires this concept':'Linked from · '+families.get(row.family).name));
     }
   }
+  function termQuery(key) {
+    const q=normalize(key);
+    return q.replace(/^(?:(?:what|who) (?:is|are)|explain|define|help me understand|i want to understand|meaning of|definition of|how (?:does|do)) (?:an? |the )?/,'').replace(/ works?$/,'') || q;
+  }
+  // Match only the plan title and its explicit first-level prerequisites.
+  // Shared labels can lead to different plans. Retain their source IDs.
+  function relevance(n,query) {
+    if(!query || n.key===query) return 0;
+    if(n.key.startsWith(query)) return 1;
+    if(n.key.includes(query)) return 2;
+    return n.requires.some(id=>entries.get(id).key.includes(query))?3:-1;
+  }
   function browse(key) {
     const all=[...entries.values()].filter(n=>Object.hasOwn(plans,n.id));
     const selectedField=families.has(key)?key:'all';
@@ -132,13 +144,19 @@
       if(count) select.add(new Option(f.label+' · '+fmt(count),f.id));
     }
     select.value=selectedField;
+    const filter=element('input'), params=new URLSearchParams(location.hash.slice(1));
+    filter.type='search';
+    filter.maxLength=160;
+    filter.placeholder='Find a topic or prerequisite';
+    filter.setAttribute('aria-label','Filter by topic or direct prerequisite');
+    filter.value=(params.get('q')||'').slice(0,filter.maxLength);
     const label=element('label'), box=element('input');
     box.type='checkbox';
-    box.checked=new URLSearchParams(location.hash.slice(1)).get('check')==='1';
+    box.checked=params.get('check')==='1';
     label.append(box,'With a quick check');
-    options.append(select,label);
+    options.append(filter,select,label);
     $('#heading').textContent='Study plans';
-    const text='Each plan starts with at least one prerequisite activity. Counts exclude optional refreshers. Your progress can shorten the plan.';
+    const text='Search titles or the ideas each plan builds on. Every plan includes a prior activity beyond optional refreshers. Your progress can shorten it.';
     const catalog=element('div');
     results.append(element('p',text,'sub'),options,catalog);
     const rank=n=>plans[n.id].check?0:plans[n.id].worked?1:2;
@@ -146,10 +164,30 @@
       selected=families.has(select.value)?select.value:undefined;
       light(selected);
       catalog.replaceChildren();
-      const items=all.filter(n=>(!selected || selected===n.family) && (!box.checked || plans[n.id].check));
-      items.sort((a,b)=>rank(a)-rank(b)||a.key.localeCompare(b.key,'en')||a.id.localeCompare(b.id,'en'));
+      const query=termQuery(filter.value);
+      const scores=new Map();
+      const items=all.filter(n=>{
+        if((selected && selected!==n.family) || (box.checked && !plans[n.id].check)) return false;
+        const score=relevance(n,query);
+        scores.set(n,score);
+        return score>=0;
+      });
+      items.sort((a,b)=>scores.get(a)-scores.get(b)||rank(a)-rank(b)||a.key.localeCompare(b.key,'en')||a.id.localeCompare(b.id,'en'));
       $('#results-label').textContent=fmt(items.length)+(items.length===1?' plan':' plans')+' · '+(families.get(selected)?.name || 'All fields');
-      if(!items.length) return catalog.append(element('p','No quick checks in this field yet. Clear the filter to see all its plans.','sub'));
+      if(!items.length) {
+        const clear=element('button','Clear all filters','browse');
+        clear.onclick=()=>{
+          filter.value='';select.value='all';box.checked=false;
+          update();filter.focus();
+        };
+        catalog.append(element('p','No plans match these filters.','sub'),clear);
+        if(query) {
+          const search=element('a','Search the full atlas →','cta');
+          search.href='#search='+encodeURIComponent(filter.value.trim());
+          catalog.append(element('br'),search);
+        }
+        return;
+      }
       pageCards(items,n=>{
         const link=element('a','','edge'), p=plans[n.id];
         link.href='HKO.html#plan='+n.id;
@@ -161,15 +199,18 @@
         return link;
       },catalog);
     };
-    select.onchange=box.onchange=()=>{
-      history.replaceState(null,'','#plans='+select.value+(box.checked?'&check=1':''));
+    function update(){
+      const hash=new URLSearchParams({plans:select.value});
+      if(filter.value.trim()) hash.set('q',filter.value.trim());
+      if(box.checked) hash.set('check','1');
+      history.replaceState(null,'','#'+hash);
       render();
-    };
+    }
+    filter.oninput=select.onchange=box.onchange=update;
     render();
   }
   function list(type,key) {
-    const q=normalize(key);
-    const query=q.replace(/^(?:(?:what|who) (?:is|are)|explain|define|help me understand|i want to understand|meaning of|definition of|how (?:does|do)) (?:an? |the )?/,'').replace(/ works?$/,'') || q;
+    const query=termQuery(key);
     const f=families.get(key);
     const match=[...entries.values()].filter(n=>type==='field'?n.family===key:n.key.includes(query));
     const score=n=>type==='field'?(n.basis==='mapped'?0:n.basis==='foundation'?1:2):
@@ -186,7 +227,11 @@
         results.append(link);
       }
     }
-    if(type==='search') launch('Ask this question in HKO','ask='+encodeURIComponent(key));
+    if(type==='search') {
+      launch('Ask this question in HKO','ask='+encodeURIComponent(key));
+      const count=Object.keys(plans).filter(id=>relevance(entries.get(id),query)>=0).length;
+      if(count) launch('Browse '+fmt(count)+' related '+(count===1?'plan':'plans'),'plans=all&q='+encodeURIComponent(key),'');
+    }
     pageCards(match,n=>card(n,fmt(n.links.length)+' linked '+(n.links.length===1?'concept':'concepts')));
   }
   async function show(type,key,remember=true) {
