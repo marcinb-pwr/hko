@@ -2400,7 +2400,10 @@ const CubeGuide=(()=>{
     if (!btn) return;
     const {action,id} = btn.dataset;
     try {
-      if (action==='home') home();
+      if (action==='home') {
+        if (location.hash && location.protocol!=='file:') history.replaceState(null,'',location.pathname+location.search);
+        home();
+      }
       if (action==='books') browse();
       if (action==='lookup') {
         $('#lookup input').value=id;
@@ -2523,18 +2526,26 @@ const CubeGuide=(()=>{
       } else importPack(obj);
     } catch (error) { popup('Unable to open file','<p>'+esc(error.message)+'</p>'); }
   };
-  home();
-  loadBooks().then(()=>{
+  // Following a second shared link in this tab changes only the fragment.
+  // Read the current URL after the library loads and on later navigations.
+  function followLink() {
     const params=new URLSearchParams(location.hash.slice(1));
     const id=params.get('term'), q=params.get('ask');
     const destination=params.get('plan');
-    if (destination && base.reference.graph.nodes.has(destination)) openRoute(destination);
-    else if (destination) toast('That meaning is unavailable. Try searching the library.');
-    else if (id && base.reference.concepts.byId.has(id)) studyTerm(id);
+    if (destination && base.reference.graph.nodes.has(destination)) return openRoute(destination);
+    modal.close();
+    home();
+    if (destination || (id && !base.reference.concepts.byId.has(id))) toast('That meaning is unavailable. Try searching the library.');
+    else if (id) studyTerm(id);
     else if (q) {
       $('#ask input').value=q.slice(0,600);
       $('#ask').requestSubmit();
     }
+  }
+  home();
+  loadBooks().then(()=>{
+    window.addEventListener('hashchange',followLink);
+    if(location.hash) followLink();
   }).catch(()=>toast('The library needs a modern browser with gzip support. The paths still work.'));
 })();
 </script>
