@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const core=require('../lib/core');
 const {normalize,assert}=core;
-const authored=require('../data/dependencies.json');
+const catalogDependencies=require('../data/dependencies.json');
 
 const common=new Set(('also other through something anything often generally every especially under based proper physical external internal specific '
   +'all that their these where how either which there system normal power form same some possible general example first while since set way type process end point name used class particular '
@@ -28,7 +28,7 @@ function topOf(db,field) {
   return field;
 }
 
-function compute(db) {
+function compute(db, authored=catalogDependencies) {
   const idx=db.reference.concepts, entries=idx.byId;
   const nodes=new Map(), chapters=new Map(), reverse=new Map();
   function add(map,k,v) {

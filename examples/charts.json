@@ -52,8 +52,8 @@
       "domain": "visualization",
       "title": "Check how a bar’s baseline changes its apparent size",
       "learn": "Bar length is measured from the displayed baseline. If the axis starts at 90, values 95 and 100 have visible lengths 5 and 10.",
-      "check": "The second bar looks twice as tall. By what percentage did the measured quantity actually increase?",
-      "passCriterion": "Report (100 − 95) / 95, about 5.26%. Explain why visible length doubled.",
+      "check": "A chart of weekly visits starts its vertical axis at 60. The bars show 90 and 120 visits. Calculate the percentage increase and explain why the second bar looks twice as tall.",
+      "passCriterion": "The increase is (120 − 90) / 90, about 33.3%. The visible lengths above 60 are 30 and 60, so the second bar is twice as tall.",
       "sources": [
         "practice-note"
       ],
@@ -107,7 +107,7 @@
       "domain": "visualization",
       "title": "Redraw a suspect comparison",
       "learn": "Starting magnitude bars at zero preserves length ratios for nonnegative values. A labeled dot plot can show small differences without using bar length.",
-      "check": "Show the same 95 and 100 using zero-based bars and a dot plot with a labeled scale.",
+      "check": "Show 95 visits on Monday and 100 visits on Tuesday using zero-based bars and a dot plot with a labeled scale.",
       "passCriterion": "Label the values and unit on both. The bars have length ratio 100/95. The dot positions show a five-unit gap.",
       "sources": [
         "practice-note"

@@ -1,0 +1,22 @@
+{
+  "target": "university-physics-volume-1-m58283-d7e0019db939",
+  "practice": {
+    "method": "calculate",
+    "task": "A cyclist rides 12 km at 24 km/h and another 12 km at 12 km/h without stopping. What average speed should the trip computer show? Explain how you combined the two legs.",
+    "answer": "The legs take 12/24 = 0.5 h and 12/12 = 1 h. Divide 24 km by 1.5 h to get 16 km/h. The slower speed lasts twice as long. Averaging the two readings equally would give 18 km/h and imply 27 km in 1.5 h.",
+    "transfer": {
+      "task": "On another trip the cyclist rides at 24 km/h for 30 minutes and at 12 km/h for 30 minutes. Find the average speed. Explain why averaging the two readings works or fails on this trip.",
+      "answer": "The cyclist travels 12 km and 6 km in a total of 1 h. The average is 18 km/h. Each speed accounts for half of the elapsed time, so each gets the same weight. Equal distances on the first trip gave unequal times."
+    }
+  },
+  "check": {
+    "id": "average-speed-stop",
+    "question": "A rider travels 6 km in 20 minutes, waits for 10 minutes, then travels 3 km in 15 minutes. A clock runs from departure to arrival. Which statements hold for that whole interval?",
+    "options": [
+      {"text": "The elapsed time is 0.75 h.", "correct": true, "feedback": "The clock runs for 20 + 10 + 15 = 45 minutes, three quarters of an hour."},
+      {"text": "Only 35 minutes belong in the denominator.", "correct": false, "feedback": "That would measure average speed while moving. The specified clock includes the wait."},
+      {"text": "The whole-trip average speed is 12 km/h.", "correct": true, "feedback": "The rider covers 9 km in 0.75 h. Dividing gives 12 km/h."},
+      {"text": "An extra five minutes of waiting would leave the average unchanged.", "correct": false, "feedback": "The same 9 km would take 50 minutes, lowering the average to 10.8 km/h."}
+    ]
+  }
+}

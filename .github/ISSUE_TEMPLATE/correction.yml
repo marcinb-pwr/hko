@@ -1,0 +1,40 @@
+name: Report a learning problem
+description: Flag a wrong meaning, unnecessary prerequisite, weak exercise or incorrect answer.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Reproduce the problem with fictional details. Leave out personal data, profiles and unsafe instructions.
+  - type: input
+    id: location
+    attributes:
+      label: Which term, skill or lesson needs attention?
+      description: Give the exact HKO link or source ID if possible.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Where is the problem?
+      options:
+        - Meaning or field
+        - Prerequisites or depth
+        - Next activity or prior knowledge
+        - Worked example, exercise or quiz
+        - Evidence or attribution
+        - Accessibility or usability
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What happened and what would you expect instead?
+      placeholder: The task asks for elapsed time but the answer leaves out time at rest.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What could someone check to reproduce it?
+      description: A small counterexample, a source passage with a locator or the shortest sequence of steps helps.

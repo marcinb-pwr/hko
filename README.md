@@ -6,6 +6,8 @@
 
 [Explore the atlas](https://marcinb-pwr.github.io/hko/) · [Browse plans](https://marcinb-pwr.github.io/hko/#plans=all) · [Open the learning app](https://marcinb-pwr.github.io/hko/HKO.html) · [Download for offline use](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) · [Browse the graph](data/graph/)
 
+[Use HKO with Codex, Factory, Claude Code or GitHub Copilot](docs/SWARM.md) · [Suggest a learning goal](https://github.com/marcinb-pwr/hko/issues/new?template=learn.yml) · [Report a learning problem](https://github.com/marcinb-pwr/hko/issues/new?template=correction.yml)
+
 ## One topic, four different tasks
 
 A harbor gauge reads 4.8 m at high water and 1.3 m at low water. Could someone calculate the range and still struggle to explain a tide on the far side of Earth? HKO keeps those outcomes separate. Open a plan, select **Apply** and choose how to practice. **Preview the task** shows the destination before you start.
@@ -102,6 +104,23 @@ Type a question, even if it falls outside the examples. A unique concept match o
 - **Without a model**, use the worksheet to structure your research. It does not generate subject facts. You can also write a pack by hand.
 
 Try [an additional path about misleading charts](examples/charts.json) with **Open draft**. A draft can be structurally valid and factually wrong. Check citations, examples, answers, safety and prerequisite claims before teaching from it. Drafts are temporary previews. Nothing is automatically published.
+
+## Work with HKO agents
+
+Open this repository in **Codex**, **Factory Droid**, **Claude Code** or **GitHub Copilot**. Use **hko-learn** for a tailored next step. For a missing lesson, ask **hko-swarm** to delegate source and graph checks in parallel, draft a worked problem, have a separate solver attempt it without the key, and review discrepancies.
+
+> Use hko-swarm to draft an exercise about average speed for the University Physics meaning. The learner already knows speed. Delegate the source and graph checks in parallel. Keep the result in drafts.
+
+Try the same review tools locally with Node 20+. These commands read the public catalog and example without starting agents or calling a model.
+
+```sh
+node scripts/swarm.js gaps --field science --limit 5
+node scripts/swarm.js brief -- "average speed"
+node scripts/swarm.js blind examples/average-speed.json
+node scripts/swarm.js check examples/average-speed.json
+```
+
+[Setup and worked example](docs/SWARM.md) · [Five skills](.agents/skills/) · [Five specialists](.github/agents/) · [Contribution checklist](.github/pull_request_template.md)
 
 ## The two graphs
 

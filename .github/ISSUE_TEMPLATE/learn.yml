@@ -1,0 +1,39 @@
+name: Suggest a learning goal
+description: Share a question, a missing skill or a task you want to try.
+title: "[Learn] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use a fictional example. Keep personal notes, progress exports and identifying details private.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to learn?
+      placeholder: Why can two rides at the same two speeds have different average speeds?
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What would success look like?
+      options:
+        - Help me figure that out
+        - Distinguish two cases
+        - Explain how something works
+        - Calculate a result
+        - Perform a task
+        - Decide between options
+        - Prove or disprove a claim
+        - Evaluate evidence
+        - Create something
+        - Diagnose a problem
+  - type: textarea
+    id: example
+    attributes:
+      label: Can you give an example or a tricky case?
+      description: Mention a field or skill to assume if that would change the lesson.
+      placeholder: Compare equal distances with equal times. Assume the learner can divide.
+  - type: input
+    id: source
+    attributes:
+      label: Relevant HKO link, source ID or public reference
