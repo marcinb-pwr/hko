@@ -138,22 +138,26 @@
           {
             "text": "The plasma gain is 10.",
             "correct": true,
-            "feedback": "The plasma boundary gives 200 divided by 20."
+            "feedback": "The plasma boundary gives 200 divided by 20.",
+            "review": "ratio"
           },
           {
             "text": "The site exports 120 MW of electricity.",
             "correct": false,
-            "feedback": "Fusion power and electrical output are different quantities."
+            "feedback": "Fusion power and electrical output are different quantities.",
+            "review": "power"
           },
           {
             "text": "The site imports 10 MW net.",
             "correct": true,
-            "feedback": "70 minus 80 equals −10 MW electric."
+            "feedback": "70 minus 80 equals −10 MW electric.",
+            "review": "power"
           },
           {
             "text": "Subtract the 20 MW again from the electrical balance.",
             "correct": false,
-            "feedback": "The site total already includes heating."
+            "feedback": "The site total already includes heating.",
+            "review": "power"
           }
         ]
       },

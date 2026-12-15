@@ -14,7 +14,7 @@ HKO succeeds if a learner can attempt an appropriate task, see what is missing a
 | Source question | Section ID and local question ID | A question with a written answer or a single correct option from the book. |
 | Skill | Stable lowercase ID | One observable act, micro-lesson, diagnostic, pass criterion and sources. |
 | Goal | Stable lowercase ID | One interpretation of a question, its scope, aliases and five cumulative sets of targets. |
-| Learner evidence | Local profile and skill ID | Latest status, time, optional notes and quiz history flags. |
+| Learner evidence | Local profile and skill ID | Status, evidence time, optional notes, quiz history flags, suggested prerequisite IDs and latest usefulness rating. |
 
 Use the [reference schema](../schema/book.schema.json), [learning pack schema](../schema/pack.schema.json) and [profile schema](../schema/profile.schema.json). The JSON files are the materialized data. The in-memory maps, book search index and compressed browser copy can all be rebuilt. No external graph database is required.
 
@@ -45,7 +45,7 @@ The example shows the graph after a learner challenges one inference. The next s
 3. **Find source material.** Search the local library. Inspect the section in context and check its date. Add external references when the local content is incomplete. Keep examples original or attribute adaptations. Never invent a citation.
 4. **Design the final task first.** Ask what the learner must do to pass it. For each proposed prerequisite, imagine a learner failing it. Keep the edge if that failure blocks this task. If the connection simply enriches the explanation, add a reading.
 5. **Design smaller exits.** Each level adds an observable capability. Stop as soon as the learner’s objective is met. A higher level can pull in a new branch from another subject. No global age, grade or difficulty score is inferred.
-6. **Create and test the pack.** Supply the lesson, a check that does not merely repeat it, an answer or scoring rubric, and evidence for the factual claims. Add a select-all diagnostic near the core task when a factual distinction can be tested. Give feedback for every option.
+6. **Create and test the pack.** Supply the lesson, a check that does not merely repeat it, an answer or scoring rubric, and evidence for the factual claims. Add a select-all diagnostic near the core task when a factual distinction can be tested. Give feedback for every option. If a wrong decision on a specific choice points to a direct prerequisite, add its skill ID as `review` on that choice. Test the link by making the mistake. Leave the field out when there is no clear connection.
 7. **Preview before publication.** Run the graph checks below, inspect the citations, solve the tasks independently and review safety and accessibility. Merge duplicate skills only when the required performance and assessment are equivalent. Keep new, unreviewed output in a draft.
 
 | Exit | What the learner demonstrates | Example from the chart draft |
@@ -76,11 +76,32 @@ The last command checks 10,000 synthetic variations made from 400 section titles
 
 A plan takes every target through the chosen exit, visits prerequisites before their dependents and emits a shared skill once. Earlier milestones remain part of the contract. Combining goals with different depths uses the union of their requirements. A session is an ordered group of unfinished skills. Complete earlier items before later ones with unmet requirements. Session size measures the number of tasks, with no assumed time per task.
 
-The learner graph is sparse. Unknown means there is no evidence. The browser offers an optional check for the deepest available uncredited quiz in the plan. It never requires an exhaustive placement test. A self-assessed demonstration stores `passed`. Getting exactly the correct set of options stores `checked`. A miss or manual correction stores `practice`. Notes alone give no credit.
+The learner graph is sparse. Unknown means there is no evidence. The browser can offer an optional check for the deepest available uncredited goal target on the chosen path. It pauses that invitation while a missed or reopened skill needs attention. It never requires an exhaustive placement test. A self-assessed demonstration stores `passed`. Getting exactly the correct set of options stores `checked`. A miss or manual correction stores `practice`. Notes alone give no credit.
 
 Each time a plan is built, direct evidence supports a provisional inference down mandatory prerequisite links. A practice flag stops that inference. Alternative routes cannot be inferred. No credits propagate upward to harder tasks, across similar words or to all members of a domain. Only the original evidence is stored. The learner can inspect the supporting task and reopen an inferred skill. A short quiz can overestimate ability. For consequential decisions require a separate demonstration and qualified review.
 
 The three milestones recognize a first successful check, correcting an earlier miss and a self-assessed task shared across paths. No inferred skill earns a milestone. No streak expires.
+
+### Choosing one next task
+
+The same rule in [the learner planner](../lib/profile.js) chooses what appears first in the app, Markdown, JSON and the next study session.
+
+1. Find the skills required for the selected goals. Apply direct and inferred evidence and keep explicit practice requests open.
+2. Prioritize a practice task that can be attempted now, favoring a recent request when several are ready. If a practice task has gaps, follow its missing prerequisites. A missed choice can put one branch first. Satisfying the branch brings the learner back to the original task once its requirements are met.
+3. Otherwise, start with the earliest unfinished milestone. Among tasks at that milestone, prefer a ready goal target to opening another branch. Break ties in graph traversal order.
+4. Return one exercise with the reason, the relevant outcome and any skills for which this is the last missing prerequisite. Recompute after each change. A finished plan has a null recommendation.
+
+For example, the [BB84 check](../data/packs/quantum.json) has two different kinds of mistakes. Missing the matching positions points to `bases`. Treating the sifted bits as a final key points to `qkd-goal`. Both an omitted true choice and a selected false choice count. The profile stores a deduplicated list of suggested prerequisite IDs in option order. It discards the raw answers. Suggestions cannot create edges, overwrite credit or force an unchosen alternative.
+
+The `next` command returns just the recommended activity. Add `--json` for its object. A skill recommendation has a `kind` of `learn`, `foundation`, `prepare` or `practice`. A question outside the graph can get a provisional `reading` tied to a source objective or definition. These use word matching and carry no assessment or personalization. Selecting a source fixes the book and section. An uncertain match can return no exercise. Use `plan --json` to distinguish a completed path from an open question with `status: "outline"`.
+
+## Evaluating the next step
+
+**Primary signal.** Out of the skills a learner rated, how many were marked useful? Show both counts. In **My progress**, each skill contributes its latest rating once. Unrated tasks stay out of both counts. Too easy can offer a harder check. Too hard can offer a prerequisite to reopen. The learner explicitly chooses any change to their evidence. Ratings remain in the local profile and its backup. There is no central analytics service.
+
+**Pilot with people.** Ask a newcomer and someone with prior knowledge to bring their own questions. Let each try the suggested exercise unaided. Invite a rating and ask what was missing or redundant. For a missed check, watch whether the next step helps them solve a different problem using the same idea. A day later, try an unfamiliar example without the hints. Record the question type, rating and result only with permission. Keep the notes and profile private. Treat a useful rating as a report about fit. Delayed performance tests whether the learning transferred.
+
+**Automated regression checks.** Run `node --test tests/recommendation.test.js`. For a scheduling change, write the expected next skill or `null` in [the scenario file](../tests/next-cases.json) before changing the planner. The suite also simulates accepting each recommendation from all 45 goal and level combinations, both fresh and after each nonempty selection on any single eligible quiz. It verifies readiness, prerequisite order, agreement with the first session, absence of repeated tasks and eventual completion. It checks that an exercise drawn from a selected section keeps its source. These cases are synthetic. They cannot establish learning gains or factual accuracy.
 
 ## Review and maintenance
 
@@ -89,7 +110,6 @@ The three milestones recognize a first successful check, correcting an earlier m
 - Screen both the question and the resulting material. Exclude explicit sexual content and operational help for harm or illegal activity. Keep protective, historical or ethical education at an appropriate level. A keyword filter is incomplete, especially outside English. Do not deploy the local demo as an unattended child-facing service.
 - For medicine, finance or law, distinguish educational scenarios from individual advice. For unresolved research, require the learner to distinguish measurement, assumptions and unresolved engineering. Identify what evidence would change a conclusion.
 - Check every source against its claim. Work the numerical examples. Confirm that at least one novice and one experienced learner can reach a sensible next task. Look for an unnecessary prerequisite and a missing bridge between subjects. Record corrections and rerun `node hko.js validate`, `node hko.js build`, `node scripts/catalog.js` and `node --test`.
-- For a small pilot, track how often a learner reopens an inferred skill, whether the next task was useful and whether they can solve an unseen transfer case later. Collect only with consent. The local app has no analytics.
 
 ## What the earlier experiment taught us
 

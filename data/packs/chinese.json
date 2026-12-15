@@ -83,7 +83,7 @@
       "requires": [
         {
           "id": "character",
-          "why": "Compare the unit written with the sound spoken."
+          "why": "You need to distinguish a character from a spoken syllable to explain how different characters can sound alike."
         },
         {
           "id": "units",
@@ -119,17 +119,20 @@
           {
             "text": "青 provides a clue to pronunciation.",
             "correct": true,
-            "feedback": "The shared syllable shape is informative."
+            "feedback": "The shared syllable shape is informative.",
+            "review": "character"
           },
           {
             "text": "The three forms must have the same meaning.",
             "correct": false,
-            "feedback": "Water, feeling and sun components point in different directions."
+            "feedback": "Water, feeling and sun components point in different directions.",
+            "review": "character"
           },
           {
             "text": "The components outside 青 give broad meaning clues.",
             "correct": true,
-            "feedback": "The clues help distinguish the forms without fully defining them."
+            "feedback": "The clues help distinguish the forms without fully defining them.",
+            "review": "character"
           }
         ]
       }

@@ -83,22 +83,26 @@
           {
             "text": "3² + 4² = 5²",
             "correct": true,
-            "feedback": "The exponent is only two."
+            "feedback": "The exponent is only two.",
+            "review": "scope"
           },
           {
             "text": "0³ + 7³ = 7³",
             "correct": true,
-            "feedback": "The bases must be positive integers."
+            "feedback": "The bases must be positive integers.",
+            "review": "scope"
           },
           {
             "text": "A proposed equality with three positive integers and exponent 5",
             "correct": false,
-            "feedback": "Five is an integer greater than two."
+            "feedback": "Five is an integer greater than two.",
+            "review": "scope"
           },
           {
             "text": "A proposed equality with three positive integers and exponent 4",
             "correct": false,
-            "feedback": "Four is covered even though it is composite."
+            "feedback": "Four is covered even though it is composite.",
+            "review": "scope"
           }
         ]
       }
@@ -153,7 +157,8 @@
           {
             "text": "Checking many triples proves impossibility.",
             "correct": false,
-            "feedback": "A finite search alone cannot exclude every solution."
+            "feedback": "A finite search alone cannot exclude every solution.",
+            "review": "contradiction"
           },
           {
             "text": "The assumed solution would yield a semistable curve over ℚ.",
@@ -168,7 +173,8 @@
           {
             "text": "The same curve would have to be both modular and nonmodular.",
             "correct": true,
-            "feedback": "The two implications are incompatible."
+            "feedback": "The two implications are incompatible.",
+            "review": "contradiction"
           }
         ]
       }

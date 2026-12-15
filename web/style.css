@@ -67,6 +67,14 @@ progress::-moz-progress-bar{background:var(--green)}
 .item.done{color:var(--muted)}
 .mark{flex-shrink:0;width:19px;height:19px;display:grid;place-items:center;border:1px solid #b6c6bd;border-radius:50%;font-size:11px;font-weight:bold}
 .active .mark,.done .mark{background:var(--green);color:white;border-color:var(--green)}
+.shortcut{gap:4px;padding:3px 12px;border-radius:12px;background:var(--mint)}
+.shortcut button{font-size:13px}
+.reason{padding-left:12px;border-left:3px solid #9abda7;font-size:14px;color:var(--green)}
+.reason p,.fit p{margin-top:5px}
+.fit{padding-top:14px;border-top:1px solid var(--line);font-size:14px}
+.fit .row{gap:4px}
+.fit button:not(.toplink){padding:8px 10px;font-size:13px;border:1px solid var(--line)}
+.fit button[aria-pressed=true]{color:white;background:var(--green)}
 .detail{padding:28px}
 .detail>*+*,.stack>*+*{margin-top:16px}
 .detail h2{font-size:32px}
@@ -109,6 +117,7 @@ a,button,li,h1,h2,h3,p,summary{overflow-wrap:anywhere}
   .collection,.columns,.top{grid-template-columns:1fr}.collection{gap:9px}.tile{padding:13px}
   .levels button{flex-direction:column;font-size:11px;padding:8px 1px;gap:6px}.levels{margin-top:18px}
   .outcome{margin:8px 0 19px;font-size:14px}.columns>.stack{grid-row:1}.detail h2{font-size:28px}
+  .shortcut{padding:11px 12px}.shortcut button{padding:4px 0}
   .panel,dialog{padding:18px}.spread{gap:8px}.wrap{width:92vw}
   h1{font-size:35px}footer{font-size:12px}.side{font-size:13px}
 }

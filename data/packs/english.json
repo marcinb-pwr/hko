@@ -95,7 +95,7 @@
       "requires": [
         {
           "id": "verb-time",
-          "why": "Keep tense marking distinct from the speaker’s viewpoint."
+          "why": "Distinguishing tense from time makes it easier to see what the progressive form adds."
         },
         {
           "id": "units",
@@ -126,17 +126,20 @@
           {
             "text": "Jo left after I arrived.",
             "correct": false,
-            "feedback": "The earlier departure is marked by past perfect."
+            "feedback": "The earlier departure is marked by past perfect.",
+            "review": "verb-time"
           },
           {
             "text": "My arrival acts as a past reference point.",
             "correct": true,
-            "feedback": "The departure is viewed from that point."
+            "feedback": "The departure is viewed from that point.",
+            "review": "verb-time"
           },
           {
             "text": "Jo’s departure occurred before my arrival.",
             "correct": true,
-            "feedback": "Had left marks the prior event."
+            "feedback": "Had left marks the prior event.",
+            "review": "verb-time"
           },
           {
             "text": "Jo has never returned since.",

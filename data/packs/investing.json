@@ -89,7 +89,7 @@
       "requires": [
         {
           "id": "cash",
-          "why": "The spending schedule determines the risk budget."
+          "why": "The money you need soon limits how much you can expose to long-term investment risk."
         }
       ],
       "readings": [
@@ -119,22 +119,26 @@
           {
             "text": "The final nominal amount is 108.90.",
             "correct": true,
-            "feedback": "110 times 0.99 gives 108.90."
+            "feedback": "110 times 0.99 gives 108.90.",
+            "review": "compound"
           },
           {
             "text": "The fee costs exactly 1.",
             "correct": false,
-            "feedback": "It applies to 110 and costs 1.10."
+            "feedback": "It applies to 110 and costs 1.10.",
+            "review": "compound"
           },
           {
             "text": "Purchasing power falls to 99 in starting units.",
             "correct": true,
-            "feedback": "108.90 divided by 1.10 gives 99."
+            "feedback": "108.90 divided by 1.10 gives 99.",
+            "review": "compound"
           },
           {
             "text": "Purchasing power is unchanged because inflation equals gross return.",
             "correct": false,
-            "feedback": "The fee changes the result."
+            "feedback": "The fee changes the result.",
+            "review": "compound"
           }
         ]
       },

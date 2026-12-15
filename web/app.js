@@ -10,7 +10,8 @@
     const bytes=Uint8Array.from(atob($('#corpus').textContent),c=>c.charCodeAt(0));
     const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
     base.reference=Books.index(await new Response(stream).json(),base.domains);
-    if (goal && !modal.open && !$('#note')?.matches(':focus')) render();
+    if ($('#reading-next')) $('#reading-next').innerHTML=readingNext(idea);
+    if (goal && !modal.open && !$('.detail')?.contains(document.activeElement)) render();
   }
   const key = 'hko.learner.v1';
   const esc = v => String(v ?? '').replace(/[&<>"']/g,c =>
@@ -105,9 +106,10 @@
     const depth = level(goal);
     const done = plan.steps.filter(s => s.state === 'done');
     const left = plan.steps.filter(s => s.state !== 'done');
-    const current = plan.steps.find(s => s.skill.id === focus) || left[0];
+    const next = plan.recommendation;
+    const current = plan.steps.find(s => s.skill.id === focus) || plan.steps.find(s => s.skill.id === next?.id);
     focus = current?.skill.id;
-    const quiz = [...plan.steps].reverse().find(s => s.skill.quiz && s.state !== 'done');
+    const quiz = plan.placement && plan.placement !== focus && focus === next?.id ? db.skills.get(plan.placement) : null;
     const row = s => `<button class="item ${s.skill.id===focus?'active':''} ${s.state==='done'?'done':''}"
       data-action="step" data-id="${s.skill.id}"><span class="mark">${s.state==='done'?'✓':plan.steps.indexOf(s)+1}</span>
       <span>${esc(s.skill.title)}${label[s.credit] ? '<br><small>'+label[s.credit]+'</small>':''}</span></button>`;
@@ -126,27 +128,50 @@
       <hr><label class="side">Skills per session <select id="pace">${Array.from({length:10},(_,i) =>
         `<option ${i+1===profile.perSession?'selected':''}>${i+1}</option>`).join('')}</select></label>
       <p class="small">Sessions adapt as you make progress.</p></aside>
-      <div class="stack">${quiz ? `<div class="callout spread"><div><strong>Already familiar?</strong><p class="small">Try one optional check to skip ahead.</p></div>
-        ${button('quiz','Quick check →',quiz.skill.id,'primary')}</div>`:''}
+      <div class="stack">${quiz ? `<div class="shortcut spread"><span class="small">Already familiar? Skip ahead with one optional check.</span>
+        ${button('quiz','Quick check →',quiz.id,'plain')}</div>`:''}
+        ${next && focus!==next.id ? button('step','← Back to my next step',next.id,'plain') : ''}
         ${current ? detail(current) : `<div class="panel stack"><p class="eyebrow">Goal covered</p><h2>Ready to go further?</h2>
           <p>Open any covered skill to revisit it or test your assumptions.</p>
           ${depth<5?button('level','Continue to '+HKO.stages[depth],depth+1,'primary'):button('home','Try another question','','primary')}</div>`}
       </div></div>`;
     $('#pace').onchange = e => { profile.perSession=Number(e.target.value);save();render(); };
     if ($('#note')) $('#note').oninput = e => {
-      const prev = profile.evidence[focus];
-      Learner.record(profile,focus,prev?.state || 'untried',e.target.value);
+      if (!profile.evidence[focus]) Learner.record(profile,focus,'untried');
+      profile.evidence[focus].note=e.target.value;
       save();
     };
+  }
+  function feedback(step) {
+    const id=step.skill.id, fit=profile.evidence[id]?.fit;
+    const labels={useful:'Useful',easy:'Too easy',hard:'Too hard'};
+    let help='';
+    if (fit==='useful') help='Saved in My progress.';
+    if (fit==='easy') help=plan.placement && plan.placement!==id ?
+      'Try a harder check to skip ahead. '+button('quiz','Try the check →',plan.placement,'toplink') :
+      'If your answer meets the criteria, choose “I can do this” to move on.';
+    if (fit==='hard') help=step.deps.length ?
+      'Reopen a skill for practice. '+step.deps.map(d=>button('practice',db.skills.get(d.id).title,d.id,'toplink')).join(' · ') :
+      'Open “Check your work” for guidance, then try the exercise again with it closed.';
+    return `<div class="fit"><div class="spread"><strong>Was this a useful next step?</strong>
+      <div class="row">${Object.entries(labels).map(([v,l])=>
+        `<button data-action="fit" data-id="${v}" aria-pressed="${fit===v}">${l}</button>`).join('')}</div></div>
+      ${help?'<p class="small" role="status">'+help+'</p>':''}</div>`;
   }
   function detail(step) {
     const {skill:s,state,domains,credit,via,deps} = step;
     const note = profile.evidence[s.id]?.note || '';
     const blockers = step.pending.map(id => db.skills.get(id).title);
-    const link = id => button('step',db.skills.get(id).title,id,'toplink');
-    return `<article class="panel detail"><div class="spread"><span class="eyebrow">${state==='ready'?'Ready to learn':state==='waiting'?'Later step':label[credit]}</span>
+    const link = id => plan.steps.some(t=>t.skill.id===id) ?
+      button('step',db.skills.get(id).title,id,'toplink') : esc(db.skills.get(id).title);
+    const next=plan.recommendation?.id===s.id ? plan.recommendation : null;
+    const header=next ? (next.kind==='practice'?'Next step · practice':'Your next step') :
+      state==='ready'?'Ready to learn':state==='waiting'?'Later step':label[credit];
+    return `<article class="panel detail"><div class="spread"><span class="eyebrow">${header}</span>
       <small>${esc(domains.slice(-2).join(' / '))}</small></div>
       <h2>${esc(s.title)}</h2>
+      ${next ? `<div class="reason"><strong>Why now?</strong> ${esc(next.why)}
+        ${next.unlocks.length ? '<p><strong>Unlocks</strong> '+esc(next.unlocks.map(id=>db.skills.get(id).title).join(' · '))+'</p>' : ''}</div>`:''}
       ${via.length ? `<div class="callout">Inferred from ${via.map(link).join(', ')}. You can reopen this skill.</div>`:''}
       ${blockers.length && state!=='done' ? '<p class="small">First work through '+esc(blockers.join(' · '))+'. If you can already do the task, you can skip ahead.</p>':''}
       <p>${esc(s.learn)}</p>
@@ -158,10 +183,11 @@
       ${s.readings?.length && base.reference?'<details><summary>Read in the library</summary>'+
         s.readings.map(id=>'<p>'+button('read',base.reference.sections.get(id).title,id,'toplink')+'</p>').join('')+'</details>':''}
       ${sources(s)}
-      <hr><div class="row">${credit==='passed'?'':button('pass','I can do this ✓',s.id,'primary')}
+      <hr><div class="row">${state==='done' && credit!=='inferred'?'':button('pass','I can do this ✓',s.id,'primary')}
       ${s.quiz?button('quiz','Try this check',s.id):''}
       ${state==='done'?button('practice','Reopen for practice',s.id):''}</div>
-      <p class="small">Self-assessing a task can cover its prerequisites. You can review or correct any inference.</p></article>`;
+      <p class="small">Self-assessing a task can cover its prerequisites. You can review or correct any inference.</p>
+      ${next?feedback(step):''}</article>`;
   }
   function quiz(id) {
     const s = db.skills.get(id), q = s.quiz;
@@ -182,7 +208,7 @@
       const ok = Learner.grade(profile,s,selected);
       const awards = Learner.milestones(db,profile).filter(m => !before.includes(m));
       save();
-      focus = ok ? null : id;
+      focus = null;
       render();
       popup('Answer review',`<h2>${ok?'Exactly right':'Let’s revisit this'}</h2>
         <p>${ok?'The checklist has been updated.':'This skill is marked for practice. Review the choices and try again when ready.'}</p>
@@ -191,11 +217,11 @@
           const o=q.options[i], chosen=selected.includes(i), right=chosen===o.correct;
           return `<div class="choice ${right?'good':'wrong'}"><b>${right?'✓':'×'}</b><span>${esc(o.text)}
             <small><strong>${o.correct?'True':'False'} · ${chosen?'selected':'unselected'}</strong> — ${esc(o.feedback)}</small></span></div>`;
-        }).join('')}</div>${sources(s)}${button('close',ok?'See my next step':'Review the skill','','primary')}`);
+        }).join('')}</div>${sources(s)}${button('close',plan.recommendation?'Next → '+plan.recommendation.title:'See my progress','','primary')}`);
     };
   }
-  function resultList(query,limit=8) {
-    const matches=base.reference.search(query,limit);
+  function resultList(query,limit=8,exclude) {
+    const matches=base.reference.search(query,limit).filter(r=>r.id!==exclude);
     if (!matches.length) return '';
     return `<div class="panel"><div class="spread"><h3>From the library</h3><span class="small">Possible matches · available offline</span></div>
       ${matches.map(r=>`<hr><button class="toplink" data-action="read" data-id="${r.id}">${esc(r.title)} →</button>
@@ -255,7 +281,19 @@
       <a href="${r.url}" target="_blank" rel="noreferrer">Original section →</a>${attribution(b)}`);
   }
 
-  function workshop(question) {
+  function readingNext(query,source) {
+    const r=base.reference.recommend(query,source ? [source] : undefined);
+    const results=resultList(query,4,r?.id);
+    if (!r) return '<p class="small">No close exercise found. Try a more specific subject or describe one thing you want to do below.</p>'+results;
+    return `<div class="panel stack"><p class="eyebrow">Suggested first exercise · ${esc(r.book)}</p>
+      <h2>${esc(r.title)}</h2><p class="small">${esc(r.why)}</p>
+      <div class="task">${esc(r.task)}</div>
+      ${button('read','Read the section →',r.id,'primary')}
+      <p class="small">Adapted from OpenStax · <a href="${Books.license}" target="_blank" rel="noreferrer">CC BY 4.0</a>. See the section for credits.</p>
+      </div>${results?'<details><summary>More from the library</summary>'+results+'</details>':''}`;
+  }
+
+  function workshop(question,source) {
     $('#toast').hidden=true;
     idea = HKO.guard(question);
     context = '';
@@ -265,9 +303,9 @@
     el.innerHTML = `<section class="narrow stack">
       <span class="eyebrow">New question · draft a learning path</span>
       <h1>${esc(idea)}</h1>
-      <p>This question needs a new path. Choose the outcome, then create a subject-specific draft. Read the sources and try the exercises before relying on it.</p>
+      <p>A full path for this question needs a draft. Choose what you want to be able to do and add what you already know.</p>
       ${hits.length?'<div class="row"><small>Related paths</small>'+hits.map(h=>button('path',h.goal.title,h.goal.id)).join('')+'</div>':''}
-      ${base.reference ? resultList(idea,3) : ''}
+      <div id="reading-next" class="stack">${base.reference ? readingNext(idea,source) : ''}</div>
       <div class="panel stack">
       <label class="spread"><strong>What should you be able to do?</strong>
       <select id="type">${Object.entries({explain:'Explain how it works',perform:'Perform a task',decide:'Make a decision',prove:'Follow a proof',create:'Create something'}).map(([v,l]) =>
@@ -302,6 +340,8 @@
   function showProfile() {
     const {direct,via,gaps} = Learner.infer(db,profile);
     const earned = Learner.milestones(db,profile);
+    const rated = Object.values(profile.evidence).filter(e=>e.fit);
+    const count = v => rated.filter(e=>e.fit===v).length;
     const list = [...direct,...gaps,...via.keys()].map(id =>
       `<div class="spread"><div><strong>${esc(db.skills.get(id).title)}</strong><br>
        <small>${via.has(id)?'Inferred from '+esc(via.get(id).map(v => db.skills.get(v).title).join(', ')):
@@ -309,6 +349,8 @@
        ${gaps.has(id)?button('clear','Clear',id,'plain'):button('reopen','Practice',id,'plain')}</div>`).join('');
     popup('Private learner profile',`<h2>My progress</h2><p>${direct.size} directly covered · ${via.size} inferred · ${gaps.size} to practice</p>
       <div class="row">${earned.map(m=>'<span class="badge">★ '+m+'</span>').join('')}</div>
+      ${rated.length ? `<div class="callout"><strong>${count('useful')} of ${rated.length} rated steps marked useful</strong>
+        <p class="small">${count('easy')} too easy · ${count('hard')} too hard · Latest rating per skill, saved privately.</p></div>` : ''}
       <details><summary>Learning milestones</summary><ul class="small">
       <li><b>First check</b> — pass a select-all check.</li>
       <li><b>Second wind</b> — correct a previously missed check.</li>
@@ -329,13 +371,16 @@
       if (action==='use') {
         modal.close();
         const r=base.reference.sections.get(id);
-        workshop('I want to understand '+r.title);
+        workshop('I want to understand '+r.title,r);
         context='Start from '+r.title+' in '+base.reference.shelves.get(r.book).title+' ('+id+').';
         $('#context').value=context;
       }
       if (action==='path') openGoal(id);
       if (action==='profile') showProfile();
-      if (action==='close') modal.close();
+      if (action==='close') {
+        modal.close();
+        if (btn.classList.contains('primary') && goal) $('.columns>.stack').scrollIntoView({block:'start'});
+      }
       if (action==='level') { profile.levels[goal.id]=Number(id);save();focus=null;render(); }
       if (action==='step') {
         focus=id;
@@ -343,17 +388,25 @@
         $('.detail').scrollIntoView({block:'nearest'});
       }
       if (action==='quiz') quiz(id);
+      if (action==='fit') {
+        Learner.rate(profile,focus,id);
+        save();
+        $('.fit').outerHTML=feedback(plan.steps.find(s=>s.skill.id===focus));
+        $('.fit [aria-pressed=true]').focus({preventScroll:true});
+        $('.fit').scrollIntoView({block:'nearest'});
+      }
       if (action==='pass' || action==='practice') {
         const previous = Learner.milestones(db,profile);
         Learner.record(profile,id,action==='pass'?'passed':'practice');
         const award = Learner.milestones(db,profile).find(m=>!previous.includes(m));
         focus = null; save(); render();
+        $('.columns>.stack').scrollIntoView({block:'start'});
         toast(award ? '★ '+award : action==='pass'?'Progress saved. Your path has been updated.':'Skill reopened.');
       }
       if (action==='reopen' || action==='clear') {
         if (action==='reopen') Learner.record(profile,id,'practice');
         else Learner.record(profile,id,'untried');
-        save();render();showProfile();
+        focus=null;save();render();showProfile();
       }
       if (action==='backup') download('progress.json',JSON.stringify(profile,null,2));
       if (action==='restore' || action==='import') {

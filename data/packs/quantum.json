@@ -101,7 +101,7 @@
       "requires": [
         {
           "id": "qkd-goal",
-          "why": "Public discussion is part of the protocol."
+          "why": "Knowing what a finished key must do helps you see why comparing bases is only an intermediate step."
         },
         {
           "id": "bases",
@@ -114,22 +114,26 @@
           {
             "text": "Keep positions 1 and 3.",
             "correct": false,
-            "feedback": "These are precisely the mismatched bases."
+            "feedback": "These are precisely the mismatched bases.",
+            "review": "bases"
           },
           {
             "text": "Keep positions 2 and 4.",
             "correct": true,
-            "feedback": "Only those positions have matching bases."
+            "feedback": "Only those positions have matching bases.",
+            "review": "bases"
           },
           {
             "text": "Publicly comparing bases need not disclose every retained bit.",
             "correct": true,
-            "feedback": "A basis identifies a measurement choice, not its outcome."
+            "feedback": "A basis identifies a measurement choice, not its outcome.",
+            "review": "qkd-goal"
           },
           {
             "text": "The sifted bits are immediately a certified secret key.",
             "correct": false,
-            "feedback": "The parties still need estimation, reconciliation and privacy amplification."
+            "feedback": "The parties still need estimation, reconciliation and privacy amplification.",
+            "review": "qkd-goal"
           }
         ]
       }

@@ -113,7 +113,7 @@
         },
         {
           "id": "listen",
-          "why": "Choose the effect you want the figure to produce."
+          "why": "Naming the sound you want makes it possible to judge whether a change to the riff helped."
         }
       ],
       "relatedTopics": [
@@ -125,12 +125,14 @@
           {
             "text": "Keep the rhythm and tempo identical.",
             "correct": true,
-            "feedback": "This holds the timing constant."
+            "feedback": "This holds the timing constant.",
+            "review": "pulse"
           },
           {
             "text": "Speed up the second recording for excitement.",
             "correct": false,
-            "feedback": "Tempo would be an additional variable."
+            "feedback": "Tempo would be an additional variable.",
+            "review": "pulse"
           },
           {
             "text": "Compare two versions at similar perceived loudness.",

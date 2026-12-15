@@ -22,6 +22,7 @@ node hko.js list
 node hko.js books
 node hko.js find "ocean tides"
 node hko.js read astronomy-2e/m59775
+node hko.js next "How do plants generate oxygen?" --level 3 --known water
 node hko.js plan "How do plants generate oxygen?" --level 3
 node hko.js plan fusion --level 4 --also investing:2 --known ratio,ledger --json
 node hko.js outline "How can I negotiate a salary?" --type perform
@@ -140,13 +141,20 @@ async function run(args) {
     const book=db.reference.shelves.get(section.book);
     return pretty({...section,attribution:book.rights,license:Books.license,sourceTitle:book.title});
   }
-  if (cmd === 'plan') {
+  if (cmd === 'plan' || cmd === 'next') {
     const goal = resolveGoal(db,query);
     if (!goal) {
       const o = Library.outline(db,query,v.topic,v.type);
-      const readings=db.reference.search(query,4).map(({section,...r})=>r);
-      return v.json ? pretty({status:'outline', ...o,readings}) :
-        'No authored path matched. Use prompt for a new pack.\n\n' + Library.worksheet(o) +
+      const matches=db.reference.search(query,4);
+      const readings=matches.map(({section,...r})=>r);
+      const recommendation=db.reference.recommend(query,matches);
+      const r=recommendation;
+      const start=r ? '## Suggested exercise · OpenStax / '+r.book+' / '+r.title+'\n\n'+r.why+'\n\n'+r.task+
+        '\n\nOpen the section with \x60node hko.js read '+r.id+'\x60.' :
+        'No close exercise found. Name one specific outcome and a subject, or use prompt to draft a path.';
+      if (cmd==='next') return v.json ? pretty(recommendation) : start;
+      return v.json ? pretty({status:'outline', ...o,readings,recommendation}) :
+        'No authored path matched.\n\n' + start + '\n\n' + Library.worksheet(o) +
         (readings.length ? '\n## Possible reading in the local library\n\n'+readings.map(r=>
           '- ['+r.title+']('+r.url+') · \x60node hko.js read '+r.id+'\x60').join('\n') : '');
     }
@@ -161,6 +169,12 @@ async function run(args) {
       return {id, level:Number(level)};
     })];
     const p = Learner.curriculum(db,selections,profile);
+    if (cmd==='next') {
+      const r=p.recommendation;
+      if (v.json) return pretty(r);
+      if (!r) return 'All skills for the selected goals are covered.';
+      return [r.title,r.why,r.task,'Check your work · '+db.skills.get(r.id).passCriterion].join('\n\n');
+    }
     return v.json ? pretty(p) : HKO.markdown(db,p,profile.evidence);
   }
   if (cmd === 'outline') {

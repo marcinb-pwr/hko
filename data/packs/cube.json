@@ -82,7 +82,7 @@
         },
         {
           "id": "pieces",
-          "why": "Identify which layer moves."
+          "why": "Following a turn requires tracking the whole piece, including the stickers you can no longer see."
         }
       ],
       "relatedTopics": [

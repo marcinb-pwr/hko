@@ -95,7 +95,7 @@
       "requires": [
         {
           "id": "leaf",
-          "why": "The equation explains the source identified in the leaf."
+          "why": "Balancing the light reaction starts with identifying which molecule supplies the oxygen atoms."
         },
         {
           "id": "atoms",
@@ -138,17 +138,20 @@
           {
             "text": "CO₂ automatically replaces water as the electron donor.",
             "correct": false,
-            "feedback": "The carbon-fixation cycle consumes reducing power."
+            "feedback": "The carbon-fixation cycle consumes reducing power.",
+            "review": "water"
           },
           {
             "text": "Sustained electron supply from water is interrupted.",
             "correct": true,
-            "feedback": "Water normally replaces the electrons lost by photosystem II."
+            "feedback": "Water normally replaces the electrons lost by photosystem II.",
+            "review": "water"
           },
           {
             "text": "O₂ evolution from that reaction stops.",
             "correct": true,
-            "feedback": "Water oxidation is the source of the released O₂."
+            "feedback": "Water oxidation is the source of the released O₂.",
+            "review": "water"
           },
           {
             "text": "All cellular ATP must disappear instantly.",

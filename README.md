@@ -6,15 +6,17 @@
 
 [Download HKO.html](https://github.com/marcinb-pwr/hko/raw/refs/heads/main/HKO.html) and open the saved file in a current browser with gzip decompression support. The paths and the searchable library work offline. On GitHub, use **Download raw file** if you see source code.
 
-1. Ask *How do plants generate oxygen?* Choose **Explain**, then **Quick check**. Select every statement you think is true.
-2. Read the feedback for each choice. A pass can provisionally cover earlier skills. Open **My progress** to challenge an inference.
-3. Choose **Apply**. The next exercise asks where an oxygen isotope will appear. You can reopen covered skills, record evidence or export a Markdown checklist.
+1. Ask *How does quantum cryptography work?* Choose **Explain**. HKO shows one task you can attempt now, why it comes next and any skills it will unlock.
+2. Already familiar? Try the optional **Quick check**. For a demonstration, select only “Publicly comparing bases need not disclose every retained bit.” HKO will suggest practicing measurements in two bases before retrying the original problem.
+3. Complete the task or check your work against the answer. Use **I can do this** to record a self-assessment. Open **My progress** to revisit an inferred skill. You can export the checklist at any time.
 
-The nine example paths also cover fusion energy, Fermat’s Last Theorem, quantum key distribution, long-term investing, a 3×3 cube, hard rock songwriting, English tenses and Chinese writing. The 78 skills, 45 level outcomes and 18 quick checks are educational starting points. They have not undergone independent subject review.
+**Was this a useful next step?** Rate it **Useful**, **Too easy** or **Too hard**. A rating can show a shortcut or a way to revisit a prerequisite. You decide whether to take it. The private tally in **My progress** counts the latest rating per skill. It gives you a way to judge the suggestions without sending data anywhere.
+
+The nine example paths cover quantum key distribution, fusion energy, Fermat’s Last Theorem, plant oxygen production, long-term investing, a 3×3 cube, hard rock songwriting, English tenses and Chinese writing. The 78 skills, 45 level outcomes and 18 quick checks are educational starting points. They have not undergone independent subject review.
 
 ## Knowledge that ships with the app
 
-Open **Library** or ask *How do ocean tides work?* Open **Ocean Tides and the Moon** to read the explanation, reveal definitions and see what you should be able to explain. Click **Build a path from this** to use the section as the starting point for a new question.
+Ask *How do ocean tides work?* Try explaining what causes tides on Earth from memory, then compare your account with **Ocean Tides and the Moon**. Or choose a section in **Library** and click **Build a path from this**. HKO can suggest an exercise based on an objective or definition in 1,634 of the 1,677 sections. These suggestions carry no skill credit.
 
 | Layer | Included |
 |---|---|
@@ -50,6 +52,9 @@ Your progress lives in browser storage when available. Export it from **My progr
 Node 20 or later, no package installation. Use the repository root.
 
 ```sh
+node hko.js next oxygen --level 2
+node hko.js next oxygen --level 2 --known water
+node hko.js next "How do ocean tides work?"
 node hko.js list
 node hko.js books
 node hko.js find "ocean tides"
@@ -64,7 +69,11 @@ node --test
 node hko.js serve
 ```
 
-Add `--profile progress.json` to a plan to reuse browser evidence. Use `--json` for machine-readable steps, prerequisites, session order and inferences. Use `node hko.js help` for optional draft generation and legacy commands.
+Use `next` for a single exercise or `plan` for the whole checklist. Both accept `--profile progress.json` for browser evidence and `--json` for machine-readable results. A full plan includes the recommendation, prerequisites, session order and inferences. Use `node hko.js help` for optional draft generation and legacy commands.
+
+## How we check the recommendations
+
+Our main question is whether the next task helps the learner make progress. [The test cases](tests/next-cases.json) describe 22 situations with an expected next step. The [automated checks](tests/recommendation.test.js) also follow every level from a fresh start and after each possible nonempty response to a single available quiz. They check readiness, order and completion. [The evaluation guide](docs/FRAMEWORK.md#evaluating-the-next-step) describes how to test usefulness with people.
 
 ## What belongs here
 
